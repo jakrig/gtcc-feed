@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/other-series/super-gt/nissan-figuring-out-new-aero-took-almost-a-year/": "2026-11-26T06:30:22Z",
       "https://sportscar365.com/lemans/wec/rushbrook-ford-gt41-name-builds-on-companys-lineage/": "2026-11-26T18:01:45Z",
       "https://sportscar365.com/lemans/wec/ford-unveils-gt41-hypercar-at-detroit-lions-nfl-game/": "2026-11-26T18:00:50Z",
       "https://sportscar365.com/lemans/wec/watch-hyper-trip-go-like-hell-as-ford-gt41-launches/": "2026-11-26T18:00:05Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/imsa/iwsc/bmw-discussing-similar-approach-for-hanley-bmw-effort/": "2026-11-27T11:47:04Z",
       "https://sportscar365.com/lemans/elms/trulli-basks-in-amazing-first-year-as-pmap-selected-driver/": "2026-11-27T06:20:28Z",
       "https://sportscar365.com/other-series/super-gt/gt500-standings-finalized-as-rookie-appeal-thrown-out/": "2026-11-27T22:33:46Z",
-      "https://sportscar365.com/sro/australian-gt/heinrich-shahin-win-opening-race-in-adelaide/": "2026-11-28T00:45:09Z"
+      "https://sportscar365.com/sro/australian-gt/heinrich-shahin-win-opening-race-in-adelaide/": "2026-11-28T00:45:09Z",
+      "https://sportscar365.com/sro/australian-gt/schumacher-champion-as-arise-ferrari-wins-adelaide-finale/": "2026-11-29T00:34:08Z"
     },
     "items": [
+      {
+        "title": "Schumacher Champion as Arise Ferrari Wins Adelaide Finale",
+        "source": "Sportscar365",
+        "time": "2026-11-29T00:34:08Z",
+        "url": "https://sportscar365.com/sro/australian-gt/schumacher-champion-as-arise-ferrari-wins-adelaide-finale/",
+        "series": [
+          "gtwc-australia"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Heinrich, Shahin Win Opening Race in Adelaide",
         "source": "Sportscar365",
@@ -953,15 +964,14 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"1b94e4b3d5d2ba82fdb968598c0f6192\"",
-    "last_modified": "Sat, 28 Nov 2026 10:04:06 GMT"
+    "etag": "W/\"f356c4f979d4ccd180a4574848060a7e\"",
+    "last_modified": "Sun, 29 Nov 2026 00:42:14 GMT"
   },
   "racer": {
     "first_seen": {
       "https://racer.com/2026/11/27/rollout-timeline-for-dallara-ir-28-coming-into-focus": "2026-11-27T13:30:44Z",
-      "https://racer.com/2026/11/27/ford-hits-the-ground-running-toward-its-next-le-mans-adventure": "2026-11-27T17:40:42Z",
       "https://racer.com/2026/11/27/antonelli-keeps-mercedes-ahead-in-disrupted-second-qatar-gp-practice": "2026-11-27T18:17:56Z",
       "https://racer.com/2026/11/27/komatsu-says-bearman-is-becoming-the-leader-haas-has-been-looking-for": "2026-11-27T20:30:23Z",
       "https://racer.com/2026/11/27/norris-fears-mercedes-on-a-different-level-to-f1-field-in-qatar": "2026-11-27T19:52:43Z",
@@ -969,9 +979,21 @@
       "https://racer.com/2026/11/28/russell-steals-spotlight-from-antonelli-to-take-qatar-gp-pole": "2026-11-28T19:06:20Z",
       "https://racer.com/2026/11/28/leclerc-suspects-track-surface-to-blame-for-ferrari-s-lack-of-pace-in-qatar": "2026-11-28T20:55:55Z",
       "https://racer.com/2026/11/28/red-bull-s-qatar-struggles-helping-to-highlight-where-2027-focus-should-be-says-verstappen": "2026-11-28T21:32:24Z",
-      "https://racer.com/2026/11/28/stenshorne-takes-dominant-victory-in-qatar-f2-sprint": "2026-11-28T18:32:57Z"
+      "https://racer.com/2026/11/28/stenshorne-takes-dominant-victory-in-qatar-f2-sprint": "2026-11-28T18:32:57Z",
+      "https://racer.com/2026/11/28/mercedes-sends-a-message-to-the-f1-paddock": "2026-11-28T23:59:15Z"
     },
     "items": [
+      {
+        "title": "Mercedes sends a message to the F1 paddock",
+        "source": "RACER",
+        "time": "2026-11-28T23:59:15Z",
+        "url": "https://racer.com/2026/11/28/mercedes-sends-a-message-to-the-f1-paddock",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Red Bull's Qatar struggles helping to highlight where 2027 focus should be, says Verstappen",
         "source": "RACER",
@@ -1761,7 +1783,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1836,7 +1858,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "046337ec7127b475",
     "etag": "\"9ea2865b7e44a49d95a2ce198fab3a95\"",
     "last_modified": "Sat, 28 Nov 2026 12:33:30 GMT"
@@ -3519,14 +3541,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"f6066f92a368736c1d402273d21e598f\"",
     "last_modified": "Sat, 28 Nov 2026 21:35:22 GMT"
   },
   "dailysportscar": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/11/25/af-corse-usa-announces-full-time-imsa-gtd-programme-rolex-24-gtd-pro-entry.html": "2026-11-25T16:46:30Z",
       "https://www.dailysportscar.com/2026/11/26/watson-racing-the-birthplace-of-mustang-challenges-dark-horse-rs.html": "2026-11-26T07:38:47Z",
       "https://www.dailysportscar.com/2026/11/26/drivers-championship-global-manufacturers-title-up-for-grabs-in-gtwc-australia-finale.html": "2026-11-26T06:45:36Z",
       "https://www.dailysportscar.com/2026/11/26/fords-new-hypercar-officially-christened-gt41.html": "2026-11-26T18:00:00Z",
@@ -3537,9 +3558,21 @@
       "https://www.dailysportscar.com/2026/11/27/deletraz-family-to-team-up-at-portimao.html": "2026-11-27T16:51:33Z",
       "https://www.dailysportscar.com/2026/11/28/maximum-points-for-rosser-sets-up-winner-takes-all-gtwc-australia-finale.html": "2026-11-28T12:01:53Z",
       "https://www.dailysportscar.com/2026/11/28/armstrong-named-next-motorsport-uk-chair.html": "2026-11-28T11:10:49Z",
-      "https://www.dailysportscar.com/2026/11/28/bruni-returns-to-gt-open-with-apex-competition.html": "2026-11-28T11:05:51Z"
+      "https://www.dailysportscar.com/2026/11/28/bruni-returns-to-gt-open-with-apex-competition.html": "2026-11-28T11:05:51Z",
+      "https://www.dailysportscar.com/2026/11/29/twisc-the-week-in-sportscars-podcast-28-november-2026.html": "2026-11-29T00:25:51Z"
     },
     "items": [
+      {
+        "title": "#TWISC The Week In Sportscars Podcast: 28th November Edition",
+        "source": "Dailysportscar",
+        "time": "2026-11-29T00:25:51Z",
+        "url": "https://www.dailysportscar.com/2026/11/29/twisc-the-week-in-sportscars-podcast-28-november-2026.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Maximum Points For Rosser Sets Up Winner-Takes-All Finale",
         "source": "Dailysportscar",
@@ -4163,25 +4196,36 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"c3301076be1a80d01f18db5752cb8629\"",
-    "last_modified": "Sat, 28 Nov 2026 12:04:42 GMT"
+    "etag": "\"d916337c2f1185a818166bb77ff142cf\"",
+    "last_modified": "Sun, 29 Nov 2026 00:25:51 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/f1-news-2026-qatar-grand-prix-fp3-practice-results-mercedes-kimi-antonelli-george-russell/": "2026-11-28T15:44:22Z",
-      "https://speedcafe.com/supercars-podcast-2026-adelaide-grand-final-saturday-review-broc-feeney-wins-chaz-mostert-crash-grove-racing-penalty-explained/": "2026-11-28T11:23:15Z",
       "https://speedcafe.com/f1-news-2026-south-australia-premier-peter-malinauskas-comments-formula-1-return-motogp-redevelopment/": "2026-11-28T21:28:15Z",
       "https://speedcafe.com/f1-news-2026-qatar-grand-prix-qualifying-liam-lawson-reaction-racing-bulls-comments-what-happened-arvid-lindblad/": "2026-11-28T21:08:37Z",
       "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-aaron-cameron-health-update-crash-injury-hospital-comment/": "2026-11-28T21:00:52Z",
       "https://speedcafe.com/f1-news-2026-tyre-supply-contract-latest-update-hankook-pirelli-length-bridgestone-when-how-long/": "2026-11-28T21:00:02Z",
-      "https://speedcafe.com/f1-news-2026-qatar-grand-prix-qualifying-oscar-piastri-reaction-mclaren-comments-what-happened-lando-norris/": "2026-11-28T20:55:06Z",
-      "https://speedcafe.com/f1-news-2026-qatar-grand-prix-qualifying-results-pole-position-george-russell-kimi-antonelli-lando-norris/": "2026-11-28T19:09:08Z",
-      "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-guide-how-to-watch-tv-times-track-schedule-fox-kayo-sports-details/": "2026-11-28T19:00:37Z",
-      "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-championship-points-broc-feeney-brodie-kostecki-matt-payne/": "2026-11-28T18:55:01Z"
+      "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-sunday-top-10-shootout-results-broc-feeney-pole-position-comments-reaction/": "2026-11-29T02:51:07Z",
+      "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-sunday-qualifying-results-brodie-kostecki-misses-shootout-comments-reaction/": "2026-11-29T02:00:20Z",
+      "https://speedcafe.com/motorsport-news-2026-adelaide-grand-final-gt-world-challenge-australia-brad-schumacher-champion-sunday-race-results-report/": "2026-11-29T01:04:18Z",
+      "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-live-updates-practice-qualifying-shootout-race-results-session-reports/": "2026-11-29T00:55:01Z",
+      "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-aaron-cameron-chaz-mostert-crash-photographer-update-amatuer-footage/": "2026-11-28T23:50:54Z",
+      "https://speedcafe.com/supercars-news-2026-adelaide-grand-final-david-reynolds-new-livery-final-start-photos-images-snowy-river/": "2026-11-28T23:07:45Z"
     },
     "items": [
+      {
+        "title": "Schumacher beats Rosser in GT World Challenge title thriller",
+        "source": "Speedcafe",
+        "time": "2026-11-29T01:04:18Z",
+        "url": "https://speedcafe.com/motorsport-news-2026-adelaide-grand-final-gt-world-challenge-australia-brad-schumacher-champion-sunday-race-results-report/",
+        "series": [
+          "gtwc-australia"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "MotoGP part of SA premier’s plan to bring F1 back to Adelaide",
         "source": "Speedcafe",
@@ -5043,9 +5087,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"659c8aa74c0175ea73ac8e5c06550835-gzip\"",
+    "etag": "W/\"dfaf5371f41ca2ac7f88ae905594ff7c-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5316,10 +5360,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 28 Nov 2026 22:47:05 GMT"
+    "last_modified": "Sun, 29 Nov 2026 03:43:56 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5358,10 +5402,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 28 Nov 2026 22:46:29 GMT"
+    "last_modified": "Sun, 29 Nov 2026 03:44:00 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5377,7 +5421,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"33d37de5b62fb06d996fc4829705253c\"",
     "last_modified": "Wed, 25 Nov 2026 18:36:17 GMT"
@@ -5441,7 +5485,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"4c3c27b12a3fcb9444335aba81d2dd7f-gzip\"",
     "last_modified": "Fri, 27 Nov 2026 11:58:58 GMT"
@@ -5449,17 +5493,39 @@
   "pitdebrief": {
     "first_seen": {
       "https://www.pitdebrief.com/post/ugochukwu-reflects-on-dream-start-to-f2-career-after-claiming-pole-on-debut-in-qatar/": "2026-11-28T07:00:03Z",
-      "https://www.pitdebrief.com/post/leclerc-and-loverno-discuss-ferraris-setbacks-encountered-during-friday-practice-sessions-at-2026-f1-qatar-gp/": "2026-11-28T04:46:32Z",
-      "https://www.pitdebrief.com/post/verstappen-red-bull-still-need-to-address-balance-issues-after-difficult-friday-at-2026-f1-qatar-gp/": "2026-11-28T04:31:23Z",
       "https://www.pitdebrief.com/post/f1-2026-qatar-gp-fp3-report-and-results/": "2026-11-28T15:42:15Z",
       "https://www.pitdebrief.com/post/2026-f1-qatar-gp-fp3-results/": "2026-11-28T15:33:40Z",
       "https://www.pitdebrief.com/post/alex-dunne-aims-to-maximise-results-after-challenging-f2-qualifying-at-the-2026-qatar-gp/": "2026-11-28T14:23:00Z",
       "https://www.pitdebrief.com/post/2026-f1-qatar-gp-qualifying/": "2026-11-28T19:15:53Z",
       "https://www.pitdebrief.com/post/2026-f1-qatar-gp-qualifying-results/": "2026-11-28T19:14:54Z",
       "https://www.pitdebrief.com/post/f2-2026-qatar-gp-sprint-race-report-and-results/": "2026-11-28T17:13:39Z",
-      "https://www.pitdebrief.com/post/2026-f2-qatar-gp-sprint-race-results/": "2026-11-28T17:11:01Z"
+      "https://www.pitdebrief.com/post/2026-f2-qatar-gp-sprint-race-results/": "2026-11-28T17:11:01Z",
+      "https://www.pitdebrief.com/post/antonelli-bemoans-soft-tyre-and-s2-struggles-in-2026-f1-qatar-gp-qualifying/": "2026-11-28T21:30:00Z",
+      "https://www.pitdebrief.com/post/russell-on-best-car-feeling-he-has-had-in-2026-to-take-pole-for-f1-qatar-gp/": "2026-11-28T19:55:00Z"
     },
     "items": [
+      {
+        "title": "Antonelli bemoans soft tyre and S2 struggles in 2026 F1 Qatar GP Qualifying",
+        "source": "Pit Debrief",
+        "time": "2026-11-28T21:30:00Z",
+        "url": "https://www.pitdebrief.com/post/antonelli-bemoans-soft-tyre-and-s2-struggles-in-2026-f1-qatar-gp-qualifying/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Russell on “best” car feeling he has had in 2026 to take pole for F1 Qatar GP",
+        "source": "Pit Debrief",
+        "time": "2026-11-28T19:55:00Z",
+        "url": "https://www.pitdebrief.com/post/russell-on-best-car-feeling-he-has-had-in-2026-to-take-pole-for-f1-qatar-gp/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F1 | 2026 Qatar GP | Qualifying | Russell beats Antonelli to pole as Mercedes lock out front row",
         "source": "Pit Debrief",
@@ -7287,10 +7353,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"b99b920c026471a8ce2c0e6c449d528e\"",
-    "last_modified": "Sat, 28 Nov 2026 21:22:33 GMT"
+    "etag": "\"be446ee1cb39233abf0cd9c1cb50bc21\"",
+    "last_modified": "Sun, 29 Nov 2026 02:04:29 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -7441,10 +7507,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sat, 28 Nov 2026 19:33:54 GMT"
+    "last_modified": "Sat, 28 Nov 2026 19:35:17 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -7707,7 +7773,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"4ad143ee9e905b359d70ee4f7deeb6d1\"",
     "last_modified": "Sat, 28 Nov 2026 17:33:10 GMT"
@@ -7767,7 +7833,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "etag": "W/\"1795904029-zstd\"",
     "last_modified": "Sat, 28 Nov 2026 22:13:49 GMT"
   },
@@ -9577,7 +9643,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "etag": "W/\"1795903996-zstd\"",
     "last_modified": "Sat, 28 Nov 2026 22:13:16 GMT"
   },
@@ -10675,8 +10741,10 @@
     ],
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-11-28T22:46:25Z",
-    "etag": "W/\"d10ff72a716b5036b03afcda456f0b88\"",
-    "last_modified": "Sat, 28 Nov 2026 21:42:29 GMT"
+    "etag": null,
+    "last_modified": null,
+    "last_error": "ParseError: mismatched tag: line 93, column 2",
+    "stale_since": "2026-11-29T03:43:57Z"
   },
   "gpfans": {
     "first_seen": {
@@ -12355,9 +12423,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-11-28T22:46:25Z",
-    "etag": "W/\"6b0b59e7-1e59\"",
-    "last_modified": "Sat, 28 Nov 2026 22:47:03 GMT"
+    "last_ok": "2026-11-29T03:43:57Z",
+    "etag": "W/\"6b0b9f82-1e59\"",
+    "last_modified": "Sun, 29 Nov 2026 03:44:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -12408,9 +12476,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "etag": null,
-    "last_modified": "Fri, 27 Nov 2026 17:30:45 GMT"
+    "last_modified": "Fri, 27 Nov 2026 17:30:50 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -12439,9 +12507,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "etag": null,
-    "last_modified": "Sat, 28 Nov 2026 22:47:07 GMT"
+    "last_modified": "Sun, 29 Nov 2026 03:44:08 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -12503,9 +12571,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "etag": null,
-    "last_modified": "Sat, 28 Nov 2026 22:47:08 GMT"
+    "last_modified": "Sun, 29 Nov 2026 03:44:08 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -12574,24 +12642,35 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "etag": null,
-    "last_modified": "Sat, 28 Nov 2026 22:47:08 GMT"
+    "last_modified": "Sun, 29 Nov 2026 03:44:09 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
       "https://www.gt-world-challenge-australia.com/news/550/kiwi-duo-to-make-gt-world-challenge-australia-debut-in-adelaide-": "2026-11-19T02:28:00Z",
       "https://www.gt-world-challenge-australia.com/news/549/schumacher-signs-frederic-vervisch-as-feeney-replacement-for-gt-world-challenge-australia-finale": "2026-11-17T19:15:00Z",
       "https://www.gt-world-challenge-australia.com/news/548/shahin-to-make-australian-return-with-international-star-heinrich": "2026-11-17T04:27:00Z",
-      "https://www.gt-world-challenge-australia.com/news/547/cini-and-mcbride-confirm-gt-world-challenge-australia-adelaide-entry": "2026-11-13T00:00:00Z",
       "https://www.gt-world-challenge-australia.com/news/551/wallis-motorsport-to-enjoy-gt-world-challenge-australia-debut-in-historic-adelaide-visit": "2026-11-20T16:30:00Z",
       "https://www.gt-world-challenge-australia.com/news/552/gt-world-challenge-australia-season-finale-to-go-down-to-wire-in-adelaide": "2026-11-23T05:29:00Z",
       "https://www.gt-world-challenge-australia.com/news/554/first-official-laps-of-adelaide-completed-as-paul-lucchitti-sets-early-pace": "2026-11-25T23:00:00Z",
       "https://www.gt-world-challenge-australia.com/news/555/rosser-and-peroni-send-statement-with-impressive-times-in-final-practice": "2026-11-26T00:00:00Z",
       "https://www.gt-world-challenge-australia.com/news/556/thrilling-qualifying-sets-up-epic-season-ending-weekend": "2026-11-27T00:00:00Z",
-      "https://www.gt-world-challenge-australia.com/news/557/heinrich-and-shahin-win-opening-race-of-adelaide-season-finale": "2026-11-28T00:00:00Z"
+      "https://www.gt-world-challenge-australia.com/news/557/heinrich-and-shahin-win-opening-race-of-adelaide-season-finale": "2026-11-28T00:00:00Z",
+      "https://www.gt-world-challenge-australia.com/news/558/schumacher-crowned-as-champion-in-epic-season-finale": "2026-11-29T00:00:00Z"
     },
     "items": [
+      {
+        "title": "Schumacher crowned as champion in epic season finale",
+        "source": "GT World Challenge Australia",
+        "time": "2026-11-29T00:00:00Z",
+        "url": "https://www.gt-world-challenge-australia.com/news/558/schumacher-crowned-as-champion-in-epic-season-finale",
+        "series": [
+          "gtwc-australia"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Heinrich and Shahin win opening race of Adelaide season finale",
         "source": "GT World Challenge Australia",
@@ -12693,9 +12772,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "etag": null,
-    "last_modified": "Sat, 28 Nov 2026 22:47:09 GMT"
+    "last_modified": "Sun, 29 Nov 2026 03:44:09 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -12712,9 +12791,9 @@
     },
     "items": [],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "etag": null,
-    "last_modified": "Sat, 28 Nov 2026 22:47:09 GMT"
+    "last_modified": "Sun, 29 Nov 2026 03:44:09 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -12958,24 +13037,35 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-11-28T22:46:25Z",
-    "etag": "W/\"1b94e4b3d5d2ba82fdb968598c0f6192\"",
-    "last_modified": "Sat, 28 Nov 2026 10:04:06 GMT"
+    "last_ok": "2026-11-29T03:43:57Z",
+    "etag": "W/\"f356c4f979d4ccd180a4574848060a7e\"",
+    "last_modified": "Sun, 29 Nov 2026 00:42:14 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
       "https://sportscar365.com/sro/australian-gt/team-nz-mercedes-amg-joins-burgeoning-adelaide-grid/": "2026-11-19T02:38:58Z",
       "https://sportscar365.com/sro/australian-gt/vervisch-chosen-as-feeney-stand-in-at-mpc-for-adelaide/": "2026-11-17T23:51:07Z",
-      "https://sportscar365.com/sro/australian-gt/heinrich-shahin-team-up-at-ebm-for-adelaide-finale/": "2026-11-17T08:35:34Z",
       "https://sportscar365.com/sro/toyota-poised-to-claim-first-gt4-manufacturer-ranking-title/": "2026-11-19T21:00:41Z",
       "https://sportscar365.com/sro/british-gt/toyota-clinches-gt4-manufacturer-ranking/": "2026-11-23T12:21:31Z",
       "https://sportscar365.com/features/commentary/lahlouh-one-first-at-a-time/": "2026-11-23T08:00:28Z",
       "https://sportscar365.com/sro/australian-gt/adelaide-season-finale-attracts-19-car-grid/": "2026-11-24T00:38:32Z",
       "https://sportscar365.com/sro/gt-america/gotham-motorsports-confirms-gt-america-return-with-two-ferraris/": "2026-11-23T20:35:25Z",
       "https://sportscar365.com/lemans/wec/ferrari-calls-for-meeting-with-promoters-about-296-gt3-evo/": "2026-11-25T08:00:00Z",
-      "https://sportscar365.com/sro/australian-gt/heinrich-shahin-win-opening-race-in-adelaide/": "2026-11-28T00:45:09Z"
+      "https://sportscar365.com/sro/australian-gt/heinrich-shahin-win-opening-race-in-adelaide/": "2026-11-28T00:45:09Z",
+      "https://sportscar365.com/sro/australian-gt/schumacher-champion-as-arise-ferrari-wins-adelaide-finale/": "2026-11-29T00:34:08Z"
     },
     "items": [
+      {
+        "title": "Schumacher Champion as Arise Ferrari Wins Adelaide Finale",
+        "source": "Sportscar365",
+        "time": "2026-11-29T00:34:08Z",
+        "url": "https://sportscar365.com/sro/australian-gt/schumacher-champion-as-arise-ferrari-wins-adelaide-finale/",
+        "series": [
+          "gtwc-australia"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Heinrich, Shahin Win Opening Race in Adelaide",
         "source": "Sportscar365",
@@ -13080,13 +13170,12 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-11-28T22:46:25Z",
-    "etag": "W/\"1b94e4b3d5d2ba82fdb968598c0f6192\"",
-    "last_modified": "Sat, 28 Nov 2026 10:04:06 GMT"
+    "last_ok": "2026-11-29T03:43:57Z",
+    "etag": "W/\"f356c4f979d4ccd180a4574848060a7e\"",
+    "last_modified": "Sun, 29 Nov 2026 00:42:14 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/11/19/ferrari-extends-pier-guidis-contract.html": "2026-11-19T12:12:59Z",
       "https://www.dailysportscar.com/2026/11/20/estre-confirmed-at-toyota-for-2027.html": "2026-11-20T08:00:37Z",
       "https://www.dailysportscar.com/2026/11/20/inside-gm-motorsports-part-3-the-road-ahead-for-cadillac.html": "2026-11-20T15:16:27Z",
       "https://www.dailysportscar.com/2026/11/20/is-peugeot-set-for-a-sudden-wec-exit.html": "2026-11-20T08:54:48Z",
@@ -13097,9 +13186,21 @@
       "https://www.dailysportscar.com/2026/11/23/fia-look-for-reductions-in-torque-sensor-tech-costs.html": "2026-11-23T07:58:36Z",
       "https://www.dailysportscar.com/2026/11/24/ford-debuts-updated-hypercar-engine-at-very-successful-maiden-endurance-test.html": "2026-11-24T08:02:04Z",
       "https://www.dailysportscar.com/2026/11/25/leung-to-step-back-from-wec-in-27-sro-plans-coming-together.html": "2026-11-25T10:11:16Z",
-      "https://www.dailysportscar.com/2026/11/26/fords-new-hypercar-officially-christened-gt41.html": "2026-11-26T18:00:00Z"
+      "https://www.dailysportscar.com/2026/11/26/fords-new-hypercar-officially-christened-gt41.html": "2026-11-26T18:00:00Z",
+      "https://www.dailysportscar.com/2026/11/29/twisc-the-week-in-sportscars-podcast-28-november-2026.html": "2026-11-29T00:25:51Z"
     },
     "items": [
+      {
+        "title": "#TWISC The Week In Sportscars Podcast: 28th November Edition",
+        "source": "Dailysportscar",
+        "time": "2026-11-29T00:25:51Z",
+        "url": "https://www.dailysportscar.com/2026/11/29/twisc-the-week-in-sportscars-podcast-28-november-2026.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Ford’s New Hypercar Officially Christened GT41",
         "source": "Dailysportscar",
@@ -13248,9 +13349,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-11-28T22:46:25Z",
-    "etag": "\"c3301076be1a80d01f18db5752cb8629\"",
-    "last_modified": "Sat, 28 Nov 2026 12:04:42 GMT"
+    "last_ok": "2026-11-29T03:43:57Z",
+    "etag": "\"d916337c2f1185a818166bb77ff142cf\"",
+    "last_modified": "Sun, 29 Nov 2026 00:25:51 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -13315,9 +13416,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-11-28T22:46:25Z",
-    "etag": "\"c3301076be1a80d01f18db5752cb8629\"",
-    "last_modified": "Sat, 28 Nov 2026 12:04:42 GMT"
+    "last_ok": "2026-11-29T03:43:57Z",
+    "etag": "\"d916337c2f1185a818166bb77ff142cf\"",
+    "last_modified": "Sun, 29 Nov 2026 00:25:51 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -13334,7 +13435,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-11-28T22:46:25Z",
+    "last_ok": "2026-11-29T03:43:57Z",
     "etag": null,
     "last_modified": null
   }
