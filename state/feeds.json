@@ -993,7 +993,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"6be35433f17119e7a2093ae0c1072cf6\"",
     "last_modified": "Wed, 02 Dec 2026 17:02:29 GMT"
@@ -1916,7 +1916,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2002,7 +2002,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "046337ec7127b475",
     "etag": "\"9d7b440982fe17a68a5eb83a30b4fb7c\"",
     "last_modified": "Tue, 01 Dec 2026 14:03:20 GMT"
@@ -2015,12 +2015,23 @@
       "https://www.motorsportweek.com/2026/12/02/audi-backed-freddie-slater-to-get-one-more-f1-2026-outing/": "2026-12-02T13:30:00Z",
       "https://www.motorsportweek.com/2026/12/02/fernando-alonso-to-miss-media-day-in-abu-dhabi/": "2026-12-02T12:30:00Z",
       "https://www.motorsportweek.com/2026/12/02/ollie-bearman-questions-haas-ability-to-perform-under-pressure/": "2026-12-02T11:30:00Z",
-      "https://www.motorsportweek.com/2026/12/02/kimi-antonelli-sends-clear-message-about-racing-george-russell-at-f1-qatar-gp/": "2026-12-02T10:30:00Z",
       "https://www.motorsportweek.com/2026/12/03/jak-crawford-to-replace-fernando-alonso-in-f1-abu-dhabi-gp-fp1/": "2026-12-03T09:00:00Z",
       "https://www.motorsportweek.com/2026/12/03/lewis-hamilton-gives-scathing-critique-of-qatar-circuit/": "2026-12-03T10:00:00Z",
-      "https://www.motorsportweek.com/2026/12/03/kimi-antonelli-makes-telling-admission-about-his-focus-since-winning-title/": "2026-12-03T09:30:00Z"
+      "https://www.motorsportweek.com/2026/12/03/kimi-antonelli-makes-telling-admission-about-his-focus-since-winning-title/": "2026-12-03T09:30:00Z",
+      "https://www.motorsportweek.com/2026/12/03/cadillac-confirm-abu-dhabi-f1-test-driver-line-up/": "2026-12-03T11:00:00Z"
     },
     "items": [
+      {
+        "title": "Cadillac confirm Abu Dhabi F1 test driver line-up",
+        "source": "Motorsport Week",
+        "time": "2026-12-03T11:00:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/03/cadillac-confirm-abu-dhabi-f1-test-driver-line-up/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Lewis Hamilton gives scathing critique of Qatar circuit",
         "source": "Motorsport Week",
@@ -3817,10 +3828,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"0cfb53dd7bdd7467ae4b368789ec17c5\"",
-    "last_modified": "Thu, 03 Dec 2026 10:00:00 GMT"
+    "etag": "\"96b606fc7e36be87bf0fa957ebf80edc\"",
+    "last_modified": "Thu, 03 Dec 2026 11:00:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -4549,7 +4560,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"d575dfe83fba9807748c81017c41e08b\"",
     "last_modified": "Thu, 03 Dec 2026 09:45:57 GMT"
@@ -5408,7 +5419,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"283b00136721b0f1f1ea33a8d31043f7-gzip\"",
     "last_modified": null
@@ -5692,10 +5703,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:27:04 GMT"
+    "last_modified": "Thu, 03 Dec 2026 11:25:05 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5734,10 +5745,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:26:48 GMT"
+    "last_modified": "Thu, 03 Dec 2026 11:24:48 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5753,7 +5764,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"33d37de5b62fb06d996fc4829705253c\"",
     "last_modified": "Wed, 25 Nov 2026 18:36:17 GMT"
@@ -5828,7 +5839,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"cbcef6afddb4a7633080ca16af008ee2-gzip\"",
     "last_modified": "Tue, 01 Dec 2026 19:56:12 GMT"
@@ -7962,10 +7973,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"00e099e5f8582e240392e11433fae715\"",
-    "last_modified": "Thu, 03 Dec 2026 09:44:58 GMT"
+    "etag": "\"dc68e3e87bb215c6b14c44fcc7a25655\"",
+    "last_modified": "Thu, 03 Dec 2026 10:58:42 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -8161,7 +8172,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Thu, 03 Dec 2026 08:56:58 GMT"
@@ -8458,7 +8469,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7b6aebe5ccce19b4a5e507a7a01196a3\"",
     "last_modified": "Wed, 02 Dec 2026 20:50:04 GMT"
@@ -8518,16 +8529,14 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-03T10:26:43Z",
-    "etag": "W/\"1796292912-zstd\"",
-    "last_modified": "Thu, 03 Dec 2026 10:15:12 GMT"
+    "last_ok": "2026-12-03T11:24:43Z",
+    "etag": "W/\"1796297092-zstd\"",
+    "last_modified": "Thu, 03 Dec 2026 11:24:52 GMT"
   },
   "crash-f1": {
     "first_seen": {
       "https://www.crash.net/f1/news/1110875/1/what-time-next-f1-race-full-qatar-gp-schedule-and-how-watch": "2026-11-25T09:38:28Z",
       "https://www.crash.net/f1/news/1111366/1/lewis-hamilton-says-ferrari-searching-something-thats-invisible-after-qatar-gp": "2026-11-28T21:34:00Z",
-      "https://www.crash.net/f1/news/1111365/1/rafael-camara-hit-f1-grid-drop-qatar-gp-qualifying-incident": "2026-11-28T21:12:39Z",
-      "https://www.crash.net/f1/news/1111354/1/george-russell-takes-qatar-gp-pole-mercedes-lock-out-front-row": "2026-11-28T19:07:16Z",
       "https://www.crash.net/f1/news/1111358/1/f1-2026-qatar-grand-prix-starting-grid-after-penalties": "2026-11-28T19:25:24Z",
       "https://www.crash.net/f1/news/1111360/1/max-verstappen-details-red-bull-deficit-after-rare-qualifying-defeat-isack-hadjar": "2026-11-28T20:00:00Z",
       "https://www.crash.net/f1/news/1111367/1/end-max-verstappen-gianpiero-lambiase-era-theory-shared-absence": "2026-11-29T08:00:00Z",
@@ -8573,9 +8582,33 @@
       "https://www.crash.net/f1/news/1111776/1/will-buxton-addresses-silly-george-russell-saga-after-spinning-truth-claims": "2026-12-02T10:00:42Z",
       "https://www.crash.net/f1/news/1111774/1/lifetime-contract-signed-alex-albon-marries-long-time-partner-lily-muni-he": "2026-12-02T09:24:47Z",
       "https://www.crash.net/f1/news/1111789/1/aston-martin-swaps-out-both-drivers-abu-dhabi-gp-fp1-amid-lance-stroll-back": "2026-12-03T08:25:43Z",
-      "https://www.crash.net/f1/news/1111793/1/cadillac-fires-back-toto-wolff-accusations-amid-f1-team-sale-rumours": "2026-12-03T09:52:38Z"
+      "https://www.crash.net/f1/news/1111793/1/cadillac-fires-back-toto-wolff-accusations-amid-f1-team-sale-rumours": "2026-12-03T09:52:38Z",
+      "https://www.crash.net/motogp/news/1111795/1/marc-marquez-snubbed-bbc-spoty-award-f1-champion-kimi-antonelli-earns": "2026-12-03T10:58:17Z",
+      "https://www.crash.net/f1/news/1111794/1/max-verstappen-announces-heartwarming-news-partner-kelly-piquet": "2026-12-03T10:32:43Z"
     },
     "items": [
+      {
+        "title": "Marc Marquez snubbed for BBC SPOTY award as F1 champion Kimi Antonelli earns nomination",
+        "source": "Crash.net",
+        "time": "2026-12-03T10:58:17Z",
+        "url": "https://www.crash.net/motogp/news/1111795/1/marc-marquez-snubbed-bbc-spoty-award-f1-champion-kimi-antonelli-earns",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Max Verstappen announces heartwarming news with partner Kelly Piquet",
+        "source": "Crash.net",
+        "time": "2026-12-03T10:32:43Z",
+        "url": "https://www.crash.net/f1/news/1111794/1/max-verstappen-announces-heartwarming-news-partner-kelly-piquet",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Cadillac fires back at Toto Wolff accusations amid F1 team sale rumours",
         "source": "Crash.net",
@@ -10458,34 +10491,12 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "Liam Lawson responds to Helmut Marko after securing Racing Bulls F1 seat",
-        "source": "Crash.net",
-        "time": "2026-11-19T11:19:59Z",
-        "url": "https://www.crash.net/f1/news/1110189/1/liam-lawson-responds-helmut-marko-after-securing-racing-bulls-f1-seat",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Valtteri Bottas hits out at “unnecessary noise” about Cadillac F1 future",
-        "source": "Crash.net",
-        "time": "2026-11-19T10:56:54Z",
-        "url": "https://www.crash.net/f1/news/1110188/1/valtteri-bottas-hits-out-unnecessary-noise-about-cadillac-f1-future",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-03T10:26:43Z",
-    "etag": "W/\"1796292900-zstd\"",
-    "last_modified": "Thu, 03 Dec 2026 10:15:00 GMT"
+    "last_ok": "2026-12-03T11:24:43Z",
+    "etag": "W/\"1796297084-zstd\"",
+    "last_modified": "Thu, 03 Dec 2026 11:24:44 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -11679,7 +11690,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": "W/\"c92dfd3ea5c2cf9db87d048a7ccf077c\"",
     "last_modified": "Thu, 03 Dec 2026 10:16:20 GMT"
   },
@@ -11689,14 +11700,25 @@
       "https://www.gpfans.com/en/f1-news/1093688/f1-toto-wolff-qatar-france-mercedes-middle-east-safe/": "2026-12-02T20:45:00Z",
       "https://www.gpfans.com/en/f1-news/1093695/f1-lewis-hamilton-ferrari-changes-copied-charles-leclerc/": "2026-12-02T19:54:00Z",
       "https://www.gpfans.com/en/f1-news/1093680/f1-toto-wolff-kimi-antonelli-max-verstappen-teammates-gt3-nurburgring/": "2026-12-02T18:44:00Z",
-      "https://www.gpfans.com/en/f1-news/1093677/fia-lewis-hamilton-fred-vasseur-ferrari-abu-dhabi-grand-prix-f1-press-conference/": "2026-12-02T17:42:00Z",
       "https://www.gpfans.com/en/f1-news/1093700/f1-news-today-new-max-verstappen-team-mate-chances-boosted-lewis-hamilton-demands/": "2026-12-03T06:27:00Z",
       "https://www.gpfans.com/en/f1-news/1093689/f1-aston-martin-adrian-newey-honda-power-unit-updates-2027-abu-dhabi/": "2026-12-03T07:15:00Z",
       "https://www.gpfans.com/en/f1-news/1093697/f1-mercedes-pull-plug-lewis-hamilton-move-nico-rosberg-claim/": "2026-12-03T07:58:00Z",
       "https://www.gpfans.com/en/f1-news/1093698/f1-max-verstappen-kimi-antonelli-nurburgring-24-hours-toto-wolff-schedule-problems/": "2026-12-03T08:44:00Z",
-      "https://www.gpfans.com/en/f1-news/1093699/f1-mclaren-blame-lando-norris-qatar-grand-prix-issue/": "2026-12-03T09:57:00Z"
+      "https://www.gpfans.com/en/f1-news/1093699/f1-mclaren-blame-lando-norris-qatar-grand-prix-issue/": "2026-12-03T09:57:00Z",
+      "https://www.gpfans.com/en/f1-news/1093710/max-verstappen-kelly-piquet-pregnancy-second-child/": "2026-12-03T10:57:00Z"
     },
     "items": [
+      {
+        "title": "Max Verstappen and Kelly Piquet make adorable pregnancy announcement as second child on the way",
+        "source": "GPFans",
+        "time": "2026-12-03T10:57:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1093710/max-verstappen-kelly-piquet-pregnancy-second-child/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "McLaren reveal who's to blame after Lando Norris shocker in Qatar",
         "source": "GPFans",
@@ -13998,9 +14020,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-03T10:26:43Z",
-    "etag": "W/\"6b1143bb-1f30\"",
-    "last_modified": "Thu, 03 Dec 2026 10:26:03 GMT"
+    "last_ok": "2026-12-03T11:24:43Z",
+    "etag": "W/\"6b115153-1f0f\"",
+    "last_modified": "Thu, 03 Dec 2026 11:24:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14010,12 +14032,23 @@
       "https://joesaward.wordpress.com/2026/11/09/jsbm-09-11-2026-issue-26-42-headlines/": "2026-11-09T10:44:48Z",
       "https://joesaward.wordpress.com/2026/11/07/%cb%93%f0%9f%8e%a4%ef%b8%8e%ef%b8%8e%cb%92-new-podcast-f1-mexicangp/": "2026-11-07T11:28:47Z",
       "https://joesaward.wordpress.com/2026/11/04/%cb%93%f0%9f%8e%a4%ef%b8%8e%ef%b8%8e%cb%92-podcast-want-to-know-what-matters-when-it-comes-to-nurturing-talents-beyont-just-f1-drivers/": "2026-11-04T08:20:04Z",
-      "https://joesaward.wordpress.com/2026/11/02/jsbm-02-11-2026-issue-26-41-headlines/": "2026-11-02T10:47:30Z",
       "https://joesaward.wordpress.com/2026/11/23/jsbm-23-11-2026-issue-26-44-headlines/": "2026-11-23T14:55:23Z",
       "https://joesaward.wordpress.com/2026/11/27/%cb%93%f0%9f%8e%a4%ef%b8%8e%ef%b8%8e%cb%92-podcast-f1-lasvegasgp/": "2026-11-27T17:29:10Z",
-      "https://joesaward.wordpress.com/2026/11/30/jsbm-30-11-2026-issue-26-45-headlines/": "2026-11-30T11:42:36Z"
+      "https://joesaward.wordpress.com/2026/11/30/jsbm-30-11-2026-issue-26-45-headlines/": "2026-11-30T11:42:36Z",
+      "https://joesaward.wordpress.com/2026/12/03/%cb%93%f0%9f%8e%a4%ef%b8%8e%ef%b8%8e%cb%92-podcast-f1-qatargp/": "2026-12-03T10:40:51Z"
     },
     "items": [
+      {
+        "title": "(˓🎤︎︎˒) Podcast #F1 #QatarGP",
+        "source": "Joe Saward",
+        "time": "2026-12-03T10:40:51Z",
+        "url": "https://joesaward.wordpress.com/2026/12/03/%cb%93%f0%9f%8e%a4%ef%b8%8e%ef%b8%8e%cb%92-podcast-f1-qatargp/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "JSBM – 30/11/2026 – Issue 26-45 headlines",
         "source": "Joe Saward",
@@ -14051,9 +14084,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": null,
-    "last_modified": "Mon, 30 Nov 2026 11:42:43 GMT"
+    "last_modified": "Thu, 03 Dec 2026 10:41:29 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14104,9 +14137,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:26:58 GMT"
+    "last_modified": "Thu, 03 Dec 2026 11:24:59 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14190,9 +14223,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:26:59 GMT"
+    "last_modified": "Thu, 03 Dec 2026 11:25:00 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14262,9 +14295,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:26:59 GMT"
+    "last_modified": "Thu, 03 Dec 2026 11:25:00 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14381,9 +14414,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:27:00 GMT"
+    "last_modified": "Thu, 03 Dec 2026 11:25:01 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14400,9 +14433,9 @@
     },
     "items": [],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:27:00 GMT"
+    "last_modified": "Thu, 03 Dec 2026 11:25:01 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14656,7 +14689,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": "W/\"6be35433f17119e7a2093ae0c1072cf6\"",
     "last_modified": "Wed, 02 Dec 2026 17:02:29 GMT"
   },
@@ -14840,7 +14873,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": "W/\"6be35433f17119e7a2093ae0c1072cf6\"",
     "last_modified": "Wed, 02 Dec 2026 17:02:29 GMT"
   },
@@ -15052,7 +15085,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": "\"d575dfe83fba9807748c81017c41e08b\"",
     "last_modified": "Thu, 03 Dec 2026 09:45:57 GMT"
   },
@@ -15153,7 +15186,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": "\"d575dfe83fba9807748c81017c41e08b\"",
     "last_modified": "Thu, 03 Dec 2026 09:45:57 GMT"
   },
@@ -15172,7 +15205,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-03T10:26:43Z",
+    "last_ok": "2026-12-03T11:24:43Z",
     "etag": null,
     "last_modified": null
   }
