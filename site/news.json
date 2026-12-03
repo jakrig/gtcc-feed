@@ -1,12 +1,36 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03T13:26:24Z",
+  "updated": "2026-12-03T14:27:26Z",
   "items": [
     {
       "title": "F1 - 2026 Abu Dhabi Grand Prix - Thursday Press Conference Transcript",
       "source": "FIA",
-      "time": "2026-12-03T13:26:24Z",
+      "time": "2026-12-03T14:27:26Z",
       "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Bennett remains in Formula 2 with Trident for 2027",
+      "source": "Formula Scout",
+      "time": "2026-12-03T13:32:18Z",
+      "url": "https://formulascout.com/bennett-remains-in-formula-2-with-trident-for-2027/141610",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "MotoGP legend Marc Marquez lauded by F1 champion Max Verstappen for retiring on “own terms”",
+      "source": "Crash.net",
+      "time": "2026-12-03T13:31:23Z",
+      "url": "https://www.crash.net/f1/news/1111804/1/motogp-legend-marc-marquez-lauded-f1-champion-max-verstappen-retiring-own-terms",
       "series": [
         "f1"
       ],
@@ -26,7 +50,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/12/03/grasser-confirms-lamborghini-exit.html",
+          "time": "2026-12-03T13:47:43Z"
+        }
+      ]
     },
     {
       "title": "Feeder Series Podcast: Six points separate Dunne and Tsolov. Who will be crowned champion in Abu Dhabi?",
@@ -82,7 +112,13 @@
       ],
       "circuit": "nurburgring",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111805/1/max-verstappen-sets-one-condition-kimi-antonellis-nurburgring-24-hours-dream",
+          "time": "2026-12-03T13:57:33Z"
+        }
+      ]
     },
     {
       "title": "Lewis Hamilton launches humanitarian plea after Rafah visit: “The world needs to step up”",
@@ -316,7 +352,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Formula Scout",
+          "url": "https://formulascout.com/taito-kato-continues-for-2027-with-art-in-fia-formula-3/141613",
+          "time": "2026-12-03T13:44:32Z"
+        }
+      ]
     },
     {
       "title": "Verstappen and Antonelli receive bad news for Nurburgring despite Wolff's permission",
@@ -12728,7 +12770,13 @@
       ],
       "circuit": "daytona",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/11/19/jaminet-switches-to-corvette-for-rolex-24-with-13-autosport",
+          "time": "2026-11-19T17:38:44Z"
+        }
+      ]
     },
     {
       "title": "Lewis Hamilton hits back at no-trust claims at Ferrari",
@@ -12757,48 +12805,6 @@
         "f1"
       ],
       "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "13 Autosport Adds Jaminet For Rolex 24 Bid",
-      "source": "Dailysportscar",
-      "time": "2026-11-19T14:05:34Z",
-      "url": "https://www.dailysportscar.com/2026/11/19/13-autosport-adds-jaminet-for-rolex-24-bid.html",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/11/19/jaminet-switches-to-corvette-for-rolex-24-with-13-autosport",
-          "time": "2026-11-19T17:38:44Z"
-        }
-      ]
-    },
-    {
-      "title": "Fernando Alonso reveals momentous career decision ahead of potential V8 return",
-      "source": "Motorsport Week",
-      "time": "2026-11-19T14:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/19/fernando-alonso-reveals-momentous-career-decision-ahead-of-potential-v8-return/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Alonso says Dakar, Le Mans, Indy 500 ‘all on my mind’",
-      "source": "RACER",
-      "time": "2026-11-19T13:27:02Z",
-      "url": "https://racer.com/2026/11/19/alonso-says-dakar-le-mans-indy-500-all-on-my-mind-",
-      "series": [
-        "f1"
-      ],
-      "circuit": "indianapolis",
       "photo": null,
       "also": []
     }
