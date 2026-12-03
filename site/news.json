@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03T06:39:34Z",
+  "updated": "2026-12-03T07:32:35Z",
   "items": [
+    {
+      "title": "Adrian Newey and Aston Martin boost as Honda set to fast-track 2027 power unit updates for F1 season finale",
+      "source": "GPFans",
+      "time": "2026-12-03T07:15:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093689/f1-aston-martin-adrian-newey-honda-power-unit-updates-2027-abu-dhabi/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "New Max Verstappen team-mate chances boosted as Lewis Hamilton makes 'we don't race' demands - F1 News Today",
       "source": "GPFans",
@@ -11651,6 +11663,16 @@
       "photo": null,
       "also": [
         {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/other-series/gt-world-cup/porsche-gt-world-cup-title-the-one-we-want/",
+          "time": "2026-11-20T23:00:16Z"
+        },
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/other-series/gt-world-cup/fia-aamc-extend-gt-world-cup-agreement-to-2028/",
+          "time": "2026-11-22T01:08:19Z"
+        },
+        {
           "source": "Speedcafe",
           "url": "https://speedcafe.com/motorsport-news-2026-macau-grand-prix-fia-gt-world-cup-results-crash-video-kelvin-van-der-linde-wins-reaction-comments/",
           "time": "2026-11-22T08:22:44Z"
@@ -11929,18 +11951,6 @@
       "also": []
     },
     {
-      "title": "Lewis Hamilton speaks out on Ferrari trust issues after high-profile incidents",
-      "source": "GPFans",
-      "time": "2026-11-19T17:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093072/f1-lewis-hamilton-trust-ferrari-carlo-santi-charles-leclerc/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Piastri reveals targets to try and finish 2026 F1 season strongly",
       "source": "Pit Debrief",
       "time": "2026-11-19T16:57:45Z",
@@ -12054,6 +12064,24 @@
       "circuit": "daytona",
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Lewis Hamilton hits back at no-trust claims at Ferrari",
+      "source": "Motorsport Week",
+      "time": "2026-11-19T15:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/19/lewis-hamilton-hits-back-at-no-trust-claims-at-ferrari/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093072/f1-lewis-hamilton-trust-ferrari-carlo-santi-charles-leclerc/",
+          "time": "2026-11-19T17:45:00Z"
+        }
+      ]
     },
     {
       "title": "Lando Norris reveals his Grand Theft Auto ban as GTA 6 sends gamers wild",
@@ -12667,59 +12695,6 @@
           "time": "2026-11-20T08:45:00Z"
         }
       ]
-    },
-    {
-      "title": "Lewis Hamilton denies broken trust with Ferrari despite twice overruling strategy",
-      "source": "Crash.net",
-      "time": "2026-11-19T07:01:03Z",
-      "url": "https://www.crash.net/f1/news/1110181/1/lewis-hamilton-denies-broken-trust-ferrari-despite-twice-overruling-strategy",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/19/lewis-hamilton-hits-back-at-no-trust-claims-at-ferrari/",
-          "time": "2026-11-19T15:00:00Z"
-        }
-      ]
-    },
-    {
-      "title": "FIA GT World Cup: Previewing The Runners & Riders",
-      "source": "Dailysportscar",
-      "time": "2026-11-19T06:53:15Z",
-      "url": "https://www.dailysportscar.com/2026/11/19/fia-gt-world-cup.html",
-      "series": [
-        "gt-world-cup"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/other-series/gt-world-cup/porsche-gt-world-cup-title-the-one-we-want/",
-          "time": "2026-11-20T23:00:16Z"
-        },
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/other-series/gt-world-cup/fia-aamc-extend-gt-world-cup-agreement-to-2028/",
-          "time": "2026-11-22T01:08:19Z"
-        }
-      ]
-    },
-    {
-      "title": "Piastri weighs in on explosive sandpapergate cricket saga",
-      "source": "Speedcafe",
-      "time": "2026-11-19T06:46:40Z",
-      "url": "https://speedcafe.com/f1-news-2026-las-vegas-grand-prix-oscar-piastri-on-sandpapergate-cricket-australia-sandpaper-comments-thoughts/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
