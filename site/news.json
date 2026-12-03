@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03T19:21:41Z",
+  "updated": "2026-12-03T20:24:46Z",
   "items": [
+    {
+      "title": "Charles Leclerc reveals Ferrari investigation planned after Qatar Grand Prix display",
+      "source": "GPFans",
+      "time": "2026-12-03T19:55:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093719/f1-charles-leclerc-ferrari-investigation-qatar-grand-prix/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Verstappen on 2026 F1 Abu Dhabi GP hopes and P3 fight in Constructors’ Championship",
       "source": "Pit Debrief",
@@ -502,6 +514,18 @@
       "url": "https://www.racefans.net/2026/12/03/i-hate-batteries-norris-looking-forward-to-f1-ditching-current-power-units-in-2030/",
       "series": [
         "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "TR3 Racing Reveals Two-Car Temerario GT3 Programme For GT World America",
+      "source": "Dailysportscar",
+      "time": "2026-12-03T11:38:34Z",
+      "url": "https://www.dailysportscar.com/2026/12/03/tr3-racing-reveals-two-car-temerario-gt3-programme-for-gt-world-america.html",
+      "series": [
+        "gtwc-america"
       ],
       "circuit": null,
       "photo": null,
@@ -9232,18 +9256,6 @@
       "also": []
     },
     {
-      "title": "Mekies hails Verstappen as “from a different planet” after 2026 F1 Las Vegas GP win",
-      "source": "Pit Debrief",
-      "time": "2026-11-22T20:04:08Z",
-      "url": "https://www.pitdebrief.com/post/mekies-2026-f1-las-vegas-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Haas F1 announce driver decision as racing star pulls out of championship battle",
       "source": "GPFans",
       "time": "2026-11-22T19:52:00Z",
@@ -9324,7 +9336,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110871/1/ferrari-urged-bench-lewis-hamilton-or-charles-leclerc-after-las-vegas-gp-clash",
+          "time": "2026-11-25T09:00:00Z"
+        }
+      ]
     },
     {
       "title": "Rafael Camara to race for Haas in final F1 rounds",
@@ -9469,24 +9487,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "F1 standings after Las Vegas Grand Prix: Lewis Hamilton moves up after Leclerc drama",
-      "source": "GPFans",
-      "time": "2026-11-22T12:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093245/f1-2026-standings-after-las-vegas-grand-prix/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110871/1/ferrari-urged-bench-lewis-hamilton-or-charles-leclerc-after-las-vegas-gp-clash",
-          "time": "2026-11-25T09:00:00Z"
-        }
-      ]
     },
     {
       "title": "“Some overtakes weren’t overtakes”: Norris queries claim of ‘352 passes’ in Las Vegas | Formula 1",
@@ -9967,6 +9967,18 @@
       "also": []
     },
     {
+      "title": "2026 F1 Academy standings after the Feature Race at the Las Vegas GP",
+      "source": "Pit Debrief",
+      "time": "2026-11-22T06:50:00Z",
+      "url": "https://www.pitdebrief.com/post/2026-f1-academy-standings-after-the-feature-race-at-the-las-vegas-gp/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Hamilton vs Leclerc boils over AGAIN as Ferrari collision causes bizarre crash - F1 News Today",
       "source": "GPFans",
       "time": "2026-11-22T06:45:00Z",
@@ -10003,6 +10015,36 @@
       "also": []
     },
     {
+      "title": "Why Lewis Hamilton got 10-second Las Vegas penalty he disagreed with",
+      "source": "Crash.net",
+      "time": "2026-11-22T06:15:00Z",
+      "url": "https://www.crash.net/f1/news/1110734/1/why-lewis-hamilton-got-10-second-las-vegas-penalty-he-disagreed",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Verstappen leads parade of position-swapping to win in Las Vegas | 2026 Las Vegas Grand Prix report",
+      "source": "RaceFans",
+      "time": "2026-11-22T05:54:06Z",
+      "url": "https://www.racefans.net/2026/11/22/verstappen-leads-parade-of-position-swapping-to-win-in-las-vegas/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/mekies-2026-f1-las-vegas-gp/",
+          "time": "2026-11-22T20:04:08Z"
+        }
+      ]
+    },
+    {
       "title": "F1 | 2026 Las Vegas GP | Race | Verstappen victorious after relentless battles with Mercedes and McLaren",
       "source": "Pit Debrief",
       "time": "2026-11-22T05:50:59Z",
@@ -10029,11 +10071,6 @@
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/22/max-verstappen-wins-f1-las-vegas-gp/",
           "time": "2026-11-22T05:45:09Z"
-        },
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/11/22/verstappen-wins-f1-race-for-the-ages-in-las-vegas",
-          "time": "2026-11-22T10:27:48Z"
         },
         {
           "source": "GPFans",
@@ -10088,6 +10125,18 @@
       "also": []
     },
     {
+      "title": "2026 F1 Las Vegas GP | Race results",
+      "source": "Pit Debrief",
+      "time": "2026-11-22T05:33:07Z",
+      "url": "https://www.pitdebrief.com/post/2026-f1-las-vegas-gp-race-results/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "FIA announce Charles Leclerc penalty verdict for Lewis Hamilton clash at Las Vegas Grand Prix",
       "source": "GPFans",
       "time": "2026-11-22T05:26:00Z",
@@ -10112,24 +10161,6 @@
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1110832/1/martin-brundles-lewis-hamilton-and-charles-leclerc-warning-comes-true-las-vegas",
           "time": "2026-11-23T10:40:00Z"
-        }
-      ]
-    },
-    {
-      "title": "FIA announce Lewis Hamilton penalty verdict at Las Vegas Grand Prix",
-      "source": "GPFans",
-      "time": "2026-11-22T04:49:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093209/lewis-hamilton-penalty-fia-f1-las-vegas-grand-prix-2026/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110734/1/why-lewis-hamilton-got-10-second-las-vegas-penalty-he-disagreed",
-          "time": "2026-11-22T06:15:00Z"
         },
         {
           "source": "Motorsport Week",
@@ -10173,6 +10204,24 @@
       "circuit": "las-vegas",
       "photo": null,
       "also": []
+    },
+    {
+      "title": "F1 Academy | 2026 Las Vegas GP | Feature Race results",
+      "source": "Pit Debrief",
+      "time": "2026-11-22T00:55:03Z",
+      "url": "https://www.pitdebrief.com/post/f1-academy-2026-las-vegas-gp-feature-race-results/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": [
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/11/22/verstappen-wins-f1-race-for-the-ages-in-las-vegas",
+          "time": "2026-11-22T10:27:48Z"
+        }
+      ]
     },
     {
       "title": "Preining highlights lack of pace after third-place finish in 2026 Macau GP FIA GT World Cup Qualification Race",
@@ -10227,39 +10276,6 @@
       "circuit": "las-vegas",
       "photo": null,
       "also": []
-    },
-    {
-      "title": "F1 - 2026 Las Vegas Grand Prix Post-Race Press Conference Transcript",
-      "source": "FIA",
-      "time": "2026-11-21T22:59:00Z",
-      "url": "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-post-race-press-conference-transcript",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/f1-academy-2026-las-vegas-gp-feature-race-results/",
-          "time": "2026-11-22T00:55:03Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/2026-f1-las-vegas-gp-race-results/",
-          "time": "2026-11-22T05:33:07Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/2026-f1-academy-standings-after-the-feature-race-at-the-las-vegas-gp/",
-          "time": "2026-11-22T06:50:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093250/f1-las-vegas-grand-prix-2026-results-final-classification-all-penalties-applied/",
-          "time": "2026-11-22T14:57:00Z"
-        }
-      ]
     },
     {
       "title": "Larsen celebrates historic 2026 Las Vegas F1 Academy victory from ninth: “Quite a perfect race”",
@@ -10630,6 +10646,11 @@
       "circuit": null,
       "photo": null,
       "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110738/1/lewis-hamilton-dodges-charles-leclerc-clash-questions-ferrari-decide",
+          "time": "2026-11-22T06:55:00Z"
+        },
         {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1110846/1/lewis-hamilton-addresses-ferrari-number-one-debate-after-charles-leclerc",
@@ -11122,24 +11143,6 @@
       "also": []
     },
     {
-      "title": "Kim Kardashian arrives at Las Vegas Grand Prix to support boyfriend Lewis Hamilton",
-      "source": "GPFans",
-      "time": "2026-11-21T04:09:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093156/kim-kardashian-2026-f1-las-vegas-grand-prix-lewis-hamilton/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110692/1/lewis-hamilton-fumes-10-second-penalty-las-vegas-grand-prix",
-          "time": "2026-11-22T04:52:38Z"
-        }
-      ]
-    },
-    {
       "title": "F1 Academy | 2026 Las Vegas GP | Reverse Grid Race | Larsen charges from ninth to victory",
       "source": "Pit Debrief",
       "time": "2026-11-21T03:05:28Z",
@@ -11166,11 +11169,6 @@
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/21/alba-larsen-f1-academy-reverse-grid-win/",
           "time": "2026-11-21T02:55:55Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1110729/1/formula-1-las-vegas-grand-prix-full-race-results",
-          "time": "2026-11-22T05:43:00Z"
         }
       ]
     },
@@ -11281,18 +11279,6 @@
           "time": "2026-11-23T17:42:00Z"
         }
       ]
-    },
-    {
-      "title": "F1 Las Vegas Grand Prix weather forecast: Latest from the Nevada desert",
-      "source": "GPFans",
-      "time": "2026-11-21T01:00:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093024/f1-las-vegas-grand-prix-weather-forecast-latest/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
     },
     {
       "title": "Palmowski targets Campos Racing Teams’ title after record-breaking 2026 F1 Academy Las Vegas pole",
@@ -11715,6 +11701,11 @@
       "circuit": "las-vegas",
       "photo": null,
       "also": [
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/21/antonelli-fastest-but-verstappen-takes-pole-for-las-vegas-grand-prix/",
+          "time": "2026-11-21T05:19:52Z"
+        },
         {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1110385/1/how-watch-2026-f1-las-vegas-gp-today-free-live-stream-details-and-start-time",
@@ -12249,11 +12240,6 @@
       "photo": null,
       "also": [
         {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-post-qualifying-press-conference-transcript",
-          "time": "2026-11-20T21:40:00Z"
-        },
-        {
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/21/lewis-hamilton-laments-las-vegas-f1-qualifying/",
           "time": "2026-11-21T12:00:00Z"
@@ -12277,18 +12263,6 @@
           "time": "2026-11-20T12:00:00Z"
         }
       ]
-    },
-    {
-      "title": "Historic FIA stewards decision announced at F1 Las Vegas Grand Prix",
-      "source": "GPFans",
-      "time": "2026-11-20T05:55:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093088/fia-f1-stewards-full-time-from-2027/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
     },
     {
       "title": "Billard hopes for wet Qualifying after impressive P2 in 2026 F1 Academy Las Vegas practice",
@@ -12430,29 +12404,6 @@
       "also": []
     },
     {
-      "title": "F1 – Rain limits running in opening practice for Las Vegas Grand Prix",
-      "source": "FIA",
-      "time": "2026-11-20T02:19:00Z",
-      "url": "https://www.fia.com/news/f1-rain-limits-running-opening-practice-las-vegas-grand-prix",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093087/f1-results-today-las-vegas-grand-prix-2026-practice-times-positions-fp1-fp2/",
-          "time": "2026-11-20T05:17:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093151/f1-results-today-2026-las-vegas-grand-prix-fp3-times-and-positions/",
-          "time": "2026-11-21T01:45:00Z"
-        }
-      ]
-    },
-    {
       "title": "Formula 1 teams set no lap times in wet first practice at Las Vegas | Formula 1",
       "source": "RaceFans",
       "time": "2026-11-20T02:04:49Z",
@@ -12467,6 +12418,179 @@
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1110283/1/abnormal-las-vegas-gp-practice-leaves-f1-teams-heading-unknown",
           "time": "2026-11-20T10:06:00Z"
+        }
+      ]
+    },
+    {
+      "title": "First Las Vegas Grand Prix practice washed out",
+      "source": "RACER",
+      "time": "2026-11-20T01:42:18Z",
+      "url": "https://racer.com/2026/11/19/first-las-vegas-grand-prix-practice-washed-out",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110236/1/2026-f1-las-vegas-grand-prix-sergio-perez-tops-washed-out-fp1",
+          "time": "2026-11-20T01:52:28Z"
+        },
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-rain-limits-running-opening-practice-las-vegas-grand-prix",
+          "time": "2026-11-20T02:19:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-updates-friday-practice-us",
+          "time": "2026-11-20T03:10:53Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-formula-1-las-vegas-grand-prix-live-updates-practice-qualifying-race/",
+          "time": "2026-11-20T03:50:03Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1110235/1/2026-f1-las-vegas-grand-prix-friday-practice-results",
+          "time": "2026-11-20T05:13:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093087/f1-results-today-las-vegas-grand-prix-2026-practice-times-positions-fp1-fp2/",
+          "time": "2026-11-20T05:17:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093088/fia-f1-stewards-full-time-from-2027/",
+          "time": "2026-11-20T05:55:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/20/f1-academy-2026-las-vegas-grand-prix-qualifying-results/",
+          "time": "2026-11-20T06:25:33Z"
+        },
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-post-qualifying-press-conference-transcript",
+          "time": "2026-11-20T21:40:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093024/f1-las-vegas-grand-prix-weather-forecast-latest/",
+          "time": "2026-11-21T01:00:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1110452/1/f1-las-vegas-grand-prix-full-final-practice-results",
+          "time": "2026-11-21T01:40:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093151/f1-results-today-2026-las-vegas-grand-prix-fp3-times-and-positions/",
+          "time": "2026-11-21T01:45:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-updates-fp3-and-qualifying",
+          "time": "2026-11-21T03:00:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093156/kim-kardashian-2026-f1-las-vegas-grand-prix-lewis-hamilton/",
+          "time": "2026-11-21T04:09:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093152/f1-qualifying-results-las-vegas-grand-prix-2026-times-positions/",
+          "time": "2026-11-21T05:10:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1110512/1/f1-las-vegas-grand-prix-full-qualifying-results",
+          "time": "2026-11-21T05:15:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093150/channel-4-f1-highlights-today-2026-las-vegas-grand-prix-free-uk/",
+          "time": "2026-11-21T05:55:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093155/f1-race-today-2026-las-vegas-grand-prix-start-time-tv-channel/",
+          "time": "2026-11-21T11:57:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093200/martin-brundle-sky-sports-f1-absent-las-vegas-grand-prix-2026/",
+          "time": "2026-11-21T21:28:00Z"
+        },
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-post-race-press-conference-transcript",
+          "time": "2026-11-21T22:59:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-race-updates-max-verstappen-pole",
+          "time": "2026-11-22T03:00:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093209/lewis-hamilton-penalty-fia-f1-las-vegas-grand-prix-2026/",
+          "time": "2026-11-22T04:49:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110692/1/lewis-hamilton-fumes-10-second-penalty-las-vegas-grand-prix",
+          "time": "2026-11-22T04:52:38Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/22/rate-the-race-2026-las-vegas-grand-prix/",
+          "time": "2026-11-22T05:32:37Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-race-result-and-championship-points/",
+          "time": "2026-11-22T05:37:01Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/22/vote-for-your-2026-las-vegas-grand-prix-driver-of-the-weekend/",
+          "time": "2026-11-22T05:38:07Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1110729/1/formula-1-las-vegas-grand-prix-full-race-results",
+          "time": "2026-11-22T05:43:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093213/f1-results-today-las-vegas-grand-prix-2026-times-and-positions/",
+          "time": "2026-11-22T05:53:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1110733/1/new-f1-championship-standings-after-las-vegas-grand-prix",
+          "time": "2026-11-22T06:11:14Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093245/f1-2026-standings-after-las-vegas-grand-prix/",
+          "time": "2026-11-22T12:57:00Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-interactive-data-lap-charts-times-and-tyres/",
+          "time": "2026-11-22T14:45:58Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093250/f1-las-vegas-grand-prix-2026-results-final-classification-all-penalties-applied/",
+          "time": "2026-11-22T14:57:00Z"
         }
       ]
     },
@@ -12487,18 +12611,6 @@
       "source": "Speedcafe",
       "time": "2026-11-20T00:30:18Z",
       "url": "https://speedcafe.com/f1-news-2026-nike-partnership-announcement-apparel-official-supplier-puma-replacement/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "FIA to introduce major F1 steward change for 2027",
-      "source": "Motorsport Week",
-      "time": "2026-11-20T00:15:23Z",
-      "url": "https://www.motorsportweek.com/2026/11/20/fia-f1-steward-2027/",
       "series": [
         "f1"
       ],
@@ -12554,9 +12666,19 @@
       "photo": null,
       "also": [
         {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/20/f1-2026-las-vegas-grand-prix-fp2-results/",
+          "time": "2026-11-20T05:08:27Z"
+        },
+        {
           "source": "RACER",
           "url": "https://racer.com/2026/11/20/antonelli-piastri-headline-las-vegas-gp-penalties",
           "time": "2026-11-20T05:10:17Z"
+        },
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/11/20/technical-updates-2026-las-vegas-grand-prix",
+          "time": "2026-11-20T05:25:43Z"
         },
         {
           "source": "Crash.net",
@@ -12577,6 +12699,51 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093096/f1-las-vegas-grand-prix-2026-grid-penalties-five-drivers/",
           "time": "2026-11-20T11:27:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/21/f1-2026-las-vegas-grand-prix-fp3-results/",
+          "time": "2026-11-21T01:50:08Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/21/f1-academy-2026-las-vegas-grand-prix-reverse-grid-race-results/",
+          "time": "2026-11-21T03:01:28Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/21/f1-2026-las-vegas-grand-prix-qualifying-results/",
+          "time": "2026-11-21T05:05:36Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/21/2026-las-vegas-grand-prix-grid/",
+          "time": "2026-11-21T05:12:03Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/22/f1-academy-2026-las-vegas-grand-prix-feature-grid-race-results/",
+          "time": "2026-11-22T01:04:25Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110516/1/f1-2026-las-vegas-grand-prix-starting-grid-after-five-engine-penalties",
+          "time": "2026-11-22T03:03:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093167/f1-2026-las-vegas-grand-prix-grid-positions-fia-penalties-applied/",
+          "time": "2026-11-22T03:21:00Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-in-pictures/",
+          "time": "2026-11-22T05:00:54Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/22/f1-2026-las-vegas-grand-prix-grand-prix-results/",
+          "time": "2026-11-22T05:38:20Z"
         },
         {
           "source": "Motorsport Week",
@@ -12634,6 +12801,29 @@
       "also": []
     },
     {
+      "title": "FIA to introduce full-time F1 stewards from 2027 in bid to improve consistency",
+      "source": "Pit Debrief",
+      "time": "2026-11-19T21:12:45Z",
+      "url": "https://www.pitdebrief.com/post/fia-to-introduce-full-time-f1-stewards-from-2027/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/11/19/fia-to-introduce-full-time-stewards-in-f1-from-2027",
+          "time": "2026-11-19T21:17:53Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-fia-race-stewards-2027-full-time-announcement-appointment-when-formula-1/",
+          "time": "2026-11-19T23:22:41Z"
+        }
+      ]
+    },
+    {
       "title": "Toyota Poised to Claim First GT4 Manufacturer Ranking Title",
       "source": "Sportscar365",
       "time": "2026-11-19T21:00:41Z",
@@ -12676,10 +12866,10 @@
       "also": []
     },
     {
-      "title": "FIA to introduce full-time stewards to Formula 1 during 2027 | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-19T20:24:42Z",
-      "url": "https://www.racefans.net/2026/11/19/fia-to-introduce-full-time-stewards-to-formula-1-during-2027/",
+      "title": "FIA announces major Formula 1 stewarding change for 2027",
+      "source": "Crash.net",
+      "time": "2026-11-19T20:30:28Z",
+      "url": "https://www.crash.net/f1/news/1110202/1/fia-announces-major-formula-1-stewarding-change-2027",
       "series": [
         "f1"
       ],
@@ -12687,232 +12877,9 @@
       "photo": null,
       "also": [
         {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110202/1/fia-announces-major-formula-1-stewarding-change-2027",
-          "time": "2026-11-19T20:30:28Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/fia-to-introduce-full-time-f1-stewards-from-2027/",
-          "time": "2026-11-19T21:12:45Z"
-        },
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/11/19/fia-to-introduce-full-time-stewards-in-f1-from-2027",
-          "time": "2026-11-19T21:17:53Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-fia-race-stewards-2027-full-time-announcement-appointment-when-formula-1/",
-          "time": "2026-11-19T23:22:41Z"
-        }
-      ]
-    },
-    {
-      "title": "Lawson felt ‘confused’ amid Racing Bulls contract uncertainty",
-      "source": "Speedcafe",
-      "time": "2026-11-19T20:04:57Z",
-      "url": "https://speedcafe.com/f1-news-2026-las-vegas-grand-prix-liam-lawson-comments-on-helmut-marko-racing-bulls-2027-decision/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Charles Leclerc reveals details on showdown meeting with Lewis Hamilton and Ferrari chief",
-      "source": "GPFans",
-      "time": "2026-11-19T19:56:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093063/f1-charles-leclerc-ferrari-lewis-hamilton-fred-vasseur-meeting-las-vegas-brazil/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110738/1/lewis-hamilton-dodges-charles-leclerc-clash-questions-ferrari-decide",
-          "time": "2026-11-22T06:55:00Z"
-        }
-      ]
-    },
-    {
-      "title": "F1 - 2026 Las Vegas Grand Prix - Thursday Press Conference Transcript",
-      "source": "FIA",
-      "time": "2026-11-19T19:36:00Z",
-      "url": "https://www.fia.com/news/f1-2026-las-vegas-grand-prix-thursday-press-conference-transcript",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/11/19/first-las-vegas-grand-prix-practice-washed-out",
-          "time": "2026-11-20T01:42:18Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110236/1/2026-f1-las-vegas-grand-prix-sergio-perez-tops-washed-out-fp1",
-          "time": "2026-11-20T01:52:28Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-updates-friday-practice-us",
-          "time": "2026-11-20T03:10:53Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-formula-1-las-vegas-grand-prix-live-updates-practice-qualifying-race/",
-          "time": "2026-11-20T03:50:03Z"
-        },
-        {
           "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/20/f1-2026-las-vegas-grand-prix-fp2-results/",
-          "time": "2026-11-20T05:08:27Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1110235/1/2026-f1-las-vegas-grand-prix-friday-practice-results",
-          "time": "2026-11-20T05:13:00Z"
-        },
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/11/20/technical-updates-2026-las-vegas-grand-prix",
-          "time": "2026-11-20T05:25:43Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/20/f1-academy-2026-las-vegas-grand-prix-qualifying-results/",
-          "time": "2026-11-20T06:25:33Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1110452/1/f1-las-vegas-grand-prix-full-final-practice-results",
-          "time": "2026-11-21T01:40:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/21/f1-2026-las-vegas-grand-prix-fp3-results/",
-          "time": "2026-11-21T01:50:08Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-updates-fp3-and-qualifying",
-          "time": "2026-11-21T03:00:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/21/f1-academy-2026-las-vegas-grand-prix-reverse-grid-race-results/",
-          "time": "2026-11-21T03:01:28Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/21/f1-2026-las-vegas-grand-prix-qualifying-results/",
-          "time": "2026-11-21T05:05:36Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093152/f1-qualifying-results-las-vegas-grand-prix-2026-times-positions/",
-          "time": "2026-11-21T05:10:00Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/21/2026-las-vegas-grand-prix-grid/",
-          "time": "2026-11-21T05:12:03Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1110512/1/f1-las-vegas-grand-prix-full-qualifying-results",
-          "time": "2026-11-21T05:15:00Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/21/antonelli-fastest-but-verstappen-takes-pole-for-las-vegas-grand-prix/",
-          "time": "2026-11-21T05:19:52Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093150/channel-4-f1-highlights-today-2026-las-vegas-grand-prix-free-uk/",
-          "time": "2026-11-21T05:55:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093155/f1-race-today-2026-las-vegas-grand-prix-start-time-tv-channel/",
-          "time": "2026-11-21T11:57:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093200/martin-brundle-sky-sports-f1-absent-las-vegas-grand-prix-2026/",
-          "time": "2026-11-21T21:28:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/22/f1-academy-2026-las-vegas-grand-prix-feature-grid-race-results/",
-          "time": "2026-11-22T01:04:25Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-race-updates-max-verstappen-pole",
-          "time": "2026-11-22T03:00:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110516/1/f1-2026-las-vegas-grand-prix-starting-grid-after-five-engine-penalties",
-          "time": "2026-11-22T03:03:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093167/f1-2026-las-vegas-grand-prix-grid-positions-fia-penalties-applied/",
-          "time": "2026-11-22T03:21:00Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-in-pictures/",
-          "time": "2026-11-22T05:00:54Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/22/rate-the-race-2026-las-vegas-grand-prix/",
-          "time": "2026-11-22T05:32:37Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-race-result-and-championship-points/",
-          "time": "2026-11-22T05:37:01Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/22/vote-for-your-2026-las-vegas-grand-prix-driver-of-the-weekend/",
-          "time": "2026-11-22T05:38:07Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/22/f1-2026-las-vegas-grand-prix-grand-prix-results/",
-          "time": "2026-11-22T05:38:20Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093213/f1-results-today-las-vegas-grand-prix-2026-times-and-positions/",
-          "time": "2026-11-22T05:53:00Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/22/verstappen-leads-parade-of-position-swapping-to-win-in-las-vegas/",
-          "time": "2026-11-22T05:54:06Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1110733/1/new-f1-championship-standings-after-las-vegas-grand-prix",
-          "time": "2026-11-22T06:11:14Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-interactive-data-lap-charts-times-and-tyres/",
-          "time": "2026-11-22T14:45:58Z"
+          "url": "https://www.motorsportweek.com/2026/11/20/fia-f1-steward-2027/",
+          "time": "2026-11-20T00:15:23Z"
         }
       ]
     }
