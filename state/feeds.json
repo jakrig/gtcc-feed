@@ -2,7 +2,6 @@
   "sportscar365": {
     "first_seen": {
       "https://sportscar365.com/sro/world-challenge-america/tr3-switches-to-lamborghini-temerario-gt3s-adds-pro-entry/": "2026-12-02T17:00:15Z",
-      "https://sportscar365.com/videos/verstappen-on-decision-to-make-rolex-24-debut/": "2026-12-02T15:56:12Z",
       "https://sportscar365.com/lemans/elms/barnicoat-gray-join-kaiser-at-algarve-pro-racing/": "2026-12-03T11:56:25Z",
       "https://sportscar365.com/industry/grasser-confirms-lamborghini-departure-after-13-years/": "2026-12-03T13:11:17Z",
       "https://sportscar365.com/lemans/wec/tincknell-tons-of-positives-to-take-from-year-two-of-valkyrie/": "2026-12-03T12:58:43Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/imsa/impc/nbc-sports-2027-imsa-coverage-across-nbc-peacock-nbcsn/": "2026-12-03T15:17:23Z",
       "https://sportscar365.com/imsa/iwsc/ilott-headlines-new-look-bha-with-pr1-mathiasen-lineup/": "2026-12-03T16:30:27Z",
       "https://sportscar365.com/imsa/iwsc/tincknell-joins-magnus-aston-lineup-for-rolex-24/": "2026-12-03T21:25:45Z",
-      "https://sportscar365.com/lemans/elms/tds-rebrands-as-shopify-rebellion-by-tds-in-dual-series-effort/": "2026-12-03T23:54:10Z"
+      "https://sportscar365.com/lemans/elms/tds-rebrands-as-shopify-rebellion-by-tds-in-dual-series-effort/": "2026-12-03T23:54:10Z",
+      "https://sportscar365.com/sro/igtc/grove-switches-to-ford-for-bathurst-12h-return/": "2026-12-04T04:51:19Z"
     },
     "items": [
+      {
+        "title": "Grove Switches to Ford for Bathurst 12H Return",
+        "source": "Sportscar365",
+        "time": "2026-12-04T04:51:19Z",
+        "url": "https://sportscar365.com/sro/igtc/grove-switches-to-ford-for-bathurst-12h-return/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "TDS Rebrands; Shopify Rebellion by TDS Set for Dual Series Effort",
         "source": "Sportscar365",
@@ -1000,10 +1011,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"0e10d6308ea9827c6a515aa896c39f55\"",
-    "last_modified": "Thu, 03 Dec 2026 23:58:59 GMT"
+    "etag": "W/\"7c388685abf14cddef112276a462e7f6\"",
+    "last_modified": "Fri, 04 Dec 2026 04:51:28 GMT"
   },
   "racer": {
     "first_seen": {
@@ -1900,31 +1911,9 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "Russell tops wet FP2 in Las Vegas",
-        "source": "RACER",
-        "time": "2026-11-20T05:17:17Z",
-        "url": "https://racer.com/2026/11/20/russell-tops-wet-fp2-in-las-vegas",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
-      },
-      {
-        "title": "Antonelli, Piastri headline Las Vegas GP penalties",
-        "source": "RACER",
-        "time": "2026-11-20T05:10:17Z",
-        "url": "https://racer.com/2026/11/20/antonelli-piastri-headline-las-vegas-gp-penalties",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2010,7 +1999,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "046337ec7127b475",
     "etag": "\"9d7b440982fe17a68a5eb83a30b4fb7c\"",
     "last_modified": "Tue, 01 Dec 2026 14:03:20 GMT"
@@ -3803,7 +3792,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"81b4c62ceaa8feb1ce1fed80037df61a\"",
     "last_modified": "Thu, 03 Dec 2026 17:49:47 GMT"
@@ -4569,7 +4558,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"5356be7e9ff421a3bd67c487604a1b5c\"",
     "last_modified": "Thu, 03 Dec 2026 20:08:18 GMT"
@@ -5415,22 +5404,11 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "Russell pips Gasly in wet Las Vegas FP2",
-        "source": "Speedcafe",
-        "time": "2026-11-20T05:19:06Z",
-        "url": "https://speedcafe.com/f1-news-2026-las-vegas-grand-prix-fp2-practice-results-mercedes-george-russell-pierre-gasly/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"767cb7940630030d9266fffdab26f58a-gzip\"",
+    "etag": "W/\"99ed069e6e5b3b7962c1eca8e0bcd02d-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5701,10 +5679,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 04:17:46 GMT"
+    "last_modified": "Fri, 04 Dec 2026 05:20:48 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5743,10 +5721,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 04:20:17 GMT"
+    "last_modified": "Fri, 04 Dec 2026 05:20:41 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5762,7 +5740,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"33d37de5b62fb06d996fc4829705253c\"",
     "last_modified": "Wed, 25 Nov 2026 18:36:17 GMT"
@@ -5837,7 +5815,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"cbcef6afddb4a7633080ca16af008ee2-gzip\"",
     "last_modified": "Tue, 01 Dec 2026 19:56:12 GMT"
@@ -7972,14 +7950,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"1cbcbdd6b893055df9c418b74f30cd3b\"",
     "last_modified": "Fri, 04 Dec 2026 02:57:00 GMT"
   },
   "feederseries": {
     "first_seen": {
-      "https://feederseries.net/2026/11/28/stenshorne-dominates-f2s-250th-race-with-victory-in-qatar-sprint/": "2026-11-28T19:32:49Z",
       "https://feederseries.net/2026/11/29/dunne-snatches-f2-championship-lead-with-qatar-feature-race-win/": "2026-11-29T18:19:25Z",
       "https://feederseries.net/2026/11/30/feeder-series-podcast-ugo-ugochukwu-clinches-historic-debut-pole-as-alex-dunne-seizes-title-lead-in-qatar/": "2026-11-30T13:54:04Z",
       "https://feederseries.net/2026/11/30/5-things-we-learned-from-the-2026-lusail-f2-round/": "2026-11-30T18:20:33Z",
@@ -7988,7 +7965,8 @@
       "https://feederseries.net/2026/12/02/10-years-of-f2-marco-codello-director-of-operations/": "2026-12-02T13:13:00Z",
       "https://feederseries.net/2026/12/03/feeder-series-weekend-preview-and-schedule-4-6-december-2026/": "2026-12-03T08:55:29Z",
       "https://feederseries.net/2026/12/03/feeder-series-podcast-six-points-separate-dunne-and-tsolov-who-will-be-crowned-champion-in-abu-dhabi/": "2026-12-03T13:01:04Z",
-      "https://feederseries.net/2026/12/03/dunne-and-tsolov-talk-momentum-and-memories-ahead-of-abu-dhabi-f2-finale/": "2026-12-03T16:00:41Z"
+      "https://feederseries.net/2026/12/03/dunne-and-tsolov-talk-momentum-and-memories-ahead-of-abu-dhabi-f2-finale/": "2026-12-03T16:00:41Z",
+      "https://feederseries.net/2026/12/04/australian-formula-series-2026-season-guide/": "2026-12-04T04:53:33Z"
     },
     "items": [
       {
@@ -8193,10 +8171,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 16:02:24 GMT"
+    "last_modified": "Fri, 04 Dec 2026 04:53:51 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8512,7 +8490,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"eefff3fae90b16162411d06220eee931\"",
     "last_modified": "Thu, 03 Dec 2026 14:08:27 GMT"
@@ -8572,7 +8550,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": "W/\"1796354747-zstd\"",
     "last_modified": "Fri, 04 Dec 2026 03:25:47 GMT"
   },
@@ -10557,21 +10535,10 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "2026 F1 Las Vegas Grand Prix: Friday practice results",
-        "source": "Crash.net",
-        "time": "2026-11-20T05:13:00Z",
-        "url": "https://www.crash.net/f1/results/1110235/1/2026-f1-las-vegas-grand-prix-friday-practice-results",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": "W/\"1796354744-zstd\"",
     "last_modified": "Fri, 04 Dec 2026 03:25:44 GMT"
   },
@@ -11801,7 +11768,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": "W/\"e7698f166ff47baae393bfd626e4f7f5\"",
     "last_modified": "Thu, 03 Dec 2026 21:30:13 GMT"
   },
@@ -14095,23 +14062,12 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "F1 Results Today: Las Vegas Grand Prix practice times and positions",
-        "source": "GPFans",
-        "time": "2026-11-20T05:17:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093087/f1-results-today-las-vegas-grand-prix-2026-practice-times-positions-fp1-fp2/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-04T04:20:13Z",
-    "etag": "W/\"6b123f73-2073\"",
-    "last_modified": "Fri, 04 Dec 2026 04:20:03 GMT"
+    "last_ok": "2026-12-04T05:20:37Z",
+    "etag": "W/\"6b124d82-2073\"",
+    "last_modified": "Fri, 04 Dec 2026 05:20:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14173,9 +14129,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:41:37 GMT"
+    "last_modified": "Thu, 03 Dec 2026 10:41:29 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14226,9 +14182,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 04:20:25 GMT"
+    "last_modified": "Fri, 04 Dec 2026 05:20:52 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14312,9 +14268,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 04:20:25 GMT"
+    "last_modified": "Fri, 04 Dec 2026 05:20:53 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14384,9 +14340,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 04:20:25 GMT"
+    "last_modified": "Fri, 04 Dec 2026 05:20:53 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14503,9 +14459,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 04:20:25 GMT"
+    "last_modified": "Fri, 04 Dec 2026 05:20:54 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14522,9 +14478,9 @@
     },
     "items": [],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 04:20:26 GMT"
+    "last_modified": "Fri, 04 Dec 2026 05:20:54 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14779,13 +14735,12 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-04T04:20:13Z",
-    "etag": "W/\"0e10d6308ea9827c6a515aa896c39f55\"",
-    "last_modified": "Thu, 03 Dec 2026 23:58:59 GMT"
+    "last_ok": "2026-12-04T05:20:37Z",
+    "etag": "W/\"7c388685abf14cddef112276a462e7f6\"",
+    "last_modified": "Fri, 04 Dec 2026 04:51:28 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
-      "https://sportscar365.com/lemans/wec/ferrari-calls-for-meeting-with-promoters-about-296-gt3-evo/": "2026-11-25T08:00:00Z",
       "https://sportscar365.com/sro/australian-gt/heinrich-shahin-win-opening-race-in-adelaide/": "2026-11-28T00:45:09Z",
       "https://sportscar365.com/sro/australian-gt/schumacher-champion-as-arise-ferrari-wins-adelaide-finale/": "2026-11-29T00:34:08Z",
       "https://sportscar365.com/sro/world-challenge-europe/targett-joins-yu-yardley-waberski-on-sro-gt-academy-lineup-for-spa/": "2026-11-30T14:18:31Z",
@@ -14794,9 +14749,21 @@
       "https://sportscar365.com/sro/australian-gt/heinrich-elated-to-win-on-last-original-adelaide-weekend/": "2026-11-30T06:26:24Z",
       "https://sportscar365.com/sro/world-challenge-america/stewart-lee-to-continue-in-sparklefarts-riley-bmw/": "2026-12-01T15:00:02Z",
       "https://sportscar365.com/sro/world-challenge-america/tr3-switches-to-lamborghini-temerario-gt3s-adds-pro-entry/": "2026-12-02T17:00:15Z",
-      "https://sportscar365.com/industry/grasser-confirms-lamborghini-departure-after-13-years/": "2026-12-03T13:11:17Z"
+      "https://sportscar365.com/industry/grasser-confirms-lamborghini-departure-after-13-years/": "2026-12-03T13:11:17Z",
+      "https://sportscar365.com/sro/igtc/grove-switches-to-ford-for-bathurst-12h-return/": "2026-12-04T04:51:19Z"
     },
     "items": [
+      {
+        "title": "Grove Switches to Ford for Bathurst 12H Return",
+        "source": "Sportscar365",
+        "time": "2026-12-04T04:51:19Z",
+        "url": "https://sportscar365.com/sro/igtc/grove-switches-to-ford-for-bathurst-12h-return/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "Grasser Confirms Lamborghini Departure After 13 Seasons",
         "source": "Sportscar365",
@@ -14965,9 +14932,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-04T04:20:13Z",
-    "etag": "W/\"0e10d6308ea9827c6a515aa896c39f55\"",
-    "last_modified": "Thu, 03 Dec 2026 23:58:59 GMT"
+    "last_ok": "2026-12-04T05:20:37Z",
+    "etag": "W/\"7c388685abf14cddef112276a462e7f6\"",
+    "last_modified": "Fri, 04 Dec 2026 04:51:28 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -15177,7 +15144,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": "\"5356be7e9ff421a3bd67c487604a1b5c\"",
     "last_modified": "Thu, 03 Dec 2026 20:08:18 GMT"
   },
@@ -15301,7 +15268,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": "\"5356be7e9ff421a3bd67c487604a1b5c\"",
     "last_modified": "Thu, 03 Dec 2026 20:08:18 GMT"
   },
@@ -15320,7 +15287,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-04T04:20:13Z",
+    "last_ok": "2026-12-04T05:20:37Z",
     "etag": null,
     "last_modified": null
   }
