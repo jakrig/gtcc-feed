@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04T11:19:09Z",
+  "updated": "2026-12-04T12:25:46Z",
   "items": [
+    {
+      "title": "Trulli To Drive JDC-Miller Porsche 963 At IMSA Sanctioned Test",
+      "source": "Dailysportscar",
+      "time": "2026-12-04T12:25:37Z",
+      "url": "https://www.dailysportscar.com/2026/12/04/trulli-to-drive-jdc-miller-porsche-963-at-imsa-sanctioned-test.html",
+      "series": [
+        "imsa"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "F2 | 2026 Abu Dhabi | Qualifying | Slater takes maiden Formula 2 pole ahead of Ugochukwu and Dunne",
+      "source": "Pit Debrief",
+      "time": "2026-12-04T11:45:05Z",
+      "url": "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-report/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "2026 F2 Abu Dhabi GP | Qualifying results",
+      "source": "Pit Debrief",
+      "time": "2026-12-04T11:42:56Z",
+      "url": "https://www.pitdebrief.com/post/2026-f2-abu-dhabi-gp-qualifying-results/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Mercedes explain delayed introduction of popular F1 2026 innovation",
+      "source": "Crash.net",
+      "time": "2026-12-04T11:25:00Z",
+      "url": "https://www.crash.net/f1/news/1111883/1/mercedes-explain-delayed-introduction-popular-f1-2026-innovation",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "2027 Ferrari Hypercar Named 499 P2",
       "source": "Dailysportscar",
@@ -12,19 +60,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 – Verstappen tops opening practice in Abu Dhabi ahead of Ferrari duo",
-      "source": "FIA",
-      "time": "2026-12-04T11:04:00Z",
-      "url": "https://www.fia.com/news/f1-verstappen-tops-opening-practice-abu-dhabi-ahead-ferrari-duo",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/lemans/wec/ferrari-reveals-499-p2-name-for-updated-hypercar/",
+          "time": "2026-12-04T11:20:24Z"
+        }
+      ]
     },
     {
       "title": "Verstappen leads first practice without using soft tyres | Formula 1",
@@ -37,6 +79,24 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "F1 | 2026 Abu Dhabi GP | FP1 | Verstappen leads Ferrari duo",
+      "source": "Pit Debrief",
+      "time": "2026-12-04T10:35:44Z",
+      "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-fp1-report/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-verstappen-tops-opening-practice-abu-dhabi-ahead-ferrari-duo",
+          "time": "2026-12-04T11:04:00Z"
+        }
+      ]
     },
     {
       "title": "Fenestraz Moves to Prototype Racing With Vector Sport",
@@ -108,7 +168,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093756/max-verstappen-misses-annual-f1-drivers-dinner-sad-personal-circumstances/",
+          "time": "2026-12-04T11:33:00Z"
+        }
+      ]
     },
     {
       "title": "Regulations Shakeup for 2027 Prototype Cup Europe Season",
@@ -294,6 +360,11 @@
       "circuit": "bathurst",
       "photo": null,
       "also": [
+        {
+          "source": "Intercontinental GT Challenge",
+          "url": "https://www.intercontinentalgtchallenge.com/news/1997/ford-teams-up-with-supercars-champions-grove-racing-for-bathurst-12-hour-bid",
+          "time": "2026-12-04T09:00:00Z"
+        },
         {
           "source": "Dailysportscar",
           "url": "https://www.dailysportscar.com/2026/12/04/grove-racing-confirm-full-pro-ford-mustang-for-bathurst-12-hour.html",
@@ -692,7 +763,8 @@
       "time": "2026-12-03T16:00:00Z",
       "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript",
       "series": [
-        "f1"
+        "f1",
+        "f2"
       ],
       "circuit": null,
       "photo": null,
@@ -716,6 +788,11 @@
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/12/04/f1-2026-abu-dhabi-grand-prix-fp1-results/",
           "time": "2026-12-04T10:36:14Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/04/f2-2026-abu-dhabi-grand-prix-qualifying-results/",
+          "time": "2026-12-04T11:36:37Z"
         }
       ]
     },
@@ -1216,7 +1293,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/2026-f1-abu-dhabi-gp-fp1-results/",
+          "time": "2026-12-04T10:32:39Z"
+        }
+      ]
     },
     {
       "title": "Feeder Series weekend preview and schedule: 4–6 December 2026",
@@ -11656,6 +11739,11 @@
           "time": "2026-11-21T22:59:00Z"
         },
         {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110516/1/f1-2026-las-vegas-grand-prix-starting-grid-after-five-engine-penalties",
+          "time": "2026-11-22T03:03:00Z"
+        },
+        {
           "source": "RaceFans",
           "url": "https://www.racefans.net/2026/11/22/vote-for-your-2026-las-vegas-grand-prix-driver-of-the-weekend/",
           "time": "2026-11-22T05:38:07Z"
@@ -11847,6 +11935,11 @@
           "source": "RaceFans",
           "url": "https://www.racefans.net/2026/11/22/rate-the-race-2026-las-vegas-grand-prix/",
           "time": "2026-11-22T05:32:37Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1110729/1/formula-1-las-vegas-grand-prix-full-race-results",
+          "time": "2026-11-22T05:43:00Z"
         }
       ]
     },
@@ -11951,9 +12044,19 @@
           "time": "2026-11-21T01:48:39Z"
         },
         {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/21/f1-academy-2026-las-vegas-grand-prix-reverse-grid-race-results/",
+          "time": "2026-11-21T03:01:28Z"
+        },
+        {
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093152/f1-qualifying-results-las-vegas-grand-prix-2026-times-positions/",
           "time": "2026-11-21T05:10:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/22/f1-academy-2026-las-vegas-grand-prix-feature-grid-race-results/",
+          "time": "2026-11-22T01:04:25Z"
         },
         {
           "source": "GPFans",
@@ -11987,6 +12090,16 @@
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/results/1110452/1/f1-las-vegas-grand-prix-full-final-practice-results",
           "time": "2026-11-21T01:40:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-race-updates-max-verstappen-pole",
+          "time": "2026-11-22T03:00:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1110733/1/new-f1-championship-standings-after-las-vegas-grand-prix",
+          "time": "2026-11-22T06:11:14Z"
         }
       ]
     },
@@ -12492,113 +12605,6 @@
           "time": "2026-11-20T21:40:00Z"
         },
         {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/21/antonelli-fastest-but-verstappen-takes-pole-for-las-vegas-grand-prix/",
-          "time": "2026-11-21T05:19:52Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110385/1/how-watch-2026-f1-las-vegas-gp-today-free-live-stream-details-and-start-time",
-          "time": "2026-11-22T03:30:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Towriss ‘disappointed’ by Herta’s disinterest in Cadillac F1 reserve role",
-      "source": "RACER",
-      "time": "2026-11-20T12:28:08Z",
-      "url": "https://racer.com/2026/11/20/towriss-disappointed-by-herta-s-disinterest-in-cadillac-f1-reserve-role",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lacorte reunites with Prema for step up to F2",
-      "source": "Formula Scout",
-      "time": "2026-11-20T12:16:15Z",
-      "url": "https://formulascout.com/lacorte-reunites-with-prema-for-debut-formula-2-season-in-2027/141209",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Peugeot’s WEC program facing the axe ahead of 2027 season",
-      "source": "RACER",
-      "time": "2026-11-20T12:13:31Z",
-      "url": "https://racer.com/2026/11/20/peugeot-s-wec-program-facing-the-axe-ahead-of-2027-season",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "FIA confusion surrounding V8 return cleared up with ‘agreement in principle’",
-      "source": "Motorsport Week",
-      "time": "2026-11-20T12:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/20/fia-confusion-v8-return-agreement-in-principle/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Why Pirelli? The Partner Behind Every Lap in SRO America",
-      "source": "GT World Challenge America",
-      "time": "2026-11-20T12:00:00Z",
-      "url": "https://www.gt-world-challenge-america.com/news/1606/why-pirelli",
-      "series": [
-        "gtwc-america"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Macau Friday Notebook",
-      "source": "Sportscar365",
-      "time": "2026-11-20T11:43:45Z",
-      "url": "https://sportscar365.com/other-series/gt-world-cup/macau-friday-notebook-8/",
-      "series": [
-        "gt-world-cup"
-      ],
-      "circuit": "macau",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Piastri needed to reduce his speed through F1’s quickest corners – Brown | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-20T11:29:40Z",
-      "url": "https://www.racefans.net/2026/11/20/piastri-needed-to-curb-his-speed-through-quick-corners-brown/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "FIA confirm grid penalties for FIVE drivers at F1 Las Vegas Grand Prix",
-      "source": "GPFans",
-      "time": "2026-11-20T11:27:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093096/f1-las-vegas-grand-prix-2026-grid-penalties-five-drivers/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/21/f1-2026-las-vegas-grand-prix-fp3-results/",
           "time": "2026-11-21T01:50:08Z"
@@ -12607,11 +12613,6 @@
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-updates-fp3-and-qualifying",
           "time": "2026-11-21T03:00:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/21/f1-academy-2026-las-vegas-grand-prix-reverse-grid-race-results/",
-          "time": "2026-11-21T03:01:28Z"
         },
         {
           "source": "Motorsport Week",
@@ -12629,19 +12630,14 @@
           "time": "2026-11-21T05:15:00Z"
         },
         {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/22/f1-academy-2026-las-vegas-grand-prix-feature-grid-race-results/",
-          "time": "2026-11-22T01:04:25Z"
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/21/antonelli-fastest-but-verstappen-takes-pole-for-las-vegas-grand-prix/",
+          "time": "2026-11-21T05:19:52Z"
         },
         {
           "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-race-updates-max-verstappen-pole",
-          "time": "2026-11-22T03:00:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110516/1/f1-2026-las-vegas-grand-prix-starting-grid-after-five-engine-penalties",
-          "time": "2026-11-22T03:03:00Z"
+          "url": "https://www.crash.net/f1/news/1110385/1/how-watch-2026-f1-las-vegas-gp-today-free-live-stream-details-and-start-time",
+          "time": "2026-11-22T03:30:00Z"
         },
         {
           "source": "RaceFans",
@@ -12652,18 +12648,20 @@
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/22/f1-2026-las-vegas-grand-prix-grand-prix-results/",
           "time": "2026-11-22T05:38:20Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1110729/1/formula-1-las-vegas-grand-prix-full-race-results",
-          "time": "2026-11-22T05:43:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1110733/1/new-f1-championship-standings-after-las-vegas-grand-prix",
-          "time": "2026-11-22T06:11:14Z"
         }
       ]
+    },
+    {
+      "title": "Towriss ‘disappointed’ by Herta’s disinterest in Cadillac F1 reserve role",
+      "source": "RACER",
+      "time": "2026-11-20T12:28:08Z",
+      "url": "https://racer.com/2026/11/20/towriss-disappointed-by-herta-s-disinterest-in-cadillac-f1-reserve-role",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
     }
   ],
   "photos": {}
