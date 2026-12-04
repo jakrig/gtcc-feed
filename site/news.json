@@ -1,7 +1,73 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04T15:19:42Z",
+  "updated": "2026-12-04T16:21:59Z",
   "items": [
+    {
+      "title": "Lance Stroll penalised for scary Oscar Piastri incident caused by bizarre gaffe",
+      "source": "Crash.net",
+      "time": "2026-12-04T16:18:54Z",
+      "url": "https://www.crash.net/f1/news/1111954/1/lance-stroll-penalised-scary-oscar-piastri-incident-caused-bizarre-gaffe",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Hamilton reveals Ferrari plan as Antonelli claims 'high chance' of teaming with F1 star - F1 News Today",
+      "source": "GPFans",
+      "time": "2026-12-04T15:42:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093747/f1-news-today-lewis-hamilton-kimi-antonelli-ferrari-team-mate-max-verstappen/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "We have two drivers fighting to win, it’s “less the case” at Red Bull – Vasseur | Formula 1",
+      "source": "RaceFans",
+      "time": "2026-12-04T15:36:32Z",
+      "url": "https://www.racefans.net/2026/12/04/we-have-two-drivers-fighting-to-win-its-less-the-case-at-red-bull-vasseur/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "George Russell makes worrying Mercedes admission after Abu Dhabi GP practice",
+      "source": "Crash.net",
+      "time": "2026-12-04T15:35:00Z",
+      "url": "https://www.crash.net/f1/news/1111951/1/george-russell-makes-worrying-mercedes-admission-after-abu-dhabi-gp-practice",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/04/russell-not-surprised-mercedes-a-long-way-off-the-pace-in-abu-dhabi",
+          "time": "2026-12-04T15:39:49Z"
+        }
+      ]
+    },
+    {
+      "title": "Signatech chasing deal to field third Genesis Hypercar",
+      "source": "RACER",
+      "time": "2026-12-04T15:18:20Z",
+      "url": "https://racer.com/2026/12/04/signatech-chasing-deal-to-field-third-genesis-hypercar",
+      "series": [
+        "wec"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Georgia on Our Minds with SRO America’s Road Atlanta Round in 2027",
       "source": "GT World Challenge America",
@@ -11,6 +77,18 @@
         "gtwc-america"
       ],
       "circuit": "road-atlanta",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Stroll reprimanded for impeding Piastri after accidentally triggering pit lane speed limiter | Formula 1",
+      "source": "RaceFans",
+      "time": "2026-12-04T15:14:49Z",
+      "url": "https://www.racefans.net/2026/12/04/stroll-reprimanded-for-impeding-piastri-after-accidentally-triggering-pit-lane-speed-limiter/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
       "photo": null,
       "also": []
     },
@@ -228,7 +306,13 @@
       ],
       "circuit": "daytona",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/12/04/42-teams-set-to-participate-in-imsa-sanctioned-test.html",
+          "time": "2026-12-04T12:34:36Z"
+        }
+      ]
     },
     {
       "title": "Trulli To Drive JDC-Miller Porsche 963 At IMSA Sanctioned Test",
@@ -310,6 +394,11 @@
           "source": "Sportscar365",
           "url": "https://sportscar365.com/lemans/wec/ferrari-reveals-499-p2-name-for-updated-hypercar/",
           "time": "2026-12-04T11:20:24Z"
+        },
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/04/ferrari-set-to-launch-499-p2-hypercar-in-2027",
+          "time": "2026-12-04T16:07:32Z"
         }
       ]
     },
@@ -465,7 +554,7 @@
         {
           "source": "FIA",
           "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-friday-press-conference-transcript",
-          "time": "2026-12-04T15:19:42Z"
+          "time": "2026-12-04T16:00:00Z"
         }
       ]
     },
@@ -586,18 +675,6 @@
           "time": "2026-12-04T09:45:39Z"
         }
       ]
-    },
-    {
-      "title": "Hamilton reveals Ferrari plan as Antonelli claims 'high chance' of teaming with F1 star - F1 News Today",
-      "source": "GPFans",
-      "time": "2026-12-04T06:28:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093747/f1-news-today-lewis-hamilton-kimi-antonelli-ferrari-team-mate-max-verstappen/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     },
     {
       "title": "F1 Abu Dhabi Grand Prix weather forecast: Latest from Yas Marina",
@@ -1073,6 +1150,11 @@
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/12/04/f2-2026-abu-dhabi-grand-prix-qualifying-results/",
           "time": "2026-12-04T11:36:37Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-friday-practice-updates-from-season-finale",
+          "time": "2026-12-04T12:00:00Z"
         },
         {
           "source": "Motorsport Week",
@@ -9693,6 +9775,19 @@
       "also": []
     },
     {
+      "title": "Colton Herta suffers fresh F1 setback after losing Formula 2 seat",
+      "source": "Crash.net",
+      "time": "2026-11-23T13:15:00Z",
+      "url": "https://www.crash.net/f1/news/1110843/1/colton-herta-suffers-fresh-f1-setback-after-losing-formula-2-seat",
+      "series": [
+        "f1",
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Colton Herta leaves Hitech by mutual agreement in latest F1 career blow",
       "source": "Motorsport Week",
       "time": "2026-11-23T13:00:00Z",
@@ -12728,97 +12823,6 @@
         "gtwc-australia"
       ],
       "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Inter Europol adds second IMSA LMP2 entry",
-      "source": "RACER",
-      "time": "2026-11-20T16:13:19Z",
-      "url": "https://racer.com/2026/11/20/inter-europol-adds-second-imsa-lmp2-entry",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Cadillac CEO Towriss and Team Principal Budkowski on retaining Valtteri Bottas for 2027 F1 season",
-      "source": "Pit Debrief",
-      "time": "2026-11-20T16:09:57Z",
-      "url": "https://www.pitdebrief.com/post/cadillac-ceo-towriss-and-team-principal-budkowski-on-retaining-valtteri-bottas-for-2027-f1-season/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "What’s next for Colton Herta after losing out on Cadillac F1 seat?",
-      "source": "Motorsport Week",
-      "time": "2026-11-20T16:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/20/whats-next-for-colton-herta-after-losing-out-on-cadillac-f1-seat/",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110843/1/colton-herta-suffers-fresh-f1-setback-after-losing-formula-2-seat",
-          "time": "2026-11-23T13:15:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Inter Europol Expands to Two-Car Full-Season Effort",
-      "source": "Sportscar365",
-      "time": "2026-11-20T15:56:37Z",
-      "url": "https://sportscar365.com/imsa/iwsc/inter-europol-expands-to-two-car-full-season-effort/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Major F1 broadcaster boycotts Qatar Grand Prix as drastic action taken",
-      "source": "GPFans",
-      "time": "2026-11-20T15:55:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093140/f1-sky-sport-germany-boycott-qatar-grand-prix-2026/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Charles Leclerc reveals Ferrari showdown as Rosberg gives Hamilton relationship update - F1 News Today",
-      "source": "GPFans",
-      "time": "2026-11-20T15:35:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093084/f1-news-today-charles-leclerc-ferrari-showdown-details-nico-rosberg-lewis-hamilton-relationship/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Exclusive: “Finally things came together” — Preining reflects on Macau GP turnaround and successful 2026 season",
-      "source": "Pit Debrief",
-      "time": "2026-11-20T15:34:39Z",
-      "url": "https://www.pitdebrief.com/post/preining-reflects-on-macau-gp-turnaround-and-successful-2026-season/",
-      "series": [
-        "dtm"
-      ],
-      "circuit": "macau",
       "photo": null,
       "also": []
     }
