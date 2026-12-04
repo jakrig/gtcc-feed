@@ -1075,7 +1075,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
     "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
@@ -2044,7 +2044,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2130,7 +2130,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "046337ec7127b475",
     "etag": "\"9d7b440982fe17a68a5eb83a30b4fb7c\"",
     "last_modified": "Tue, 01 Dec 2026 14:03:20 GMT"
@@ -3868,10 +3868,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"8b8f321a03e5a2877391c9c974605c97\"",
-    "last_modified": "Fri, 04 Dec 2026 21:54:49 GMT"
+    "etag": "\"6f836596c5003074421ca670ad098c12\"",
+    "last_modified": "Fri, 04 Dec 2026 23:03:09 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -4723,7 +4723,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"ce1da9b32b8e52e5775b51fe10c1a684\"",
     "last_modified": "Fri, 04 Dec 2026 21:25:15 GMT"
@@ -5569,20 +5569,9 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "Cadillac delays F1 engine debut for V8 return",
-        "source": "Speedcafe",
-        "time": "2026-11-20T22:37:36Z",
-        "url": "https://speedcafe.com/f1-news-2026-cadillac-engine-update-latest-timeline-delay-when-reason-why-v8-return/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"f16ee41d0595bbccf69ff6e14fa38ae8-gzip\"",
     "last_modified": null
@@ -5866,10 +5855,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 22:17:44 GMT"
+    "last_modified": "Fri, 04 Dec 2026 23:19:31 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5919,10 +5908,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 22:19:16 GMT"
+    "last_modified": "Fri, 04 Dec 2026 23:19:09 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5938,7 +5927,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6013,25 +6002,58 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"cbcef6afddb4a7633080ca16af008ee2-gzip\"",
     "last_modified": "Tue, 01 Dec 2026 19:56:12 GMT"
   },
   "pitdebrief": {
     "first_seen": {
-      "https://www.pitdebrief.com/post/who-were-the-standout-rookies-to-the-2026-f3-season/": "2026-12-04T10:00:00Z",
       "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-report/": "2026-12-04T11:45:05Z",
       "https://www.pitdebrief.com/post/2026-f2-abu-dhabi-gp-qualifying-results/": "2026-12-04T11:42:56Z",
-      "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-fp1-report/": "2026-12-04T10:35:44Z",
-      "https://www.pitdebrief.com/post/2026-f1-abu-dhabi-gp-fp1-results/": "2026-12-04T10:32:39Z",
-      "https://www.pitdebrief.com/post/conor-grant-switches-to-kmr-sport-for-2027-gb4-campaign/": "2026-12-04T10:15:00Z",
       "https://www.pitdebrief.com/post/2026-f1-abu-dhabi-gp-fp2-results/": "2026-12-04T13:45:28Z",
       "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-fp2-report/": "2026-12-04T14:45:00Z",
       "https://www.pitdebrief.com/post/lack-of-understanding-caused-piastris-mclaren-difficulties-at-the-start-of-2026-f1-season/": "2026-12-04T12:15:00Z",
-      "https://www.pitdebrief.com/post/piastri-singh-mclaren-p3-against-red-bull-free-practce-f1-abu-dhabi-gp/": "2026-12-04T19:33:33Z"
+      "https://www.pitdebrief.com/post/piastri-singh-mclaren-p3-against-red-bull-free-practce-f1-abu-dhabi-gp/": "2026-12-04T19:33:33Z",
+      "https://www.pitdebrief.com/post/slater-f2-2026-abu-dhabi-gp-qualifying/": "2026-12-04T23:00:01Z",
+      "https://www.pitdebrief.com/post/ugochukwu-believes-everything-is-possible-after-finishing-f2-qualifying-at-the-2026-abu-dhabi-gp-in-p2/": "2026-12-04T22:35:17Z",
+      "https://www.pitdebrief.com/post/hadjar-and-wache-on-red-bulls-difficulties-on-friday-at-2026-f1-abu-dhabi-gp/": "2026-12-04T20:10:00Z",
+      "https://www.pitdebrief.com/post/record-48-car-grid-and-10-manufacturers-headline-2027-elms-grid/": "2026-12-04T12:49:00Z"
     },
     "items": [
+      {
+        "title": "Slater reflects on maiden F2 pole after 2026 Abu Dhabi Qualifying, adapting to Invicta and 2027 plans",
+        "source": "Pit Debrief",
+        "time": "2026-12-04T23:00:01Z",
+        "url": "https://www.pitdebrief.com/post/slater-f2-2026-abu-dhabi-gp-qualifying/",
+        "series": [
+          "f2"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Ugochukwu believes “everything is possible” after finishing F2 Qualifying at the 2026 Abu Dhabi GP in P2",
+        "source": "Pit Debrief",
+        "time": "2026-12-04T22:35:17Z",
+        "url": "https://www.pitdebrief.com/post/ugochukwu-believes-everything-is-possible-after-finishing-f2-qualifying-at-the-2026-abu-dhabi-gp-in-p2/",
+        "series": [
+          "f2"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Hadjar and Waché on Red Bull’s difficulties on Friday at 2026 F1 Abu Dhabi GP",
+        "source": "Pit Debrief",
+        "time": "2026-12-04T20:10:00Z",
+        "url": "https://www.pitdebrief.com/post/hadjar-and-wache-on-red-bulls-difficulties-on-friday-at-2026-f1-abu-dhabi-gp/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Piastri and Singh on McLaren’s strong Friday and chances for P3 in WCC following FP2 at 2026 F1 Abu Dhabi GP",
         "source": "Pit Debrief",
@@ -6061,6 +6083,17 @@
         "url": "https://www.pitdebrief.com/post/2026-f1-abu-dhabi-gp-fp2-results/",
         "series": [
           "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Record 48-car grid and 10 manufacturers headline 2027 ELMS grid",
+        "source": "Pit Debrief",
+        "time": "2026-12-04T12:49:00Z",
+        "url": "https://www.pitdebrief.com/post/record-48-car-grid-and-10-manufacturers-headline-2027-elms-grid/",
+        "series": [
+          "elms"
         ],
         "circuit": null,
         "photo": null
@@ -8149,10 +8182,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"f2f0f263ba62987e1f1b65ae70f957e7\"",
-    "last_modified": "Fri, 04 Dec 2026 19:33:38 GMT"
+    "etag": "\"038e2b0caa83ce984d9e19630b0a80d5\"",
+    "last_modified": "Fri, 04 Dec 2026 23:13:06 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -8381,10 +8414,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 14:48:36 GMT"
+    "last_modified": "Fri, 04 Dec 2026 14:49:14 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8689,7 +8722,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"2d2874852486912ef92389fa31a52b57\"",
     "last_modified": "Fri, 04 Dec 2026 22:10:58 GMT"
@@ -8749,7 +8782,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": "W/\"1796404275-zstd\"",
     "last_modified": "Fri, 04 Dec 2026 17:11:15 GMT"
   },
@@ -10814,7 +10847,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": "W/\"1796404274-zstd\"",
     "last_modified": "Fri, 04 Dec 2026 17:11:14 GMT"
   },
@@ -12000,7 +12033,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": "W/\"a884de812b54c84fea6219c8d42adf0e\"",
     "last_modified": "Fri, 04 Dec 2026 17:00:40 GMT"
   },
@@ -14286,9 +14319,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-04T22:19:14Z",
-    "etag": "W/\"6b133c57-204e\"",
-    "last_modified": "Fri, 04 Dec 2026 22:19:03 GMT"
+    "last_ok": "2026-12-04T23:19:05Z",
+    "etag": "W/\"6b134a67-204e\"",
+    "last_modified": "Fri, 04 Dec 2026 23:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14350,9 +14383,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:41:37 GMT"
+    "last_modified": "Thu, 03 Dec 2026 10:41:29 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14403,9 +14436,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 22:19:24 GMT"
+    "last_modified": "Fri, 04 Dec 2026 23:19:26 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14489,9 +14522,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 22:19:25 GMT"
+    "last_modified": "Fri, 04 Dec 2026 23:19:27 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14550,9 +14583,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 22:19:25 GMT"
+    "last_modified": "Fri, 04 Dec 2026 23:19:27 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14658,9 +14691,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 22:19:25 GMT"
+    "last_modified": "Fri, 04 Dec 2026 23:19:28 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14689,9 +14722,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 22:19:25 GMT"
+    "last_modified": "Fri, 04 Dec 2026 23:19:28 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14946,7 +14979,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
     "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
   },
@@ -15143,7 +15176,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
     "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
   },
@@ -15355,7 +15388,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": "\"ce1da9b32b8e52e5775b51fe10c1a684\"",
     "last_modified": "Fri, 04 Dec 2026 21:25:15 GMT"
   },
@@ -15479,7 +15512,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": "\"ce1da9b32b8e52e5775b51fe10c1a684\"",
     "last_modified": "Fri, 04 Dec 2026 21:25:15 GMT"
   },
@@ -15498,7 +15531,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-04T22:19:14Z",
+    "last_ok": "2026-12-04T23:19:05Z",
     "etag": null,
     "last_modified": null
   }

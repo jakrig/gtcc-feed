@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04T22:19:14Z",
+  "updated": "2026-12-04T23:19:05Z",
   "items": [
+    {
+      "title": "Slater reflects on maiden F2 pole after 2026 Abu Dhabi Qualifying, adapting to Invicta and 2027 plans",
+      "source": "Pit Debrief",
+      "time": "2026-12-04T23:00:01Z",
+      "url": "https://www.pitdebrief.com/post/slater-f2-2026-abu-dhabi-gp-qualifying/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Ugochukwu believes “everything is possible” after finishing F2 Qualifying at the 2026 Abu Dhabi GP in P2",
+      "source": "Pit Debrief",
+      "time": "2026-12-04T22:35:17Z",
+      "url": "https://www.pitdebrief.com/post/ugochukwu-believes-everything-is-possible-after-finishing-f2-qualifying-at-the-2026-abu-dhabi-gp-in-p2/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "F1 Academy season review: Palmowski dominates F1 Academy in 2026",
       "source": "Formula Scout",
@@ -440,18 +464,6 @@
       "also": []
     },
     {
-      "title": "Capacity 48-Car Grid Announced For 2027 ELMS",
-      "source": "Dailysportscar",
-      "time": "2026-12-04T14:11:54Z",
-      "url": "https://www.dailysportscar.com/2026/12/04/capacity-48-car-grid-announced-for-2027-elms.html",
-      "series": [
-        "elms"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Norris leads second practice as Piastri narrowly avoids crash with Stroll | Formula 1",
       "source": "RaceFans",
       "time": "2026-12-04T14:09:30Z",
@@ -564,6 +576,24 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Record 48-car grid and 10 manufacturers headline 2027 ELMS grid",
+      "source": "Pit Debrief",
+      "time": "2026-12-04T12:49:00Z",
+      "url": "https://www.pitdebrief.com/post/record-48-car-grid-and-10-manufacturers-headline-2027-elms-grid/",
+      "series": [
+        "elms"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/12/04/capacity-48-car-grid-announced-for-2027-elms.html",
+          "time": "2026-12-04T14:11:54Z"
+        }
+      ]
     },
     {
       "title": "More Than 40 Cars Expected for IMSA-Sanctioned Daytona Test",
@@ -2612,6 +2642,11 @@
           "source": "Pit Debrief",
           "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-fp2-report/",
           "time": "2026-12-04T14:45:00Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/hadjar-and-wache-on-red-bulls-difficulties-on-friday-at-2026-f1-abu-dhabi-gp/",
+          "time": "2026-12-04T20:10:00Z"
         }
       ]
     },
@@ -10572,18 +10607,6 @@
       ]
     },
     {
-      "title": "Watch the Full-Length Replay of FIA GT World Cup in Macau",
-      "source": "Sportscar365",
-      "time": "2026-11-22T19:30:38Z",
-      "url": "https://sportscar365.com/videos/watch-the-full-length-replay-of-fia-gt-world-cup-in-macau/",
-      "series": [
-        "gt-world-cup"
-      ],
-      "circuit": "macau",
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "F1 dials up Indy 500 mode in Las Vegas",
       "source": "RACER",
       "time": "2026-11-22T19:25:17Z",
@@ -10592,6 +10615,18 @@
         "f1"
       ],
       "circuit": "las-vegas",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "FIA GT World Cup: Post Race Notebook",
+      "source": "Dailysportscar",
+      "time": "2026-11-22T19:13:33Z",
+      "url": "https://www.dailysportscar.com/2026/11/22/fia-gt-world-cup-post-race-notebook.html",
+      "series": [
+        "gt-world-cup"
+      ],
+      "circuit": null,
       "photo": null,
       "also": []
     },
@@ -11502,6 +11537,24 @@
       "also": []
     },
     {
+      "title": "FIA GT World Cup: Resource Guide",
+      "source": "Dailysportscar",
+      "time": "2026-11-22T01:30:09Z",
+      "url": "https://www.dailysportscar.com/2026/11/22/fia-gt-world-cup-resource-guide.html",
+      "series": [
+        "gt-world-cup"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/videos/watch-the-full-length-replay-of-fia-gt-world-cup-in-macau/",
+          "time": "2026-11-22T19:30:38Z"
+        }
+      ]
+    },
+    {
       "title": "Alisha Palmowski caps off F1 Academy career with Las Vegas win",
       "source": "Motorsport Week",
       "time": "2026-11-22T01:16:46Z",
@@ -11554,11 +11607,6 @@
       "circuit": null,
       "photo": null,
       "also": [
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/other-series/gt-world-cup/fia-aamc-extend-gt-world-cup-agreement-to-2028/",
-          "time": "2026-11-22T01:08:19Z"
-        },
         {
           "source": "Pit Debrief",
           "url": "https://www.pitdebrief.com/post/fia-gt-world-cup-to-remain-at-macau-gp-until-at-least-2028-following-agreement-extension/",
@@ -11856,11 +11904,6 @@
           "source": "Dailysportscar",
           "url": "https://www.dailysportscar.com/2026/11/22/524450.html",
           "time": "2026-11-22T02:50:36Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/motorsport-news-2026-macau-grand-prix-fia-gt-world-cup-results-crash-video-kelvin-van-der-linde-wins-reaction-comments/",
-          "time": "2026-11-22T08:22:44Z"
         }
       ]
     },
@@ -12028,6 +12071,29 @@
       "also": []
     },
     {
+      "title": "FIA GT World Cup: Saturday Paddock Notes",
+      "source": "Dailysportscar",
+      "time": "2026-11-21T11:08:08Z",
+      "url": "https://www.dailysportscar.com/2026/11/21/fia-gt-world-cup-saturday-paddock-notes.html",
+      "series": [
+        "gt-world-cup"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/other-series/gt-world-cup/fia-aamc-extend-gt-world-cup-agreement-to-2028/",
+          "time": "2026-11-22T01:08:19Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/motorsport-news-2026-macau-grand-prix-fia-gt-world-cup-results-crash-video-kelvin-van-der-linde-wins-reaction-comments/",
+          "time": "2026-11-22T08:22:44Z"
+        }
+      ]
+    },
+    {
       "title": "Ferrari F1 rivals Lewis Hamilton and Charles Leclerc attempt new handshake and it doesn't go well",
       "source": "GPFans",
       "time": "2026-11-21T10:57:00Z",
@@ -12144,6 +12210,18 @@
           "time": "2026-11-21T15:00:00Z"
         }
       ]
+    },
+    {
+      "title": "Cadillac to push back their engine debut as F1 plans for V8 return",
+      "source": "Motorsport Week",
+      "time": "2026-11-21T09:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/21/cadillac-push-back-engine-f1-v8-return/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
     },
     {
       "title": "Charles Leclerc weighs in on controversial F1 journalist ban",
@@ -12896,52 +12974,6 @@
       "circuit": "barcelona",
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Porsche: FIA GT World Cup Title the “One We Want”",
-      "source": "Sportscar365",
-      "time": "2026-11-20T23:00:16Z",
-      "url": "https://sportscar365.com/other-series/gt-world-cup/porsche-gt-world-cup-title-the-one-we-want/",
-      "series": [
-        "gt-world-cup"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/11/21/fia-gt-world-cup-saturday-paddock-notes.html",
-          "time": "2026-11-21T11:08:08Z"
-        },
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/11/22/fia-gt-world-cup-resource-guide.html",
-          "time": "2026-11-22T01:30:09Z"
-        },
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/11/22/fia-gt-world-cup-post-race-notebook.html",
-          "time": "2026-11-22T19:13:33Z"
-        }
-      ]
-    },
-    {
-      "title": "Cadillac delays F1 engine debut for V8 return",
-      "source": "Speedcafe",
-      "time": "2026-11-20T22:37:36Z",
-      "url": "https://speedcafe.com/f1-news-2026-cadillac-engine-update-latest-timeline-delay-when-reason-why-v8-return/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/21/cadillac-push-back-engine-f1-v8-return/",
-          "time": "2026-11-21T09:00:00Z"
-        }
-      ]
     }
   ],
   "photos": {}
