@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04T09:21:32Z",
+  "updated": "2026-12-04T10:19:42Z",
   "items": [
+    {
+      "title": "Who were the standout rookies in the 2026 F3 season?",
+      "source": "Pit Debrief",
+      "time": "2026-12-04T10:00:00Z",
+      "url": "https://www.pitdebrief.com/post/who-were-the-standout-rookies-to-the-2026-f3-season/",
+      "series": [
+        "f3"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Vector Sport Confirms Two-Car LMP2 Pro Effort For 2027",
+      "source": "Dailysportscar",
+      "time": "2026-12-04T09:45:34Z",
+      "url": "https://www.dailysportscar.com/2026/12/04/vector-sport-confirms-two-car-lmp2-pro-effort-for-2027.html",
+      "series": [
+        "elms"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Max Verstappen misses F1 drivers’ dinner in Abu Dhabi after family death",
       "source": "Crash.net",
@@ -121,7 +145,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111835/1/lewis-hamilton-questions-nico-rosbergs-claim-they-shared-720000-mercedes-crash",
+          "time": "2026-12-04T09:45:39Z"
+        }
+      ]
     },
     {
       "title": "Hamilton reveals Ferrari plan as Antonelli claims 'high chance' of teaming with F1 star - F1 News Today",
@@ -206,6 +236,11 @@
           "source": "Pit Debrief",
           "url": "https://www.pitdebrief.com/post/tds-racing-rebrands-as-shopify-rebellion-by-tds-for-2027/",
           "time": "2026-12-04T00:00:00Z"
+        },
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/12/04/rebrand-for-tds-in-lmp2-as-shopify-rebellion-by-tds.html",
+          "time": "2026-12-04T07:35:40Z"
         }
       ]
     },
@@ -412,7 +447,13 @@
       ],
       "circuit": "monza",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/04/lewis-hamilton-ferrari-2027-team-orders/",
+          "time": "2026-12-04T09:28:30Z"
+        }
+      ]
     },
     {
       "title": "Norris analyses McLaren’s progress and his 2026 F1 season ahead of the Abu Dhabi GP",
@@ -525,7 +566,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/04/nikola-tsolov-not-surprised-title-fight-f2-abu-dhabi/",
+          "time": "2026-12-04T09:35:43Z"
+        }
+      ]
     },
     {
       "title": "Lando Norris reveals pros and cons behind ‘my best season in F1’",
@@ -554,6 +601,11 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093744/f1-practice-today-2026-abu-dhabi-grand-prix-schedule-start-times-and-tv-channel/",
           "time": "2026-12-04T07:15:00Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-start-time-how-to-watch-tv-times-live-stream-schedule-details-fox-sports-kayo/",
+          "time": "2026-12-04T09:41:11Z"
         }
       ]
     },
@@ -832,7 +884,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093737/ferrari-slammed-pathetic-lewis-hamilton-charles-leclerc-team-orders/",
+          "time": "2026-12-04T09:55:00Z"
+        }
+      ]
     },
     {
       "title": "2026 F2 Teams’ Championship: The title permutations ahead of Abu Dhabi",
@@ -12592,121 +12650,6 @@
           "time": "2026-11-20T12:28:08Z"
         }
       ]
-    },
-    {
-      "title": "Sebastian Montoya leaves Prema after two years to join DAMS in F2",
-      "source": "Formula Scout",
-      "time": "2026-11-20T10:13:38Z",
-      "url": "https://formulascout.com/sebastian-montoya-leaves-prema-after-two-years-to-join-dams-in-f2/141237",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Abnormal Las Vegas GP practice leaves F1 teams heading into the unknown",
-      "source": "Crash.net",
-      "time": "2026-11-20T10:06:00Z",
-      "url": "https://www.crash.net/f1/news/1110283/1/abnormal-las-vegas-gp-practice-leaves-f1-teams-heading-unknown",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "The F1 guestlist: Las Vegas is ready to party!",
-      "source": "Motorsport Week",
-      "time": "2026-11-20T10:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/20/f1-las-vegas-gp-guestlist/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Question of the week: What would you do in 2027 if you were Colton Herta?",
-      "source": "RACER",
-      "time": "2026-11-20T10:00:00Z",
-      "url": "https://racer.com/2026/11/19/question-of-the-week-what-would-you-do-in-2027-if-you-were-colton-herta-",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 star in Ferrari deadlock as Lewis Hamilton future complicates driver lineup",
-      "source": "GPFans",
-      "time": "2026-11-20T09:56:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093071/f1-ollie-bearman-ferrari-lewis-hamilton-2027-haas-new-contract/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Roman Bilinski signs with Hitech GP for 2027 F2 season",
-      "source": "Formula Scout",
-      "time": "2026-11-20T09:44:28Z",
-      "url": "https://formulascout.com/roman-bilinski-signs-with-hitech-gp-for-2027-f2-season/141229",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/roman-bilinski-completes-hitechs-2027-f2-driver-line-up/",
-          "time": "2026-11-20T09:51:34Z"
-        }
-      ]
-    },
-    {
-      "title": "Las Vegas F1 track is “not made for these conditions” – Bearman | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-20T09:44:22Z",
-      "url": "https://www.racefans.net/2026/11/20/las-vegas-f1-track-is-not-made-for-these-conditions-bearman/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "2026 Macau GP | FIA GT World Cup | Qualifying | Heinrich claims pole position after topping FP1 and FP2 earlier in the weekend",
-      "source": "Pit Debrief",
-      "time": "2026-11-20T09:39:36Z",
-      "url": "https://www.pitdebrief.com/post/2026-macau-gp-fia-gt-world-cup-qualifying-heinrich-claims-pole-position-after-topping-fp1-and-fp2-earlier-in-the-weekend/",
-      "series": [
-        "gt-world-cup"
-      ],
-      "circuit": "macau",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Heinrich Storms to Superpole in Macau",
-      "source": "Sportscar365",
-      "time": "2026-11-20T09:28:27Z",
-      "url": "https://sportscar365.com/other-series/gt-world-cup/heinrich-storms-to-superpole-in-macau/",
-      "series": [
-        "wec",
-        "gt-world-cup"
-      ],
-      "circuit": "macau",
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
