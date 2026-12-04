@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/lemans/elms/fenestraz-moves-to-prototype-racing-with-vector-sport/": "2026-12-04T10:34:02Z",
       "https://sportscar365.com/lemans/wec/ferrari-reveals-499-p2-name-for-updated-hypercar/": "2026-12-04T11:20:24Z",
       "https://sportscar365.com/imsa/iwsc/verstappen-ruled-out-of-imsa-sanctioned-daytona-test/": "2026-12-04T13:06:38Z",
       "https://sportscar365.com/imsa/iwsc/more-than-40-cars-expected-for-imsa-sanctioned-daytona-test/": "2026-12-04T12:29:34Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/imsa/impc/porto-gonzalez-team-up-in-rafa-racing-toyota-gr-supra-gt4/": "2026-12-04T13:00:29Z",
       "https://sportscar365.com/imsa/iwsc/de-phillippi-verhagen-to-defend-gtd-pro-title-in-hanley-bmw/": "2026-12-04T17:58:59Z",
       "https://sportscar365.com/lemans/wec/bmw-drivers-hesse-klingmann-to-make-lmgt3-debuts/": "2026-12-04T17:57:17Z",
-      "https://sportscar365.com/imsa/iwsc/harper-confirmed-in-wrts-reshuffled-bmw-gtp-lineup/": "2026-12-04T17:51:53Z"
+      "https://sportscar365.com/imsa/iwsc/harper-confirmed-in-wrts-reshuffled-bmw-gtp-lineup/": "2026-12-04T17:51:53Z",
+      "https://sportscar365.com/imsa/iwsc/jdc-miller-porsche-963-to-remain-in-2025-spec/": "2026-12-04T19:58:14Z"
     },
     "items": [
+      {
+        "title": "JDC-Miller Porsche 963 to Remain in 2025 Spec",
+        "source": "Sportscar365",
+        "time": "2026-12-04T19:58:14Z",
+        "url": "https://sportscar365.com/imsa/iwsc/jdc-miller-porsche-963-to-remain-in-2025-spec/",
+        "series": [
+          "imsa"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "De Phillippi, Verhagen to Defend GTD Pro Title in Hanley BMW",
         "source": "Sportscar365",
@@ -1064,25 +1075,36 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"94bd36e7f1c9180c753100994660b9fc\"",
-    "last_modified": "Fri, 04 Dec 2026 18:28:51 GMT"
+    "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
+    "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
   },
   "racer": {
     "first_seen": {
       "https://racer.com/2026/12/04/23xi-racing-wants-to-be-the-face-of-nascar---lauletta": "2026-12-04T12:49:06Z",
       "https://racer.com/2026/12/04/norris-leads-verstappen-in-second-abu-dhabi-gp-practice": "2026-12-04T14:25:25Z",
       "https://racer.com/2026/12/04/russell-not-surprised-mercedes-a-long-way-off-the-pace-in-abu-dhabi": "2026-12-04T15:39:49Z",
-      "https://racer.com/2026/12/04/ferrari-set-to-launch-499-p2-hypercar-in-2027": "2026-12-04T16:07:32Z",
       "https://racer.com/2026/12/04/signatech-chasing-deal-to-field-third-genesis-hypercar": "2026-12-04T15:18:20Z",
       "https://racer.com/2026/12/04/poll-are-you-more-likely-to-follow-the-rolex-24-at-daytona-now-that-max-verstappen-is-in-the-field-": "2026-12-04T17:57:17Z",
       "https://racer.com/2026/12/04/bmw-moves-harper-up-to-imsa-gtp-for-2027": "2026-12-04T18:01:28Z",
       "https://racer.com/2026/12/04/verhagen-and-de-phillippi-to-defend-imsa-gtd-pro-titles-with-hanley-motorsports-international-bmw": "2026-12-04T18:00:56Z",
       "https://racer.com/2026/12/04/tr3-confirms-rolex-24-entry-with-lamborghini-gt3": "2026-12-04T17:43:23Z",
-      "https://racer.com/2026/12/04/ferrari-sees-mclaren-as-the-outstanding-team-in-abu-dhabi": "2026-12-04T18:10:33Z"
+      "https://racer.com/2026/12/04/ferrari-sees-mclaren-as-the-outstanding-team-in-abu-dhabi": "2026-12-04T18:10:33Z",
+      "https://racer.com/2026/12/04/bmw-confirms-2027-fia-wec-rosters": "2026-12-04T19:30:57Z"
     },
     "items": [
+      {
+        "title": "BMW confirms 2027 FIA WEC rosters",
+        "source": "RACER",
+        "time": "2026-12-04T19:30:57Z",
+        "url": "https://racer.com/2026/12/04/bmw-confirms-2027-fia-wec-rosters",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Ferrari sees McLaren as the ‘outstanding’ team in Abu Dhabi",
         "source": "RACER",
@@ -2022,7 +2044,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2108,7 +2130,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "046337ec7127b475",
     "etag": "\"9d7b440982fe17a68a5eb83a30b4fb7c\"",
     "last_modified": "Tue, 01 Dec 2026 14:03:20 GMT"
@@ -3868,7 +3890,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"ab02dd86806780e88e44a94065968da1\"",
     "last_modified": "Fri, 04 Dec 2026 17:45:40 GMT"
@@ -4712,7 +4734,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"41d52408a6b329ab9ca8d13e8a75cfe1\"",
     "last_modified": "Fri, 04 Dec 2026 18:01:06 GMT"
@@ -5582,7 +5604,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"b9e3f3a42162ad8850be09b60188da12-gzip\"",
     "last_modified": null
@@ -5877,10 +5899,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 19:19:01 GMT"
+    "last_modified": "Fri, 04 Dec 2026 20:18:38 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5930,10 +5952,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 19:18:48 GMT"
+    "last_modified": "Fri, 04 Dec 2026 20:19:56 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5949,7 +5971,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6024,7 +6046,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"cbcef6afddb4a7633080ca16af008ee2-gzip\"",
     "last_modified": "Tue, 01 Dec 2026 19:56:12 GMT"
@@ -6040,9 +6062,20 @@
       "https://www.pitdebrief.com/post/2026-f1-abu-dhabi-gp-fp2-results/": "2026-12-04T13:45:28Z",
       "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-fp2-report/": "2026-12-04T14:45:00Z",
       "https://www.pitdebrief.com/post/lack-of-understanding-caused-piastris-mclaren-difficulties-at-the-start-of-2026-f1-season/": "2026-12-04T12:15:00Z",
-      "https://www.pitdebrief.com/post/camara-highlights-lessons-from-qatar-ahead-of-2026-f1-abu-dhabi-gp/": "2026-12-04T09:22:00Z"
+      "https://www.pitdebrief.com/post/piastri-singh-mclaren-p3-against-red-bull-free-practce-f1-abu-dhabi-gp/": "2026-12-04T19:33:33Z"
     },
     "items": [
+      {
+        "title": "Piastri and Singh on McLaren’s strong Friday and chances for P3 in WCC following FP2 at 2026 F1 Abu Dhabi GP",
+        "source": "Pit Debrief",
+        "time": "2026-12-04T19:33:33Z",
+        "url": "https://www.pitdebrief.com/post/piastri-singh-mclaren-p3-against-red-bull-free-practce-f1-abu-dhabi-gp/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F1 | 2026 Abu Dhabi GP | FP2 | Norris leads Verstappen as McLaren and Red Bull resume battle at Yas Marina",
         "source": "Pit Debrief",
@@ -8147,23 +8180,12 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "F1 set to return to V8 engines in 2030 after unanimous agreement on new framework",
-        "source": "Pit Debrief",
-        "time": "2026-11-20T19:30:00Z",
-        "url": "https://www.pitdebrief.com/post/f1-set-to-return-to-v8-engines-in-2030-after-unanimous-agreement-on-new-framework/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"804b969cdbe8af3933e2942fceb04494\"",
-    "last_modified": "Fri, 04 Dec 2026 18:23:14 GMT"
+    "etag": "\"f2f0f263ba62987e1f1b65ae70f957e7\"",
+    "last_modified": "Fri, 04 Dec 2026 19:33:38 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -8392,7 +8414,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Fri, 04 Dec 2026 14:48:36 GMT"
@@ -8689,7 +8711,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"d955f84d9b4072db1913a2408745d0b7\"",
     "last_modified": "Fri, 04 Dec 2026 15:07:23 GMT"
@@ -8749,7 +8771,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": "W/\"1796404275-zstd\"",
     "last_modified": "Fri, 04 Dec 2026 17:11:15 GMT"
   },
@@ -10814,7 +10836,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": "W/\"1796404274-zstd\"",
     "last_modified": "Fri, 04 Dec 2026 17:11:14 GMT"
   },
@@ -12000,14 +12022,13 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": "W/\"a884de812b54c84fea6219c8d42adf0e\"",
     "last_modified": "Fri, 04 Dec 2026 17:00:40 GMT"
   },
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1093747/f1-news-today-lewis-hamilton-kimi-antonelli-ferrari-team-mate-max-verstappen/": "2026-12-04T06:28:00Z",
-      "https://www.gpfans.com/en/f1-news/1093714/f1-max-verstappen-gianpiero-lambiase-final-race-abu-dhabi-grand-prix/": "2026-12-04T08:43:00Z",
       "https://www.gpfans.com/en/f1-news/1093737/ferrari-slammed-pathetic-lewis-hamilton-charles-leclerc-team-orders/": "2026-12-04T09:55:00Z",
       "https://www.gpfans.com/en/f1-news/1093755/f1-results-today-abu-dhabi-grand-prix-practice-times-positions-2026/": "2026-12-04T10:37:00Z",
       "https://www.gpfans.com/en/f1-news/1093756/max-verstappen-misses-annual-f1-drivers-dinner-sad-personal-circumstances/": "2026-12-04T11:33:00Z",
@@ -12015,9 +12036,21 @@
       "https://www.gpfans.com/en/f1-news/1093730/f1-team-owners-otro-capital-miami-grand-prix-stake-bought/": "2026-12-04T14:56:00Z",
       "https://www.gpfans.com/en/f1-news/1093724/f1-aston-martin-honda-expectations-start-season-updates-power-unit/": "2026-12-04T16:28:00Z",
       "https://www.gpfans.com/en/f1-news/1093790/lewis-hamilton-f1-ferrari-fred-vasseur-reality-check/": "2026-12-04T17:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1093784/mclaren-schedule-press-conference-zak-brown-plan-red-bull-gianpiero-lambiase/": "2026-12-04T18:43:00Z"
+      "https://www.gpfans.com/en/f1-news/1093784/mclaren-schedule-press-conference-zak-brown-plan-red-bull-gianpiero-lambiase/": "2026-12-04T18:43:00Z",
+      "https://www.gpfans.com/en/f1-news/1093783/f1-abu-dhabi-last-grand-prix-axed-interlagos-suzuka-needs-change/": "2026-12-04T19:55:00Z"
     },
     "items": [
+      {
+        "title": "F1 needs to axe Abu Dhabi Grand Prix finale for the sake of the sport",
+        "source": "GPFans",
+        "time": "2026-12-04T19:55:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1093783/f1-abu-dhabi-last-grand-prix-axed-interlagos-suzuka-needs-change/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "McLaren schedule press conference as Zak Brown claims plan 'in place' with Red Bull for Gianpiero Lambiase",
         "source": "GPFans",
@@ -14272,23 +14305,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Fernando Alonso launches Aston Martin tirade in fiery outburst",
-        "source": "GPFans",
-        "time": "2026-11-20T19:57:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093136/f1-aston-martin-fernando-alonso-outburst-las-vegas-grand-prix/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-04T19:18:44Z",
-    "etag": "W/\"6b1311eb-2073\"",
-    "last_modified": "Fri, 04 Dec 2026 19:18:03 GMT"
+    "last_ok": "2026-12-04T20:19:52Z",
+    "etag": "W/\"6b132073-204a\"",
+    "last_modified": "Fri, 04 Dec 2026 20:20:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14350,9 +14372,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:41:50 GMT"
+    "last_modified": "Thu, 03 Dec 2026 10:41:37 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14403,9 +14425,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 19:18:57 GMT"
+    "last_modified": "Fri, 04 Dec 2026 20:20:06 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14489,9 +14511,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 19:18:57 GMT"
+    "last_modified": "Fri, 04 Dec 2026 20:20:07 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14550,9 +14572,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 19:18:57 GMT"
+    "last_modified": "Fri, 04 Dec 2026 20:20:07 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14658,9 +14680,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 19:18:58 GMT"
+    "last_modified": "Fri, 04 Dec 2026 20:20:08 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14689,9 +14711,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 19:18:58 GMT"
+    "last_modified": "Fri, 04 Dec 2026 20:20:08 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14946,9 +14968,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-04T19:18:44Z",
-    "etag": "W/\"94bd36e7f1c9180c753100994660b9fc\"",
-    "last_modified": "Fri, 04 Dec 2026 18:28:51 GMT"
+    "last_ok": "2026-12-04T20:19:52Z",
+    "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
+    "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -15143,9 +15165,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-04T19:18:44Z",
-    "etag": "W/\"94bd36e7f1c9180c753100994660b9fc\"",
-    "last_modified": "Fri, 04 Dec 2026 18:28:51 GMT"
+    "last_ok": "2026-12-04T20:19:52Z",
+    "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
+    "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -15355,7 +15377,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": "\"41d52408a6b329ab9ca8d13e8a75cfe1\"",
     "last_modified": "Fri, 04 Dec 2026 18:01:06 GMT"
   },
@@ -15479,7 +15501,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": "\"41d52408a6b329ab9ca8d13e8a75cfe1\"",
     "last_modified": "Fri, 04 Dec 2026 18:01:06 GMT"
   },
@@ -15498,7 +15520,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-04T19:18:44Z",
+    "last_ok": "2026-12-04T20:19:52Z",
     "etag": null,
     "last_modified": null
   }
