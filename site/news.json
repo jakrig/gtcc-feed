@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03T23:23:55Z",
+  "updated": "2026-12-04T01:06:05Z",
   "items": [
+    {
+      "title": "TDS Rebrands; Shopify Rebellion by TDS Set for Dual Series Effort",
+      "source": "Sportscar365",
+      "time": "2026-12-03T23:54:10Z",
+      "url": "https://sportscar365.com/lemans/elms/tds-rebrands-as-shopify-rebellion-by-tds-in-dual-series-effort/",
+      "series": [
+        "imsa",
+        "elms"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Leclerc discusses collaborative Ferrari development approach ahead of 2026 F1 Abu Dhabi GP",
       "source": "Pit Debrief",
@@ -63,7 +76,19 @@
       "also": []
     },
     {
-      "title": "Tincknell Joins Magnus Aston Lineup for Rolex 24",
+      "title": "Magnus Racing confirms Rolex 24 plans",
+      "source": "RACER",
+      "time": "2026-12-03T21:55:07Z",
+      "url": "https://racer.com/2026/12/03/magnus-racing-confirms-rolex-24-plans",
+      "series": [
+        "imsa"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Tincknell Joins Magnus Aston Martin Lineup for Rolex 24",
       "source": "Sportscar365",
       "time": "2026-12-03T21:25:45Z",
       "url": "https://sportscar365.com/imsa/iwsc/tincknell-joins-magnus-aston-lineup-for-rolex-24/",
@@ -72,13 +97,7 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/12/03/magnus-racing-confirms-rolex-24-plans",
-          "time": "2026-12-03T21:55:07Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "Herta’s F1 future uncertain as Cadillac reserve role ends",
@@ -662,6 +681,18 @@
           "time": "2026-12-03T11:56:25Z"
         }
       ]
+    },
+    {
+      "title": "ACO endurance racing returns to Jerez after 39 years with ALMS and ALMC",
+      "source": "Pit Debrief",
+      "time": "2026-12-03T11:20:00Z",
+      "url": "https://www.pitdebrief.com/post/aco-endurance-racing-returns-to-jerez-after-39-years-with-alms-and-almc/",
+      "series": [
+        "asian-lms"
+      ],
+      "circuit": "jerez",
+      "photo": null,
+      "also": []
     },
     {
       "title": "Cadillac confirm Abu Dhabi F1 test driver line-up",
@@ -9469,6 +9500,16 @@
           "time": "2026-11-22T18:30:51Z"
         },
         {
+          "source": "RACER",
+          "url": "https://racer.com/2026/11/22/camara-confirmed-at-haas-for-remainder-of-2026-f1-season",
+          "time": "2026-11-22T19:14:36Z"
+        },
+        {
+          "source": "Formula Scout",
+          "url": "https://formulascout.com/camara-confirmed-for-remainder-of-2026-f1-season-with-haas/141340",
+          "time": "2026-11-22T20:09:26Z"
+        },
+        {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1110830/1/haas-announce-rafael-camara-decision-remaining-2026-f1-races",
           "time": "2026-11-23T10:05:00Z"
@@ -12816,78 +12857,6 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093250/f1-las-vegas-grand-prix-2026-results-final-classification-all-penalties-applied/",
           "time": "2026-11-22T14:57:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Engel: Macau Win Would Be ‘Cherry on Top’ After Strong Year",
-      "source": "Sportscar365",
-      "time": "2026-11-20T01:00:12Z",
-      "url": "https://sportscar365.com/other-series/gt-world-cup/engel-macau-win-would-be-cherry-on-top-after-landmark-year/",
-      "series": [
-        "gt-world-cup"
-      ],
-      "circuit": "macau",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Global sporting giant announces F1 return",
-      "source": "Speedcafe",
-      "time": "2026-11-20T00:30:18Z",
-      "url": "https://speedcafe.com/f1-news-2026-nike-partnership-announcement-apparel-official-supplier-puma-replacement/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "FIA to introduce major F1 steward change for 2027",
-      "source": "Motorsport Week",
-      "time": "2026-11-20T00:15:23Z",
-      "url": "https://www.motorsportweek.com/2026/11/20/fia-f1-steward-2027/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "“A Lot of Logistics” Behind Absolute’s Six-Car Macau Effort",
-      "source": "Sportscar365",
-      "time": "2026-11-20T00:00:20Z",
-      "url": "https://sportscar365.com/other-series/gt-world-cup/a-lot-of-logistics-behind-absolutes-six-car-macau-effort/",
-      "series": [
-        "gt-world-cup"
-      ],
-      "circuit": "macau",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Rafa Camara still unsure about finishing 2026 F1 season",
-      "source": "Crash.net",
-      "time": "2026-11-19T23:54:18Z",
-      "url": "https://www.crash.net/f1/news/1110206/1/rafa-camara-still-unsure-about-finishing-2026-f1-season",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/11/22/camara-confirmed-at-haas-for-remainder-of-2026-f1-season",
-          "time": "2026-11-22T19:14:36Z"
-        },
-        {
-          "source": "Formula Scout",
-          "url": "https://formulascout.com/camara-confirmed-for-remainder-of-2026-f1-season-with-haas/141340",
-          "time": "2026-11-22T20:09:26Z"
         }
       ]
     }
