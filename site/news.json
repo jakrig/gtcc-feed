@@ -1,7 +1,37 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05T14:18:42Z",
+  "updated": "2026-12-05T15:19:15Z",
   "items": [
+    {
+      "title": "Isack Hadjar takes first F1 pole at season-ending Abu Dhabi GP",
+      "source": "Crash.net",
+      "time": "2026-12-05T15:10:02Z",
+      "url": "https://www.crash.net/f1/news/1112080/1/isack-hadjar-takes-first-f1-pole-season-ending-abu-dhabi-gp",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-qualifying-report/",
+          "time": "2026-12-05T15:15:05Z"
+        }
+      ]
+    },
+    {
+      "title": "2026 F1 Abu Dhabi GP | Qualifying results",
+      "source": "Pit Debrief",
+      "time": "2026-12-05T15:08:38Z",
+      "url": "https://www.pitdebrief.com/post/2026-f1-abu-dhabi-gp-qualifying-results/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "WATCH: 2016 24 Hours of Le Mans",
       "source": "Dailysportscar",
@@ -24,7 +54,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/05/dino-beganovic-f2-sprint-victory-abu-dhabi/",
+          "time": "2026-12-05T13:49:07Z"
+        }
+      ]
     },
     {
       "title": "Featured Comment: Stroll got “lenient” penalty for Piastri incident | Formula 1",
@@ -299,7 +335,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-qualifying-updates",
+          "time": "2026-12-05T13:00:00Z"
+        }
+      ]
     },
     {
       "title": "Freddie Slater relief to bounce back from Qatar woe with ‘special’ maiden F2 pole position",
@@ -939,11 +981,18 @@
       "time": "2026-12-04T13:14:13Z",
       "url": "https://racer.com/2026/12/04/slater-grabs-f2-pole-for-abu-dhabi-finale",
       "series": [
-        "f2"
+        "f2",
+        "f1"
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-qualifying-results-pole-position-isack-hadjar-kimi-antonelli-george-russell/",
+          "time": "2026-12-05T15:15:20Z"
+        }
+      ]
     },
     {
       "title": "Verstappen Ruled Out of IMSA-Sanctioned Daytona Test",
@@ -1932,14 +1981,29 @@
           "time": "2026-12-05T12:57:00Z"
         },
         {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-qualifying-updates",
-          "time": "2026-12-05T13:00:00Z"
-        },
-        {
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/12/05/f2-2026-abu-dhabi-grand-prix-sprint-results/",
           "time": "2026-12-05T13:01:44Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1112081/1/f1-abu-dhabi-grand-prix-full-starting-grid-after-qualifying",
+          "time": "2026-12-05T15:09:21Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/12/05/hadjar-claims-first-pole-position-for-abu-dhabi-grand-prix/",
+          "time": "2026-12-05T15:10:45Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093822/f1-qualifying-results-abu-dhabi-grand-prix-2026-times-positions/",
+          "time": "2026-12-05T15:12:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1112083/1/f1-abu-dhabi-grand-prix-full-qualifying-results",
+          "time": "2026-12-05T15:15:00Z"
         }
       ]
     },
@@ -2529,7 +2593,13 @@
       ],
       "circuit": "yas-marina",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/05/beganovic-wins-yas-marina-thriller-as-tsolov-closes-in-on-dunne",
+          "time": "2026-12-05T14:39:03Z"
+        }
+      ]
     },
     {
       "title": "Mercedes were ready to 'pull the plug' on F1 before Lewis Hamilton move",
@@ -12265,6 +12335,18 @@
       "also": []
     },
     {
+      "title": "Norris on McLaren’s “horrendous” straight-line speed disadvantage in Qualifying at 2026 F1 Las Vegas GP",
+      "source": "Pit Debrief",
+      "time": "2026-11-21T22:23:13Z",
+      "url": "https://www.pitdebrief.com/post/lando-norris-f1-las-vegas-gp-qualifying/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Ferrari Unveils 296 Challenge Evo At Finali Mondiali",
       "source": "Dailysportscar",
       "time": "2026-11-21T22:00:43Z",
@@ -12585,48 +12667,6 @@
         "ferrari-challenge"
       ],
       "circuit": "barcelona",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Oscar Piastri explains shock split as F1 team release statement on driver exit - F1 News Today",
-      "source": "GPFans",
-      "time": "2026-11-21T15:15:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093146/f1-news-today-oscar-piastri-split-mclaren-alpine-paul-aron/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lando Norris demands urgent McLaren improvements amid qualifying disappointment in Las Vegas",
-      "source": "Motorsport Week",
-      "time": "2026-11-21T15:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/21/lando-norris-demands-urgent-mclaren-improvements-amid-qualifying-disappointment-in-las-vegas/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/lando-norris-f1-las-vegas-gp-qualifying/",
-          "time": "2026-11-21T22:23:13Z"
-        }
-      ]
-    },
-    {
-      "title": "Lewis Hamilton reveals double Ferrari setback: 'When it rains it pours'",
-      "source": "GPFans",
-      "time": "2026-11-21T14:55:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093187/f1-lewis-hamilton-ferrari-las-vegas-grand-prix-qualifying-rain-pours-2026/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
       "photo": null,
       "also": []
     }
