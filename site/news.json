@@ -1,7 +1,91 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05T16:19:02Z",
+  "updated": "2026-12-05T17:18:39Z",
   "items": [
+    {
+      "title": "Mercedes’ turnaround from Friday pace struggles explained",
+      "source": "Crash.net",
+      "time": "2026-12-05T17:05:00Z",
+      "url": "https://www.crash.net/f1/news/1112098/1/mercedes-turnaround-friday-pace-struggles-explained",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Lawson targets strong finish after seventh straight Q3 in Abu Dhabi",
+      "source": "Speedcafe",
+      "time": "2026-12-05T17:03:48Z",
+      "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-liam-lawson-qualifying-reaction-comments-racing-bulls-what-happened-arvid-lindblad/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Verstappen feels “limited” by car’s balance after qualifying behind Hadjar again | Formula 1",
+      "source": "RaceFans",
+      "time": "2026-12-05T16:39:36Z",
+      "url": "https://www.racefans.net/2026/12/05/verstappen-feels-limited-by-cars-balance-after-qualifying-behind-hadjar-again/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Kimi Antonelli identifies key Mercedes weakness in Abu Dhabi",
+      "source": "Motorsport Week",
+      "time": "2026-12-05T16:36:10Z",
+      "url": "https://www.motorsportweek.com/2026/12/05/kimi-antonelli-identifies-key-mercedes-weakness-in-abu-dhabi/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Lando Norris delivers brutal McLaren Abu Dhabi qualifying verdict after ‘false reading’",
+      "source": "Crash.net",
+      "time": "2026-12-05T16:34:22Z",
+      "url": "https://www.crash.net/f1/news/1112096/1/lando-norris-delivers-brutal-mclaren-abu-dhabi-qualifying-verdict-after-false",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Jenson Button suggests Max Verstappen ‘rattled’ by Isack Hadjar pole at Abu Dhabi GP",
+      "source": "Crash.net",
+      "time": "2026-12-05T16:31:55Z",
+      "url": "https://www.crash.net/f1/news/1112093/1/jenson-button-suggests-max-verstappen-rattled-isack-hadjar-pole-abu-dhabi-gp",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Charles Leclerc makes bleak admission ahead of F1 season finale in Abu Dhabi",
+      "source": "Crash.net",
+      "time": "2026-12-05T16:30:00Z",
+      "url": "https://www.crash.net/f1/news/1112092/1/charles-leclerc-makes-bleak-admission-ahead-f1-season-finale-abu-dhabi",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Lewis Hamilton gets Ferrari reality check as F1 star takes shock Abu Dhabi pole - F1 News Today",
       "source": "GPFans",
@@ -60,7 +144,18 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/verstappen-happy-for-polesitter-hadjar-as-he-explains-balance-struggles-in-2026-f1-abu-dhabi-gp-qualifying/",
+          "time": "2026-12-05T16:40:18Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093833/max-verstappen-unhappy-red-bull-qualifying-radio-complaints-isack-hadjar-pole/",
+          "time": "2026-12-05T16:58:00Z"
+        }
+      ]
     },
     {
       "title": "McIntosh & Thompson To Return To WRT BMW In 2027",
@@ -429,13 +524,7 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-qualifying-updates",
-          "time": "2026-12-05T13:00:00Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "Freddie Slater relief to bounce back from Qatar woe with ‘special’ maiden F2 pole position",
@@ -1220,6 +1309,11 @@
           "source": "Speedcafe",
           "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-qualifying-results-pole-position-isack-hadjar-kimi-antonelli-george-russell/",
           "time": "2026-12-05T15:15:20Z"
+        },
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-hadjar-takes-maiden-pole-abu-dhabi-ahead-antonelli-and-russell",
+          "time": "2026-12-05T16:20:00Z"
         }
       ]
     },
@@ -1229,11 +1323,28 @@
       "time": "2026-12-04T11:42:56Z",
       "url": "https://www.pitdebrief.com/post/2026-f2-abu-dhabi-gp-qualifying-results/",
       "series": [
-        "f2"
+        "f2",
+        "f1"
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/05/good-job-but-not-quick-enough-for-mclaren-in-abu-dhabi-qualifying",
+          "time": "2026-12-05T16:43:41Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-oscar-piastri-reaction-comments-what-happened-result-lando-norris-mclaren-pace-why/",
+          "time": "2026-12-05T16:47:40Z"
+        },
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-qualifying-press-conference-transcript",
+          "time": "2026-12-05T17:18:39Z"
+        }
+      ]
     },
     {
       "title": "Mercedes explain delayed introduction of popular F1 2026 innovation",
@@ -2078,6 +2189,11 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093780/channel-4-f1-highlights-today-2026-abu-dhabi-grand-prix-free-uk/",
           "time": "2026-12-05T12:57:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-qualifying-updates",
+          "time": "2026-12-05T13:00:00Z"
         },
         {
           "source": "Motorsport Week",
@@ -10946,13 +11062,7 @@
       ],
       "circuit": "las-vegas",
       "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/23/max-verstappen-compares-racing-to-playing-mario-kart/",
-          "time": "2026-11-23T10:00:00Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "Red Bull told Verstappen to consider letting Antonelli pass him for the final lap | Formula 1",
@@ -11178,18 +11288,6 @@
       "source": "Pit Debrief",
       "time": "2026-11-22T22:27:21Z",
       "url": "https://www.pitdebrief.com/post/toto-wolff-mercedes-2026-f1-las-vegas-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Kelly Piquet and Grandma Verstappen share emotional moment after Max wins Las Vegas GP",
-      "source": "GPFans",
-      "time": "2026-11-22T21:27:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093242/kelly-piquet-grandma-verstappen-f1-las-vegas-grand-prix-f1/",
       "series": [
         "f1"
       ],
@@ -12053,11 +12151,6 @@
         },
         {
           "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093288/max-verstappen-outsmarted-george-russell-genius-trick-las-vegas-gp-laurent-mekies/",
-          "time": "2026-11-24T09:57:00Z"
-        },
-        {
-          "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093319/f1-max-verstappen-trolls-george-russell-instagram-las-vegas-grand-prix/",
           "time": "2026-11-24T14:27:00Z"
         }
@@ -12118,16 +12211,37 @@
       "also": []
     },
     {
-      "title": "Max Verstappen cashes in by winning all-time F1 classic in Las Vegas",
-      "source": "Motorsport Week",
-      "time": "2026-11-22T05:45:09Z",
-      "url": "https://www.motorsportweek.com/2026/11/22/max-verstappen-wins-f1-las-vegas-gp/",
+      "title": "Max Verstappen wins pulsating Las Vegas GP as Ferraris collide",
+      "source": "Crash.net",
+      "time": "2026-11-22T05:44:35Z",
+      "url": "https://www.crash.net/f1/race-report/1110730/1/max-verstappen-wins-pulsating-las-vegas-gp-ferraris-collide",
       "series": [
         "f1"
       ],
       "circuit": "las-vegas",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/22/max-verstappen-wins-f1-las-vegas-gp/",
+          "time": "2026-11-22T05:45:09Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093242/kelly-piquet-grandma-verstappen-f1-las-vegas-grand-prix-f1/",
+          "time": "2026-11-22T21:27:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/23/max-verstappen-compares-racing-to-playing-mario-kart/",
+          "time": "2026-11-23T10:00:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093288/max-verstappen-outsmarted-george-russell-genius-trick-las-vegas-gp-laurent-mekies/",
+          "time": "2026-11-24T09:57:00Z"
+        }
+      ]
     },
     {
       "title": "Van der Linde Emerges With Win in Wild FIA GT World Cup",
@@ -12725,36 +12839,6 @@
           "time": "2026-11-22T03:00:00Z"
         }
       ]
-    },
-    {
-      "title": "Max Verstappen addresses issues Red Bull ‘can’t fix’ ahead of F1 Las Vegas GP",
-      "source": "Motorsport Week",
-      "time": "2026-11-21T17:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/21/max-verstappen-addresses-issues-red-bull-cant-fix/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/race-report/1110730/1/max-verstappen-wins-pulsating-las-vegas-gp-ferraris-collide",
-          "time": "2026-11-22T05:44:35Z"
-        }
-      ]
-    },
-    {
-      "title": "Ferrari collision results in bizarre F1 crash",
-      "source": "GPFans",
-      "time": "2026-11-21T16:28:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093183/f1-ferrari-crash-barcelona-catalunya-f2004-499p-modificata-finali-mondiali/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
