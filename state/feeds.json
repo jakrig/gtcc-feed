@@ -1075,7 +1075,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
     "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
@@ -1989,7 +1989,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2075,25 +2075,58 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "046337ec7127b475",
     "etag": "\"9d7b440982fe17a68a5eb83a30b4fb7c\"",
     "last_modified": "Tue, 01 Dec 2026 14:03:20 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/04/f2-2026-abu-dhabi-grand-prix-qualifying-results/": "2026-12-04T11:36:37Z",
-      "https://www.motorsportweek.com/2026/12/04/freddie-slater-storms-to-maiden-f2-pole-position-in-abu-dhabi/": "2026-12-04T12:28:59Z",
-      "https://www.motorsportweek.com/2026/12/04/f1-2026-abu-dhabi-grand-prix-fp2-results/": "2026-12-04T14:04:55Z",
       "https://www.motorsportweek.com/2026/12/04/lando-norris-quickest-fp2-f1-abu-dhabi-gp/": "2026-12-04T14:22:37Z",
       "https://www.motorsportweek.com/2026/12/04/trackhouse-slams-door-on-fernandez-move-to-replace-marquez-at-ducati/": "2026-12-04T16:30:00Z",
       "https://www.motorsportweek.com/2026/12/04/felix-rosenqvist-reveals-indy-500-sculpture-in-special-sweden-trip/": "2026-12-04T21:54:48Z",
       "https://www.motorsportweek.com/2026/12/05/mclaren-red-bull-lambiase/": "2026-12-05T08:00:00Z",
       "https://www.motorsportweek.com/2026/12/05/ferrari-fred-vasseur-f1-exhaustion/": "2026-12-05T09:00:00Z",
       "https://www.motorsportweek.com/2026/12/05/freddie-slater-special-f2-pole-position/": "2026-12-05T08:30:00Z",
-      "https://www.motorsportweek.com/2026/12/05/alex-dunne-f2-qualifying/": "2026-12-05T09:30:00Z"
+      "https://www.motorsportweek.com/2026/12/05/alex-dunne-f2-qualifying/": "2026-12-05T09:30:00Z",
+      "https://www.motorsportweek.com/2026/12/05/max-verstappen-daytona-dale-earnhardt-jr/": "2026-12-05T11:00:00Z",
+      "https://www.motorsportweek.com/2026/12/05/ugo-ugochukwu-f2-abu-dhabi-mega-front-row-start/": "2026-12-05T10:30:00Z",
+      "https://www.motorsportweek.com/2026/12/05/red-bull-junior-f2-title-decider/": "2026-12-05T10:15:00Z"
     },
     "items": [
+      {
+        "title": "Max Verstappen outlines key ‘benefit’ of Daytona quest with amazing Dale Earnhardt comparison",
+        "source": "Motorsport Week",
+        "time": "2026-12-05T11:00:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/05/max-verstappen-daytona-dale-earnhardt-jr/",
+        "series": [
+          "f1"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
+      {
+        "title": "Ugo Ugochukwu issues fighting talk after ‘mega’ second F2 front row start",
+        "source": "Motorsport Week",
+        "time": "2026-12-05T10:30:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/05/ugo-ugochukwu-f2-abu-dhabi-mega-front-row-start/",
+        "series": [
+          "f2"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Red Bull driver issues ‘no regrets’ target ahead of F2 title-decider",
+        "source": "Motorsport Week",
+        "time": "2026-12-05T10:15:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/05/red-bull-junior-f2-title-decider/",
+        "series": [
+          "f2"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Alex Dunne rues ‘tricky’ conditions after F2 showdown qualifying",
         "source": "Motorsport Week",
@@ -3734,23 +3767,12 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "Charles Leclerc lambasts Ferrari ‘mistakes’ that caused F1 Las Vegas GP qualifying nightmare",
-        "source": "Motorsport Week",
-        "time": "2026-11-21T10:37:32Z",
-        "url": "https://www.motorsportweek.com/2026/11/21/charles-leclerc-lambasts-ferrari-mistakes-that-caused-f1-las-vegas-qualifying/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"94e750cd8c050ba7e140b0ecef8d5e7b\"",
-    "last_modified": "Sat, 05 Dec 2026 09:30:00 GMT"
+    "etag": "\"76eacc45b006811d15b533502a4a85d9\"",
+    "last_modified": "Sat, 05 Dec 2026 11:00:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -4580,7 +4602,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"93230b6e34b3db9ed3c773fd675a788f\"",
     "last_modified": "Sat, 05 Dec 2026 07:22:29 GMT"
@@ -5373,9 +5395,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"d8100da5d651d46933ebbb03f9e3e744-gzip\"",
+    "etag": "W/\"db3e21291e6372c2af6089b7906c7449-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5635,10 +5657,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 10:17:21 GMT"
+    "last_modified": "Sat, 05 Dec 2026 11:18:59 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5688,10 +5710,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 10:18:50 GMT"
+    "last_modified": "Sat, 05 Dec 2026 11:18:44 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5707,7 +5729,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5771,7 +5793,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"cbcef6afddb4a7633080ca16af008ee2-gzip\"",
     "last_modified": "Tue, 01 Dec 2026 19:56:12 GMT"
@@ -7929,7 +7951,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"f000e2d1f224d9cb531a7a87bbc67aa7\"",
     "last_modified": "Sat, 05 Dec 2026 04:12:40 GMT"
@@ -8161,10 +8183,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Fri, 04 Dec 2026 14:49:14 GMT"
+    "last_modified": "Fri, 04 Dec 2026 14:47:41 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8469,7 +8491,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"9c7d8599d2b3cd7b8f894f2c83e970bb\"",
     "last_modified": "Sat, 05 Dec 2026 08:02:28 GMT"
@@ -8529,9 +8551,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-05T10:18:46Z",
-    "etag": "W/\"1796465913-zstd\"",
-    "last_modified": "Sat, 05 Dec 2026 10:18:33 GMT"
+    "last_ok": "2026-12-05T11:18:40Z",
+    "etag": "W/\"1796469532-zstd\"",
+    "last_modified": "Sat, 05 Dec 2026 11:18:52 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -8587,6 +8609,17 @@
       "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-fp3-and-qualifying-updates": "2026-12-05T09:30:00Z"
     },
     "items": [
+      {
+        "title": "Five of the best Max Verstappen and Gianpiero Lambiase F1 radio exchanges",
+        "source": "Crash.net",
+        "time": "2026-12-05T10:30:15Z",
+        "url": "https://www.crash.net/f1/feature/1092971/1/five-best-max-verstappen-and-gianpiero-lambiase-f1-radio-exchanges",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "McLaren reveals ‘plan in place’ with Red Bull for Gianpiero Lambiase move",
         "source": "Crash.net",
@@ -8658,17 +8691,6 @@
         "source": "Crash.net",
         "time": "2026-12-04T15:35:00Z",
         "url": "https://www.crash.net/f1/news/1111951/1/george-russell-makes-worrying-mercedes-admission-after-abu-dhabi-gp-practice",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Five of the best Max Verstappen and Gianpiero Lambiase F1 radio exchanges",
-        "source": "Crash.net",
-        "time": "2026-12-04T15:14:15Z",
-        "url": "https://www.crash.net/f1/feature/1092971/1/five-best-max-verstappen-and-gianpiero-lambiase-f1-radio-exchanges",
         "series": [
           "f1"
         ],
@@ -10492,23 +10514,12 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "Max Verstappen’s alarming admission about secret Red Bull F1 car issue: “We can’t fix it”",
-        "source": "Crash.net",
-        "time": "2026-11-21T10:39:39Z",
-        "url": "https://www.crash.net/f1/news/1110540/1/max-verstappens-alarming-admission-about-secret-red-bull-f1-car-issue-we-cant-fix",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-05T10:18:46Z",
-    "etag": "W/\"1796465863-zstd\"",
-    "last_modified": "Sat, 05 Dec 2026 10:17:43 GMT"
+    "last_ok": "2026-12-05T11:18:40Z",
+    "etag": "W/\"1796469512-zstd\"",
+    "last_modified": "Sat, 05 Dec 2026 11:18:32 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -11604,13 +11615,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-05T10:18:46Z",
-    "etag": "W/\"2a9b19c81c3542a5ffb804d997ccfcae\"",
-    "last_modified": "Sat, 05 Dec 2026 10:18:39 GMT"
+    "last_ok": "2026-12-05T11:18:40Z",
+    "etag": "W/\"ad22a5cb0cc4c1155303f6f800a50964\"",
+    "last_modified": "Sat, 05 Dec 2026 10:22:05 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1093784/mclaren-schedule-press-conference-zak-brown-plan-red-bull-gianpiero-lambiase/": "2026-12-04T18:43:00Z",
       "https://www.gpfans.com/en/f1-news/1093783/f1-abu-dhabi-last-grand-prix-axed-interlagos-suzuka-needs-change/": "2026-12-04T19:55:00Z",
       "https://www.gpfans.com/en/f1-news/1093766/kendall-jenner-addresses-lewis-hamilton-dating-rumours-kim-kardashian-question/": "2026-12-04T20:44:00Z",
       "https://www.gpfans.com/en/f1-news/1093771/fia-confirm-mercedes-broke-curfew-abu-dhabi-gp-new-upgrade-confirmed/": "2026-12-04T21:45:00Z",
@@ -11619,9 +11629,32 @@
       "https://www.gpfans.com/en/f1-news/1093779/aston-martin-announce-f1-driver-lineup-esteban-ocon-speculation/": "2026-12-05T07:29:00Z",
       "https://www.gpfans.com/en/f1-news/1093778/f1-qualifying-today-abu-dhabi-grand-prix-2026-start-time-schedule-watch-live-free/": "2026-12-05T08:57:00Z",
       "https://www.gpfans.com/en/f1-news/1093797/fia-lance-stroll-punishment-f1-abu-dhabi-grand-prix-2026/": "2026-12-05T09:57:00Z",
-      "https://www.gpfans.com/en/f1-news/1093746/f1-abu-dhabi-grand-prix-weather-forecast-latest/": "2026-12-05T09:50:00Z"
+      "https://www.gpfans.com/en/f1-news/1093746/f1-abu-dhabi-grand-prix-weather-forecast-latest/": "2026-12-05T09:50:00Z",
+      "https://www.gpfans.com/en/f1-news/1093798/lando-norris-f1-champion-private-life-holiday-questions-abu-dhabi-gp/": "2026-12-05T10:57:00Z"
     },
     "items": [
+      {
+        "title": "Lewis Hamilton gets Ferrari reality check as Kendall Jenner tells all - F1 News Today",
+        "source": "GPFans",
+        "time": "2026-12-05T11:02:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1093799/f1-news-today-lewis-hamilton-ferrari-reality-check-kendall-jenner-dating-rumours/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "F1 champion Lando Norris shuts down private life questions: 'You don't need to know'",
+        "source": "GPFans",
+        "time": "2026-12-05T10:57:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1093798/lando-norris-f1-champion-private-life-holiday-questions-abu-dhabi-gp/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "FIA confirm Lance Stroll punishment after bizarre incident at F1 Abu Dhabi GP",
         "source": "GPFans",
@@ -11671,17 +11704,6 @@
         "source": "GPFans",
         "time": "2026-12-05T07:29:00Z",
         "url": "https://www.gpfans.com/en/f1-news/1093779/aston-martin-announce-f1-driver-lineup-esteban-ocon-speculation/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Lewis Hamilton gets Ferrari reality check as Kendall Jenner tells all - F1 News Today",
-        "source": "GPFans",
-        "time": "2026-12-05T06:30:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093799/f1-news-today-lewis-hamilton-ferrari-reality-check-kendall-jenner-dating-rumours/",
         "series": [
           "f1"
         ],
@@ -13843,23 +13865,12 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "Ferrari F1 rivals Lewis Hamilton and Charles Leclerc attempt new handshake and it doesn't go well",
-        "source": "GPFans",
-        "time": "2026-11-21T10:57:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093137/f1-lewis-hamilton-charles-leclerc-ferrari-handshake-las-vegas-grand-prix/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-05T10:18:46Z",
-    "etag": "W/\"6b13e4da-1f90\"",
-    "last_modified": "Sat, 05 Dec 2026 10:18:02 GMT"
+    "last_ok": "2026-12-05T11:18:40Z",
+    "etag": "W/\"6b13f2eb-1f1f\"",
+    "last_modified": "Sat, 05 Dec 2026 11:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -13921,9 +13932,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:41:29 GMT"
+    "last_modified": "Thu, 03 Dec 2026 10:41:37 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -13974,9 +13985,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 10:19:00 GMT"
+    "last_modified": "Sat, 05 Dec 2026 11:18:55 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14060,9 +14071,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 10:19:00 GMT"
+    "last_modified": "Sat, 05 Dec 2026 11:18:55 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14121,9 +14132,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 10:19:01 GMT"
+    "last_modified": "Sat, 05 Dec 2026 11:18:56 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14229,9 +14240,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 10:19:01 GMT"
+    "last_modified": "Sat, 05 Dec 2026 11:18:56 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14260,9 +14271,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 10:19:02 GMT"
+    "last_modified": "Sat, 05 Dec 2026 11:18:57 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14517,7 +14528,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
     "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
   },
@@ -14714,7 +14725,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
     "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
   },
@@ -14915,7 +14926,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "etag": "\"93230b6e34b3db9ed3c773fd675a788f\"",
     "last_modified": "Sat, 05 Dec 2026 07:22:29 GMT"
   },
@@ -15039,7 +15050,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "etag": "\"93230b6e34b3db9ed3c773fd675a788f\"",
     "last_modified": "Sat, 05 Dec 2026 07:22:29 GMT"
   },
@@ -15058,7 +15069,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-05T10:18:46Z",
+    "last_ok": "2026-12-05T11:18:40Z",
     "etag": null,
     "last_modified": null
   }
