@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05T13:19:08Z",
+  "updated": "2026-12-05T14:18:42Z",
   "items": [
+    {
+      "title": "WATCH: 2016 24 Hours of Le Mans",
+      "source": "Dailysportscar",
+      "time": "2026-12-05T13:33:44Z",
+      "url": "https://www.dailysportscar.com/2026/12/05/watch-2016-24-hours-of-le-mans.html",
+      "series": [
+        "wec"
+      ],
+      "circuit": "le-mans",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "F2 | 2026 Abu Dhabi GP | Sprint Race | Beganovic snatches victory as Tsolov closes in on Dunne",
+      "source": "Pit Debrief",
+      "time": "2026-12-05T13:20:14Z",
+      "url": "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-sprint-race-report/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Featured Comment: Stroll got “lenient” penalty for Piastri incident | Formula 1",
       "source": "RaceFans",
@@ -29,6 +53,11 @@
           "source": "Formula Scout",
           "url": "https://formulascout.com/beganovic-claims-thrilling-win-in-final-formula-2-sprint-race-in-abu-dhabi/141660",
           "time": "2026-12-05T13:16:29Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/05/dino-beganovic-snatches-victory-in-abu-dhabi-at-chaotic-f2-sprint-race/",
+          "time": "2026-12-05T13:49:07Z"
         }
       ]
     },
@@ -228,7 +257,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093806/elon-musk-lewis-hamilton-speech-hypocrite-claim-f1-abu-dhabi-grand-prix/",
+          "time": "2026-12-05T13:45:00Z"
+        }
+      ]
     },
     {
       "title": "Pirelli reveals new F1 tyres for 2027",
@@ -11389,6 +11424,18 @@
       "also": []
     },
     {
+      "title": "Max Verstappen taunts “complete joke” George Russell in Las Vegas revenge",
+      "source": "Crash.net",
+      "time": "2026-11-22T09:57:57Z",
+      "url": "https://www.crash.net/f1/news/1110752/1/max-verstappen-taunts-complete-joke-george-russell-las-vegas-revenge",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Norris questions F1 battery deployment after extraordinary 2026 F1 Las Vegas GP",
       "source": "Pit Debrief",
       "time": "2026-11-22T09:50:00Z",
@@ -11439,11 +11486,6 @@
           "source": "Pit Debrief",
           "url": "https://www.pitdebrief.com/post/russell-has-no-regrets-after-mistake-costs-him-podium-at-2026-f1-las-vegas-gp/",
           "time": "2026-11-22T15:11:01Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093319/f1-max-verstappen-trolls-george-russell-instagram-las-vegas-grand-prix/",
-          "time": "2026-11-24T14:27:00Z"
         }
       ]
     },
@@ -11580,6 +11622,18 @@
       "also": []
     },
     {
+      "title": "Max Verstappen tears George Russell apart: 'Big mouth, huge disgrace, karma!'",
+      "source": "GPFans",
+      "time": "2026-11-22T08:15:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093226/max-verstappen-george-russell-f1-2026-las-vegas-grand-prix-criticism/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Leclerc left ‘embarrassed’ after ‘unacceptable’ Ferrari clash in Vegas",
       "source": "Speedcafe",
       "time": "2026-11-22T08:08:17Z",
@@ -11633,24 +11687,6 @@
       "also": []
     },
     {
-      "title": "Max Verstappen takes aim at George Russell with merciless ‘karma’ crash verdict",
-      "source": "Motorsport Week",
-      "time": "2026-11-22T07:35:05Z",
-      "url": "https://www.motorsportweek.com/2026/11/22/max-verstappen-george-russell-karma/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093226/max-verstappen-george-russell-f1-2026-las-vegas-grand-prix-criticism/",
-          "time": "2026-11-22T08:15:00Z"
-        }
-      ]
-    },
-    {
       "title": "“Karma is a b****”: Russell’s mistake in Las Vegas GP delights Verstappen | Formula 1",
       "source": "RaceFans",
       "time": "2026-11-22T07:25:24Z",
@@ -11678,7 +11714,13 @@
       ],
       "circuit": "las-vegas",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110741/1/max-verstappen-savages-george-russell-f1-rivalry-blows-hes-so-far-below-my-level",
+          "time": "2026-11-22T07:28:36Z"
+        }
+      ]
     },
     {
       "title": "“I thought I was doing something right”: Why power loss ended Antonelli’s win hopes | Formula 1",
@@ -11802,6 +11844,39 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Max Verstappen brutally laughs at George Russell's Las Vegas crash over team radio",
+      "source": "Crash.net",
+      "time": "2026-11-22T06:30:47Z",
+      "url": "https://www.crash.net/f1/news/1110737/1/max-verstappen-brutally-laughs-george-russells-las-vegas-crash-over-team-radio",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/22/max-verstappen-george-russell-karma/",
+          "time": "2026-11-22T07:35:05Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093258/f1-max-verstappen-george-russell-las-vegas-grand-prix-toto-wolff-spat/",
+          "time": "2026-11-23T07:15:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093288/max-verstappen-outsmarted-george-russell-genius-trick-las-vegas-gp-laurent-mekies/",
+          "time": "2026-11-24T09:57:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093319/f1-max-verstappen-trolls-george-russell-instagram-las-vegas-grand-prix/",
+          "time": "2026-11-24T14:27:00Z"
+        }
+      ]
     },
     {
       "title": "Stewards explain Leclerc’s penalty for hitting Hamilton | Formula 1",
@@ -12043,6 +12118,11 @@
       "photo": null,
       "also": [
         {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/motorsport-news-2026-macau-grand-prix-fia-gt-world-cup-results-crash-video-kelvin-van-der-linde-wins-reaction-comments/",
+          "time": "2026-11-22T08:22:44Z"
+        },
+        {
           "source": "Sportscar365",
           "url": "https://sportscar365.com/videos/watch-the-full-length-replay-of-fia-gt-world-cup-in-macau/",
           "time": "2026-11-22T19:30:38Z"
@@ -12117,7 +12197,13 @@
       ],
       "circuit": "macau",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/11/22/524450.html",
+          "time": "2026-11-22T02:50:36Z"
+        }
+      ]
     },
     {
       "title": "FIA Extends Agreement With AAMC For Promotion Of FIA GT World Cup",
@@ -12543,67 +12629,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Marciello says he “will be in [Heinrich’s] place” or he “will not be on the podium” in 2026 Macau FIA GT World Cup finale",
-      "source": "Pit Debrief",
-      "time": "2026-11-21T14:18:14Z",
-      "url": "https://www.pitdebrief.com/post/marciello-says-he-will-be-in-heinrichs-place-or-he-will-not-be-on-the-podium-in-2026-macau-fia-gt-world-cup-finale/",
-      "series": [
-        "gt-world-cup"
-      ],
-      "circuit": "macau",
-      "photo": null,
-      "also": [
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/11/22/524450.html",
-          "time": "2026-11-22T02:50:36Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/motorsport-news-2026-macau-grand-prix-fia-gt-world-cup-results-crash-video-kelvin-van-der-linde-wins-reaction-comments/",
-          "time": "2026-11-22T08:22:44Z"
-        }
-      ]
-    },
-    {
-      "title": "Max Verstappen and George Russell resume war of words following F1 Las Vegas GP practice clash",
-      "source": "Motorsport Week",
-      "time": "2026-11-21T13:30:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/21/max-verstappen-and-george-russell-resume-war-of-words-following-f1-las-vegas-gp-practice-clash/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110737/1/max-verstappen-brutally-laughs-george-russells-las-vegas-crash-over-team-radio",
-          "time": "2026-11-22T06:30:47Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110741/1/max-verstappen-savages-george-russell-f1-rivalry-blows-hes-so-far-below-my-level",
-          "time": "2026-11-22T07:28:36Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110752/1/max-verstappen-taunts-complete-joke-george-russell-las-vegas-revenge",
-          "time": "2026-11-22T09:57:57Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093258/f1-max-verstappen-george-russell-las-vegas-grand-prix-toto-wolff-spat/",
-          "time": "2026-11-23T07:15:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093288/max-verstappen-outsmarted-george-russell-genius-trick-las-vegas-gp-laurent-mekies/",
-          "time": "2026-11-24T09:57:00Z"
-        }
-      ]
     }
   ],
   "photos": {}
