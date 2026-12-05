@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05T03:20:52Z",
+  "updated": "2026-12-05T04:20:44Z",
   "items": [
     {
       "title": "Dunne “pretty happy” with P3 in F2 Qualifying at the 2026 Abu Dhabi GP despite tyre struggles",
@@ -10299,18 +10299,6 @@
       "also": []
     },
     {
-      "title": "Russell offered to co-operate with Verstappen during Las Vegas Grand Prix | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-23T10:47:20Z",
-      "url": "https://www.racefans.net/2026/11/23/russell-offered-to-co-operate-with-verstappen-during-las-vegas-grand-prix/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Herta makes early F2 exit, triggers line-up changes at several teams",
       "source": "Formula Scout",
       "time": "2026-11-23T10:19:27Z",
@@ -11389,18 +11377,6 @@
       "also": []
     },
     {
-      "title": "2026 F1 Academy standings after the Feature Race at the Las Vegas GP",
-      "source": "Pit Debrief",
-      "time": "2026-11-22T06:50:00Z",
-      "url": "https://www.pitdebrief.com/post/2026-f1-academy-standings-after-the-feature-race-at-the-las-vegas-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Hamilton vs Leclerc boils over AGAIN as Ferrari collision causes bizarre crash - F1 News Today",
       "source": "GPFans",
       "time": "2026-11-22T06:45:00Z",
@@ -11550,6 +11526,29 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "F1 2026 Las Vegas Grand Prix – Grand Prix Results",
+      "source": "Motorsport Week",
+      "time": "2026-11-22T05:38:20Z",
+      "url": "https://www.motorsportweek.com/2026/11/22/f1-2026-las-vegas-grand-prix-grand-prix-results/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/2026-f1-academy-standings-after-the-feature-race-at-the-las-vegas-gp/",
+          "time": "2026-11-22T06:50:00Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/23/russell-offered-to-co-operate-with-verstappen-during-las-vegas-grand-prix/",
+          "time": "2026-11-23T10:47:20Z"
+        }
+      ]
     },
     {
       "title": "FIA announce Charles Leclerc penalty verdict for Lewis Hamilton clash at Las Vegas Grand Prix",
@@ -12045,11 +12044,6 @@
       "photo": null,
       "also": [
         {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093275/max-verstappen-george-russell-f1-feud-explained/",
-          "time": "2026-11-23T12:45:00Z"
-        },
-        {
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/24/george-russell-warned-as-feud-intensifies/",
           "time": "2026-11-24T11:30:00Z"
@@ -12352,19 +12346,9 @@
       "photo": null,
       "also": [
         {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/21/max-verstappen-and-george-russell-resume-war-of-words-following-f1-las-vegas-gp-practice-clash/",
-          "time": "2026-11-21T13:30:00Z"
-        },
-        {
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093191/f1-max-verstappen-george-russell-las-vegas-grand-prix-reaction-fp3-agreement/",
           "time": "2026-11-21T18:45:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093258/f1-max-verstappen-george-russell-las-vegas-grand-prix-toto-wolff-spat/",
-          "time": "2026-11-23T07:15:00Z"
         }
       ]
     },
@@ -12550,11 +12534,6 @@
           "source": "RACER",
           "url": "https://racer.com/2026/11/20/russell-defends-fp3-run-in-with-verstappen-somebody-has-got-to-stand-up-to-that-guy-",
           "time": "2026-11-21T07:24:23Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093170/george-russell-max-verstappen-2026-f1-las-vegas-grand-prix-investigation/",
-          "time": "2026-11-21T08:14:00Z"
         }
       ]
     },
@@ -12706,6 +12685,11 @@
         },
         {
           "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-race-updates-max-verstappen-pole",
+          "time": "2026-11-22T03:00:00Z"
+        },
+        {
+          "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1110516/1/f1-2026-las-vegas-grand-prix-starting-grid-after-five-engine-penalties",
           "time": "2026-11-22T03:03:00Z"
         },
@@ -12718,6 +12702,16 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093209/lewis-hamilton-penalty-fia-f1-las-vegas-grand-prix-2026/",
           "time": "2026-11-22T04:49:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110692/1/lewis-hamilton-fumes-10-second-penalty-las-vegas-grand-prix",
+          "time": "2026-11-22T04:52:38Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-in-pictures/",
+          "time": "2026-11-22T05:00:54Z"
         },
         {
           "source": "RaceFans",
@@ -12755,6 +12749,11 @@
           "time": "2026-11-22T05:54:06Z"
         },
         {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1110733/1/new-f1-championship-standings-after-las-vegas-grand-prix",
+          "time": "2026-11-22T06:11:14Z"
+        },
+        {
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093245/f1-2026-standings-after-las-vegas-grand-prix/",
           "time": "2026-11-22T12:57:00Z"
@@ -12777,28 +12776,10 @@
       ]
     },
     {
-      "title": "Verstappen warned over Russell incident, cleared over Colapinto incident in practice | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-21T04:17:29Z",
-      "url": "https://www.racefans.net/2026/11/21/verstappen-warned-over-russell-incident-cleared-over-colapinto-incident-in-practice/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110478/1/max-verstappen-warned-george-russell-incident-final-las-vegas-f1-practice",
-          "time": "2026-11-21T04:27:06Z"
-        }
-      ]
-    },
-    {
-      "title": "Kim Kardashian arrives at Las Vegas Grand Prix to support boyfriend Lewis Hamilton",
-      "source": "GPFans",
-      "time": "2026-11-21T04:09:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093156/kim-kardashian-2026-f1-las-vegas-grand-prix-lewis-hamilton/",
+      "title": "Max Verstappen warned for George Russell incident in final Las Vegas F1 practice",
+      "source": "Crash.net",
+      "time": "2026-11-21T04:27:06Z",
+      "url": "https://www.crash.net/f1/news/1110478/1/max-verstappen-warned-george-russell-incident-final-las-vegas-f1-practice",
       "series": [
         "f1"
       ],
@@ -12806,29 +12787,24 @@
       "photo": null,
       "also": [
         {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044271/f1-las-vegas-grand-prix-live-race-updates-max-verstappen-pole",
-          "time": "2026-11-22T03:00:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110692/1/lewis-hamilton-fumes-10-second-penalty-las-vegas-grand-prix",
-          "time": "2026-11-22T04:52:38Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-in-pictures/",
-          "time": "2026-11-22T05:00:54Z"
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093170/george-russell-max-verstappen-2026-f1-las-vegas-grand-prix-investigation/",
+          "time": "2026-11-21T08:14:00Z"
         },
         {
           "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/22/f1-2026-las-vegas-grand-prix-grand-prix-results/",
-          "time": "2026-11-22T05:38:20Z"
+          "url": "https://www.motorsportweek.com/2026/11/21/max-verstappen-and-george-russell-resume-war-of-words-following-f1-las-vegas-gp-practice-clash/",
+          "time": "2026-11-21T13:30:00Z"
         },
         {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1110733/1/new-f1-championship-standings-after-las-vegas-grand-prix",
-          "time": "2026-11-22T06:11:14Z"
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093258/f1-max-verstappen-george-russell-las-vegas-grand-prix-toto-wolff-spat/",
+          "time": "2026-11-23T07:15:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093275/max-verstappen-george-russell-f1-feud-explained/",
+          "time": "2026-11-23T12:45:00Z"
         }
       ]
     }
