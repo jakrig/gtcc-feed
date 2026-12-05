@@ -1075,7 +1075,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
     "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
@@ -1083,7 +1083,6 @@
   "racer": {
     "first_seen": {
       "https://racer.com/2026/12/04/poll-are-you-more-likely-to-follow-the-rolex-24-at-daytona-now-that-max-verstappen-is-in-the-field-": "2026-12-04T17:57:17Z",
-      "https://racer.com/2026/12/04/ferrari-sees-mclaren-as-the-outstanding-team-in-abu-dhabi": "2026-12-04T18:10:33Z",
       "https://racer.com/2026/12/04/bmw-confirms-2027-fia-wec-rosters": "2026-12-04T19:30:57Z",
       "https://racer.com/2026/12/04/dodge-makes-its-cup-series-comeback-with-new-charger-srt": "2026-12-05T02:30:17Z",
       "https://racer.com/2026/12/05/norris-tops-final-practice-session-in-abu-dhabi": "2026-12-05T12:13:32Z",
@@ -1091,9 +1090,21 @@
       "https://racer.com/2026/12/05/hadjar-beats-antonelli-in-abu-dhabi-for-first-pole": "2026-12-05T15:13:22Z",
       "https://racer.com/2026/12/05/good-job-but-not-quick-enough-for-mclaren-in-abu-dhabi-qualifying": "2026-12-05T16:43:41Z",
       "https://racer.com/2026/12/05/russell-pleasantly-surprised-to-be-back-in-the-mix-in-strange-abu-dhabi-weekend": "2026-12-05T17:31:22Z",
-      "https://racer.com/2026/12/05/time-on-the-couch-tees-up-hadjar-s-next-step": "2026-12-05T17:52:40Z"
+      "https://racer.com/2026/12/05/time-on-the-couch-tees-up-hadjar-s-next-step": "2026-12-05T17:52:40Z",
+      "https://racer.com/2026/12/05/42-car-field-expected-for-daytona-imsa-test": "2026-12-05T20:46:30Z"
     },
     "items": [
+      {
+        "title": "42-car field expected for Daytona IMSA test",
+        "source": "RACER",
+        "time": "2026-12-05T20:46:30Z",
+        "url": "https://racer.com/2026/12/05/42-car-field-expected-for-daytona-imsa-test",
+        "series": [
+          "imsa"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
       {
         "title": "Time on the couch tees up Hadjar’s next step",
         "source": "RACER",
@@ -2044,7 +2055,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2130,7 +2141,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "046337ec7127b475",
     "etag": "\"9d7b440982fe17a68a5eb83a30b4fb7c\"",
     "last_modified": "Tue, 01 Dec 2026 14:03:20 GMT"
@@ -3912,7 +3923,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"e6002015b587a3e0aa3f796735f51daf\"",
     "last_modified": "Sat, 05 Dec 2026 19:00:00 GMT"
@@ -4746,7 +4757,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"1f0fb6aca552a24d4ad6f713ceeebdde\"",
     "last_modified": "Sat, 05 Dec 2026 16:43:51 GMT"
@@ -5572,7 +5583,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"9a63ea9b52f453f55557e8df889a4e9e-gzip\"",
     "last_modified": null
@@ -5867,10 +5878,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 20:16:35 GMT"
+    "last_modified": "Sat, 05 Dec 2026 21:16:57 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5920,10 +5931,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 20:19:14 GMT"
+    "last_modified": "Sat, 05 Dec 2026 21:19:06 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5939,7 +5950,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6003,7 +6014,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"cbcef6afddb4a7633080ca16af008ee2-gzip\"",
     "last_modified": "Tue, 01 Dec 2026 19:56:12 GMT"
@@ -8148,23 +8159,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Bruce reflects on challenging 2026 Las Vegas conditions after returning to F1 Academy podium",
-        "source": "Pit Debrief",
-        "time": "2026-11-21T21:00:00Z",
-        "url": "https://www.pitdebrief.com/post/bruce-reflects-on-challenging-2026-las-vegas-conditions-after-returning-to-f1-academy-podium/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"566e4fbba4efbae493910aaa7fefafb0\"",
-    "last_modified": "Sat, 05 Dec 2026 20:07:42 GMT"
+    "etag": "\"2a4354521b0a5e9184438f6248a21a16\"",
+    "last_modified": "Sat, 05 Dec 2026 20:59:15 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -8404,7 +8404,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Sat, 05 Dec 2026 17:58:51 GMT"
@@ -8701,7 +8701,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"38c9f30044358a5ca71e11f7ba6b7f19\"",
     "last_modified": "Sat, 05 Dec 2026 13:42:50 GMT"
@@ -8761,7 +8761,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": "W/\"1796496368-zstd\"",
     "last_modified": "Sat, 05 Dec 2026 18:46:08 GMT"
   },
@@ -10859,7 +10859,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": "W/\"1796496360-zstd\"",
     "last_modified": "Sat, 05 Dec 2026 18:46:00 GMT"
   },
@@ -12045,14 +12045,13 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": "W/\"9ccaa8322c4fabf0a305a5b1982e4373\"",
     "last_modified": "Sat, 05 Dec 2026 17:46:39 GMT"
   },
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1093799/f1-news-today-lewis-hamilton-ferrari-reality-check-kendall-jenner-dating-rumours/": "2026-12-05T06:30:00Z",
-      "https://www.gpfans.com/en/f1-news/1093808/f1-results-today-abu-dhabi-grand-prix-2026-practice-fp3-times/": "2026-12-05T11:43:00Z",
       "https://www.gpfans.com/en/f1-news/1093780/channel-4-f1-highlights-today-2026-abu-dhabi-grand-prix-free-uk/": "2026-12-05T12:57:00Z",
       "https://www.gpfans.com/en/f1-news/1093806/elon-musk-lewis-hamilton-speech-hypocrite-claim-f1-abu-dhabi-grand-prix/": "2026-12-05T13:45:00Z",
       "https://www.gpfans.com/en/f1-news/1093822/f1-qualifying-results-abu-dhabi-grand-prix-2026-times-positions/": "2026-12-05T15:12:00Z",
@@ -12060,9 +12059,21 @@
       "https://www.gpfans.com/en/f1-news/1093833/max-verstappen-unhappy-red-bull-qualifying-radio-complaints-isack-hadjar-pole/": "2026-12-05T16:58:00Z",
       "https://www.gpfans.com/en/f1-news/1093837/lewis-hamilton-pole-laps-abu-dhabi-grand-prix-not-good-enough/": "2026-12-05T17:53:00Z",
       "https://www.gpfans.com/en/f1-news/1093811/f1-teams-2026-development-rate-season/": "2026-12-05T18:55:00Z",
-      "https://www.gpfans.com/en/f1-news/1093793/lewis-hamilton-vs-leclerc-ferrari-fred-vasseur-villeneuve-vs-pironi/": "2026-12-05T19:58:00Z"
+      "https://www.gpfans.com/en/f1-news/1093793/lewis-hamilton-vs-leclerc-ferrari-fred-vasseur-villeneuve-vs-pironi/": "2026-12-05T19:58:00Z",
+      "https://www.gpfans.com/en/f1-news/1093805/max-verstappen-slams-f1-paddock-zoo/": "2026-12-05T20:45:00Z"
     },
     "items": [
+      {
+        "title": "Max Verstappen slams F1 'zoo' paddock: 'You have to hide more'",
+        "source": "GPFans",
+        "time": "2026-12-05T20:45:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1093805/max-verstappen-slams-f1-paddock-zoo/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Hamilton vs Leclerc: Ferrari's tragic past resurfaces as Vasseur tackles 'unfair' issue",
         "source": "GPFans",
@@ -14295,23 +14306,12 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "Mercedes F1 boss Toto Wolff explains why George Russell was refused help in qualifying with crucial trick",
-        "source": "GPFans",
-        "time": "2026-11-21T20:45:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093199/f1-toto-wolff-mercedes-george-russell-max-verstappen-kimi-antonelli-las-vegas-qualifying/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-05T20:19:10Z",
-    "etag": "W/\"6b1471b7-2007\"",
-    "last_modified": "Sat, 05 Dec 2026 20:19:03 GMT"
+    "last_ok": "2026-12-05T21:19:03Z",
+    "etag": "W/\"6b147fc6-1fd9\"",
+    "last_modified": "Sat, 05 Dec 2026 21:19:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14373,7 +14373,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": null,
     "last_modified": "Thu, 03 Dec 2026 10:41:37 GMT"
   },
@@ -14426,9 +14426,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 20:19:23 GMT"
+    "last_modified": "Sat, 05 Dec 2026 21:19:20 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14512,9 +14512,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 20:19:23 GMT"
+    "last_modified": "Sat, 05 Dec 2026 21:19:20 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14573,9 +14573,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 20:19:24 GMT"
+    "last_modified": "Sat, 05 Dec 2026 21:19:21 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14681,9 +14681,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 20:19:24 GMT"
+    "last_modified": "Sat, 05 Dec 2026 21:19:21 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14712,9 +14712,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 20:19:24 GMT"
+    "last_modified": "Sat, 05 Dec 2026 21:19:22 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14969,7 +14969,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
     "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
   },
@@ -15166,7 +15166,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": "W/\"116f0d422c25acd0f2ff48fef4e4cdb2\"",
     "last_modified": "Fri, 04 Dec 2026 20:04:33 GMT"
   },
@@ -15378,7 +15378,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": "\"1f0fb6aca552a24d4ad6f713ceeebdde\"",
     "last_modified": "Sat, 05 Dec 2026 16:43:51 GMT"
   },
@@ -15502,7 +15502,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": "\"1f0fb6aca552a24d4ad6f713ceeebdde\"",
     "last_modified": "Sat, 05 Dec 2026 16:43:51 GMT"
   },
@@ -15521,7 +15521,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-05T20:19:10Z",
+    "last_ok": "2026-12-05T21:19:03Z",
     "etag": null,
     "last_modified": null
   }
