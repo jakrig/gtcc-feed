@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06T12:23:17Z",
+  "updated": "2026-12-06T13:18:09Z",
   "items": [
     {
       "title": "Irish star makes motorsport history at Abu Dhabi Grand Prix",
@@ -27,36 +27,12 @@
       "also": []
     },
     {
-      "title": "F1 Abu Dhabi Grand Prix LIVE: Will Isack Hadjar convert surprise pole into maiden win?",
-      "source": "Crash.net",
-      "time": "2026-12-06T12:00:00Z",
-      "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-will-isack-hadjar-convert-surprise-pole-maiden-win",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "FIA confirm penalty verdict after Max Verstappen incident at Abu Dhabi Grand Prix",
       "source": "GPFans",
       "time": "2026-12-06T11:30:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1093858/f1-abu-dhabi-grand-prix-2026-fia-penalty-haas-fine-max-verstappen/",
       "series": [
         "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F2 | 2026 Abu Dhabi GP | Feature Race | Ugochukwu takes maiden F2 win as Dunne claims the championship early on",
-      "source": "Pit Debrief",
-      "time": "2026-12-06T11:13:02Z",
-      "url": "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-feature-race-report/",
-      "series": [
-        "f2"
       ],
       "circuit": null,
       "photo": null,
@@ -73,6 +49,29 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Dunne claims F2 championship as Ugochukwu wins in Abu Dhabi",
+      "source": "Formula Scout",
+      "time": "2026-12-06T10:49:39Z",
+      "url": "https://formulascout.com/dunne-claims-formula-2-championship-as-ugochukwu-wins-in-abu-dhabi/141669",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-feature-race-report/",
+          "time": "2026-12-06T11:13:02Z"
+        },
+        {
+          "source": "Feeder Series",
+          "url": "https://feederseries.net/2026/12/06/ugochukwu-wins-abu-dhabi-f2-feature-dunne-seals-title-after-tsolov-crash/",
+          "time": "2026-12-06T12:30:35Z"
+        }
+      ]
     },
     {
       "title": "Max Verstappen reflects on family bereavement ahead of F1 season finale",
@@ -174,7 +173,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-will-isack-hadjar-convert-surprise-pole-maiden-win",
+          "time": "2026-12-06T12:00:00Z"
+        }
+      ]
     },
     {
       "title": "McLaren clarifies ‘fake news’ Gianpiero Lambiase switch rumours",
@@ -738,7 +743,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093866/lewis-hamilton-kim-kardashian-ferrari-f1-abu-dhabi-grand-prix-2026/",
+          "time": "2026-12-06T12:50:00Z"
+        }
+      ]
     },
     {
       "title": "TR3 Racing returns to IMSA with star-studded Lamborghini line-up for 2027 Rolex 24",
@@ -1314,11 +1325,18 @@
       "time": "2026-12-04T22:10:58Z",
       "url": "https://formulascout.com/f1-academy-season-review-palmowski-dominates-f1-academy-in-2026/141568",
       "series": [
-        "f1"
+        "f1",
+        "f3"
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/2026-f3-season-review-hiyu-yamakoshi/",
+          "time": "2026-12-06T13:00:00Z"
+        }
+      ]
     },
     {
       "title": "FIA confirm Mercedes broke curfew at Abu Dhabi GP as eye-catching new upgrade confirmed",
@@ -1964,11 +1982,6 @@
           "source": "FIA",
           "url": "https://www.fia.com/news/f1-hadjar-takes-maiden-pole-abu-dhabi-ahead-antonelli-and-russell",
           "time": "2026-12-05T16:20:00Z"
-        },
-        {
-          "source": "Formula Scout",
-          "url": "https://formulascout.com/dunne-claims-formula-2-championship-as-ugochukwu-wins-in-abu-dhabi/141669",
-          "time": "2026-12-06T10:49:39Z"
         }
       ]
     },
@@ -11720,6 +11733,18 @@
       ]
     },
     {
+      "title": "Mekies admits Red Bull may have cost Hadjar a podium at the 2026 Las Vegas GP",
+      "source": "Pit Debrief",
+      "time": "2026-11-23T11:55:59Z",
+      "url": "https://www.pitdebrief.com/post/mekies-admits-red-bull-may-have-cost-hadjar-a-podium-at-the-2026-las-vegas-gp/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Lando Norris makes remarkable battery admission after Las Vegas GP podium",
       "source": "Crash.net",
       "time": "2026-11-23T11:45:00Z",
@@ -11760,6 +11785,18 @@
       "source": "RaceFans",
       "time": "2026-11-23T10:47:20Z",
       "url": "https://www.racefans.net/2026/11/23/russell-offered-to-co-operate-with-verstappen-during-las-vegas-grand-prix/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Martin Brundle’s Lewis Hamilton and Charles Leclerc warning comes true at Las Vegas GP",
+      "source": "Crash.net",
+      "time": "2026-11-23T10:40:00Z",
+      "url": "https://www.crash.net/f1/news/1110832/1/martin-brundles-lewis-hamilton-and-charles-leclerc-warning-comes-true-las-vegas",
       "series": [
         "f1"
       ],
@@ -12335,7 +12372,13 @@
       ],
       "circuit": "las-vegas",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110871/1/ferrari-urged-bench-lewis-hamilton-or-charles-leclerc-after-las-vegas-gp-clash",
+          "time": "2026-11-25T09:00:00Z"
+        }
+      ]
     },
     {
       "title": "Featured Comment: How F1’s power units dictated when drivers overtook in Las Vegas | Brief",
@@ -12450,47 +12493,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Red Bull’s double-stack plan backfires as Hadjar penalised in Las Vegas",
-      "source": "Motorsport Week",
-      "time": "2026-11-22T13:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/22/red-bulls-double-stack-plan-backfires-as-hadjar-penalised-in-las-vegas/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/mekies-admits-red-bull-may-have-cost-hadjar-a-podium-at-the-2026-las-vegas-gp/",
-          "time": "2026-11-23T11:55:59Z"
-        }
-      ]
-    },
-    {
-      "title": "F1 standings after Las Vegas Grand Prix: Lewis Hamilton moves up after Leclerc drama",
-      "source": "GPFans",
-      "time": "2026-11-22T12:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093245/f1-2026-standings-after-las-vegas-grand-prix/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110832/1/martin-brundles-lewis-hamilton-and-charles-leclerc-warning-comes-true-las-vegas",
-          "time": "2026-11-23T10:40:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110871/1/ferrari-urged-bench-lewis-hamilton-or-charles-leclerc-after-las-vegas-gp-clash",
-          "time": "2026-11-25T09:00:00Z"
-        }
-      ]
     }
   ],
   "photos": {}
