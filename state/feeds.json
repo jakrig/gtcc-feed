@@ -1042,7 +1042,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"5b7537e6023f719dde32315860f01647\"",
     "last_modified": "Sun, 06 Dec 2026 14:52:19 GMT"
@@ -2023,7 +2023,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2109,14 +2109,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "046337ec7127b475",
     "etag": "\"9d7b440982fe17a68a5eb83a30b4fb7c\"",
     "last_modified": "Tue, 01 Dec 2026 14:03:20 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/06/arvid-lindblad-f1-qualifying-abu-dhabi/": "2026-12-06T08:27:37Z",
       "https://www.motorsportweek.com/2026/12/06/fernando-alonso-aston-martin-p1-claim/": "2026-12-06T10:00:00Z",
       "https://www.motorsportweek.com/2026/12/06/mclaren-clarifies-fake-news-gianpiero-lambiase-switch-rumours/": "2026-12-06T09:56:36Z",
       "https://www.motorsportweek.com/2026/12/06/breaking-alex-dunne-crowned-f2-champion-in-abu-dhabi/": "2026-12-06T09:56:12Z",
@@ -2125,9 +2124,21 @@
       "https://www.motorsportweek.com/2026/12/06/f2-2026-abu-dhabi-gp-feature-race-results/": "2026-12-06T10:35:25Z",
       "https://www.motorsportweek.com/2026/12/06/max-versappen-isack-hadjar-red-bull-f1-mclaren/": "2026-12-06T12:00:00Z",
       "https://www.motorsportweek.com/2026/12/06/max-verstappen-upsets-the-odds-by-winning-a-thrilling-f1-abu-dhabi-gp/": "2026-12-06T14:43:17Z",
-      "https://www.motorsportweek.com/2026/12/06/f1-2026-abu-dhabi-grand-prix-race-results/": "2026-12-06T14:40:38Z"
+      "https://www.motorsportweek.com/2026/12/06/f1-2026-abu-dhabi-grand-prix-race-results/": "2026-12-06T14:40:38Z",
+      "https://www.motorsportweek.com/2026/12/06/f1-abu-dhabi-gp-parc-ferme-reaction/": "2026-12-06T15:17:22Z"
     },
     "items": [
+      {
+        "title": "F1 Abu Dhabi GP: Parc Ferme reaction",
+        "source": "Motorsport Week",
+        "time": "2026-12-06T15:17:22Z",
+        "url": "https://www.motorsportweek.com/2026/12/06/f1-abu-dhabi-gp-parc-ferme-reaction/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Max Verstappen upsets the odds by winning a thrilling F1 Abu Dhabi GP",
         "source": "Motorsport Week",
@@ -3856,23 +3867,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Motorsport Week’s 2026 F1 Las Vegas GP Driver Ratings",
-        "source": "Motorsport Week",
-        "time": "2026-11-22T16:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/11/22/f1-las-vegas-gp-driver-ratings/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"f63fc543c307be5ea042b38afff8e1de\"",
-    "last_modified": "Sun, 06 Dec 2026 14:56:19 GMT"
+    "etag": "\"e869a919b43cb6eb7019d9acbed54eff\"",
+    "last_modified": "Sun, 06 Dec 2026 15:17:26 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -4659,7 +4659,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"a1fb62952195bc9f9604399edd5a6a05\"",
     "last_modified": "Sun, 06 Dec 2026 10:25:34 GMT"
@@ -5408,7 +5408,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"896f42c08636e671fded982bc2707063-gzip\"",
     "last_modified": null
@@ -5681,10 +5681,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 15:20:03 GMT"
+    "last_modified": "Sun, 06 Dec 2026 16:18:55 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5734,10 +5734,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 15:19:10 GMT"
+    "last_modified": "Sun, 06 Dec 2026 16:19:09 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5753,7 +5753,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5817,14 +5817,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"cbcef6afddb4a7633080ca16af008ee2-gzip\"",
     "last_modified": "Tue, 01 Dec 2026 19:56:12 GMT"
   },
   "pitdebrief": {
     "first_seen": {
-      "https://www.pitdebrief.com/post/mini-reflects-on-hard-fought-podium-in-f2-sprint-race-at-the-2026-abu-dhabi-gp/": "2026-12-06T00:13:53Z",
       "https://www.pitdebrief.com/post/what-does-nikola-tsolov-need-to-win-the-2026-f2-drivers-championship/": "2026-12-06T01:13:20Z",
       "https://www.pitdebrief.com/post/2026-f2-teams-championship-campos-racing-and-rodin-motorsport-prepare-for-abu-dhabi-title-showdown/": "2026-12-06T01:02:21Z",
       "https://www.pitdebrief.com/post/what-does-alex-dunne-need-to-win-the-2026-f2-drivers-championship/": "2026-12-06T01:29:14Z",
@@ -5833,9 +5832,21 @@
       "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-sprint-race-results-2/": "2026-12-06T10:37:49Z",
       "https://www.pitdebrief.com/post/2026-f3-season-review-hiyu-yamakoshi/": "2026-12-06T13:00:00Z",
       "https://www.pitdebrief.com/post/2026-f1-abu-dhabi-gp-race-results/": "2026-12-06T14:40:32Z",
-      "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-race-verstappen-takes-thrilling-win-from-piastri/": "2026-12-06T14:38:31Z"
+      "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-race-verstappen-takes-thrilling-win-from-piastri/": "2026-12-06T14:38:31Z",
+      "https://www.pitdebrief.com/post/ugochukwu-disqualified-from-2026-f2-abu-dhabi-gp-feature-race-as-dunne-inherits-victory/": "2026-12-06T16:12:22Z"
     },
     "items": [
+      {
+        "title": "Ugochukwu disqualified from 2026 F2 Abu Dhabi GP Feature Race as Dunne inherits victory",
+        "source": "Pit Debrief",
+        "time": "2026-12-06T16:12:22Z",
+        "url": "https://www.pitdebrief.com/post/ugochukwu-disqualified-from-2026-f2-abu-dhabi-gp-feature-race-as-dunne-inherits-victory/",
+        "series": [
+          "f2"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026 F1 Abu Dhabi GP | Race results",
         "source": "Pit Debrief",
@@ -7907,23 +7918,12 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "“Ruining my motivation to drive” — Hadjar on costly front wing failure at 2026 F1 Las Vegas GP",
-        "source": "Pit Debrief",
-        "time": "2026-11-22T15:21:22Z",
-        "url": "https://www.pitdebrief.com/post/ruining-my-motivation-to-drive-hadjar-on-costly-front-wing-failure-at-2026-f1-las-vegas-gp/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"893c9e08b41b517d9c818f5246b2e671\"",
-    "last_modified": "Sun, 06 Dec 2026 14:40:37 GMT"
+    "etag": "\"adb9b8ae621f8d84fab2f86dc61e2f6b\"",
+    "last_modified": "Sun, 06 Dec 2026 16:12:24 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -7936,7 +7936,7 @@
       "https://feederseries.net/2026/12/04/australian-formula-series-2026-season-guide/": "2026-12-04T04:53:33Z",
       "https://feederseries.net/2026/12/04/slater-takes-maiden-f2-pole-in-abu-dhabi-as-dunne-outqualifies-tsolov/": "2026-12-04T14:45:43Z",
       "https://feederseries.net/2026/12/05/beganovic-wins-thrilling-abu-dhabi-f2-sprint-with-late-double-overtake/": "2026-12-05T17:48:52Z",
-      "https://feederseries.net/2026/12/06/ugochukwu-wins-abu-dhabi-f2-feature-dunne-seals-title-after-tsolov-crash/": "2026-12-06T12:30:35Z"
+      "https://feederseries.net/2026/12/06/dunne-seals-title-with-abu-dhabi-feature-win-after-tsolov-crash-ugochukwu-dsq/": "2026-12-06T12:30:35Z"
     },
     "items": [
       {
@@ -7944,6 +7944,17 @@
         "source": "Feeder Series",
         "time": "2026-12-06T12:30:35Z",
         "url": "https://feederseries.net/2026/12/06/ugochukwu-wins-abu-dhabi-f2-feature-dunne-seals-title-after-tsolov-crash/",
+        "series": [
+          "f2"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Dunne seals title with Abu Dhabi feature win after Tsolov crash, Ugochukwu DSQ",
+        "source": "Feeder Series",
+        "time": "2026-12-06T12:30:35Z",
+        "url": "https://feederseries.net/2026/12/06/dunne-seals-title-with-abu-dhabi-feature-win-after-tsolov-crash-ugochukwu-dsq/",
         "series": [
           "f2"
         ],
@@ -8174,10 +8185,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 14:27:43 GMT"
+    "last_modified": "Sun, 06 Dec 2026 16:19:02 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8493,12 +8504,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-06T14:19:01Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"2634b95fa5a3301658c5c6140b35c1bc\"",
-    "last_modified": "Sun, 06 Dec 2026 13:26:20 GMT",
-    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "stale_since": "2026-12-06T15:19:03Z"
+    "last_modified": "Sun, 06 Dec 2026 13:26:20 GMT"
   },
   "crash-btcc": {
     "first_seen": {
@@ -8555,18 +8564,14 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-06T15:19:03Z",
-    "etag": "W/\"1796570304-zstd\"",
-    "last_modified": "Sun, 06 Dec 2026 15:18:24 GMT"
+    "last_ok": "2026-12-06T16:19:04Z",
+    "etag": "W/\"1796573957-zstd\"",
+    "last_modified": "Sun, 06 Dec 2026 16:19:17 GMT"
   },
   "crash-f1": {
     "first_seen": {
       "https://www.crash.net/f1/news/1111793/1/cadillac-fires-back-toto-wolff-accusations-amid-f1-team-sale-rumours": "2026-12-03T09:52:38Z",
       "https://www.crash.net/f1/news/1111798/1/lewis-hamilton-presented-plan-ferrari-about-how-stop-charles-leclerc-clashes": "2026-12-03T11:48:41Z",
-      "https://www.crash.net/f1/news/1111808/1/kimi-antonelli-offers-foot-bill-annual-f1-driver-dinner-we-can-go-full-push": "2026-12-03T15:18:49Z",
-      "https://www.crash.net/f1/news/1111809/1/charles-leclerc-backpedals-claim-lewis-hamilton-broke-ferrari-rule": "2026-12-03T15:56:22Z",
-      "https://www.crash.net/f1/news/1111810/1/george-russell-wary-after-fia-president-mohammed-ben-sulayems-qatar-gp-comment": "2026-12-03T16:31:40Z",
-      "https://www.crash.net/f1/news/1111820/1/max-verstappen-misses-f1-drivers-dinner-after-family-death": "2026-12-04T09:11:58Z",
       "https://www.crash.net/f1/news/1111835/1/lewis-hamilton-questions-nico-rosbergs-claim-they-shared-720000-mercedes-crash": "2026-12-04T09:45:39Z",
       "https://www.crash.net/f1/results/1111876/1/2026-f1-abu-dhabi-grand-prix-friday-practice-results": "2026-12-04T10:35:00Z",
       "https://www.crash.net/f1/news/1111875/1/max-verstappen-heads-ferraris-first-abu-dhabi-practice-mercedes-tests-rotating": "2026-12-04T10:32:39Z",
@@ -8610,11 +8615,59 @@
       "https://www.crash.net/f1/news/1112211/1/lando-norris-under-investigation-mclaren-risk-losing-third-f1-standings": "2026-12-06T14:55:52Z",
       "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results": "2026-12-06T14:40:00Z",
       "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake": "2026-12-06T14:39:01Z",
-      "https://www.crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings": "2026-12-06T14:49:16Z"
+      "https://www.crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings": "2026-12-06T14:49:16Z",
+      "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going": "2026-12-06T16:15:01Z",
+      "https://www.crash.net/f1/news/1112220/1/not-good-charles-leclerc-slams-ferrari-f1-struggles": "2026-12-06T16:10:58Z",
+      "https://www.crash.net/f1/news/1112217/1/lewis-hamilton-consoles-glum-isack-hadjar-after-slowing-down-team-abu-dhabi": "2026-12-06T15:50:00Z",
+      "https://www.crash.net/f1/feature/1111788/1/f1-2026-driver-head-heads-who-won-battle-each-team": "2026-12-06T15:27:06Z"
     },
     "items": [
       {
-        "title": "Teary Max Verstappen explains emotional Abu Dhabi GP victory",
+        "title": "Max Verstappen “wanted to retire car” in Abu Dhabi but “GP kept me going”",
+        "source": "Crash.net",
+        "time": "2026-12-06T16:15:01Z",
+        "url": "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "“This is not good” - Charles Leclerc slams Ferrari F1 struggles",
+        "source": "Crash.net",
+        "time": "2026-12-06T16:10:58Z",
+        "url": "https://www.crash.net/f1/news/1112220/1/not-good-charles-leclerc-slams-ferrari-f1-struggles",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Lewis Hamilton consoles glum Isack Hadjar after “slowing down the team” in Abu Dhabi",
+        "source": "Crash.net",
+        "time": "2026-12-06T15:50:00Z",
+        "url": "https://www.crash.net/f1/news/1112217/1/lewis-hamilton-consoles-glum-isack-hadjar-after-slowing-down-team-abu-dhabi",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "F1 2026 driver head-to-heads: Who won the battle at each team?",
+        "source": "Crash.net",
+        "time": "2026-12-06T15:27:06Z",
+        "url": "https://www.crash.net/f1/feature/1111788/1/f1-2026-driver-head-heads-who-won-battle-each-team",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Teary Max Verstappen reveals emotional family promise after Abu Dhabi GP victory",
         "source": "Crash.net",
         "time": "2026-12-06T15:14:04Z",
         "url": "https://www.crash.net/f1/news/1112215/1/teary-max-verstappen-explains-emotional-abu-dhabi-gp-victory",
@@ -10566,19 +10619,12 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-06T15:19:03Z",
-    "etag": "W/\"1796570273-zstd\"",
-    "last_modified": "Sun, 06 Dec 2026 15:17:53 GMT"
+    "last_ok": "2026-12-06T16:19:04Z",
+    "etag": "W/\"1796573940-zstd\"",
+    "last_modified": "Sun, 06 Dec 2026 16:19:00 GMT"
   },
   "racefans": {
     "first_seen": {
-      "https://www.racefans.net/2026/12/04/verstappen-leads-first-practice-without-using-soft-tyres/": "2026-12-04T10:38:03Z",
-      "https://www.racefans.net/2026/12/04/norris-leads-second-practice-as-piastri-narrowly-avoids-crash-with-stroll/": "2026-12-04T14:09:30Z",
-      "https://www.racefans.net/2026/12/04/we-have-two-drivers-fighting-to-win-its-less-the-case-at-red-bull-vasseur/": "2026-12-04T15:36:32Z",
-      "https://www.racefans.net/2026/12/04/stroll-reprimanded-for-impeding-piastri-after-accidentally-triggering-pit-lane-speed-limiter/": "2026-12-04T15:14:49Z",
-      "https://www.racefans.net/2026/12/05/on-this-day-2021-saudi-arabian-grand-prix/": "2026-12-05T00:01:00Z",
-      "https://www.racefans.net/2026/12/05/theyre-little-traumatised-kids-wolffs-take-on-why-f1-drivers-find-it-hard-to-put-the-team-first/": "2026-12-05T07:15:54Z",
-      "https://www.racefans.net/2026/12/05/pirelli-confirms-second-intermediate-tyre-and-six-slick-compounds-for-2027-season/": "2026-12-05T10:18:39Z",
       "https://www.racefans.net/2026/12/05/norris-leads-russell-in-uneventful-final-practice-session-at-yas-marina/": "2026-12-05T11:42:13Z",
       "https://www.racefans.net/2026/12/05/spotlight-red-bull-adds-rotary-engine-to-turn-1987-f1-chassis-into-drift-car/": "2026-12-05T11:30:15Z",
       "https://www.racefans.net/2026/12/05/featured-comment-stroll-got-lenient-penalty-for-piastri-incident/": "2026-12-05T13:14:50Z",
@@ -10591,13 +10637,97 @@
       "https://www.racefans.net/2026/12/05/mclarens-towing-tactics-didnt-pay-off-says-piastri-after-qualifying-disappointment/": "2026-12-05T17:22:01Z",
       "https://www.racefans.net/2026/12/06/new-10-year-deal-keeps-abu-dhabi-on-formula-1-calendar-until-2040/": "2026-12-06T10:18:12Z",
       "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-in-pictures/": "2026-12-06T14:19:04Z",
-      "https://www.racefans.net/2026/12/06/former-mclaren-junior-dunne-wins-formula-2-title-on-first-lap-as-tsolov-crashes-out/": "2026-12-06T09:52:15Z"
+      "https://www.racefans.net/2026/12/06/former-mclaren-junior-dunne-wins-formula-2-title-on-first-lap-as-tsolov-crashes-out/": "2026-12-06T09:52:15Z",
+      "https://www.racefans.net/2026/12/06/hadjar-felt-i-was-slowing-down-the-team-today-after-falling-from-pole-to-eighth/": "2026-12-06T16:14:49Z",
+      "https://www.racefans.net/2026/12/06/norris-says-he-did-not-allow-russell-to-overtake-him-after-going-off-track/": "2026-12-06T15:34:58Z",
+      "https://www.racefans.net/2026/12/06/yas-marina-win-is-emotional-for-verstappen-after-uncles-death/": "2026-12-06T15:18:50Z",
+      "https://www.racefans.net/2026/12/06/vote-for-your-2026-abu-dhabi-grand-prix-driver-of-the-weekend/": "2026-12-06T15:00:48Z",
+      "https://www.racefans.net/2026/12/06/verstappen-passes-piastri-to-win-his-final-race-with-lambiase/": "2026-12-06T14:53:33Z",
+      "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/": "2026-12-06T14:49:04Z",
+      "https://www.racefans.net/2026/12/06/rate-the-race-2026-abu-dhabi-grand-prix/": "2026-12-06T14:31:21Z"
     },
     "items": [
       {
+        "title": "Hadjar “felt I was slowing down the team today” after falling from pole to eighth | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-06T16:14:49Z",
+        "url": "https://www.racefans.net/2026/12/06/hadjar-felt-i-was-slowing-down-the-team-today-after-falling-from-pole-to-eighth/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Norris says he did not allow Russell to overtake him after going off-track | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-06T15:34:58Z",
+        "url": "https://www.racefans.net/2026/12/06/norris-says-he-did-not-allow-russell-to-overtake-him-after-going-off-track/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Yas Marina win is “emotional” for Verstappen after uncle’s death | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-06T15:18:50Z",
+        "url": "https://www.racefans.net/2026/12/06/yas-marina-win-is-emotional-for-verstappen-after-uncles-death/",
+        "series": [
+          "f1"
+        ],
+        "circuit": "yas-marina",
+        "photo": null
+      },
+      {
+        "title": "Vote for your 2026 Abu Dhabi Grand Prix Driver of the Weekend | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-06T15:00:48Z",
+        "url": "https://www.racefans.net/2026/12/06/vote-for-your-2026-abu-dhabi-grand-prix-driver-of-the-weekend/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Verstappen passes Piastri to win his final race with Lambiase | 2026 Abu Dhabi Grand Prix report",
+        "source": "RaceFans",
+        "time": "2026-12-06T14:53:33Z",
+        "url": "https://www.racefans.net/2026/12/06/verstappen-passes-piastri-to-win-his-final-race-with-lambiase/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "2026 Abu Dhabi Grand Prix race result and final championship points | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-06T14:49:04Z",
+        "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Rate the race: 2026 Abu Dhabi Grand Prix | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-06T14:31:21Z",
+        "url": "https://www.racefans.net/2026/12/06/rate-the-race-2026-abu-dhabi-grand-prix/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
         "title": "2026 Abu Dhabi Grand Prix in pictures | F1 Pictures",
         "source": "RaceFans",
-        "time": "2026-12-06T14:19:01Z",
+        "time": "2026-12-06T14:19:04Z",
         "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-in-pictures/",
         "series": [
           "f1"
@@ -11618,30 +11748,15 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "2026 Las Vegas Grand Prix interactive data: lap charts, times and tyres | 2026 Las Vegas Grand Prix interactive data",
-        "source": "RaceFans",
-        "time": "2026-11-22T14:45:58Z",
-        "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-interactive-data-lap-charts-times-and-tyres/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-06T14:19:01Z",
-    "etag": "W/\"eb54db3106e6b2e58310469c2d565b7c\"",
-    "last_modified": "Sun, 06 Dec 2026 14:19:04 GMT",
-    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-    "stale_since": "2026-12-06T15:19:03Z"
+    "last_ok": "2026-12-06T16:19:04Z",
+    "etag": "W/\"9d80e54898cf759de8a222ccf6252d7d\"",
+    "last_modified": "Sun, 06 Dec 2026 16:14:49 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1093840/f1-2026-abu-dhabi-grand-prix-starting-grid-positions/": "2026-12-06T07:15:00Z",
-      "https://www.gpfans.com/en/f1-news/1093810/lewis-hamilton-responds-nico-rosberg-f1-fine-claim-seven-hundred-and-twenty-thousand-dollars/": "2026-12-06T08:14:00Z",
       "https://www.gpfans.com/en/f1-news/1093836/toto-wolff-christian-horner-f1-team-principal-dinner-2026/": "2026-12-06T08:57:00Z",
       "https://www.gpfans.com/en/f1-news/1093796/kimi-antonelli-f1-title-trophy-presentation-2026/": "2026-12-06T09:57:00Z",
       "https://www.gpfans.com/en/f1-news/1093838/lewis-hamilton-f1-class-isack-hadjar-pole-reaction-abu-dhabi-grand-prix/": "2026-12-06T10:58:00Z",
@@ -11649,9 +11764,33 @@
       "https://www.gpfans.com/en/f1-news/1093858/f1-abu-dhabi-grand-prix-2026-fia-penalty-haas-fine-max-verstappen/": "2026-12-06T11:30:00Z",
       "https://www.gpfans.com/en/f1-news/1093866/lewis-hamilton-kim-kardashian-ferrari-f1-abu-dhabi-grand-prix-2026/": "2026-12-06T12:50:00Z",
       "https://www.gpfans.com/en/f1-news/1093830/f1-standings-2026-abu-dhabi-grand-prix-hamilton-vs-leclerc/": "2026-12-06T13:20:00Z",
-      "https://www.gpfans.com/en/f1-news/1093870/f1-abu-dhabi-grand-prix-2026-results-times-positions/": "2026-12-06T14:41:00Z"
+      "https://www.gpfans.com/en/f1-news/1093870/f1-abu-dhabi-grand-prix-2026-results-times-positions/": "2026-12-06T14:41:00Z",
+      "https://www.gpfans.com/en/f1-news/1093879/max-verstappen-f1-abu-dhabi-gp-2026-tearful-family-tragedy-uncle-johan/": "2026-12-06T16:14:00Z",
+      "https://www.gpfans.com/en/f1-news/1093878/f1-lando-norris-mclaren-fia-abu-dhabi-grand-prix-george-russell-investigation-constructors/": "2026-12-06T15:35:00Z"
     },
     "items": [
+      {
+        "title": "Family tragedy behind Max Verstappen's tears after emotional Abu Dhabi GP win",
+        "source": "GPFans",
+        "time": "2026-12-06T16:14:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1093879/max-verstappen-f1-abu-dhabi-gp-2026-tearful-family-tragedy-uncle-johan/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "F1 championship takes huge $11m twist as F1 star put under investigation",
+        "source": "GPFans",
+        "time": "2026-12-06T15:35:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1093878/f1-lando-norris-mclaren-fia-abu-dhabi-grand-prix-george-russell-investigation-constructors/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F1 Results Today: Abu Dhabi Grand Prix 2026 times and positions",
         "source": "GPFans",
@@ -13887,9 +14026,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-06T15:19:03Z",
-    "etag": "W/\"6b157ce7-1e99\"",
-    "last_modified": "Sun, 06 Dec 2026 15:19:03 GMT"
+    "last_ok": "2026-12-06T16:19:04Z",
+    "etag": "W/\"6b158af7-1eaa\"",
+    "last_modified": "Sun, 06 Dec 2026 16:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -13951,9 +14090,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:41:29 GMT"
+    "last_modified": "Thu, 03 Dec 2026 10:41:50 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14004,9 +14143,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 15:19:58 GMT"
+    "last_modified": "Sun, 06 Dec 2026 16:19:20 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14090,9 +14229,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 15:19:59 GMT"
+    "last_modified": "Sun, 06 Dec 2026 16:19:20 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14140,9 +14279,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 15:19:59 GMT"
+    "last_modified": "Sun, 06 Dec 2026 16:19:21 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14248,9 +14387,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 15:20:00 GMT"
+    "last_modified": "Sun, 06 Dec 2026 16:19:21 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14279,9 +14418,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 15:20:00 GMT"
+    "last_modified": "Sun, 06 Dec 2026 16:19:22 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14614,7 +14753,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "etag": "W/\"5b7537e6023f719dde32315860f01647\"",
     "last_modified": "Sun, 06 Dec 2026 14:52:19 GMT"
   },
@@ -14867,7 +15006,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "etag": "W/\"5b7537e6023f719dde32315860f01647\"",
     "last_modified": "Sun, 06 Dec 2026 14:52:19 GMT"
   },
@@ -15090,7 +15229,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "etag": "\"a1fb62952195bc9f9604399edd5a6a05\"",
     "last_modified": "Sun, 06 Dec 2026 10:25:34 GMT"
   },
@@ -15214,7 +15353,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "etag": "\"a1fb62952195bc9f9604399edd5a6a05\"",
     "last_modified": "Sun, 06 Dec 2026 10:25:34 GMT"
   },
@@ -15233,7 +15372,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-06T15:19:03Z",
+    "last_ok": "2026-12-06T16:19:04Z",
     "etag": null,
     "last_modified": null
   }
