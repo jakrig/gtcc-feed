@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06T18:20:31Z",
+  "updated": "2026-12-06T19:18:45Z",
   "items": [
+    {
+      "title": "McLaren fire back over Lambiase claims as Zak Brown confirms what happens next",
+      "source": "GPFans",
+      "time": "2026-12-06T18:53:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093890/mclaren-f1-zak-brown-gianpiero-lambiase-fake-news/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Social Media: Taponen’s fire causes red flag in Formula 2 finale | Brief",
+      "source": "RaceFans",
+      "time": "2026-12-06T18:38:07Z",
+      "url": "https://www.racefans.net/2026/12/06/social-media-taponens-fire-causes-red-flag-in-formula-2-finale/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Max Verstappen details major Red Bull issue en route to thrilling Abu Dhabi victory",
+      "source": "Motorsport Week",
+      "time": "2026-12-06T18:33:56Z",
+      "url": "https://www.motorsportweek.com/2026/12/06/max-verstappen-red-bull-issue-abu-dhabi-gp/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Piastri suspects late pit stop cost him best chance to win | Formula 1",
+      "source": "RaceFans",
+      "time": "2026-12-06T18:32:49Z",
+      "url": "https://www.racefans.net/2026/12/06/piastri-suspects-late-pit-stop-cost-him-best-chance-to-win/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Norris penalty costs McLaren third in 2026 F1 Constructors’ Championship after Abu Dhabi GP",
       "source": "Pit Debrief",
@@ -12,7 +60,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-mclaren-stewards-decision-lando-norris-george-russell-penalty-update-championship/",
+          "time": "2026-12-06T18:21:27Z"
+        }
+      ]
     },
     {
       "title": "Dunne’s F2 title-clinching day keeps getting better",
@@ -94,18 +148,6 @@
       "series": [
         "f1",
         "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "McLaren fire back over Lambiase claims as Zak Brown confirms what happens next",
-      "source": "GPFans",
-      "time": "2026-12-06T17:30:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093890/mclaren-f1-zak-brown-gianpiero-lambiase-fake-news/",
-      "series": [
-        "f1"
       ],
       "circuit": null,
       "photo": null,
@@ -1485,7 +1527,7 @@
         {
           "source": "FIA",
           "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-race-press-conference-transcript",
-          "time": "2026-12-06T18:20:31Z"
+          "time": "2026-12-06T19:18:45Z"
         }
       ]
     },
@@ -4139,18 +4181,6 @@
       "also": []
     },
     {
-      "title": "Lewis Hamilton claims his changes have improved Ferrari and even Charles Leclerc has copied him",
-      "source": "GPFans",
-      "time": "2026-12-02T19:54:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093695/f1-lewis-hamilton-ferrari-changes-copied-charles-leclerc/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "FIA summon Lewis Hamilton and Ferrari boss for media grilling as Charles Leclerc rivalry escalates",
       "source": "GPFans",
       "time": "2026-12-02T17:42:00Z",
@@ -6097,6 +6127,34 @@
       "also": []
     },
     {
+      "title": "Charles Leclerc suggests Lewis Hamilton broke Ferrari’s new racing rules at Qatar GP",
+      "source": "Crash.net",
+      "time": "2026-11-30T10:00:12Z",
+      "url": "https://www.crash.net/f1/news/1111557/1/charles-leclerc-suggests-lewis-hamilton-broke-ferraris-new-racing-rules-qatar-gp",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/30/charles-leclerc-hints-at-lewis-hamilton-disobedience-at-qatar/",
+          "time": "2026-11-30T17:00:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/30/could-lewis-hamilton-and-charles-leclerc-ignore-ferrari-to-deliver-the-perfect-solution/",
+          "time": "2026-11-30T18:45:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093695/f1-lewis-hamilton-ferrari-changes-copied-charles-leclerc/",
+          "time": "2026-12-02T19:54:00Z"
+        }
+      ]
+    },
+    {
       "title": "How Alisha Palmowski conquered F1 Academy to become the 2026 champion",
       "source": "Pit Debrief",
       "time": "2026-11-30T10:00:00Z",
@@ -6480,18 +6538,6 @@
       "source": "RaceFans",
       "time": "2026-11-29T19:32:12Z",
       "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-interactive-data-lap-charts-times-and-tyres/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lewis Hamilton and Charles Leclerc's biggest F1 title nemesis is Ferrari not each other",
-      "source": "GPFans",
-      "time": "2026-11-29T19:14:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093572/f1-lewis-hamilton-charles-leclerc-ferrari-2027-title-battle-enemy-bad-reliablity/",
       "series": [
         "f1"
       ],
@@ -6990,6 +7036,18 @@
       "source": "GPFans",
       "time": "2026-11-29T09:56:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1093512/f1-fia-red-bull-mclaren-curfew-qatar-grand-prix-breach-engine-change/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Ferrari’s Leclerc and Hamilton on grip issues in Qualifying for 2026 F1 Qatar GP",
+      "source": "Pit Debrief",
+      "time": "2026-11-29T09:30:00Z",
+      "url": "https://www.pitdebrief.com/post/ferraris-leclerc-and-hamilton-on-grip-issues-in-qualifying-for-2026-f1-qatar-gp/",
       "series": [
         "f1"
       ],
@@ -7783,6 +7841,18 @@
       "also": []
     },
     {
+      "title": "Charles Leclerc airs concerns at problematic Ferrari ‘outlier’ in Qatar",
+      "source": "Motorsport Week",
+      "time": "2026-11-28T13:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/28/charles-leclerc-ferrari-outlier-qatar-gp/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Qatar F1 tyre problem worse than expected with “100% wear after 15 laps”",
       "source": "Crash.net",
       "time": "2026-11-28T13:15:00Z",
@@ -7845,34 +7915,6 @@
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1111553/1/lance-stroll-doubt-abu-dhabi-gp-after-back-injury-forces-qatar-retirement",
           "time": "2026-11-29T20:52:29Z"
-        }
-      ]
-    },
-    {
-      "title": "Lewis Hamilton reveals Ferrari showdown talks with Charles Leclerc in Qatar",
-      "source": "GPFans",
-      "time": "2026-11-28T11:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093462/f1-lewis-hamilton-ferrari-charles-leclerc-talks-qatar-grand-prix-update/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/charles-leclerc-ferrari-outlier-qatar-gp/",
-          "time": "2026-11-28T13:30:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/30/charles-leclerc-hints-at-lewis-hamilton-disobedience-at-qatar/",
-          "time": "2026-11-30T17:00:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/30/could-lewis-hamilton-and-charles-leclerc-ignore-ferrari-to-deliver-the-perfect-solution/",
-          "time": "2026-11-30T18:45:00Z"
         }
       ]
     },
@@ -8456,24 +8498,6 @@
       "also": []
     },
     {
-      "title": "Ferrari F1 boss issues clear Lewis Hamilton and Charles Leclerc demand ahead of Qatar GP",
-      "source": "GPFans",
-      "time": "2026-11-27T16:28:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093364/ferrari-fred-vasseur-lewis-hamilton-charles-leclerc-demand-qatar-grand-prix/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/ferraris-leclerc-and-hamilton-on-grip-issues-in-qualifying-for-2026-f1-qatar-gp/",
-          "time": "2026-11-29T09:30:00Z"
-        }
-      ]
-    },
-    {
       "title": "Fernando Alonso shares heartfelt tribute after Marc Marquez’s surprise retirement",
       "source": "Crash.net",
       "time": "2026-11-27T16:03:12Z",
@@ -8665,6 +8689,24 @@
           "source": "Speedcafe",
           "url": "https://speedcafe.com/f1-news-2026-qatar-grand-prix-fp3-practice-results-mercedes-kimi-antonelli-george-russell/",
           "time": "2026-11-28T15:44:22Z"
+        }
+      ]
+    },
+    {
+      "title": "Martin Brundle says Lewis Hamilton and Charles Leclerc “jockeying for dominance” at Ferrari",
+      "source": "Crash.net",
+      "time": "2026-11-27T15:00:00Z",
+      "url": "https://www.crash.net/f1/news/1111014/1/martin-brundle-says-lewis-hamilton-and-charles-leclerc-jockeying-dominance",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093572/f1-lewis-hamilton-charles-leclerc-ferrari-2027-title-battle-enemy-bad-reliablity/",
+          "time": "2026-11-29T19:14:00Z"
         }
       ]
     },
@@ -8938,24 +8980,6 @@
       "circuit": "indianapolis",
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Charles Leclerc refuses to answer key Ferrari questions amid Lewis Hamilton tensions",
-      "source": "GPFans",
-      "time": "2026-11-27T11:28:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093412/charles-leclerc-f1-qatar-gp-press-conference-lewis-hamilton-ferrari/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111557/1/charles-leclerc-suggests-lewis-hamilton-broke-ferraris-new-racing-rules-qatar-gp",
-          "time": "2026-11-30T10:00:12Z"
-        }
-      ]
     },
     {
       "title": "HRT Interested In Customer LMDh Future",
@@ -9431,6 +9455,51 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Lewis Hamilton answers biggest question about Ferrari rules after Charles Leclerc clash",
+      "source": "Crash.net",
+      "time": "2026-11-26T17:42:01Z",
+      "url": "https://www.crash.net/f1/news/1110924/1/lewis-hamilton-answers-biggest-question-about-ferrari-rules-after-charles-leclerc",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Charles Leclerc “not allowed” to disclose Ferrari’s solution for Lewis Hamilton crash",
+      "source": "Crash.net",
+      "time": "2026-11-26T17:13:55Z",
+      "url": "https://www.crash.net/f1/news/1110922/1/charles-leclerc-not-allowed-disclose-ferraris-solution-lewis-hamilton-crash",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/lewis-hamilton-confirms-intention-to-shoot-the-st-with-charles-leclerc/",
+          "time": "2026-11-27T10:30:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093412/charles-leclerc-f1-qatar-gp-press-conference-lewis-hamilton-ferrari/",
+          "time": "2026-11-27T11:28:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093364/ferrari-fred-vasseur-lewis-hamilton-charles-leclerc-demand-qatar-grand-prix/",
+          "time": "2026-11-27T16:28:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093462/f1-lewis-hamilton-ferrari-charles-leclerc-talks-qatar-grand-prix-update/",
+          "time": "2026-11-28T11:57:00Z"
+        }
+      ]
     },
     {
       "title": "Russell shrugs off ‘amusing’ Verstappen comments",
@@ -10047,18 +10116,6 @@
       "also": []
     },
     {
-      "title": "FIA summon Charles Leclerc as Ferrari star faces Lewis Hamilton grilling",
-      "source": "GPFans",
-      "time": "2026-11-25T17:55:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093356/fia-summon-charles-leclerc-hamilton-grilling-f1-qatar-press-conference/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Standard Chartered and F1 Academy launch multi-year Drive Further financial skills initiative",
       "source": "Pit Debrief",
       "time": "2026-11-25T17:30:18Z",
@@ -10520,24 +10577,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Ferrari F1 boss makes decision on Lewis Hamilton vs Charles Leclerc rules",
-      "source": "GPFans",
-      "time": "2026-11-25T11:43:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093321/f1-ferrari-charles-leclerc-lewis-hamilton-fred-vasseur-rules-las-vegas/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111014/1/martin-brundle-says-lewis-hamilton-and-charles-leclerc-jockeying-dominance",
-          "time": "2026-11-27T15:00:00Z"
-        }
-      ]
     },
     {
       "title": "Bearman criticises Haas’ pace as Audi turn up pressure at 2026 F1 Las Vegas GP",
@@ -11364,34 +11403,6 @@
       "also": []
     },
     {
-      "title": "Lewis Hamilton vs Charles Leclerc: Their bitter F1 rivalry explained",
-      "source": "GPFans",
-      "time": "2026-11-24T11:27:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093314/lewis-hamilton-vs-charles-leclerc-f1-rivalry-explained/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110922/1/charles-leclerc-not-allowed-disclose-ferraris-solution-lewis-hamilton-crash",
-          "time": "2026-11-26T17:13:55Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110924/1/lewis-hamilton-answers-biggest-question-about-ferrari-rules-after-charles-leclerc",
-          "time": "2026-11-26T17:42:01Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/lewis-hamilton-confirms-intention-to-shoot-the-st-with-charles-leclerc/",
-          "time": "2026-11-27T10:30:00Z"
-        }
-      ]
-    },
-    {
       "title": "Slater to make early F2 debut with Invicta Racing for final two rounds of 2026 season",
       "source": "Pit Debrief",
       "time": "2026-11-24T11:19:37Z",
@@ -12064,6 +12075,34 @@
       "also": []
     },
     {
+      "title": "Lewis Hamilton addresses Ferrari number one debate after Charles Leclerc collision",
+      "source": "Crash.net",
+      "time": "2026-11-23T15:15:00Z",
+      "url": "https://www.crash.net/f1/news/1110846/1/lewis-hamilton-addresses-ferrari-number-one-debate-after-charles-leclerc",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093314/lewis-hamilton-vs-charles-leclerc-f1-rivalry-explained/",
+          "time": "2026-11-24T11:27:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093321/f1-ferrari-charles-leclerc-lewis-hamilton-fred-vasseur-rules-las-vegas/",
+          "time": "2026-11-25T11:43:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093356/fia-summon-charles-leclerc-hamilton-grilling-f1-qatar-press-conference/",
+          "time": "2026-11-25T17:55:00Z"
+        }
+      ]
+    },
+    {
       "title": "Peugeot WEC Exit Confirmed Amid Stellantis Cutbacks",
       "source": "Sportscar365",
       "time": "2026-11-23T15:12:24Z",
@@ -12407,6 +12446,18 @@
       "also": []
     },
     {
+      "title": "Haas announce Rafael Camara decision for remaining 2026 F1 races",
+      "source": "Crash.net",
+      "time": "2026-11-23T10:05:00Z",
+      "url": "https://www.crash.net/f1/news/1110830/1/haas-announce-rafael-camara-decision-remaining-2026-f1-races",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Cataclean acquires CPRL assets following Plato Racing administration",
       "source": "TouringCarTimes",
       "time": "2026-11-23T10:04:58Z",
@@ -12740,6 +12791,19 @@
       "also": []
     },
     {
+      "title": "Camara confirmed for remainder of 2026 F1 season with Haas",
+      "source": "Formula Scout",
+      "time": "2026-11-22T20:09:26Z",
+      "url": "https://formulascout.com/camara-confirmed-for-remainder-of-2026-f1-season-with-haas/141340",
+      "series": [
+        "f1",
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Mekies hails Verstappen as “from a different planet” after 2026 F1 Las Vegas GP win",
       "source": "Pit Debrief",
       "time": "2026-11-22T20:04:08Z",
@@ -12773,7 +12837,13 @@
       ],
       "circuit": "las-vegas",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110871/1/ferrari-urged-bench-lewis-hamilton-or-charles-leclerc-after-las-vegas-gp-clash",
+          "time": "2026-11-25T09:00:00Z"
+        }
+      ]
     },
     {
       "title": "BMW’s Roos explains how damaged torque sensor compromised Marciello’s 2026 Macau GP victory hopes",
@@ -12820,7 +12890,13 @@
       ],
       "circuit": "macau",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/replay-of-the-2026-fia-gt-world-cup-main-race-at-the-macau-gp/",
+          "time": "2026-11-23T01:09:57Z"
+        }
+      ]
     },
     {
       "title": "F1 dials up Indy 500 mode in Las Vegas",
@@ -12831,88 +12907,6 @@
         "f1"
       ],
       "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "FIA GT World Cup: Post Race Notebook",
-      "source": "Dailysportscar",
-      "time": "2026-11-22T19:13:33Z",
-      "url": "https://www.dailysportscar.com/2026/11/22/fia-gt-world-cup-post-race-notebook.html",
-      "series": [
-        "gt-world-cup"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/replay-of-the-2026-fia-gt-world-cup-main-race-at-the-macau-gp/",
-          "time": "2026-11-23T01:09:57Z"
-        }
-      ]
-    },
-    {
-      "title": "Lewis Hamilton season gives Ferrari serious consideration over Charles Leclerc's F1 future",
-      "source": "GPFans",
-      "time": "2026-11-22T18:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093262/f1-lewis-hamilton-charles-leclerc-ferrari-2011-las-vegas-grand-prix-driver-decision/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110846/1/lewis-hamilton-addresses-ferrari-number-one-debate-after-charles-leclerc",
-          "time": "2026-11-23T15:15:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110871/1/ferrari-urged-bench-lewis-hamilton-or-charles-leclerc-after-las-vegas-gp-clash",
-          "time": "2026-11-25T09:00:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Câmara to contest final two races of 2026 F1 season with Haas",
-      "source": "Pit Debrief",
-      "time": "2026-11-22T18:30:51Z",
-      "url": "https://www.pitdebrief.com/post/camara-to-contest-final-two-races-of-2026-f1-season-with-haas/",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/11/22/camara-confirmed-at-haas-for-remainder-of-2026-f1-season",
-          "time": "2026-11-22T19:14:36Z"
-        },
-        {
-          "source": "Formula Scout",
-          "url": "https://formulascout.com/camara-confirmed-for-remainder-of-2026-f1-season-with-haas/141340",
-          "time": "2026-11-22T20:09:26Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110830/1/haas-announce-rafael-camara-decision-remaining-2026-f1-races",
-          "time": "2026-11-23T10:05:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Rafael Camara to race for Haas in final F1 rounds",
-      "source": "Motorsport Week",
-      "time": "2026-11-22T18:30:11Z",
-      "url": "https://www.motorsportweek.com/2026/11/22/rafael-camara-haas-in-final-f1-rounds/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
       "photo": null,
       "also": []
     }
