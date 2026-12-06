@@ -1,7 +1,85 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06T10:19:23Z",
+  "updated": "2026-12-06T11:18:46Z",
   "items": [
+    {
+      "title": "F2 | 2026 Abu Dhabi GP | Feature Race | Ugochukwu takes maiden F2 win as Dunne claims the championship early on",
+      "source": "Pit Debrief",
+      "time": "2026-12-06T11:13:02Z",
+      "url": "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-feature-race-report/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Lewis Hamilton shows touch of class with heartwarming reaction to Isack Hadjar's first F1 pole",
+      "source": "GPFans",
+      "time": "2026-12-06T10:58:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093838/lewis-hamilton-f1-class-isack-hadjar-pole-reaction-abu-dhabi-grand-prix/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Max Verstappen reflects on family bereavement ahead of F1 season finale",
+      "source": "Crash.net",
+      "time": "2026-12-06T10:45:00Z",
+      "url": "https://www.crash.net/f1/news/1112107/1/max-verstappen-reflects-family-bereavement-ahead-f1-season-finale",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "2026 F2 Abu Dhabi GP | Feature Race results",
+      "source": "Pit Debrief",
+      "time": "2026-12-06T10:37:49Z",
+      "url": "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-sprint-race-results-2/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/06/alex-dunne-claims-2026-f2-title-abu-dhabi-feature/",
+          "time": "2026-12-06T10:45:20Z"
+        }
+      ]
+    },
+    {
+      "title": "Fernando Alonso provides F1 retirement hint in candid Martin Brundle interview",
+      "source": "Crash.net",
+      "time": "2026-12-06T10:28:50Z",
+      "url": "https://www.crash.net/f1/news/1112106/1/fernando-alonso-provides-f1-retirement-hint-candid-martin-brundle-interview",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Team Qatar Steps Up To FIA WEC With Iron Lynx",
+      "source": "Dailysportscar",
+      "time": "2026-12-06T10:25:34Z",
+      "url": "https://www.dailysportscar.com/2026/12/06/team-qatar-steps-up-to-fia-wec-with-iron-lynx.html",
+      "series": [
+        "wec"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "New 10-year deal keeps Abu Dhabi on Formula 1 calendar until 2040 | Formula 1",
       "source": "RaceFans",
@@ -124,7 +202,7 @@
       "also": []
     },
     {
-      "title": "Toto Wolff fires subtle dig at Christian Horner: ‘Everybody knew who he meant’",
+      "title": "Toto Wolff fires dig at Christian Horner: ‘Everybody knew who he meant’",
       "source": "GPFans",
       "time": "2026-12-06T08:57:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1093836/toto-wolff-christian-horner-f1-team-principal-dinner-2026/",
@@ -160,7 +238,7 @@
       "also": []
     },
     {
-      "title": "F1 News Today: Hamilton 'pole laps' beat Leclerc as Verstappen fumes at qualifying fail",
+      "title": "Lewis Hamilton 'pole laps' beat Leclerc as Verstappen fumes at qualifying fail - F1 News Today",
       "source": "GPFans",
       "time": "2026-12-06T06:32:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1093841/f1-news-today-hamilton-pole-laps-beat-leclerc-as-verstappen-fumes-at-qualifying-fail/",
@@ -889,11 +967,18 @@
       "time": "2026-12-05T11:35:00Z",
       "url": "https://www.pitdebrief.com/post/2026-f1-abu-dhabi-gp-fp3-results/",
       "series": [
-        "f1"
+        "f1",
+        "f2"
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/06/f2-2026-abu-dhabi-gp-feature-race-results/",
+          "time": "2026-12-06T10:35:25Z"
+        }
+      ]
     },
     {
       "title": "Lando Norris tops final Abu Dhabi practice as McLaren-Red Bull battle hots up",
@@ -1087,7 +1172,7 @@
         {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1111577/1/what-time-next-f1-race-full-abu-dhabi-gp-schedule-and-how-watch",
-          "time": "2026-12-06T07:30:00Z"
+          "time": "2026-12-06T10:55:00Z"
         }
       ]
     },
@@ -1831,6 +1916,11 @@
           "source": "FIA",
           "url": "https://www.fia.com/news/f1-hadjar-takes-maiden-pole-abu-dhabi-ahead-antonelli-and-russell",
           "time": "2026-12-05T16:20:00Z"
+        },
+        {
+          "source": "Formula Scout",
+          "url": "https://formulascout.com/dunne-claims-formula-2-championship-as-ugochukwu-wins-in-abu-dhabi/141669",
+          "time": "2026-12-06T10:49:39Z"
         }
       ]
     },
@@ -1975,7 +2065,7 @@
         {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/feature/1092971/1/five-best-max-verstappen-and-gianpiero-lambiase-f1-radio-exchanges",
-          "time": "2026-12-06T07:57:00Z"
+          "time": "2026-12-06T10:50:00Z"
         }
       ]
     },
@@ -2690,7 +2780,7 @@
         {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/results/1112081/1/f1-abu-dhabi-grand-prix-full-starting-grid-after-qualifying",
-          "time": "2026-12-06T07:45:00Z"
+          "time": "2026-12-06T11:06:00Z"
         }
       ]
     },
@@ -9794,21 +9884,6 @@
       "also": [
         {
           "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110922/1/charles-leclerc-not-allowed-disclose-ferraris-solution-lewis-hamilton-crash",
-          "time": "2026-11-26T17:13:55Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110924/1/lewis-hamilton-answers-biggest-question-about-ferrari-rules-after-charles-leclerc",
-          "time": "2026-11-26T17:42:01Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/lewis-hamilton-confirms-intention-to-shoot-the-st-with-charles-leclerc/",
-          "time": "2026-11-27T10:30:00Z"
-        },
-        {
-          "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1111014/1/martin-brundle-says-lewis-hamilton-and-charles-leclerc-jockeying-dominance",
           "time": "2026-11-27T15:00:00Z"
         }
@@ -10656,6 +10731,34 @@
       "also": []
     },
     {
+      "title": "Lewis Hamilton vs Charles Leclerc: Their bitter F1 rivalry explained",
+      "source": "GPFans",
+      "time": "2026-11-24T11:27:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093314/lewis-hamilton-vs-charles-leclerc-f1-rivalry-explained/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110922/1/charles-leclerc-not-allowed-disclose-ferraris-solution-lewis-hamilton-crash",
+          "time": "2026-11-26T17:13:55Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110924/1/lewis-hamilton-answers-biggest-question-about-ferrari-rules-after-charles-leclerc",
+          "time": "2026-11-26T17:42:01Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/lewis-hamilton-confirms-intention-to-shoot-the-st-with-charles-leclerc/",
+          "time": "2026-11-27T10:30:00Z"
+        }
+      ]
+    },
+    {
       "title": "Slater to make early F2 debut with Invicta Racing for final two rounds of 2026 season",
       "source": "Pit Debrief",
       "time": "2026-11-24T11:19:37Z",
@@ -11193,6 +11296,18 @@
           "time": "2026-11-23T17:17:49Z"
         }
       ]
+    },
+    {
+      "title": "Stewards right to blame Leclerc for collision with Hamilton, says Vasseur | Formula 1",
+      "source": "RaceFans",
+      "time": "2026-11-23T16:20:11Z",
+      "url": "https://www.racefans.net/2026/11/23/stewards-right-to-blame-leclerc-for-collision-with-hamilton-says-vasseur/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
     },
     {
       "title": "2026 F3 champion Ugo Ugochukwu joins VAR for final two rounds of 2026 F2 season",
@@ -11921,6 +12036,18 @@
       "also": []
     },
     {
+      "title": "Kelly Piquet and Grandma Verstappen share emotional moment after Max wins Las Vegas GP",
+      "source": "GPFans",
+      "time": "2026-11-22T21:27:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093242/kelly-piquet-grandma-verstappen-f1-las-vegas-grand-prix-f1/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Toto Wolff wants different Mercedes role as F1 team principal duties to be assessed",
       "source": "GPFans",
       "time": "2026-11-22T20:45:00Z",
@@ -12055,7 +12182,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110846/1/lewis-hamilton-addresses-ferrari-number-one-debate-after-charles-leclerc",
+          "time": "2026-11-23T15:15:00Z"
+        }
+      ]
     },
     {
       "title": "Rafael Camara to race for Haas in final F1 rounds",
@@ -12284,6 +12417,29 @@
       ]
     },
     {
+      "title": "F1 standings after Las Vegas Grand Prix: Lewis Hamilton moves up after Leclerc drama",
+      "source": "GPFans",
+      "time": "2026-11-22T12:57:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093245/f1-2026-standings-after-las-vegas-grand-prix/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110832/1/martin-brundles-lewis-hamilton-and-charles-leclerc-warning-comes-true-las-vegas",
+          "time": "2026-11-23T10:40:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110871/1/ferrari-urged-bench-lewis-hamilton-or-charles-leclerc-after-las-vegas-gp-clash",
+          "time": "2026-11-25T09:00:00Z"
+        }
+      ]
+    },
+    {
       "title": "“Some overtakes weren’t overtakes”: Norris queries claim of ‘352 passes’ in Las Vegas | Formula 1",
       "source": "RaceFans",
       "time": "2026-11-22T12:08:45Z",
@@ -12326,128 +12482,6 @@
       "url": "https://www.touringcartimes.com/2026/11/22/plato-racing-administration-reveals-3-9-million-debt-as-team-sale-continues/",
       "series": [
         "btcc"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Fuming Vasseur points finger at Leclerc after Hamilton collision",
-      "source": "RACER",
-      "time": "2026-11-22T11:03:10Z",
-      "url": "https://racer.com/2026/11/22/fuming-vasseur-points-finger-at-leclerc-after-hamilton-collision",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/23/stewards-right-to-blame-leclerc-for-collision-with-hamilton-says-vasseur/",
-          "time": "2026-11-23T16:20:11Z"
-        }
-      ]
-    },
-    {
-      "title": "'Embarrassed' Leclerc admits Lewis Hamilton clash put Ferrari hopes 'in the bin'",
-      "source": "GPFans",
-      "time": "2026-11-22T10:59:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093239/charles-leclerc-f1-las-vegas-grand-prix-ferrari-lewis-hamilton-clash-admission/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Verstappen calls Russell’s late-race crash ‘karma,’ says Mercedes driver is ‘so far below my level’",
-      "source": "RACER",
-      "time": "2026-11-22T10:48:21Z",
-      "url": "https://racer.com/2026/11/22/verstappen-calls-russell-s-late-race-crash-karma-says-mercedes-driver-is-so-far-below-my-level-",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Picariello Didn’t Know He Was on Podium Until After Race",
-      "source": "Sportscar365",
-      "time": "2026-11-22T10:45:29Z",
-      "url": "https://sportscar365.com/other-series/gt-world-cup/picariello-didnt-know-he-was-on-podium-until-after-race/",
-      "series": [
-        "gt-world-cup"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Charles Leclerc makes frank admission after Lewis Hamilton collision in Las Vegas GP",
-      "source": "Motorsport Week",
-      "time": "2026-11-22T10:45:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/22/charles-leclerc-makes-frank-admission-after-collision/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093245/f1-2026-standings-after-las-vegas-grand-prix/",
-          "time": "2026-11-22T12:57:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110832/1/martin-brundles-lewis-hamilton-and-charles-leclerc-warning-comes-true-las-vegas",
-          "time": "2026-11-23T10:40:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110846/1/lewis-hamilton-addresses-ferrari-number-one-debate-after-charles-leclerc",
-          "time": "2026-11-23T15:15:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093314/lewis-hamilton-vs-charles-leclerc-f1-rivalry-explained/",
-          "time": "2026-11-24T11:27:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110871/1/ferrari-urged-bench-lewis-hamilton-or-charles-leclerc-after-las-vegas-gp-clash",
-          "time": "2026-11-25T09:00:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Verstappen wins F1 race for the ages in Las Vegas",
-      "source": "RACER",
-      "time": "2026-11-22T10:27:48Z",
-      "url": "https://racer.com/2026/11/22/verstappen-wins-f1-race-for-the-ages-in-las-vegas",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093242/kelly-piquet-grandma-verstappen-f1-las-vegas-grand-prix-f1/",
-          "time": "2026-11-22T21:27:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Heinrich “Not Surprised” by “Desperate Move” from Marciello",
-      "source": "Sportscar365",
-      "time": "2026-11-22T10:27:30Z",
-      "url": "https://sportscar365.com/other-series/gt-world-cup/heinrich-not-surprised-by-desperate-move-by-marciello/",
-      "series": [
-        "gt-world-cup"
       ],
       "circuit": null,
       "photo": null,
