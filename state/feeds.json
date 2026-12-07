@@ -1031,7 +1031,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"80c589a53bb8da4973d2e65f79d1c80b\"",
     "last_modified": "Mon, 07 Dec 2026 05:01:04 GMT"
@@ -2034,7 +2034,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2109,7 +2109,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "046337ec7127b475",
     "etag": "\"db87a3553602eb69cf0e46900dcfcbde\"",
     "last_modified": "Sun, 06 Dec 2026 19:26:18 GMT"
@@ -2117,7 +2117,6 @@
   "motorsportweek": {
     "first_seen": {
       "https://www.motorsportweek.com/2026/12/06/max-verstappen-upsets-the-odds-by-winning-a-thrilling-f1-abu-dhabi-gp/": "2026-12-06T14:43:17Z",
-      "https://www.motorsportweek.com/2026/12/06/f1-2026-abu-dhabi-grand-prix-race-results/": "2026-12-06T14:40:38Z",
       "https://www.motorsportweek.com/2026/12/06/f1-abu-dhabi-gp-parc-ferme-reaction/": "2026-12-06T15:17:22Z",
       "https://www.motorsportweek.com/2026/12/06/mclaren-championship-status-under-threat-as-lando-norris-faces-stewards-investigation/": "2026-12-06T17:04:46Z",
       "https://www.motorsportweek.com/2026/12/06/ugo-ugochukwu-disqualified-from-f2-abu-dhabi-feature-race/": "2026-12-06T16:17:46Z",
@@ -2125,9 +2124,21 @@
       "https://www.motorsportweek.com/2026/12/06/alex-dunne-reflects-on-f2-title-triumph-one-year-after-f1-promise/": "2026-12-06T17:30:00Z",
       "https://www.motorsportweek.com/2026/12/06/max-verstappen-red-bull-issue-abu-dhabi-gp/": "2026-12-06T18:33:56Z",
       "https://www.motorsportweek.com/2026/12/06/charles-leclerc-ferrari-something-big/": "2026-12-06T19:37:20Z",
-      "https://www.motorsportweek.com/2026/12/06/isack-hadjar-red-bull-f1-abu-dhabi-gp/": "2026-12-06T21:00:00Z"
+      "https://www.motorsportweek.com/2026/12/06/isack-hadjar-red-bull-f1-abu-dhabi-gp/": "2026-12-06T21:00:00Z",
+      "https://www.motorsportweek.com/2026/12/07/f1-abu-dhabi-gp-extension/": "2026-12-07T06:00:00Z"
     },
     "items": [
+      {
+        "title": "F1 confirms major Abu Dhabi GP deal with seismic contract extension",
+        "source": "Motorsport Week",
+        "time": "2026-12-07T06:00:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/07/f1-abu-dhabi-gp-extension/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Isack Hadjar delivers damning self-critique after Abu Dhabi no-show",
         "source": "Motorsport Week",
@@ -3936,10 +3947,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"fa6f43591bcad898882fcf020a3876bd\"",
-    "last_modified": "Sun, 06 Dec 2026 21:00:00 GMT"
+    "etag": "\"71aa9ba8d50d8ba480e2a3b85834bb34\"",
+    "last_modified": "Mon, 07 Dec 2026 06:00:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -4726,25 +4737,36 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"a1fb62952195bc9f9604399edd5a6a05\"",
     "last_modified": "Sun, 06 Dec 2026 10:25:34 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-liam-lawson-reaction-race-racing-bulls-comments-end-of-year/": "2026-12-06T16:54:41Z",
       "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-oscar-piastri-reaction-victory-loss-why-comments-mclaren-season-podium/": "2026-12-06T16:31:45Z",
-      "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-mclaren-stewards-decision-lando-norris-george-russell-penalty-update-championship/": "2026-12-06T18:21:27Z",
       "https://speedcafe.com/asbk-news-2026-one-raceway-round-three-wrap-race-report-yamaha-jonathan-nahlous-mike-jones-wins/": "2026-12-06T23:54:58Z",
       "https://speedcafe.com/nascar-news-2026-cup-series-trackhouse-racing-signs-travis-peterson-director-vehicle-performance-job/": "2026-12-06T23:23:58Z",
       "https://speedcafe.com/nascar-news-2026-cup-series-dodge-charger-revealed-photos-kaulig-racing-details-2027-debut/": "2026-12-07T00:50:53Z",
       "https://speedcafe.com/motorsport-news-2026-shift-nation-tyre-supplier-hoosier-official-partnership-confirmed-details/": "2026-12-07T02:10:33Z",
       "https://speedcafe.com/supercars-news-2026-helio-meza-team-18-chevrolet-test-winton-details-comments/": "2026-12-07T01:48:09Z",
       "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-zak-brown-on-cadillac-sale-comments-reaction-latest-update/": "2026-12-07T02:34:36Z",
-      "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-contract-extension-season-finale-how-long-calendar/": "2026-12-07T04:00:52Z"
+      "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-contract-extension-season-finale-how-long-calendar/": "2026-12-07T04:00:52Z",
+      "https://speedcafe.com/motorsport-news-australian-touring-car-classics-jack-perkins-future-plans-ambition-annual-event-details/": "2026-12-07T05:58:12Z",
+      "https://speedcafe.com/f1-news-2026-jack-doohan-super-formula-testing-suzuka-return-details-entry-list/": "2026-12-07T05:39:11Z"
     },
     "items": [
+      {
+        "title": "Jack Doohan to make surprise Super Formula testing return",
+        "source": "Speedcafe",
+        "time": "2026-12-07T05:39:11Z",
+        "url": "https://speedcafe.com/f1-news-2026-jack-doohan-super-formula-testing-suzuka-return-details-entry-list/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Abu Dhabi locks in F1 season finale until 2040",
         "source": "Speedcafe",
@@ -5496,9 +5518,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"5249b0325e1aef254cb55ba791280aa6-gzip\"",
+    "etag": "W/\"0283395ef05ac32056bf83429f629069-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5791,10 +5813,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 05:21:53 GMT"
+    "last_modified": "Mon, 07 Dec 2026 06:36:33 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5844,10 +5866,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 05:22:19 GMT"
+    "last_modified": "Mon, 07 Dec 2026 06:37:23 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5863,7 +5885,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5927,7 +5949,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -8018,7 +8040,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"821c99a0989948c85b29c558eca6deea\"",
     "last_modified": "Mon, 07 Dec 2026 03:43:09 GMT"
@@ -8283,10 +8305,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 05:08:29 GMT"
+    "last_modified": "Mon, 07 Dec 2026 05:09:10 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8613,7 +8635,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"264ff617cbadd91e8f925c4271d3d31a\"",
     "last_modified": "Sun, 06 Dec 2026 22:02:08 GMT"
@@ -8673,7 +8695,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": "W/\"1796587635-zstd\"",
     "last_modified": "Sun, 06 Dec 2026 20:07:15 GMT"
   },
@@ -10783,7 +10805,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": "W/\"1796587633-zstd\"",
     "last_modified": "Sun, 06 Dec 2026 20:07:13 GMT"
   },
@@ -11970,13 +11992,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": "W/\"1e15bda79da9bcc302dae324b1ea75be\"",
     "last_modified": "Sun, 06 Dec 2026 21:25:27 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1093830/f1-standings-2026-abu-dhabi-grand-prix-hamilton-vs-leclerc/": "2026-12-06T13:20:00Z",
       "https://www.gpfans.com/en/f1-news/1093870/f1-abu-dhabi-grand-prix-2026-results-times-positions/": "2026-12-06T14:41:00Z",
       "https://www.gpfans.com/en/f1-news/1093879/max-verstappen-f1-abu-dhabi-gp-2026-tearful-family-tragedy-uncle-johan/": "2026-12-06T16:14:00Z",
       "https://www.gpfans.com/en/f1-news/1093878/f1-lando-norris-mclaren-fia-abu-dhabi-grand-prix-george-russell-investigation-constructors/": "2026-12-06T15:35:00Z",
@@ -11985,9 +12006,21 @@
       "https://www.gpfans.com/en/f1-news/1093890/mclaren-f1-zak-brown-gianpiero-lambiase-fake-news/": "2026-12-06T17:30:00Z",
       "https://www.gpfans.com/en/f1-news/1093819/fernando-alonso-miss-aston-martin-test-dakar-rally-2027/": "2026-12-06T19:55:00Z",
       "https://www.gpfans.com/en/f1-news/1093887/us-star-stripped-of-maiden-victory-in-dramatic-abu-dhabi-disqualification/": "2026-12-06T20:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1093842/lewis-hamilton-f1-post-season-plan-sleep-2026-schedule-brutal/": "2026-12-06T21:28:00Z"
+      "https://www.gpfans.com/en/f1-news/1093842/lewis-hamilton-f1-post-season-plan-sleep-2026-schedule-brutal/": "2026-12-06T21:28:00Z",
+      "https://www.gpfans.com/en/f1-news/1093902/f1-news-today-mclaren-abu-dhabi-grand-prix-fia-penalty-zak-brown-lando-norris/": "2026-12-07T06:30:00Z"
     },
     "items": [
+      {
+        "title": "McLaren chief Zak Brown hits back as F1 championship standings changed after penalty - F1 News Today",
+        "source": "GPFans",
+        "time": "2026-12-07T06:30:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1093902/f1-news-today-mclaren-abu-dhabi-grand-prix-fia-penalty-zak-brown-lando-norris/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Lewis Hamilton reveals F1 post-season plan we can all relate to after 'brutal' 2026 schedule",
         "source": "GPFans",
@@ -14245,9 +14278,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-07T05:22:15Z",
-    "etag": "W/\"6b16427b-1f22\"",
-    "last_modified": "Mon, 07 Dec 2026 05:22:03 GMT"
+    "last_ok": "2026-12-07T06:37:19Z",
+    "etag": "W/\"6b16540f-1f79\"",
+    "last_modified": "Mon, 07 Dec 2026 06:37:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14309,9 +14342,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 10:41:29 GMT"
+    "last_modified": "Thu, 03 Dec 2026 10:41:37 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14362,9 +14395,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 05:22:29 GMT"
+    "last_modified": "Mon, 07 Dec 2026 06:37:32 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14448,9 +14481,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 05:22:30 GMT"
+    "last_modified": "Mon, 07 Dec 2026 06:37:33 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14498,9 +14531,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 05:22:30 GMT"
+    "last_modified": "Mon, 07 Dec 2026 06:37:33 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14592,23 +14625,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "GT World Challenge Australia season finale to go down to wire in Adelaide",
-        "source": "GT World Challenge Australia",
-        "time": "2026-11-23T05:29:00Z",
-        "url": "https://www.gt-world-challenge-australia.com/news/552/gt-world-challenge-australia-season-finale-to-go-down-to-wire-in-adelaide",
-        "series": [
-          "gtwc-australia"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 05:22:31 GMT"
+    "last_modified": "Mon, 07 Dec 2026 06:37:33 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14637,9 +14659,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 05:22:31 GMT"
+    "last_modified": "Mon, 07 Dec 2026 06:37:34 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14972,7 +14994,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": "W/\"80c589a53bb8da4973d2e65f79d1c80b\"",
     "last_modified": "Mon, 07 Dec 2026 05:01:04 GMT"
   },
@@ -15236,7 +15258,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": "W/\"80c589a53bb8da4973d2e65f79d1c80b\"",
     "last_modified": "Mon, 07 Dec 2026 05:01:04 GMT"
   },
@@ -15459,7 +15481,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": "\"a1fb62952195bc9f9604399edd5a6a05\"",
     "last_modified": "Sun, 06 Dec 2026 10:25:34 GMT"
   },
@@ -15583,7 +15605,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": "\"a1fb62952195bc9f9604399edd5a6a05\"",
     "last_modified": "Sun, 06 Dec 2026 10:25:34 GMT"
   },
@@ -15602,7 +15624,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-07T05:22:15Z",
+    "last_ok": "2026-12-07T06:37:19Z",
     "etag": null,
     "last_modified": null
   }
