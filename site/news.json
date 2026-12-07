@@ -1,7 +1,79 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07T11:19:38Z",
+  "updated": "2026-12-07T12:25:54Z",
   "items": [
+    {
+      "title": "Lando Norris proclaims innocence as F1 Abu Dhabi GP penalty fallout continues",
+      "source": "Motorsport Week",
+      "time": "2026-12-07T12:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/07/lando-norris-proclaims-innocence-as-f1-abu-dhabi-gp-penalty-fallout-continues/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Aston Martin chief leaves F1 team after disastrous 2026 season",
+      "source": "Crash.net",
+      "time": "2026-12-07T11:44:35Z",
+      "url": "https://www.crash.net/f1/news/1112240/1/aston-martin-chief-leaves-f1-team-after-disastrous-2026-season",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Who’s driving what in F1’s post-season test at Yas Marina | Formula 1",
+      "source": "RaceFans",
+      "time": "2026-12-07T11:37:00Z",
+      "url": "https://www.racefans.net/2026/12/07/whos-driving-what-in-f1s-post-season-test-at-yas-marina/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "yas-marina",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "JSBM – 07/12/2026 – Issue 26-46 headlines",
+      "source": "Joe Saward",
+      "time": "2026-12-07T11:34:29Z",
+      "url": "https://joesaward.wordpress.com/2026/12/07/jsbm-07-12-2026-issue-26-46-headlines/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "BREAKING: Aston Martin suffers major F1 personnel exit as official announcement made",
+      "source": "Motorsport Week",
+      "time": "2026-12-07T11:33:09Z",
+      "url": "https://www.motorsportweek.com/2026/12/07/aston-martin-f1-personnel-exit/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Channel 4 F1 era ends with emotional Lee McKenzie sign-off",
+      "source": "GPFans",
+      "time": "2026-12-07T11:27:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093914/channel4-f1-highlights-era-over-sky-lee-mckenzie/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Lewis Hamilton makes ‘bit of fun’ admission over Ferrari team orders at Abu Dhabi GP",
       "source": "Crash.net",
@@ -344,7 +416,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112241/1/mclaren-stand-oscar-piastri-strategy-after-agonising-abu-dhabi-gp-defeat",
+          "time": "2026-12-07T11:50:00Z"
+        }
+      ]
     },
     {
       "title": "McLaren fire back over Lambiase claims as Zak Brown confirms what happens next",
@@ -11746,6 +11824,18 @@
       "also": []
     },
     {
+      "title": "Sayers: Ford ‘Adapted Well’ in 30-Hour Aragon Hypercar Test",
+      "source": "Sportscar365",
+      "time": "2026-11-24T13:00:09Z",
+      "url": "https://sportscar365.com/lemans/wec/sayers-ford-adapted-well-in-30-hour-aragon-hypercar-test/",
+      "series": [
+        "wec"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "2026 F3 | Season Review | Mattia Colnaghi",
       "source": "Pit Debrief",
       "time": "2026-11-24T13:00:00Z",
@@ -12726,109 +12816,6 @@
       "source": "RaceFans",
       "time": "2026-11-23T12:32:39Z",
       "url": "https://www.racefans.net/2026/11/23/hadjar-asked-red-bull-to-tell-verstappen-stop-defending-as-they-were-losing-time/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Bilinski, Montoya and Lacorte switch teams for final two rounds of 2026 F2 season",
-      "source": "Pit Debrief",
-      "time": "2026-11-23T12:25:06Z",
-      "url": "https://www.pitdebrief.com/post/bilinski-montoya-and-lacorte-switch-teams-for-final-two-rounds-of-2026-f2-season/",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Ford takes another step towards 2027 WEC debut with 30-hour Aragón test",
-      "source": "Pit Debrief",
-      "time": "2026-11-23T12:00:00Z",
-      "url": "https://www.pitdebrief.com/post/ford-takes-another-step-towards-2027-wec-debut-with-30-hour-aragon-test/",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/lemans/wec/sayers-ford-adapted-well-in-30-hour-aragon-hypercar-test/",
-          "time": "2026-11-24T13:00:09Z"
-        }
-      ]
-    },
-    {
-      "title": "FIA stewards reveal detail of Lewis Hamilton F1 Las Vegas GP 10-second time penalty",
-      "source": "Motorsport Week",
-      "time": "2026-11-23T12:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/23/stewards-reveal-detail-of-lewis-hamilton-penalty/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "GT4 MANUFACTURER RANKING: Toyota claims global title with double podium in Macau",
-      "source": "British GT",
-      "time": "2026-11-23T12:00:00Z",
-      "url": "https://www.britishgt.com/news/1294/gt4-manufacturer-ranking-toyota-claims-global-title-with-double-podium-in-macau",
-      "series": [
-        "british-gt",
-        "gtwc-asia",
-        "gt4"
-      ],
-      "circuit": "macau",
-      "photo": null,
-      "also": [
-        {
-          "source": "GT World Challenge Asia",
-          "url": "https://www.gt-world-challenge-asia.com/news/1042/gt4-manufacturer-ranking-toyota-claims-global-title-with-double-podium-in-macau",
-          "time": "2026-11-23T12:00:00Z"
-        },
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/sro/british-gt/toyota-clinches-gt4-manufacturer-ranking/",
-          "time": "2026-11-23T12:21:31Z"
-        }
-      ]
-    },
-    {
-      "title": "Mekies admits Red Bull may have cost Hadjar a podium at the 2026 Las Vegas GP",
-      "source": "Pit Debrief",
-      "time": "2026-11-23T11:55:59Z",
-      "url": "https://www.pitdebrief.com/post/mekies-admits-red-bull-may-have-cost-hadjar-a-podium-at-the-2026-las-vegas-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lando Norris makes remarkable battery admission after Las Vegas GP podium",
-      "source": "Crash.net",
-      "time": "2026-11-23T11:45:00Z",
-      "url": "https://www.crash.net/f1/news/1110836/1/lando-norris-makes-remarkable-battery-admission-after-las-vegas-gp-podium",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Untelevised Ferrari team radio puts Leclerc and Vasseur in the firing line",
-      "source": "GPFans",
-      "time": "2026-11-23T11:27:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093269/f1-las-vegas-gp-ferrari-team-radio-charles-leclerc-fred-vasseur/",
       "series": [
         "f1"
       ],
