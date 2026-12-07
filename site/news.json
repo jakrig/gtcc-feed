@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07T12:25:54Z",
+  "updated": "2026-12-07T13:21:20Z",
   "items": [
+    {
+      "title": "Charles Leclerc makes telling statement over mounting pressure at Ferrari",
+      "source": "Crash.net",
+      "time": "2026-12-07T12:40:00Z",
+      "url": "https://www.crash.net/f1/news/1112246/1/charles-leclerc-makes-telling-statement-over-mounting-pressure-ferrari",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Lando Norris proclaims innocence as F1 Abu Dhabi GP penalty fallout continues",
       "source": "Motorsport Week",
@@ -24,7 +36,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093921/aston-martin-chief-exit-mike-krack-new-team-principal-jonathan-wheatley-incoming/",
+          "time": "2026-12-07T12:30:00Z"
+        }
+      ]
     },
     {
       "title": "Who’s driving what in F1’s post-season test at Yas Marina | Formula 1",
@@ -79,6 +97,18 @@
       "source": "Crash.net",
       "time": "2026-12-07T10:45:00Z",
       "url": "https://www.crash.net/f1/news/1112238/1/lewis-hamilton-makes-bit-fun-admission-over-ferrari-team-orders-abu-dhabi-gp",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Red Bull responds to monumental F1 Abu Dhabi penalty decision",
+      "source": "Motorsport Week",
+      "time": "2026-12-07T10:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/07/red-bull-responds-to-monumental-f1-abu-dhabi-penalty-decision/",
       "series": [
         "f1"
       ],
@@ -280,7 +310,7 @@
       "also": []
     },
     {
-      "title": "Mekies praises Red Bull’s fight for 2026 F1 Abu Dhabi GP win",
+      "title": "Mekies: Norris penalty at the end of 2026 F1 Abu Dhabi an “easy call”",
       "source": "Pit Debrief",
       "time": "2026-12-07T03:42:53Z",
       "url": "https://www.pitdebrief.com/post/mekies-praises-red-bulls-fight-for-2026-f1-abu-dhabi-gp-win/",
@@ -289,13 +319,7 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/07/red-bull-responds-to-monumental-f1-abu-dhabi-penalty-decision/",
-          "time": "2026-12-07T10:30:00Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "‘Useless shit’: Piastri fumes at McLaren engineer in radio rant",
@@ -10421,18 +10445,6 @@
       "also": []
     },
     {
-      "title": "George Russell warned to back down to 'superior' Max Verstappen: 'You're going to lose'",
-      "source": "GPFans",
-      "time": "2026-11-26T08:43:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093349/george-russell-warned-back-down-max-verstappen-row-guenther-steiner/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Ferrari CEO sends blunt message to Fred Vasseur after Hamilton and Leclerc clash",
       "source": "GPFans",
       "time": "2026-11-26T07:58:00Z",
@@ -10505,18 +10517,6 @@
       "url": "https://www.gt-world-challenge-australia.com/news/554/first-official-laps-of-adelaide-completed-as-paul-lucchitti-sets-early-pace",
       "series": [
         "gtwc-australia"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "George Russell whining called out after Max Verstappen row: 'All mouth and no trousers'",
-      "source": "GPFans",
-      "time": "2026-11-25T21:29:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093355/f1-george-russell-whining-max-verstappen-row-will-buxton/",
-      "series": [
-        "f1"
       ],
       "circuit": null,
       "photo": null,
@@ -11926,6 +11926,24 @@
       "also": []
     },
     {
+      "title": "George Russell warned ‘Max will beat the s**t out of you’ as feud intensifies",
+      "source": "Motorsport Week",
+      "time": "2026-11-24T11:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/24/george-russell-warned-as-feud-intensifies/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093349/george-russell-warned-back-down-max-verstappen-row-guenther-steiner/",
+          "time": "2026-11-26T08:43:00Z"
+        }
+      ]
+    },
+    {
       "title": "Slater to make early F2 debut with Invicta Racing for final two rounds of 2026 season",
       "source": "Pit Debrief",
       "time": "2026-11-24T11:19:37Z",
@@ -12005,6 +12023,36 @@
       "also": []
     },
     {
+      "title": "Mercedes faces engine supply headache over proposed F1 2030 regulations",
+      "source": "Motorsport Week",
+      "time": "2026-11-24T10:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/24/mercedes-faces-engine-headache-2030-regulations/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "George Russell accused of being 'all mouth and no trousers' amid Max Verstappen feud",
+      "source": "Crash.net",
+      "time": "2026-11-24T10:15:00Z",
+      "url": "https://www.crash.net/f1/news/1110857/1/george-russell-accused-being-all-mouth-and-no-trousers-amid-max-verstappen-feud",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093355/f1-george-russell-whining-max-verstappen-row-will-buxton/",
+          "time": "2026-11-25T21:29:00Z"
+        }
+      ]
+    },
+    {
       "title": "‘I’d rather blow up the f***ing engine’: Gasly’s fury over cooling problems | Formula 1",
       "source": "RaceFans",
       "time": "2026-11-24T10:13:49Z",
@@ -12027,6 +12075,16 @@
       "circuit": "las-vegas",
       "photo": null,
       "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1110861/1/george-russell-urged-shut-brutal-max-verstappen-warning",
+          "time": "2026-11-24T11:30:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/feature/1110882/1/max-verstappen-vs-george-russell-timeline-f1s-biggest-rivalry",
+          "time": "2026-11-25T13:45:33Z"
+        },
         {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1110905/1/lando-norris-weighs-max-verstappen-and-george-russell-conflict",
@@ -12733,95 +12791,6 @@
           "time": "2026-11-23T20:45:00Z"
         }
       ]
-    },
-    {
-      "title": "Colton Herta suffers fresh F1 setback after losing Formula 2 seat",
-      "source": "Crash.net",
-      "time": "2026-11-23T13:15:00Z",
-      "url": "https://www.crash.net/f1/news/1110843/1/colton-herta-suffers-fresh-f1-setback-after-losing-formula-2-seat",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Colton Herta leaves Hitech by mutual agreement in latest F1 career blow",
-      "source": "Motorsport Week",
-      "time": "2026-11-23T13:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/23/colton-herta-leaves-hitech-by-mutual-agreement-in-latest-f1-career-blow/",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Max Verstappen vs George Russell: Their bitter F1 feud explained",
-      "source": "GPFans",
-      "time": "2026-11-23T12:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093275/max-verstappen-george-russell-f1-feud-explained/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110857/1/george-russell-accused-being-all-mouth-and-no-trousers-amid-max-verstappen-feud",
-          "time": "2026-11-24T10:15:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110861/1/george-russell-urged-shut-brutal-max-verstappen-warning",
-          "time": "2026-11-24T11:30:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/24/george-russell-warned-as-feud-intensifies/",
-          "time": "2026-11-24T11:30:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/feature/1110882/1/max-verstappen-vs-george-russell-timeline-f1s-biggest-rivalry",
-          "time": "2026-11-25T13:45:33Z"
-        }
-      ]
-    },
-    {
-      "title": "Mercedes faces major F1 customer engine shake-up under proposed 2030 regulations",
-      "source": "Crash.net",
-      "time": "2026-11-23T12:35:00Z",
-      "url": "https://www.crash.net/f1/news/1110840/1/mercedes-faces-major-f1-customer-engine-shake-under-proposed-2030-regulations",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/24/mercedes-faces-engine-headache-2030-regulations/",
-          "time": "2026-11-24T10:30:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Hadjar asked Red Bull to tell Verstappen “stop defending” as they were losing time | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-23T12:32:39Z",
-      "url": "https://www.racefans.net/2026/11/23/hadjar-asked-red-bull-to-tell-verstappen-stop-defending-as-they-were-losing-time/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
