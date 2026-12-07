@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06T23:18:48Z",
+  "updated": "2026-12-07T00:40:49Z",
   "items": [
     {
       "title": "“I was told I was going to be a F1 driver,” Dunne opens up on broken F1 promises",
@@ -12332,7 +12332,13 @@
       ],
       "circuit": "las-vegas",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093283/oscar-piastri-explodes-mclaren-censored-las-vegas-grand-prix-team-radio/",
+          "time": "2026-11-23T20:45:00Z"
+        }
+      ]
     },
     {
       "title": "Colton Herta suffers fresh F1 setback after losing Formula 2 seat",
@@ -12865,49 +12871,6 @@
       "url": "https://formulascout.com/palmowski-ends-f1-academy-season-with-win-as-campos-claim-teams-title/141343",
       "series": [
         "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "McLaren boss welcomes Piastri’s furious Vegas radio response",
-      "source": "Speedcafe",
-      "time": "2026-11-23T00:03:45Z",
-      "url": "https://speedcafe.com/f1-news-2026-las-vegas-grand-prix-oscar-piastri-radio-outburst-reaction-defence-andrea-stella-jolyon-palmer-response-mclaren/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093283/oscar-piastri-explodes-mclaren-censored-las-vegas-grand-prix-team-radio/",
-          "time": "2026-11-23T20:45:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Antonelli laments battery issue after tumbling off podium at 2026 F1 Las Vegas GP",
-      "source": "Pit Debrief",
-      "time": "2026-11-22T23:35:09Z",
-      "url": "https://www.pitdebrief.com/post/antonelli-laments-battery-issue-after-tumbling-off-podium-at-2026-f1-las-vegas-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Camara forfeits F2 title shot to remain in F1 with Haas",
-      "source": "Speedcafe",
-      "time": "2026-11-22T23:22:11Z",
-      "url": "https://speedcafe.com/f1-news-2026-haas-driver-update-rafael-camara-f2-title-confirmation-final-races-ryo-hirakawa/",
-      "series": [
-        "f1",
-        "f2"
       ],
       "circuit": null,
       "photo": null,
