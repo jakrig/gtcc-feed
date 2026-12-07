@@ -2,7 +2,6 @@
   "sportscar365": {
     "first_seen": {
       "https://sportscar365.com/imsa/iwsc/de-phillippi-verhagen-to-defend-gtd-pro-title-in-hanley-bmw/": "2026-12-04T17:58:59Z",
-      "https://sportscar365.com/lemans/wec/bmw-drivers-hesse-klingmann-to-make-lmgt3-debuts/": "2026-12-04T17:57:17Z",
       "https://sportscar365.com/imsa/iwsc/jdc-miller-porsche-963-to-remain-in-2025-spec/": "2026-12-04T19:58:14Z",
       "https://sportscar365.com/lemans/wec/pera-wins-porsche-cup-hartog-honored/": "2026-12-05T22:01:28Z",
       "https://sportscar365.com/industry/delli-guanti-named-new-porsche-junior/": "2026-12-05T22:00:58Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/lemans/wec/mcintosh-thompson-to-continue-in-wrt-bmw/": "2026-12-06T09:43:55Z",
       "https://sportscar365.com/lemans/wec/al-khelaifi-boguslavskiy-join-iron-lynx-mercedes-amg-ranks/": "2026-12-06T09:21:27Z",
       "https://sportscar365.com/lemans/wec/bmw-confirms-evo2-versions-of-m4-gt3-gt4-models-for-2028/": "2026-12-06T14:36:15Z",
-      "https://sportscar365.com/lemans/wec/wrt-random-vandals-honored-at-bmw-m-night-of-trophies/": "2026-12-06T14:25:45Z"
+      "https://sportscar365.com/lemans/wec/wrt-random-vandals-honored-at-bmw-m-night-of-trophies/": "2026-12-06T14:25:45Z",
+      "https://sportscar365.com/sro/igtc/watch-the-most-dramatic-moments-from-igtc-season/": "2026-12-07T05:01:04Z"
     },
     "items": [
+      {
+        "title": "Watch the Most Dramatic Moments from IGTC Season",
+        "source": "Sportscar365",
+        "time": "2026-12-07T05:01:04Z",
+        "url": "https://sportscar365.com/sro/igtc/watch-the-most-dramatic-moments-from-igtc-season/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "BMW Confirms EVO2 Versions of M4 GT3, GT4 Models for 2028",
         "source": "Sportscar365",
@@ -1018,34 +1029,12 @@
         ],
         "circuit": "macau",
         "photo": null
-      },
-      {
-        "title": "Van der Linde Unsure on Macau Return Due to “Level of Risk”",
-        "source": "Sportscar365",
-        "time": "2026-11-23T05:06:45Z",
-        "url": "https://sportscar365.com/other-series/gt-world-cup/van-der-linde-unsure-about-macau-return-due-to-level-of-risk/",
-        "series": [
-          "gt-world-cup"
-        ],
-        "circuit": "macau",
-        "photo": null
-      },
-      {
-        "title": "Watch the Full-Length Replay of FIA GT World Cup in Macau",
-        "source": "Sportscar365",
-        "time": "2026-11-22T19:30:38Z",
-        "url": "https://sportscar365.com/videos/watch-the-full-length-replay-of-fia-gt-world-cup-in-macau/",
-        "series": [
-          "gt-world-cup"
-        ],
-        "circuit": "macau",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"5b7537e6023f719dde32315860f01647\"",
-    "last_modified": "Sun, 06 Dec 2026 14:52:19 GMT"
+    "etag": "W/\"80c589a53bb8da4973d2e65f79d1c80b\"",
+    "last_modified": "Mon, 07 Dec 2026 05:01:04 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2045,7 +2034,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2120,7 +2109,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "046337ec7127b475",
     "etag": "\"db87a3553602eb69cf0e46900dcfcbde\"",
     "last_modified": "Sun, 06 Dec 2026 19:26:18 GMT"
@@ -3947,7 +3936,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"fa6f43591bcad898882fcf020a3876bd\"",
     "last_modified": "Sun, 06 Dec 2026 21:00:00 GMT"
@@ -4737,7 +4726,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"a1fb62952195bc9f9604399edd5a6a05\"",
     "last_modified": "Sun, 06 Dec 2026 10:25:34 GMT"
@@ -5507,7 +5496,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"5249b0325e1aef254cb55ba791280aa6-gzip\"",
     "last_modified": null
@@ -5802,10 +5791,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 04:21:35 GMT"
+    "last_modified": "Mon, 07 Dec 2026 05:21:53 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5855,10 +5844,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 04:23:40 GMT"
+    "last_modified": "Mon, 07 Dec 2026 05:22:19 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5874,7 +5863,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5938,7 +5927,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -8029,14 +8018,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"821c99a0989948c85b29c558eca6deea\"",
     "last_modified": "Mon, 07 Dec 2026 03:43:09 GMT"
   },
   "feederseries": {
     "first_seen": {
-      "https://feederseries.net/2026/12/01/aimi-saito-two-time-kyojo-cup-champion-i-expected-winning-to-be-harder-this-time/": "2026-12-01T13:35:00Z",
       "https://feederseries.net/2026/12/02/feeder-series-testing-round-up-16-30-november/": "2026-12-02T20:25:05Z",
       "https://feederseries.net/2026/12/02/10-years-of-f2-marco-codello-director-of-operations/": "2026-12-02T13:13:00Z",
       "https://feederseries.net/2026/12/03/feeder-series-weekend-preview-and-schedule-4-6-december-2026/": "2026-12-03T08:55:29Z",
@@ -8045,7 +8033,8 @@
       "https://feederseries.net/2026/12/04/australian-formula-series-2026-season-guide/": "2026-12-04T04:53:33Z",
       "https://feederseries.net/2026/12/04/slater-takes-maiden-f2-pole-in-abu-dhabi-as-dunne-outqualifies-tsolov/": "2026-12-04T14:45:43Z",
       "https://feederseries.net/2026/12/05/beganovic-wins-thrilling-abu-dhabi-f2-sprint-with-late-double-overtake/": "2026-12-05T17:48:52Z",
-      "https://feederseries.net/2026/12/06/dunne-seals-title-with-abu-dhabi-feature-win-after-tsolov-crash-ugochukwu-dsq/": "2026-12-06T12:30:35Z"
+      "https://feederseries.net/2026/12/06/dunne-seals-title-with-abu-dhabi-feature-win-after-tsolov-crash-ugochukwu-dsq/": "2026-12-06T12:30:35Z",
+      "https://feederseries.net/2026/12/07/feeder-series-weekend-review-results-and-standings-04-06-december-2026/": "2026-12-07T05:07:20Z"
     },
     "items": [
       {
@@ -8294,10 +8283,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 16:18:29 GMT"
+    "last_modified": "Mon, 07 Dec 2026 05:08:29 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8624,7 +8613,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"264ff617cbadd91e8f925c4271d3d31a\"",
     "last_modified": "Sun, 06 Dec 2026 22:02:08 GMT"
@@ -8684,7 +8673,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": "W/\"1796587635-zstd\"",
     "last_modified": "Sun, 06 Dec 2026 20:07:15 GMT"
   },
@@ -10794,7 +10783,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": "W/\"1796587633-zstd\"",
     "last_modified": "Sun, 06 Dec 2026 20:07:13 GMT"
   },
@@ -11981,7 +11970,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": "W/\"1e15bda79da9bcc302dae324b1ea75be\"",
     "last_modified": "Sun, 06 Dec 2026 21:25:27 GMT"
   },
@@ -14256,9 +14245,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-07T04:23:35Z",
-    "etag": "W/\"6b1634a6-1f22\"",
-    "last_modified": "Mon, 07 Dec 2026 04:23:02 GMT"
+    "last_ok": "2026-12-07T05:22:15Z",
+    "etag": "W/\"6b16427b-1f22\"",
+    "last_modified": "Mon, 07 Dec 2026 05:22:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14320,7 +14309,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": null,
     "last_modified": "Thu, 03 Dec 2026 10:41:29 GMT"
   },
@@ -14373,9 +14362,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 04:24:01 GMT"
+    "last_modified": "Mon, 07 Dec 2026 05:22:29 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14459,9 +14448,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 04:24:01 GMT"
+    "last_modified": "Mon, 07 Dec 2026 05:22:30 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14509,9 +14498,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 04:24:02 GMT"
+    "last_modified": "Mon, 07 Dec 2026 05:22:30 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14617,9 +14606,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 04:24:02 GMT"
+    "last_modified": "Mon, 07 Dec 2026 05:22:31 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14648,9 +14637,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 04:24:03 GMT"
+    "last_modified": "Mon, 07 Dec 2026 05:22:31 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14983,24 +14972,35 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-07T04:23:35Z",
-    "etag": "W/\"5b7537e6023f719dde32315860f01647\"",
-    "last_modified": "Sun, 06 Dec 2026 14:52:19 GMT"
+    "last_ok": "2026-12-07T05:22:15Z",
+    "etag": "W/\"80c589a53bb8da4973d2e65f79d1c80b\"",
+    "last_modified": "Mon, 07 Dec 2026 05:01:04 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
       "https://sportscar365.com/sro/world-challenge-europe/targett-joins-yu-yardley-waberski-on-sro-gt-academy-lineup-for-spa/": "2026-11-30T14:18:31Z",
       "https://sportscar365.com/lemans/wec/fia-considering-cost-caps-to-2028-gt3-regs-refresh/": "2026-11-30T14:00:33Z",
-      "https://sportscar365.com/sro/world-challenge-europe/porsche-ends-mercedes-amgs-seven-year-global-gtwc-title-streak/": "2026-11-30T10:54:09Z",
       "https://sportscar365.com/sro/world-challenge-america/stewart-lee-to-continue-in-sparklefarts-riley-bmw/": "2026-12-01T15:00:02Z",
       "https://sportscar365.com/sro/world-challenge-america/tr3-switches-to-lamborghini-temerario-gt3s-adds-pro-entry/": "2026-12-02T17:00:15Z",
       "https://sportscar365.com/industry/grasser-confirms-lamborghini-departure-after-13-years/": "2026-12-03T13:11:17Z",
       "https://sportscar365.com/sro/igtc/grove-switches-to-ford-for-bathurst-12h-return/": "2026-12-04T04:51:19Z",
       "https://sportscar365.com/lemans/wec/pera-wins-porsche-cup-hartog-honored/": "2026-12-05T22:01:28Z",
       "https://sportscar365.com/lemans/wec/bmw-confirms-evo2-versions-of-m4-gt3-gt4-models-for-2028/": "2026-12-06T14:36:15Z",
-      "https://sportscar365.com/lemans/wec/wrt-random-vandals-honored-at-bmw-m-night-of-trophies/": "2026-12-06T14:25:45Z"
+      "https://sportscar365.com/lemans/wec/wrt-random-vandals-honored-at-bmw-m-night-of-trophies/": "2026-12-06T14:25:45Z",
+      "https://sportscar365.com/sro/igtc/watch-the-most-dramatic-moments-from-igtc-season/": "2026-12-07T05:01:04Z"
     },
     "items": [
+      {
+        "title": "Watch the Most Dramatic Moments from IGTC Season",
+        "source": "Sportscar365",
+        "time": "2026-12-07T05:01:04Z",
+        "url": "https://sportscar365.com/sro/igtc/watch-the-most-dramatic-moments-from-igtc-season/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "BMW Confirms EVO2 Versions of M4 GT3, GT4 Models for 2028",
         "source": "Sportscar365",
@@ -15236,9 +15236,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-07T04:23:35Z",
-    "etag": "W/\"5b7537e6023f719dde32315860f01647\"",
-    "last_modified": "Sun, 06 Dec 2026 14:52:19 GMT"
+    "last_ok": "2026-12-07T05:22:15Z",
+    "etag": "W/\"80c589a53bb8da4973d2e65f79d1c80b\"",
+    "last_modified": "Mon, 07 Dec 2026 05:01:04 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -15459,7 +15459,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": "\"a1fb62952195bc9f9604399edd5a6a05\"",
     "last_modified": "Sun, 06 Dec 2026 10:25:34 GMT"
   },
@@ -15583,7 +15583,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": "\"a1fb62952195bc9f9604399edd5a6a05\"",
     "last_modified": "Sun, 06 Dec 2026 10:25:34 GMT"
   },
@@ -15602,7 +15602,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-07T04:23:35Z",
+    "last_ok": "2026-12-07T05:22:15Z",
     "etag": null,
     "last_modified": null
   }
