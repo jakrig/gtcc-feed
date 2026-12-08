@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08T15:19:57Z",
+  "updated": "2026-12-08T16:21:54Z",
   "items": [
+    {
+      "title": "Sho Tsuboi joins PREMA Racing for 2027 F2 campaign",
+      "source": "Pit Debrief",
+      "time": "2026-12-08T16:12:41Z",
+      "url": "https://www.pitdebrief.com/post/sho-tsuboi-joins-prema-racing-for-2027-f2-campaign/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "FIA stewards criticised over lengthy wait for Lando Norris penalty verdict",
+      "source": "Crash.net",
+      "time": "2026-12-08T15:45:00Z",
+      "url": "https://www.crash.net/f1/news/1112274/1/fia-stewards-criticised-over-lengthy-wait-lando-norris-penalty-verdict",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Miami GP offers new fan experience options for 2027",
+      "source": "RACER",
+      "time": "2026-12-08T15:36:20Z",
+      "url": "https://racer.com/2026/12/08/miami-gp-offers-new-fan-experience-options-for-2027",
+      "series": [
+        "f1"
+      ],
+      "circuit": "miami",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "George Russell and Sergio Perez exchange explained with concerning social media video",
+      "source": "Motorsport Week",
+      "time": "2026-12-08T15:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/08/george-russell-sergio-perez-dizziness/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Houk to Join Ellahi in No. 2 CSM Aston Martin Vantage GT4 Evo",
       "source": "Sportscar365",
@@ -64,7 +112,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/12/08/corvette-reveals-z06-gt3-r-evo.html",
+          "time": "2026-12-08T14:36:08Z"
+        }
+      ]
     },
     {
       "title": "More Channel 4 F1 hosts share emotional farewell with coverage shake-up confirmed",
@@ -304,6 +358,19 @@
       "also": []
     },
     {
+      "title": "McLaren reshapes Driver Development Programme ahead of 2027 with focus on future F1 talent",
+      "source": "Pit Debrief",
+      "time": "2026-12-08T09:49:00Z",
+      "url": "https://www.pitdebrief.com/post/mclaren-reshapes-driver-development-programme-ahead-of-2027-with-focus-on-future-f1-talent/",
+      "series": [
+        "f1",
+        "wec"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Liam Lawson makes ‘stupid’ admission following F1 Abu Dhabi GP penalty",
       "source": "Motorsport Week",
       "time": "2026-12-08T09:45:26Z",
@@ -349,7 +416,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/ford-and-mclaren-headline-35-car-2027-fia-wec-entry-list/",
+          "time": "2026-12-08T15:36:18Z"
+        }
+      ]
     },
     {
       "title": "F1 star Charles Leclerc's ex-girlfriend makes major career move into politics",
@@ -2037,7 +2110,8 @@
       "time": "2026-12-06T10:37:49Z",
       "url": "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-sprint-race-results-2/",
       "series": [
-        "f2"
+        "f2",
+        "f1"
       ],
       "circuit": null,
       "photo": null,
@@ -2051,6 +2125,11 @@
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/12/06/ugo-ugochukwu-disqualified-from-f2-abu-dhabi-feature-race/",
           "time": "2026-12-06T16:17:46Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/08/motorsport-weeks-2026-f1-abu-dhabi-gp-driver-ratings/",
+          "time": "2026-12-08T16:00:00Z"
         }
       ]
     },
@@ -12181,6 +12260,18 @@
       "also": []
     },
     {
+      "title": "Historic Ayrton Senna Williams F1 car fails to sell at auction",
+      "source": "Motorsport Week",
+      "time": "2026-11-25T10:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/25/historic-ayrton-senna-williams-f1-car-fails-to-sell-at-auction/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Leung To Step Back From WEC In '27",
       "source": "Dailysportscar",
       "time": "2026-11-25T10:11:16Z",
@@ -12504,6 +12595,20 @@
       "also": []
     },
     {
+      "title": "Unconventional Racing targets IMSA and ELMS expansion with Pratt Miller and Nielsen Racing",
+      "source": "Pit Debrief",
+      "time": "2026-11-25T02:20:49Z",
+      "url": "https://www.pitdebrief.com/post/unconventional-racing-targets-imsa-and-elms-expansion-with-pratt-miller-and-nielsen-racing/",
+      "series": [
+        "imsa",
+        "elms",
+        "asian-lms"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Apex Competition confirms two-car McLaren 720S programme for 2027 International GT Open",
       "source": "Pit Debrief",
       "time": "2026-11-25T00:39:01Z",
@@ -12729,68 +12834,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Historic Ayrton Senna Williams F1 car fails to sell at multi-million-dollar auction",
-      "source": "Crash.net",
-      "time": "2026-11-24T16:00:00Z",
-      "url": "https://www.crash.net/f1/news/1110870/1/historic-ayrton-senna-williams-f1-car-fails-sell-multi-million-dollar-auction",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/25/historic-ayrton-senna-williams-f1-car-fails-to-sell-at-auction/",
-          "time": "2026-11-25T10:30:00Z"
-        }
-      ]
-    },
-    {
-      "title": "‘Let’s put Charles in the Haas’: Guenther Steiner’s solution to the Ferrari driver feud",
-      "source": "Motorsport Week",
-      "time": "2026-11-24T15:30:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/24/lets-put-charles-in-the-haas-guenther-steiners-solution-to-the-ferrari-driver-feud/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "10 years of F2: Geoff Spear, Invicta Racing team manager",
-      "source": "Feeder Series",
-      "time": "2026-11-24T15:29:02Z",
-      "url": "https://feederseries.net/2026/11/24/10-years-of-f2-geoff-spear-invicta-racing-team-manager/",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Rao Launches Unconventional Racing With Nielsen, Pratt Miller",
-      "source": "Sportscar365",
-      "time": "2026-11-24T15:22:40Z",
-      "url": "https://sportscar365.com/lemans/elms/rao-launches-unconventional-racing-with-nielsen-pratt-miller/",
-      "series": [
-        "imsa",
-        "elms",
-        "asian-lms"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/unconventional-racing-targets-imsa-and-elms-expansion-with-pratt-miller-and-nielsen-racing/",
-          "time": "2026-11-25T02:20:49Z"
-        }
-      ]
     }
   ],
   "photos": {}
