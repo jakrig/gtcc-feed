@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/imsa/iwsc/tandy-lands-manthey-porsche-gtd-pro-drive-for-enduros/": "2026-12-07T18:03:45Z",
       "https://sportscar365.com/lemans/wec/mclaren-reveals-driver-pairings-for-mcl-hys-debut/": "2026-12-08T09:32:33Z",
       "https://sportscar365.com/lemans/wec/series-reveals-35-strong-entry-list-for-2027/": "2026-12-08T10:18:21Z",
       "https://sportscar365.com/imsa/iwsc/esterson-set-for-return-rll-team-mclaren/": "2026-12-08T12:19:59Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/lemans/wec/corvette-reveals-more-details-about-z06-gt3-r-evo/": "2026-12-08T14:25:34Z",
       "https://sportscar365.substack.com/p/insight-a-year-in-demand-on-the-comeback": "2026-12-08T17:01:32Z",
       "https://sportscar365.com/imsa/iwsc/bourdais-to-join-fittipaldi-in-new-look-jdc-miller-porsche-963-lineup/": "2026-12-08T16:30:02Z",
-      "https://sportscar365.com/imsa/impc/telitz-koch-confirmed-in-riley-toyota-gr-supra-gt4-evo2/": "2026-12-08T18:00:57Z"
+      "https://sportscar365.com/imsa/impc/telitz-koch-confirmed-in-riley-toyota-gr-supra-gt4-evo2/": "2026-12-08T18:00:57Z",
+      "https://sportscar365.com/imsa/iwsc/triarsi-confirms-two-car-ferrari-296-gt3-evo-daytona-effort/": "2026-12-08T21:17:37Z"
     },
     "items": [
+      {
+        "title": "Triarsi Confirms Dual Class Ferrari Effort for Daytona",
+        "source": "Sportscar365",
+        "time": "2026-12-08T21:17:37Z",
+        "url": "https://sportscar365.com/imsa/iwsc/triarsi-confirms-two-car-ferrari-296-gt3-evo-daytona-effort/",
+        "series": [
+          "imsa"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
       {
         "title": "Telitz, Koch Confirmed in Riley Toyota GR Supra GT4 EVO2",
         "source": "Sportscar365",
@@ -1032,10 +1043,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"bb2720ce39ed3233a2502967673d908e\"",
-    "last_modified": "Tue, 08 Dec 2026 18:00:57 GMT"
+    "etag": "W/\"996c625b254b9c62981f7d97deaaf8bc\"",
+    "last_modified": "Tue, 08 Dec 2026 21:34:27 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2123,7 +2134,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2187,7 +2198,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4079,7 +4090,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"37a1f6e43f6b1d1bd77bb454d5aad8c9\"",
     "last_modified": "Tue, 08 Dec 2026 19:57:14 GMT"
@@ -4880,7 +4891,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"7c21de87da7e6cdfcb4cc2ecee1a8810\"",
     "last_modified": "Tue, 08 Dec 2026 16:30:11 GMT"
@@ -5671,7 +5682,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"f4d5788b68f06d8cf6b08741256ad917-gzip\"",
     "last_modified": null
@@ -5966,10 +5977,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 21:19:06 GMT"
+    "last_modified": "Tue, 08 Dec 2026 22:18:20 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6008,10 +6019,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 21:18:44 GMT"
+    "last_modified": "Tue, 08 Dec 2026 22:18:52 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6027,7 +6038,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6080,7 +6091,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -6111,7 +6122,7 @@
         "photo": null
       },
       {
-        "title": "Beganovic reflects on F2 journey and season after P2 in 2026 F2 Abu Dhabi GP Feature Race",
+        "title": "Beganovic reflects on F2 journey and season after P2 in 2026 Abu Dhabi GP Feature Race",
         "source": "Pit Debrief",
         "time": "2026-12-08T18:59:55Z",
         "url": "https://www.pitdebrief.com/post/beganovic-ends-challenging-2026-f2-campaign-on-a-high-with-abu-dhabi-gp-feature-race-podium-do-you-like-this-personality/",
@@ -8113,23 +8124,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "2026 | GTWC Australia | Adelaide | Preview | Schumacher leads five-way title fight into season finale",
-        "source": "Pit Debrief",
-        "time": "2026-11-24T22:12:24Z",
-        "url": "https://www.pitdebrief.com/post/2026-gtwc-australia-adelaide-preview/",
-        "series": [
-          "gtwc-australia"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"a3c121dc9d83b61b715e45184b68bc36\"",
-    "last_modified": "Tue, 08 Dec 2026 21:03:34 GMT"
+    "etag": "\"b2973c5df2911d62e88ef88356ee2393\"",
+    "last_modified": "Tue, 08 Dec 2026 21:37:25 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -8391,7 +8391,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Tue, 08 Dec 2026 18:15:59 GMT"
@@ -8411,7 +8411,7 @@
     },
     "items": [
       {
-        "title": "Slater stars as four Formula 2 stars appears at Formula 1 post-season test",
+        "title": "Slater stars as five F2 drivers get run at Formula 1 post-season test",
         "source": "Formula Scout",
         "time": "2026-12-08T17:05:43Z",
         "url": "https://formulascout.com/slater-stars-as-four-formula-2-stars-appears-at-formula-1-post-season-test/141742",
@@ -8711,10 +8711,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "rules": "f53e591d9470eebd",
-    "etag": "W/\"075b9c431d938204117c719199bd629a\"",
-    "last_modified": "Tue, 08 Dec 2026 17:05:43 GMT"
+    "etag": "W/\"80996bf94119f0e37a1a8e4abdd7731b\"",
+    "last_modified": "Tue, 08 Dec 2026 22:04:56 GMT"
   },
   "crash-btcc": {
     "first_seen": {
@@ -8771,7 +8771,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "etag": "W/\"1796761868-zstd\"",
     "last_modified": "Tue, 08 Dec 2026 20:31:08 GMT"
   },
@@ -10935,14 +10935,13 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "etag": "W/\"1796761815-zstd\"",
     "last_modified": "Tue, 08 Dec 2026 20:30:15 GMT"
   },
   "racefans": {
     "first_seen": {
       "https://www.racefans.net/2026/12/06/hadjar-felt-i-was-slowing-down-the-team-today-after-falling-from-pole-to-eighth/": "2026-12-06T16:14:49Z",
-      "https://www.racefans.net/2026/12/06/yas-marina-win-is-emotional-for-verstappen-after-uncles-death/": "2026-12-06T15:18:50Z",
       "https://www.racefans.net/2026/12/06/red-bull-using-hadjar-to-delay-antonelli-in-pits-was-fair-play-mercedes/": "2026-12-06T17:14:40Z",
       "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-interactive-data-lap-charts-times-and-tyres/": "2026-12-06T16:44:31Z",
       "https://www.racefans.net/2026/12/06/verstappen-is-very-happy-that-i-never-have-to-drive-this-car-again/": "2026-12-06T18:05:26Z",
@@ -10960,7 +10959,8 @@
       "https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/": "2026-12-08T10:36:47Z",
       "https://www.racefans.net/2026/12/08/pictures-hadjar-leads-final-test-of-2026-at-yas-marina/": "2026-12-08T16:42:41Z",
       "https://www.racefans.net/2026/12/08/hamilton-responds-after-musk-disputes-his-claim-children-are-starving-in-gaza/": "2026-12-08T18:58:00Z",
-      "https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/": "2026-12-08T20:27:23Z"
+      "https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/": "2026-12-08T20:27:23Z",
+      "https://www.racefans.net/2026/12/08/spotlight-penske-adds-fourth-car-to-run-herta-in-2027-indianapolis-500/": "2026-12-08T21:35:11Z"
     },
     "items": [
       {
@@ -11008,7 +11008,7 @@
         "photo": null
       },
       {
-        "title": "Social Media: Ella Hakkinen steps up to F1 Academy with McLaren | Brief",
+        "title": "Social Media: Mika Hakkinen’s daughter Ella to race for McLaren in F1 Academy | Brief",
         "source": "RaceFans",
         "time": "2026-12-08T10:36:47Z",
         "url": "https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/",
@@ -12123,13 +12123,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-08T21:18:40Z",
-    "etag": "W/\"94c110227098c2067a017b7733813fc1\"",
-    "last_modified": "Tue, 08 Dec 2026 21:09:00 GMT"
+    "last_ok": "2026-12-08T22:18:50Z",
+    "etag": "W/\"171e38cf4ba9e5ab06b23a69e0083419\"",
+    "last_modified": "Tue, 08 Dec 2026 22:12:40 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1093940/charles-leclerc-ex-charlotte-sine-politics-monaco-election/": "2026-12-08T08:45:00Z",
       "https://www.gpfans.com/en/f1-news/1093919/f1-legend-david-coulthard-theory-ferrari-fix-lewis-hamilton-charles-leclerc-relationship/": "2026-12-08T09:57:00Z",
       "https://www.gpfans.com/en/f1-news/1093942/helmut-marko-toto-wolff-son-jack-prediction-f1/": "2026-12-08T11:27:00Z",
       "https://www.gpfans.com/en/f1-news/1093920/lewis-hamilton-ferrari-f1-title-2026-disappointment-investigation/": "2026-12-08T12:45:00Z",
@@ -12138,9 +12137,21 @@
       "https://www.gpfans.com/en/f1-news/1093972/max-verstappen-gianpiero-lambiase-f1-red-bull-farewell-gift/": "2026-12-08T17:45:00Z",
       "https://www.gpfans.com/en/f1-news/1093984/fernando-alonso-f1-abu-dhabi-grand-prix-2026-cooldown-lap-aston-martin/": "2026-12-08T18:45:00Z",
       "https://www.gpfans.com/en/f1-news/1093983/f1-driver-ratings-2026-kimi-antonelli-max-verstappen-lewis-hamilton/": "2026-12-08T19:58:00Z",
-      "https://www.gpfans.com/en/f1-news/1093988/mclaren-f1-abu-dhabi-grand-prix-2026-result-challenge-f1/": "2026-12-08T20:45:00Z"
+      "https://www.gpfans.com/en/f1-news/1093988/mclaren-f1-abu-dhabi-grand-prix-2026-result-challenge-f1/": "2026-12-08T20:45:00Z",
+      "https://www.gpfans.com/en/f1-news/1093985/ferrari-f1-abu-dhabi-test-2026-hamilton-leclerc-power-unit-issues/": "2026-12-08T21:45:00Z"
     },
     "items": [
+      {
+        "title": "Double trouble for Ferrari as Hamilton and Leclerc hit by new issues",
+        "source": "GPFans",
+        "time": "2026-12-08T21:45:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1093985/ferrari-f1-abu-dhabi-test-2026-hamilton-leclerc-power-unit-issues/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Official: McLaren launch bid to have F1 Abu Dhabi GP result changed",
         "source": "GPFans",
@@ -14417,23 +14428,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 champion now runs a farm with nine sheep and 21 chickens",
-        "source": "GPFans",
-        "time": "2026-11-24T21:45:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093335/f1-world-champion-sebastian-vettel-runs-farm-nine-sheep-21-chickens/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-08T21:18:40Z",
-    "etag": "W/\"6b18740a-1e6e\"",
-    "last_modified": "Tue, 08 Dec 2026 21:18:02 GMT"
+    "last_ok": "2026-12-08T22:18:50Z",
+    "etag": "W/\"6b18821b-1e6f\"",
+    "last_modified": "Tue, 08 Dec 2026 22:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14495,7 +14495,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "etag": null,
     "last_modified": "Mon, 07 Dec 2026 11:34:32 GMT"
   },
@@ -14548,9 +14548,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 21:19:02 GMT"
+    "last_modified": "Tue, 08 Dec 2026 22:19:00 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14623,9 +14623,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 21:19:02 GMT"
+    "last_modified": "Tue, 08 Dec 2026 22:19:00 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14662,9 +14662,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 21:19:02 GMT"
+    "last_modified": "Tue, 08 Dec 2026 22:19:01 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14759,9 +14759,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 21:19:03 GMT"
+    "last_modified": "Tue, 08 Dec 2026 22:19:01 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14790,9 +14790,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 21:19:03 GMT"
+    "last_modified": "Tue, 08 Dec 2026 22:19:01 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -15127,9 +15127,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-08T21:18:40Z",
-    "etag": "W/\"bb2720ce39ed3233a2502967673d908e\"",
-    "last_modified": "Tue, 08 Dec 2026 18:00:57 GMT"
+    "last_ok": "2026-12-08T22:18:50Z",
+    "etag": "W/\"996c625b254b9c62981f7d97deaaf8bc\"",
+    "last_modified": "Tue, 08 Dec 2026 21:34:27 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -15384,9 +15384,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-08T21:18:40Z",
-    "etag": "W/\"10b1442b0c132aa3ef3d6ecbaaafd275\"",
-    "last_modified": "Tue, 08 Dec 2026 21:18:17 GMT"
+    "last_ok": "2026-12-08T22:18:50Z",
+    "etag": "W/\"996c625b254b9c62981f7d97deaaf8bc\"",
+    "last_modified": "Tue, 08 Dec 2026 21:34:27 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -15629,7 +15629,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "etag": "\"7c21de87da7e6cdfcb4cc2ecee1a8810\"",
     "last_modified": "Tue, 08 Dec 2026 16:30:11 GMT"
   },
@@ -15765,7 +15765,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "etag": "\"7c21de87da7e6cdfcb4cc2ecee1a8810\"",
     "last_modified": "Tue, 08 Dec 2026 16:30:11 GMT"
   },
@@ -15784,7 +15784,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-08T21:18:40Z",
+    "last_ok": "2026-12-08T22:18:50Z",
     "etag": null,
     "last_modified": null
   }
