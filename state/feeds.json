@@ -1030,7 +1030,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"1c27e624abea5cf2497eeb6f4fde32e8\"",
     "last_modified": "Mon, 07 Dec 2026 18:15:04 GMT"
@@ -2087,7 +2087,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2162,7 +2162,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "046337ec7127b475",
     "etag": "\"db87a3553602eb69cf0e46900dcfcbde\"",
     "last_modified": "Sun, 06 Dec 2026 19:26:18 GMT"
@@ -4010,7 +4010,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"f2c756ab75626576a5d0bbab84f50d7d\"",
     "last_modified": "Mon, 07 Dec 2026 19:00:00 GMT"
@@ -4019,8 +4019,6 @@
     "first_seen": {
       "https://www.dailysportscar.com/2026/12/05/2027-porsche-factory-drivers-confirmed.html": "2026-12-05T22:02:17Z",
       "https://www.dailysportscar.com/2026/12/05/pietro-delli-guanti-named-2027-porsche-junior.html": "2026-12-05T22:00:41Z",
-      "https://www.dailysportscar.com/2026/12/05/loek-hartog-recognized-at-porsche-night-of-champions.html": "2026-12-05T22:00:38Z",
-      "https://www.dailysportscar.com/2026/12/05/pera-wins-porsche-cup-for-2027.html": "2026-12-05T22:00:24Z",
       "https://www.dailysportscar.com/2026/12/06/team-qatar-steps-up-to-fia-wec-with-iron-lynx.html": "2026-12-06T10:25:34Z",
       "https://www.dailysportscar.com/2026/12/07/martins-joins-aston-martin-thor-team-for-2027-wec.html": "2026-12-07T09:01:15Z",
       "https://www.dailysportscar.com/2026/12/07/wayne-taylor-racing-continues-in-gtd-with-lamborghini-temerario-gt3.html": "2026-12-07T15:16:47Z",
@@ -4028,9 +4026,22 @@
       "https://www.dailysportscar.com/2026/12/07/wright-motorsports-adds-porsche-quartet-for-imsa-endurance-rounds.html": "2026-12-07T16:00:32Z",
       "https://www.dailysportscar.com/2026/12/07/gradient-racing-enters-imsa-endurance-cup-with-altzman-hand-bechtolsheimer.html": "2026-12-07T16:53:07Z",
       "https://www.dailysportscar.com/2026/12/07/manthey-announces-2027-imsa-endurance-cup-activities.html": "2026-12-07T18:12:28Z",
-      "https://www.dailysportscar.com/2026/12/07/hmi-adds-thompson-for-gtd-enduros-mclaughlin-for-rolex-24.html": "2026-12-07T18:00:03Z"
+      "https://www.dailysportscar.com/2026/12/07/hmi-adds-thompson-for-gtd-enduros-mclaughlin-for-rolex-24.html": "2026-12-07T18:00:03Z",
+      "https://www.dailysportscar.com/2026/12/08/mclaren-confirms-hypercar-car-crews-for-2027-fia-wec.html": "2026-12-08T09:19:54Z",
+      "https://www.dailysportscar.com/2026/12/08/garage-56-nascar-added-to-le-mans-ultimate.html": "2026-12-08T08:51:50Z"
     },
     "items": [
+      {
+        "title": "McLaren Confirms Hypercar Car Crews For 2027 FIA WEC",
+        "source": "Dailysportscar",
+        "time": "2026-12-08T09:19:54Z",
+        "url": "https://www.dailysportscar.com/2026/12/08/mclaren-confirms-hypercar-car-crews-for-2027-fia-wec.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Manthey Announces 2027 IMSA Endurance Cup Activities",
         "source": "Dailysportscar",
@@ -4764,40 +4775,15 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ford Debuts Updated Hypercar Engine At Maiden Endurance Test",
-        "source": "Dailysportscar",
-        "time": "2026-11-24T08:02:04Z",
-        "url": "https://www.dailysportscar.com/2026/11/24/ford-debuts-updated-hypercar-engine-at-very-successful-maiden-endurance-test.html",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Apex Competition Makes GT3 Step With McLaren",
-        "source": "Dailysportscar",
-        "time": "2026-11-24T07:22:25Z",
-        "url": "https://www.dailysportscar.com/2026/11/24/apex-competition-makes-gt3-step-with-mclaren.html",
-        "series": [
-          "gt-open"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"acbad29d806c5fb3c1410a989f3cfef7\"",
-    "last_modified": "Mon, 07 Dec 2026 23:10:12 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-08T08:23:48Z"
+    "etag": "\"de9aa62ac9dc25458cc4e19982a50274\"",
+    "last_modified": "Tue, 08 Dec 2026 09:19:54 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/motorsport-news-2027-aussie-racing-cars-calendar-revealed-sydney-motorsport-park-50k-super-enduro-cash-prize-details/": "2026-12-07T22:09:18Z",
       "https://speedcafe.com/asbk-news-2026-australian-superbikes-championship-round-three-photos-one-raceway/": "2026-12-07T23:16:22Z",
       "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-brodie-kostecki-george-commins-engineer-change-details-comments/": "2026-12-07T23:58:33Z",
       "https://speedcafe.com/f1-news-2026-aston-martin-mike-krack-departure-why-reason-jonathan-wheatley-rumour-latest-update/": "2026-12-07T23:48:41Z",
@@ -4806,7 +4792,8 @@
       "https://speedcafe.com/motorsport-news-2026-arise-racing-enters-monochrome-gt4-australia-porsche-911-drivers-details/": "2026-12-08T03:13:35Z",
       "https://speedcafe.com/supercars-news-2026-craig-lowndes-touring-car-masters-holden-a9x-torana-entry-2027-details/": "2026-12-08T05:00:32Z",
       "https://speedcafe.com/motorsport-news-2027-monochrome-gt4-australia-glenn-nirwan-solo-entry-new-porsche-911-details/": "2026-12-08T06:00:48Z",
-      "https://speedcafe.com/nascar-news-2026-cup-series-ty-gibbs-on-supercars-walkinshaw-twg-racing-video-interview-ambition-aspiration/": "2026-12-08T05:59:14Z"
+      "https://speedcafe.com/nascar-news-2026-cup-series-ty-gibbs-on-supercars-walkinshaw-twg-racing-video-interview-ambition-aspiration/": "2026-12-08T05:59:14Z",
+      "https://speedcafe.com/supercars-news-nascar-star-ty-gibbs-reaction-gen3-toyota-supra-laps-sydney-motorsport-park-details/": "2026-12-08T08:31:58Z"
     },
     "items": [
       {
@@ -5570,9 +5557,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"e604fa1373b4fcecd18e668d84a3eed3-gzip\"",
+    "etag": "W/\"a5bc1178b8165b6bc2775e12e87c76a8-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5865,10 +5852,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 08:24:03 GMT"
+    "last_modified": "Tue, 08 Dec 2026 09:21:51 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5907,10 +5894,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 08:23:51 GMT"
+    "last_modified": "Tue, 08 Dec 2026 09:21:32 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5926,7 +5913,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5979,7 +5966,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -8024,7 +8011,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"5efc334b08e8128e541ca0b271b3b5d3\"",
     "last_modified": "Tue, 08 Dec 2026 02:07:50 GMT"
@@ -8300,7 +8287,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Tue, 08 Dec 2026 02:31:00 GMT"
@@ -8630,7 +8617,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"6f62d7c07711c02225c17eee78502cad\"",
     "last_modified": "Mon, 07 Dec 2026 17:09:41 GMT"
@@ -8690,9 +8677,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-08T08:23:48Z",
-    "etag": "W/\"1796708778-zstd\"",
-    "last_modified": "Tue, 08 Dec 2026 05:46:18 GMT"
+    "last_ok": "2026-12-08T09:21:27Z",
+    "etag": "W/\"1796721500-zstd\"",
+    "last_modified": "Tue, 08 Dec 2026 09:18:20 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -8751,7 +8738,7 @@
       {
         "title": "Who is driving in F1's post-season Abu Dhabi test - and why Max Verstappen isn’t",
         "source": "Crash.net",
-        "time": "2026-12-07T16:40:00Z",
+        "time": "2026-12-08T09:00:00Z",
         "url": "https://www.crash.net/f1/news/1112255/1/who-driving-f1s-post-season-abu-dhabi-test-and-why-max-verstappen-isnt",
         "series": [
           "f1"
@@ -10843,9 +10830,9 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-08T08:23:48Z",
-    "etag": "W/\"1796708772-zstd\"",
-    "last_modified": "Tue, 08 Dec 2026 05:46:12 GMT"
+    "last_ok": "2026-12-08T09:21:27Z",
+    "etag": "W/\"1796721499-zstd\"",
+    "last_modified": "Tue, 08 Dec 2026 09:18:19 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -11986,15 +11973,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "etag": "W/\"7cb13d72815c3e3df1d459ce0b817337\"",
-    "last_modified": "Tue, 08 Dec 2026 06:58:36 GMT",
-    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-    "stale_since": "2026-12-08T08:23:48Z"
+    "last_modified": "Tue, 08 Dec 2026 06:58:36 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1093933/oscar-piastri-explodes-untelevised-mclaren-team-radio-abu-dhabi-grand-prix/": "2026-12-07T15:15:00Z",
       "https://www.gpfans.com/en/f1-news/1093939/kim-kardashian-lewis-hamilton-f1-analysis/": "2026-12-07T16:56:00Z",
       "https://www.gpfans.com/en/f1-news/1093820/f1-lewis-hamilton-ferrari-charles-leclerc-2027-rules-of-engagement-problem-flaw/": "2026-12-07T17:45:00Z",
       "https://www.gpfans.com/en/f1-news/1093924/charles-leclerc-ferrari-f1-family-move-maranello-commitment-2027/": "2026-12-07T19:45:00Z",
@@ -12003,9 +11987,21 @@
       "https://www.gpfans.com/en/f1-news/1093938/f1-star-ollie-bearman-bizarre-abu-dhabi-yacht-encounter/": "2026-12-07T21:45:00Z",
       "https://www.gpfans.com/en/f1-news/1093943/channel-4-f1-end-of-era-billy-monger-emotional-goodbye/": "2026-12-08T07:15:00Z",
       "https://www.gpfans.com/en/f1-news/1093941/f1-news-today-charles-leclerc-move-confirmed-aston-martin-make-major-change/": "2026-12-08T06:30:00Z",
-      "https://www.gpfans.com/en/f1-news/1093937/lewis-hamilton-ice-cold-message-f1-ferrari-boss-fred-vasseur-abu-dhabi-grand-prix/": "2026-12-08T07:58:00Z"
+      "https://www.gpfans.com/en/f1-news/1093937/lewis-hamilton-ice-cold-message-f1-ferrari-boss-fred-vasseur-abu-dhabi-grand-prix/": "2026-12-08T07:58:00Z",
+      "https://www.gpfans.com/en/f1-news/1093940/charles-leclerc-ex-charlotte-sine-politics-monaco-election/": "2026-12-08T08:45:00Z"
     },
     "items": [
+      {
+        "title": "F1 star Charles Leclerc's ex-girlfriend makes major career move into politics",
+        "source": "GPFans",
+        "time": "2026-12-08T08:45:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1093940/charles-leclerc-ex-charlotte-sine-politics-monaco-election/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "'It doesn't bother me at all' - Lewis Hamilton sends ice-cold message to Ferrari boss",
         "source": "GPFans",
@@ -14271,23 +14267,12 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "FIA announces penalty verdict as F1 star punished eight days before next race",
-        "source": "GPFans",
-        "time": "2026-11-24T08:45:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093293/f1-fia-penalty-verdict-grid-drop-sergio-perez-las-vegas-qatar-grand-prix/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-08T08:23:48Z",
-    "etag": "W/\"6b17be66-1fa6\"",
-    "last_modified": "Tue, 08 Dec 2026 08:23:02 GMT"
+    "last_ok": "2026-12-08T09:21:27Z",
+    "etag": "W/\"6b17cbff-1f3d\"",
+    "last_modified": "Tue, 08 Dec 2026 09:21:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14349,7 +14334,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "etag": null,
     "last_modified": "Mon, 07 Dec 2026 11:34:37 GMT"
   },
@@ -14402,9 +14387,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 08:24:00 GMT"
+    "last_modified": "Tue, 08 Dec 2026 09:21:45 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14488,9 +14473,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 08:24:00 GMT"
+    "last_modified": "Tue, 08 Dec 2026 09:21:46 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14527,9 +14512,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 08:24:01 GMT"
+    "last_modified": "Tue, 08 Dec 2026 09:21:46 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14624,9 +14609,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 08:24:01 GMT"
+    "last_modified": "Tue, 08 Dec 2026 09:21:47 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14655,9 +14640,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 08:24:02 GMT"
+    "last_modified": "Tue, 08 Dec 2026 09:21:47 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14990,7 +14975,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "etag": "W/\"1c27e624abea5cf2497eeb6f4fde32e8\"",
     "last_modified": "Mon, 07 Dec 2026 18:15:04 GMT"
   },
@@ -15244,14 +15229,13 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "etag": "W/\"1c27e624abea5cf2497eeb6f4fde32e8\"",
     "last_modified": "Mon, 07 Dec 2026 18:15:04 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
       "https://www.dailysportscar.com/2026/12/01/inside-the-ford-gt41-launch-part-1-the-field-trip.html": "2026-12-01T14:30:41Z",
-      "https://www.dailysportscar.com/2026/11/30/first-four-drivers-revealed-for-tf-sport-title-defence.html": "2026-11-30T17:15:42Z",
       "https://www.dailysportscar.com/2026/12/03/is-signatech-genesis-bound.html": "2026-12-03T09:42:24Z",
       "https://www.dailysportscar.com/2026/12/03/inside-the-ford-gt41-launch-part-2-what-theyre-saying.html": "2026-12-03T15:01:02Z",
       "https://www.dailysportscar.com/2026/12/04/2027-ferrari-hypercar-named-499-p2.html": "2026-12-04T11:12:25Z",
@@ -15261,9 +15245,21 @@
       "https://www.dailysportscar.com/2026/12/05/mcintosh-thompson-to-return-to-wrt-bmw-in-2027.html": "2026-12-05T15:50:14Z",
       "https://www.dailysportscar.com/2026/12/05/pera-wins-porsche-cup-for-2027.html": "2026-12-05T22:00:24Z",
       "https://www.dailysportscar.com/2026/12/06/team-qatar-steps-up-to-fia-wec-with-iron-lynx.html": "2026-12-06T10:25:34Z",
-      "https://www.dailysportscar.com/2026/12/07/martins-joins-aston-martin-thor-team-for-2027-wec.html": "2026-12-07T09:01:15Z"
+      "https://www.dailysportscar.com/2026/12/07/martins-joins-aston-martin-thor-team-for-2027-wec.html": "2026-12-07T09:01:15Z",
+      "https://www.dailysportscar.com/2026/12/08/mclaren-confirms-hypercar-car-crews-for-2027-fia-wec.html": "2026-12-08T09:19:54Z"
     },
     "items": [
+      {
+        "title": "McLaren Confirms Hypercar Car Crews For 2027 FIA WEC",
+        "source": "Dailysportscar",
+        "time": "2026-12-08T09:19:54Z",
+        "url": "https://www.dailysportscar.com/2026/12/08/mclaren-confirms-hypercar-car-crews-for-2027-fia-wec.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Martins Joins Aston Martin THOR Team For 2027 WEC",
         "source": "Dailysportscar",
@@ -15441,25 +15437,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ford Debuts Updated Hypercar Engine At Maiden Endurance Test",
-        "source": "Dailysportscar",
-        "time": "2026-11-24T08:02:04Z",
-        "url": "https://www.dailysportscar.com/2026/11/24/ford-debuts-updated-hypercar-engine-at-very-successful-maiden-endurance-test.html",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-08T07:20:29Z",
-    "etag": "\"acbad29d806c5fb3c1410a989f3cfef7\"",
-    "last_modified": "Mon, 07 Dec 2026 23:10:12 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-08T08:23:48Z"
+    "last_ok": "2026-12-08T09:21:27Z",
+    "etag": "\"de9aa62ac9dc25458cc4e19982a50274\"",
+    "last_modified": "Tue, 08 Dec 2026 09:19:54 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -15581,11 +15564,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-08T07:20:29Z",
-    "etag": "\"acbad29d806c5fb3c1410a989f3cfef7\"",
-    "last_modified": "Mon, 07 Dec 2026 23:10:12 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-08T08:23:48Z"
+    "last_ok": "2026-12-08T09:21:27Z",
+    "etag": "\"de9aa62ac9dc25458cc4e19982a50274\"",
+    "last_modified": "Tue, 08 Dec 2026 09:19:54 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -15602,7 +15583,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-08T08:23:48Z",
+    "last_ok": "2026-12-08T09:21:27Z",
     "etag": null,
     "last_modified": null
   }
