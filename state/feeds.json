@@ -1030,7 +1030,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"1c27e624abea5cf2497eeb6f4fde32e8\"",
     "last_modified": "Mon, 07 Dec 2026 18:15:04 GMT"
@@ -2087,7 +2087,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2162,7 +2162,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "046337ec7127b475",
     "etag": "\"db87a3553602eb69cf0e46900dcfcbde\"",
     "last_modified": "Sun, 06 Dec 2026 19:26:18 GMT"
@@ -4010,7 +4010,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"f2c756ab75626576a5d0bbab84f50d7d\"",
     "last_modified": "Mon, 07 Dec 2026 19:00:00 GMT"
@@ -4791,7 +4791,9 @@
     "last_ok": "2026-12-08T07:20:29Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"acbad29d806c5fb3c1410a989f3cfef7\"",
-    "last_modified": "Mon, 07 Dec 2026 23:10:12 GMT"
+    "last_modified": "Mon, 07 Dec 2026 23:10:12 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-08T08:23:48Z"
   },
   "speedcafe": {
     "first_seen": {
@@ -5568,7 +5570,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"e604fa1373b4fcecd18e668d84a3eed3-gzip\"",
     "last_modified": null
@@ -5863,10 +5865,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 07:18:44 GMT"
+    "last_modified": "Tue, 08 Dec 2026 08:24:03 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5905,10 +5907,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 07:20:33 GMT"
+    "last_modified": "Tue, 08 Dec 2026 08:23:51 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5924,7 +5926,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5977,7 +5979,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -8022,7 +8024,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"5efc334b08e8128e541ca0b271b3b5d3\"",
     "last_modified": "Tue, 08 Dec 2026 02:07:50 GMT"
@@ -8298,7 +8300,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Tue, 08 Dec 2026 02:31:00 GMT"
@@ -8628,7 +8630,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"6f62d7c07711c02225c17eee78502cad\"",
     "last_modified": "Mon, 07 Dec 2026 17:09:41 GMT"
@@ -8688,7 +8690,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "etag": "W/\"1796708778-zstd\"",
     "last_modified": "Tue, 08 Dec 2026 05:46:18 GMT"
   },
@@ -10841,7 +10843,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "etag": "W/\"1796708772-zstd\"",
     "last_modified": "Tue, 08 Dec 2026 05:46:12 GMT"
   },
@@ -11986,11 +11988,12 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-08T07:20:29Z",
     "etag": "W/\"7cb13d72815c3e3df1d459ce0b817337\"",
-    "last_modified": "Tue, 08 Dec 2026 06:58:36 GMT"
+    "last_modified": "Tue, 08 Dec 2026 06:58:36 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-08T08:23:48Z"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1093926/isack-hadjar-awkward-red-bull-celebration-moment-goes-viral-abu-dhabi-grand-prix/": "2026-12-07T13:30:00Z",
       "https://www.gpfans.com/en/f1-news/1093933/oscar-piastri-explodes-untelevised-mclaren-team-radio-abu-dhabi-grand-prix/": "2026-12-07T15:15:00Z",
       "https://www.gpfans.com/en/f1-news/1093939/kim-kardashian-lewis-hamilton-f1-analysis/": "2026-12-07T16:56:00Z",
       "https://www.gpfans.com/en/f1-news/1093820/f1-lewis-hamilton-ferrari-charles-leclerc-2027-rules-of-engagement-problem-flaw/": "2026-12-07T17:45:00Z",
@@ -11999,9 +12002,21 @@
       "https://www.gpfans.com/en/f1-news/1093929/max-verstappen-f1-baby-number-2-girl-or-boy/": "2026-12-07T20:45:00Z",
       "https://www.gpfans.com/en/f1-news/1093938/f1-star-ollie-bearman-bizarre-abu-dhabi-yacht-encounter/": "2026-12-07T21:45:00Z",
       "https://www.gpfans.com/en/f1-news/1093943/channel-4-f1-end-of-era-billy-monger-emotional-goodbye/": "2026-12-08T07:15:00Z",
-      "https://www.gpfans.com/en/f1-news/1093941/f1-news-today-charles-leclerc-move-confirmed-aston-martin-make-major-change/": "2026-12-08T06:30:00Z"
+      "https://www.gpfans.com/en/f1-news/1093941/f1-news-today-charles-leclerc-move-confirmed-aston-martin-make-major-change/": "2026-12-08T06:30:00Z",
+      "https://www.gpfans.com/en/f1-news/1093937/lewis-hamilton-ice-cold-message-f1-ferrari-boss-fred-vasseur-abu-dhabi-grand-prix/": "2026-12-08T07:58:00Z"
     },
     "items": [
+      {
+        "title": "'It doesn't bother me at all' - Lewis Hamilton sends ice-cold message to Ferrari boss",
+        "source": "GPFans",
+        "time": "2026-12-08T07:58:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1093937/lewis-hamilton-ice-cold-message-f1-ferrari-boss-fred-vasseur-abu-dhabi-grand-prix/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Channel 4 F1 star bids tearful goodbye as UK fans face end of a TV era",
         "source": "GPFans",
@@ -14267,23 +14282,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lewis Hamilton makes stunning claim after Ferrari No. 1 snub",
-        "source": "GPFans",
-        "time": "2026-11-24T07:57:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093308/f1-lewis-hamilton-ferrari-claim-championship-kimi-antonelli/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-08T07:20:29Z",
-    "etag": "W/\"6b17afa3-1f78\"",
-    "last_modified": "Tue, 08 Dec 2026 07:20:03 GMT"
+    "last_ok": "2026-12-08T08:23:48Z",
+    "etag": "W/\"6b17be66-1fa6\"",
+    "last_modified": "Tue, 08 Dec 2026 08:23:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14345,7 +14349,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "etag": null,
     "last_modified": "Mon, 07 Dec 2026 11:34:37 GMT"
   },
@@ -14398,9 +14402,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 07:20:47 GMT"
+    "last_modified": "Tue, 08 Dec 2026 08:24:00 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14484,9 +14488,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 07:20:48 GMT"
+    "last_modified": "Tue, 08 Dec 2026 08:24:00 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14523,9 +14527,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 07:20:48 GMT"
+    "last_modified": "Tue, 08 Dec 2026 08:24:01 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14620,9 +14624,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 07:20:49 GMT"
+    "last_modified": "Tue, 08 Dec 2026 08:24:01 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14651,9 +14655,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "etag": null,
-    "last_modified": "Tue, 08 Dec 2026 07:20:49 GMT"
+    "last_modified": "Tue, 08 Dec 2026 08:24:02 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14986,7 +14990,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "etag": "W/\"1c27e624abea5cf2497eeb6f4fde32e8\"",
     "last_modified": "Mon, 07 Dec 2026 18:15:04 GMT"
   },
@@ -15240,7 +15244,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "etag": "W/\"1c27e624abea5cf2497eeb6f4fde32e8\"",
     "last_modified": "Mon, 07 Dec 2026 18:15:04 GMT"
   },
@@ -15453,7 +15457,9 @@
     "rules": "b0d5d3eafe211014",
     "last_ok": "2026-12-08T07:20:29Z",
     "etag": "\"acbad29d806c5fb3c1410a989f3cfef7\"",
-    "last_modified": "Mon, 07 Dec 2026 23:10:12 GMT"
+    "last_modified": "Mon, 07 Dec 2026 23:10:12 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-08T08:23:48Z"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -15577,7 +15583,9 @@
     "rules": "55fabf85b73d2f41",
     "last_ok": "2026-12-08T07:20:29Z",
     "etag": "\"acbad29d806c5fb3c1410a989f3cfef7\"",
-    "last_modified": "Mon, 07 Dec 2026 23:10:12 GMT"
+    "last_modified": "Mon, 07 Dec 2026 23:10:12 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-08T08:23:48Z"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -15594,7 +15602,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-08T07:20:29Z",
+    "last_ok": "2026-12-08T08:23:48Z",
     "etag": null,
     "last_modified": null
   }
