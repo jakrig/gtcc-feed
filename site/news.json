@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09T19:19:20Z",
+  "updated": "2026-12-09T20:22:01Z",
   "items": [
+    {
+      "title": "Daytona Sanctioned Test, Wednesday Prototype Notebook",
+      "source": "Dailysportscar",
+      "time": "2026-12-09T19:01:40Z",
+      "url": "https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-prototype-notebook.html",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Daytona Sanctioned Test, Wednesday GT Notebook",
+      "source": "Dailysportscar",
+      "time": "2026-12-09T19:00:45Z",
+      "url": "https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-gt-notebook.html",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
     {
       "title": "F1 2026: The most unforgettable season to forget",
       "source": "Motorsport Week",
@@ -1927,7 +1951,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094021/f1-lewis-hamilton-elon-musk-criticism-instagram-response/",
+          "time": "2026-12-09T19:55:00Z"
+        }
+      ]
     },
     {
       "title": "“Stop telling me useless s*** and put me in front”: Piastri urged McLaren to swap places | Formula 1",
@@ -12784,30 +12814,6 @@
           "time": "2026-11-26T15:30:00Z"
         }
       ]
-    },
-    {
-      "title": "Ferrari told either Hamilton or Leclerc MUST GO after explosive feud",
-      "source": "GPFans",
-      "time": "2026-11-25T19:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093362/ferrari-f1-lewis-hamilton-vs-charles-leclerc-rivalry-one-must-go/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Nael links up with Red Bull junior team and moves up to F2 with Campos",
-      "source": "Formula Scout",
-      "time": "2026-11-25T19:23:09Z",
-      "url": "https://formulascout.com/nael-links-up-with-red-bull-junior-team-and-joins-campos-for-2027-f2-season/141431",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
