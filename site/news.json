@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10T12:31:05Z",
+  "updated": "2026-12-10T13:24:13Z",
   "items": [
+    {
+      "title": "The tech behind Cadillac's title-winning LMDh program",
+      "source": "RACER",
+      "time": "2026-12-10T13:00:00Z",
+      "url": "https://racer.com/2026/12/09/the-tech-behind-cadillac-s-title-winning-lmdh-program",
+      "series": [
+        "imsa"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Leclerc explains why Ferrari ordered a swap at the 2026 F1 Abu Dhabi GP",
+      "source": "Pit Debrief",
+      "time": "2026-12-10T12:34:03Z",
+      "url": "https://www.pitdebrief.com/post/leclerc-explains-why-ferrari-ordered-a-swap-at-the-2026-f1-abu-dhabi-gp/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Oscar Piastri demanded McLaren “get me in front” of Lando Norris in unheard Abu Dhabi radio exchange",
+      "source": "Crash.net",
+      "time": "2026-12-10T12:30:00Z",
+      "url": "https://www.crash.net/f1/news/1112310/1/oscar-piastri-demanded-mclaren-get-me-front-lando-norris-unheard-abu-dhabi-radio",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Lone Star Taking Lessons from Indy 8H for Verstappen Entry",
+      "source": "Sportscar365",
+      "time": "2026-12-10T12:27:09Z",
+      "url": "https://sportscar365.com/imsa/iwsc/lone-star-taking-lessons-from-indy-8h-for-verstappen-entry/",
+      "series": [
+        "imsa"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Pirelli Named Tire Provider for New Temerario Super Trofeo",
       "source": "Sportscar365",
@@ -645,6 +693,11 @@
           "source": "Speedcafe",
           "url": "https://speedcafe.com/f1-news-2026-max-verstappen-daytona-24-hours-livery-red-bull-can-photos-images/",
           "time": "2026-12-10T00:25:31Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094065/f1-max-verstappen-daytona-24-hours-livery-red-bull-2005-mercedes/",
+          "time": "2026-12-10T12:57:00Z"
         }
       ]
     },
@@ -733,6 +786,24 @@
       ]
     },
     {
+      "title": "GR GT3 Appears At IMSA Sanctioned Test",
+      "source": "Dailysportscar",
+      "time": "2026-12-09T13:57:58Z",
+      "url": "https://www.dailysportscar.com/2026/12/09/gr-gt3-appears-at-imsa-sanctioned-test.html",
+      "series": [
+        "imsa"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/photography/check-out-first-photos-as-teams-unload-for-daytona-test/",
+          "time": "2026-12-09T20:00:01Z"
+        }
+      ]
+    },
+    {
       "title": "Updated Aston Martin Valkyrie AMR-LMH Unloads At Daytona",
       "source": "Dailysportscar",
       "time": "2026-12-09T13:55:54Z",
@@ -755,24 +826,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Check Out First Photos as Teams Unload for IMSA Sanctioned Test",
-      "source": "Sportscar365",
-      "time": "2026-12-09T13:30:01Z",
-      "url": "https://sportscar365.com/photography/check-out-first-photos-as-teams-unload-for-daytona-test/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/12/09/gr-gt3-appears-at-imsa-sanctioned-test.html",
-          "time": "2026-12-09T13:57:58Z"
-        }
-      ]
     },
     {
       "title": "Komatsu thrilled as Haas F1 hold off Audi for P7 in the Constructors’ at Abu Dhabi GP",
@@ -12947,30 +13000,6 @@
           "time": "2026-11-27T15:17:54Z"
         }
       ]
-    },
-    {
-      "title": "Lewis Hamilton backed by Fernando Alonso over burning F1 issue",
-      "source": "GPFans",
-      "time": "2026-11-26T12:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093346/f1-lewis-hamilton-fernando-alonso-retirement-aston-martin-young-drivers/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Will Buxton questions if Ferrari should sack ‘golden child’ Charles Leclerc",
-      "source": "Crash.net",
-      "time": "2026-11-26T12:32:55Z",
-      "url": "https://www.crash.net/f1/news/1110901/1/will-buxton-questions-if-ferrari-should-sack-golden-child-charles-leclerc",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
