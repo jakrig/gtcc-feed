@@ -1075,7 +1075,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"2d8bfc31756dde3371fdc728f9e24cc8\"",
     "last_modified": "Thu, 10 Dec 2026 19:05:48 GMT"
@@ -2165,7 +2165,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2229,7 +2229,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4099,7 +4099,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"5d6cb29e30e61fbe4800b56d209a58a3\"",
     "last_modified": "Thu, 10 Dec 2026 18:02:38 GMT"
@@ -4107,7 +4107,6 @@
   "dailysportscar": {
     "first_seen": {
       "https://www.dailysportscar.com/2026/12/09/harper-on-mission-to-pay-back-deliver-after-gtp-promotion.html": "2026-12-09T14:05:20Z",
-      "https://www.dailysportscar.com/2026/12/09/gr-gt3-appears-at-imsa-sanctioned-test.html": "2026-12-09T13:57:58Z",
       "https://www.dailysportscar.com/2026/12/09/thiim-joins-car-blanche-for-rolex-24.html": "2026-12-09T16:22:26Z",
       "https://www.dailysportscar.com/2026/12/09/verstappen-racing-livery-revealed-at-daytona.html": "2026-12-09T15:55:18Z",
       "https://www.dailysportscar.com/2026/12/09/hanley-returns-to-2-united-crew-for-rolex-24.html": "2026-12-09T16:30:30Z",
@@ -4117,9 +4116,21 @@
       "https://www.dailysportscar.com/2026/12/10/double-tt-racing-commits-ferrari-to-2027-gt-open-campaign.html": "2026-12-10T10:36:59Z",
       "https://www.dailysportscar.com/2026/12/10/fia-approves-2030-hypercar-concept-at-wmsc-meeting.html": "2026-12-10T11:35:37Z",
       "https://www.dailysportscar.com/2026/12/10/penske-porsches-lead-opening-test-session-at-daytona.html": "2026-12-10T17:58:28Z",
-      "https://www.dailysportscar.com/2026/12/10/millroy-back-behind-the-wheel-for-the-first-time-since-shanghai-accident.html": "2026-12-10T20:21:51Z"
+      "https://www.dailysportscar.com/2026/12/10/millroy-back-behind-the-wheel-for-the-first-time-since-shanghai-accident.html": "2026-12-10T20:21:51Z",
+      "https://www.dailysportscar.com/2026/12/11/cadillac-locks-out-top-three-in-second-session.html": "2026-12-10T23:02:19Z"
     },
     "items": [
+      {
+        "title": "Cadillac Locks Out Top Three In Second Session",
+        "source": "Dailysportscar",
+        "time": "2026-12-10T23:02:19Z",
+        "url": "https://www.dailysportscar.com/2026/12/11/cadillac-locks-out-top-three-in-second-session.html",
+        "series": [
+          "imsa"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Millroy Back Behind The Wheel For The First Time Since Shanghai Accident",
         "source": "Dailysportscar",
@@ -4966,15 +4977,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"4f62355863bf250076af2c0ed4845df6\"",
-    "last_modified": "Thu, 10 Dec 2026 21:01:58 GMT"
+    "etag": "\"98cf278a07c0eaf9d9718ea6ac3a5405\"",
+    "last_modified": "Thu, 10 Dec 2026 23:02:19 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/supercars-news-2026-broc-feeney-triple-eight-nascar-replacement-driver-search-2028-silly-season/": "2026-12-10T03:06:44Z",
-      "https://speedcafe.com/motorsport-news-2026-muscle-car-masters-new-date-sydney-motorsport-park-2027/": "2026-12-10T04:49:58Z",
       "https://speedcafe.com/motorsport-news-2026-aussie-racing-cars-dash-for-cash-sydney-liam-carr-winner-reuben-goodall-penalty-upheld-details/": "2026-12-10T06:30:58Z",
       "https://speedcafe.com/supercars-news-2026-winton-motors-raceway-post-season-testing-evaluation/": "2026-12-10T06:30:27Z",
       "https://speedcafe.com/motorsport-news-2026-gt4-australia-emily-cacaviello-entry-eric-ebert-details-comments-2027/": "2026-12-10T06:12:36Z",
@@ -4982,7 +4991,9 @@
       "https://speedcafe.com/motorsport-news-2026-queensland-raceway-new-alternate-layout-extension-earthworks-details-ipswich/": "2026-12-10T18:55:07Z",
       "https://speedcafe.com/f1-news-2026-aston-martin-signs-jonathan-wheatley-team-principal-announcement-comments-reaction-details/": "2026-12-10T19:46:52Z",
       "https://speedcafe.com/supercars-news-2026-documentary-road-to-glory-season-two-trailer-released-adelaide-finals-series/": "2026-12-10T20:43:12Z",
-      "https://speedcafe.com/motorsport-news-2026-trans-am-cup-ta2-muscle-car-series-2027-calendar-details/": "2026-12-10T20:23:09Z"
+      "https://speedcafe.com/motorsport-news-2026-trans-am-cup-ta2-muscle-car-series-2027-calendar-details/": "2026-12-10T20:23:09Z",
+      "https://speedcafe.com/supercars-news-2026-grove-racing-snap-on-tools-mcgrath-foundation-socket-to-cancer-fundraising-goal-achieved-details/": "2026-12-10T23:14:44Z",
+      "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-new-chief-executive-officer-ceo-pirtek-stephen-dutton-ryan-story-comments/": "2026-12-10T23:00:17Z"
     },
     "items": [
       {
@@ -5802,9 +5813,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"96a8bb9fc5655ea84f194740aa5d5266-gzip\"",
+    "etag": "W/\"ca337e7e40a6d78b0c4e5cb7ed67902d-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -6031,10 +6042,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 22:23:20 GMT"
+    "last_modified": "Thu, 10 Dec 2026 23:21:41 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6073,10 +6084,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 22:22:21 GMT"
+    "last_modified": "Thu, 10 Dec 2026 23:22:41 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6092,7 +6103,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6134,23 +6145,23 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
   },
   "pitdebrief": {
     "first_seen": {
-      "https://www.pitdebrief.com/post/ferraris-vasseur-disagrees-with-assessment-of-late-2026-f1-season-pace-struggles-following-abu-dhabi-gp/": "2026-12-09T20:30:49Z",
-      "https://www.pitdebrief.com/post/verstappen-nasr-and-zilisch-headline-61-car-2027-rolex-24-at-daytona-entry-list/": "2026-12-09T22:07:40Z",
-      "https://www.pitdebrief.com/post/which-f3-drivers-improved-the-most-during-the-second-half-of-2026/": "2026-12-10T10:00:00Z",
       "https://www.pitdebrief.com/post/leclerc-explains-why-ferrari-ordered-a-swap-at-the-2026-f1-abu-dhabi-gp/": "2026-12-10T12:34:03Z",
       "https://www.pitdebrief.com/post/fia-tightens-young-driver-regulations-and-confirms-2027-karting-world-cup-in-uzbekistan/": "2026-12-10T13:16:00Z",
       "https://www.pitdebrief.com/post/fia-outlines-further-technical-details-for-2030-wec-hypercar-regulations/": "2026-12-10T12:13:00Z",
       "https://www.pitdebrief.com/post/lord-speaks-on-mercedes-understanding-of-w17-upgrades-after-2026-f1-abu-dhabi-gp/": "2026-12-10T15:00:00Z",
       "https://www.pitdebrief.com/post/montoya-mercedes-the-most-fair-f1-team-with-both-drivers/": "2026-12-10T16:12:36Z",
       "https://www.pitdebrief.com/post/jonathan-wheatley-appointed-aston-martin-f1-team-principal/": "2026-12-10T16:40:00Z",
-      "https://www.pitdebrief.com/post/scott-kin-lindblom-joins-van-amersfoort-racing-for-2027-frec-season/": "2026-12-10T10:00:00Z"
+      "https://www.pitdebrief.com/post/kenzo-craigie-steps-up-to-frec-with-r-ace-gp-for-2027/": "2026-12-10T17:00:00Z",
+      "https://www.pitdebrief.com/post/rahim-alibhai-switches-to-rpm-for-2027-frec-campaign/": "2026-12-10T17:00:00Z",
+      "https://www.pitdebrief.com/post/elite-motorsport-confirms-john-odonnell-for-gb4-and-copa-del-sol-campaigns/": "2026-12-10T14:00:00Z",
+      "https://www.pitdebrief.com/post/alfons-miettinen-joins-cram-motorsport-for-2027-f4-germany-season/": "2026-12-10T11:14:00Z"
     },
     "items": [
       {
@@ -8165,23 +8176,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Piastri hopes to carry Las Vegas momentum into 2026 F1 Qatar GP",
-        "source": "Pit Debrief",
-        "time": "2026-11-26T23:07:28Z",
-        "url": "https://www.pitdebrief.com/post/piastri-hopes-to-carry-las-vegas-momentum-into-2026-f1-qatar-gp/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"df02e6fbac7a0f6927ff8a4f1e31588d\"",
-    "last_modified": "Thu, 10 Dec 2026 22:16:54 GMT"
+    "etag": "\"adc50e1847a72f4c405b15b69b8e4b20\"",
+    "last_modified": "Thu, 10 Dec 2026 23:18:46 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -8397,14 +8397,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 07:40:48 GMT"
+    "last_modified": "Thu, 10 Dec 2026 07:41:55 GMT"
   },
   "formulascout": {
     "first_seen": {
-      "https://formulascout.com/ella-hakkinen-joins-rodin-for-f1-academy-move-with-mclaren-support/141758": "2026-12-09T07:02:48Z",
       "https://formulascout.com/weiss-crowned-f4-cez-champion-at-gala-awards-ceremony-in-prague/141689": "2026-12-09T10:36:21Z",
       "https://formulascout.com/ugochukwu-fastest-for-campos-on-opening-day-of-f2-post-season-testing/141771": "2026-12-09T18:33:01Z",
       "https://formulascout.com/italian-f4-e4-review-sammalisto-dominates-as-rookie-craigie-shines/141517": "2026-12-09T19:35:57Z",
@@ -8413,9 +8412,21 @@
       "https://formulascout.com/third-generation-racer-bleekemolen-wins-fia-girls-on-track-rising-stars/141785": "2026-12-10T13:55:36Z",
       "https://formulascout.com/fia-cracks-down-on-under-15s-racing-in-blow-to-new-eurocup-5/141797": "2026-12-10T15:10:38Z",
       "https://formulascout.com/taponen-fastest-for-art-on-final-day-of-formula-2-post-season-testing/141804": "2026-12-10T16:29:32Z",
-      "https://formulascout.com/lindblom-join-var-in-frec-as-invicta-adds-rodriguez-and-campos/141807": "2026-12-10T19:22:40Z"
+      "https://formulascout.com/lindblom-join-var-in-frec-as-invicta-adds-rodriguez-and-campos/141807": "2026-12-10T19:22:40Z",
+      "https://formulascout.com/mercedes-junior-kenzo-craigie-confirmed-at-r-ace-gp-for-frec-title-bid/141814": "2026-12-10T20:32:06Z"
     },
     "items": [
+      {
+        "title": "Mercedes junior Kenzo Craigie confirmed at R-ace GP for FREC title bid",
+        "source": "Formula Scout",
+        "time": "2026-12-10T20:32:06Z",
+        "url": "https://formulascout.com/mercedes-junior-kenzo-craigie-confirmed-at-r-ace-gp-for-frec-title-bid/141814",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Taponen fastest for ART on final day of Formula 2 Post-Season Testing",
         "source": "Formula Scout",
@@ -8716,12 +8727,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T20:21:46Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "rules": "f53e591d9470eebd",
-    "etag": "W/\"b8773396c6ec9e925eeb4cc1bfd926f4\"",
-    "last_modified": "Thu, 10 Dec 2026 19:23:07 GMT",
-    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "stale_since": "2026-12-10T21:21:42Z"
+    "etag": "W/\"f28b29bc6d309179d7a99c9604ee55c1\"",
+    "last_modified": "Thu, 10 Dec 2026 20:32:06 GMT"
   },
   "crash-btcc": {
     "first_seen": {
@@ -8778,7 +8787,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "etag": "W/\"1796935198-zstd\"",
     "last_modified": "Thu, 10 Dec 2026 20:39:58 GMT"
   },
@@ -10821,7 +10830,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "etag": "W/\"1796935134-zstd\"",
     "last_modified": "Thu, 10 Dec 2026 20:38:54 GMT"
   },
@@ -14308,9 +14317,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-10T22:22:17Z",
-    "etag": "W/\"6b1b2647-202c\"",
-    "last_modified": "Thu, 10 Dec 2026 22:23:03 GMT"
+    "last_ok": "2026-12-10T23:22:36Z",
+    "etag": "W/\"6b1b341b-202c\"",
+    "last_modified": "Thu, 10 Dec 2026 23:22:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14383,9 +14392,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:20 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14436,9 +14445,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 22:23:14 GMT"
+    "last_modified": "Thu, 10 Dec 2026 23:22:51 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14511,9 +14520,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 22:23:15 GMT"
+    "last_modified": "Thu, 10 Dec 2026 23:22:52 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14550,9 +14559,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 22:23:15 GMT"
+    "last_modified": "Thu, 10 Dec 2026 23:22:52 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14625,9 +14634,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 22:23:16 GMT"
+    "last_modified": "Thu, 10 Dec 2026 23:22:53 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14667,9 +14676,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 22:23:16 GMT"
+    "last_modified": "Thu, 10 Dec 2026 23:22:53 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14970,7 +14979,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "etag": "W/\"2d8bfc31756dde3371fdc728f9e24cc8\"",
     "last_modified": "Thu, 10 Dec 2026 19:05:48 GMT"
   },
@@ -15236,7 +15245,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "etag": "W/\"2d8bfc31756dde3371fdc728f9e24cc8\"",
     "last_modified": "Thu, 10 Dec 2026 19:05:48 GMT"
   },
@@ -15469,9 +15478,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-10T22:22:17Z",
-    "etag": "\"4f62355863bf250076af2c0ed4845df6\"",
-    "last_modified": "Thu, 10 Dec 2026 21:01:58 GMT"
+    "last_ok": "2026-12-10T23:22:36Z",
+    "etag": "\"98cf278a07c0eaf9d9718ea6ac3a5405\"",
+    "last_modified": "Thu, 10 Dec 2026 23:02:19 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -15571,9 +15580,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-10T22:22:17Z",
-    "etag": "\"4f62355863bf250076af2c0ed4845df6\"",
-    "last_modified": "Thu, 10 Dec 2026 21:01:58 GMT"
+    "last_ok": "2026-12-10T23:22:36Z",
+    "etag": "\"98cf278a07c0eaf9d9718ea6ac3a5405\"",
+    "last_modified": "Thu, 10 Dec 2026 23:02:19 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -15590,7 +15599,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-10T22:22:17Z",
+    "last_ok": "2026-12-10T23:22:36Z",
     "etag": null,
     "last_modified": null
   }
