@@ -1050,10 +1050,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"251cf25e82c6a716577ff92bfc1ad32b\"",
-    "last_modified": "Wed, 09 Dec 2026 22:01:46 GMT"
+    "etag": "W/\"f2960b0877d8aeb33f259949a5bc088c\"",
+    "last_modified": "Thu, 10 Dec 2026 00:01:23 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2163,7 +2163,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2227,7 +2227,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4131,10 +4131,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"7b24f29fc495b7fdfb777d151fc93cab\"",
-    "last_modified": "Wed, 09 Dec 2026 21:00:00 GMT"
+    "etag": "\"2ba14bfa097e6d972c0b7dec39b82fb6\"",
+    "last_modified": "Wed, 09 Dec 2026 23:32:11 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -4987,25 +4987,59 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"1dcdd4a1d25ac5cf9f25d6f77ff9f08e\"",
     "last_modified": "Wed, 09 Dec 2026 21:17:17 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/f1-news-2026-formula-regional-oceania-trophy-mclaren-junior-dries-van-langendonck-2027-entry/": "2026-12-09T02:16:44Z",
-      "https://speedcafe.com/worldsbk-news-2026-jack-miller-new-yamaha-r1-revealed-testing-preview-comments/": "2026-12-09T03:13:00Z",
-      "https://speedcafe.com/motorsport-news-2027-porsche-carrera-cup-michelin-sprint-challenge-calendar-revealed-supercars-shannons-speedseries-details/": "2026-12-09T03:01:28Z",
-      "https://speedcafe.com/supercars-news-nascar-broc-feeney-driver-market-2028-silly-season-contracts-cam-waters-matt-payne-jamie-whincup/": "2026-12-09T05:14:16Z",
       "https://speedcafe.com/supercars-news-2026-winton-evaluation-day-drivers-revealed-targett-hillyer-santalucia-tracey-details/": "2026-12-09T06:31:50Z",
       "https://speedcafe.com/bathurst-12-hour-news-2026-team-brm-audi-entry-details-confirmed-driver-line-up-2027/": "2026-12-09T06:08:39Z",
       "https://speedcafe.com/motorsport-news-formula-ford-builder-manufacturer-borland-racing-developments-spectrum-40th-anniversary-celebration-gathering-mark-winterbottom-jason-bargwanna-details/": "2026-12-09T07:31:24Z",
       "https://speedcafe.com/supercars-podcast-broc-feeney-nascar-deal-defection-news-explained-analysis-triple-eight-next-driver-details/": "2026-12-09T11:25:35Z",
       "https://speedcafe.com/motorsport-news-2026-nascar-vs-supercars-calendar-2027-broc-feeney-cup-series-dates-clashes-comments-reaction/": "2026-12-09T18:55:27Z",
-      "https://speedcafe.com/nascar-news-2026-cup-series-dale-earnhardt-jr-on-broc-feeney-rfk-racing-prediction-comments-reaction/": "2026-12-09T23:10:22Z"
+      "https://speedcafe.com/nascar-news-2026-cup-series-dale-earnhardt-jr-on-broc-feeney-rfk-racing-prediction-comments-reaction/": "2026-12-09T23:10:22Z",
+      "https://speedcafe.com/f1-news-2026-max-verstappen-daytona-24-hours-livery-red-bull-can-photos-images/": "2026-12-10T00:25:31Z",
+      "https://speedcafe.com/supercars-news-2026-british-touring-car-championship-btcc-ricky-collard-walkinshaw-twg-racing-toyota-test/": "2026-12-09T23:54:11Z",
+      "https://speedcafe.com/f1-news-2026-liam-lawson-comments-contract-saga-situation-delay-racing-bulls-2027-red-bull-career/": "2026-12-09T23:41:52Z",
+      "https://speedcafe.com/motorsport-news-2026-isaac-demellweek-enters-ta2-new-zealand-image-racing-terry-wyhoon/": "2026-12-09T23:38:35Z"
     },
     "items": [
+      {
+        "title": "Verstappen adopts Red Bull can-inspired colours for Daytona",
+        "source": "Speedcafe",
+        "time": "2026-12-10T00:25:31Z",
+        "url": "https://speedcafe.com/f1-news-2026-max-verstappen-daytona-24-hours-livery-red-bull-can-photos-images/",
+        "series": [
+          "f1",
+          "imsa"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
+      {
+        "title": "BTCC racer out to impress in Toyota Supercars test",
+        "source": "Speedcafe",
+        "time": "2026-12-09T23:54:11Z",
+        "url": "https://speedcafe.com/supercars-news-2026-british-touring-car-championship-btcc-ricky-collard-walkinshaw-twg-racing-toyota-test/",
+        "series": [
+          "btcc"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "‘Waiting for me to fail’: Lawson opens up on F1 contract saga",
+        "source": "Speedcafe",
+        "time": "2026-12-09T23:41:52Z",
+        "url": "https://speedcafe.com/f1-news-2026-liam-lawson-comments-contract-saga-situation-delay-racing-bulls-2027-red-bull-career/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Top Audi team announces two-car Bathurst 12 Hour tilt",
         "source": "Speedcafe",
@@ -5809,22 +5843,11 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Two teams penalised by FIA for F1 cost cap breaches",
-        "source": "Speedcafe",
-        "time": "2026-11-25T23:37:15Z",
-        "url": "https://speedcafe.com/f1-news-2026-cost-cap-breach-fia-teams-alpine-williams-reason-fine-punishment-details/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"4329be9b49b22a10503748a22741d544-gzip\"",
+    "etag": "W/\"0dadee6e292f9331aa1bd3de0cca101e-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -6073,10 +6096,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Wed, 09 Dec 2026 23:19:22 GMT"
+    "last_modified": "Thu, 10 Dec 2026 00:44:34 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6115,10 +6138,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Wed, 09 Dec 2026 23:19:59 GMT"
+    "last_modified": "Thu, 10 Dec 2026 00:44:43 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6134,7 +6157,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6187,7 +6210,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -6203,7 +6226,7 @@
       "https://www.pitdebrief.com/post/formula-e-launches-womens-driver-programme-wdp-to-create-pathway-to-full-time-race-seats/": "2026-12-09T13:35:00Z",
       "https://www.pitdebrief.com/post/ferraris-vasseur-disagrees-with-assessment-of-late-2026-f1-season-pace-struggles-following-abu-dhabi-gp/": "2026-12-09T20:30:49Z",
       "https://www.pitdebrief.com/post/verstappen-nasr-and-zilisch-headline-61-car-2027-rolex-24-at-daytona-entry-list/": "2026-12-09T22:07:40Z",
-      "https://www.pitdebrief.com/post/inthraphuvasak-remains-with-art-grand-prix-for-the-2027-f2-season/": "2026-12-09T20:45:00Z"
+      "https://www.pitdebrief.com/post/eduardo-dudu-salamonde-joins-trident-for-2027-f4-campaign/": "2026-12-09T13:56:00Z"
     },
     "items": [
       {
@@ -8209,10 +8232,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"e67932a50b4b051d64fb15875a886f95\"",
-    "last_modified": "Wed, 09 Dec 2026 23:16:16 GMT"
+    "etag": "\"eb0b5d3ca86c2f1a6da2267e7d5563f8\"",
+    "last_modified": "Thu, 10 Dec 2026 00:40:19 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -8462,10 +8485,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Wed, 09 Dec 2026 14:05:20 GMT"
+    "last_modified": "Thu, 10 Dec 2026 00:39:48 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8782,7 +8805,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"428d12d943bfb2c8ce089b445a32958f\"",
     "last_modified": "Wed, 09 Dec 2026 21:31:37 GMT"
@@ -8842,7 +8865,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": "W/\"1796856623-zstd\"",
     "last_modified": "Wed, 09 Dec 2026 22:50:23 GMT"
   },
@@ -10940,7 +10963,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": "W/\"1796856597-zstd\"",
     "last_modified": "Wed, 09 Dec 2026 22:49:57 GMT"
   },
@@ -12139,7 +12162,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": "W/\"4a383bb6350caf6dcddefe42f7699e3c\"",
     "last_modified": "Wed, 09 Dec 2026 17:20:53 GMT"
   },
@@ -14447,9 +14470,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-09T23:19:55Z",
-    "etag": "W/\"6b19e223-1e97\"",
-    "last_modified": "Wed, 09 Dec 2026 23:20:03 GMT"
+    "last_ok": "2026-12-10T00:44:39Z",
+    "etag": "W/\"6b19f5d3-1e97\"",
+    "last_modified": "Thu, 10 Dec 2026 00:44:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14511,9 +14534,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": null,
-    "last_modified": "Mon, 07 Dec 2026 11:34:37 GMT"
+    "last_modified": "Mon, 07 Dec 2026 11:34:32 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14564,9 +14587,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": null,
-    "last_modified": "Wed, 09 Dec 2026 23:20:11 GMT"
+    "last_modified": "Thu, 10 Dec 2026 00:44:52 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14639,9 +14662,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": null,
-    "last_modified": "Wed, 09 Dec 2026 23:20:12 GMT"
+    "last_modified": "Thu, 10 Dec 2026 00:44:53 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14678,9 +14701,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": null,
-    "last_modified": "Wed, 09 Dec 2026 23:20:12 GMT"
+    "last_modified": "Thu, 10 Dec 2026 00:44:53 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14750,23 +14773,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Rosser and Peroni send statement with impressive times in final Adelaide Practice",
-        "source": "GT World Challenge Australia",
-        "time": "2026-11-26T00:00:00Z",
-        "url": "https://www.gt-world-challenge-australia.com/news/555/rosser-and-peroni-send-statement-with-impressive-times-in-final-practice",
-        "series": [
-          "gtwc-australia"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": null,
-    "last_modified": "Wed, 09 Dec 2026 23:20:13 GMT"
+    "last_modified": "Thu, 10 Dec 2026 00:44:53 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14806,9 +14818,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": null,
-    "last_modified": "Wed, 09 Dec 2026 23:20:13 GMT"
+    "last_modified": "Thu, 10 Dec 2026 00:44:54 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -15119,9 +15131,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-09T23:19:55Z",
-    "etag": "W/\"251cf25e82c6a716577ff92bfc1ad32b\"",
-    "last_modified": "Wed, 09 Dec 2026 22:01:46 GMT"
+    "last_ok": "2026-12-10T00:44:39Z",
+    "etag": "W/\"f2960b0877d8aeb33f259949a5bc088c\"",
+    "last_modified": "Thu, 10 Dec 2026 00:01:23 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -15374,9 +15386,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-09T23:19:55Z",
-    "etag": "W/\"251cf25e82c6a716577ff92bfc1ad32b\"",
-    "last_modified": "Wed, 09 Dec 2026 22:01:46 GMT"
+    "last_ok": "2026-12-10T00:44:39Z",
+    "etag": "W/\"f2960b0877d8aeb33f259949a5bc088c\"",
+    "last_modified": "Thu, 10 Dec 2026 00:01:23 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -15607,7 +15619,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": "\"1dcdd4a1d25ac5cf9f25d6f77ff9f08e\"",
     "last_modified": "Wed, 09 Dec 2026 21:17:17 GMT"
   },
@@ -15720,7 +15732,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": "\"1dcdd4a1d25ac5cf9f25d6f77ff9f08e\"",
     "last_modified": "Wed, 09 Dec 2026 21:17:17 GMT"
   },
@@ -15739,7 +15751,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-09T23:19:55Z",
+    "last_ok": "2026-12-10T00:44:39Z",
     "etag": null,
     "last_modified": null
   }
