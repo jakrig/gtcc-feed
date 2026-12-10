@@ -1075,7 +1075,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"2d8bfc31756dde3371fdc728f9e24cc8\"",
     "last_modified": "Thu, 10 Dec 2026 19:05:48 GMT"
@@ -2165,7 +2165,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2229,7 +2229,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4099,7 +4099,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"5d6cb29e30e61fbe4800b56d209a58a3\"",
     "last_modified": "Thu, 10 Dec 2026 18:02:38 GMT"
@@ -4108,7 +4108,6 @@
     "first_seen": {
       "https://www.dailysportscar.com/2026/12/09/harper-on-mission-to-pay-back-deliver-after-gtp-promotion.html": "2026-12-09T14:05:20Z",
       "https://www.dailysportscar.com/2026/12/09/gr-gt3-appears-at-imsa-sanctioned-test.html": "2026-12-09T13:57:58Z",
-      "https://www.dailysportscar.com/2026/12/09/updated-aston-martin-valkyrie-amr-lmh-unloads-at-daytona.html": "2026-12-09T13:55:54Z",
       "https://www.dailysportscar.com/2026/12/09/thiim-joins-car-blanche-for-rolex-24.html": "2026-12-09T16:22:26Z",
       "https://www.dailysportscar.com/2026/12/09/verstappen-racing-livery-revealed-at-daytona.html": "2026-12-09T15:55:18Z",
       "https://www.dailysportscar.com/2026/12/09/hanley-returns-to-2-united-crew-for-rolex-24.html": "2026-12-09T16:30:30Z",
@@ -4117,9 +4116,21 @@
       "https://www.dailysportscar.com/2026/12/09/imsa-publishes-61-car-daytona-24-hours-entry-list.html": "2026-12-09T21:17:17Z",
       "https://www.dailysportscar.com/2026/12/10/double-tt-racing-commits-ferrari-to-2027-gt-open-campaign.html": "2026-12-10T10:36:59Z",
       "https://www.dailysportscar.com/2026/12/10/fia-approves-2030-hypercar-concept-at-wmsc-meeting.html": "2026-12-10T11:35:37Z",
-      "https://www.dailysportscar.com/2026/12/10/penske-porsches-lead-opening-test-session-at-daytona.html": "2026-12-10T17:58:28Z"
+      "https://www.dailysportscar.com/2026/12/10/penske-porsches-lead-opening-test-session-at-daytona.html": "2026-12-10T17:58:28Z",
+      "https://www.dailysportscar.com/2026/12/10/millroy-back-behind-the-wheel-for-the-first-time-since-shanghai-accident.html": "2026-12-10T20:21:51Z"
     },
     "items": [
+      {
+        "title": "Millroy Back Behind The Wheel For The First Time Since Shanghai Accident",
+        "source": "Dailysportscar",
+        "time": "2026-12-10T20:21:51Z",
+        "url": "https://www.dailysportscar.com/2026/12/10/millroy-back-behind-the-wheel-for-the-first-time-since-shanghai-accident.html",
+        "series": [
+          "imsa"
+        ],
+        "circuit": "shanghai",
+        "photo": null
+      },
       {
         "title": "Penske Porsches Lead Opening Test Session At Daytona",
         "source": "Dailysportscar",
@@ -4955,12 +4966,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T20:21:46Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"cf363f0a91432edb419e443da9210ca4\"",
-    "last_modified": "Thu, 10 Dec 2026 18:08:15 GMT",
-    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-    "stale_since": "2026-12-10T21:21:42Z"
+    "etag": "\"4f62355863bf250076af2c0ed4845df6\"",
+    "last_modified": "Thu, 10 Dec 2026 21:01:58 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -5793,9 +5802,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"404b033e88626d23843d8f4af9a9c963-gzip\"",
+    "etag": "W/\"96a8bb9fc5655ea84f194740aa5d5266-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -6022,10 +6031,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 21:21:50 GMT"
+    "last_modified": "Thu, 10 Dec 2026 22:23:20 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6064,10 +6073,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 21:21:44 GMT"
+    "last_modified": "Thu, 10 Dec 2026 22:22:21 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6083,7 +6092,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6125,7 +6134,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -6134,14 +6143,14 @@
     "first_seen": {
       "https://www.pitdebrief.com/post/ferraris-vasseur-disagrees-with-assessment-of-late-2026-f1-season-pace-struggles-following-abu-dhabi-gp/": "2026-12-09T20:30:49Z",
       "https://www.pitdebrief.com/post/verstappen-nasr-and-zilisch-headline-61-car-2027-rolex-24-at-daytona-entry-list/": "2026-12-09T22:07:40Z",
-      "https://www.pitdebrief.com/post/andre-rodriguez-joins-invicta-racing-for-2027-frec-campaign/": "2026-12-09T16:44:00Z",
       "https://www.pitdebrief.com/post/which-f3-drivers-improved-the-most-during-the-second-half-of-2026/": "2026-12-10T10:00:00Z",
       "https://www.pitdebrief.com/post/leclerc-explains-why-ferrari-ordered-a-swap-at-the-2026-f1-abu-dhabi-gp/": "2026-12-10T12:34:03Z",
       "https://www.pitdebrief.com/post/fia-tightens-young-driver-regulations-and-confirms-2027-karting-world-cup-in-uzbekistan/": "2026-12-10T13:16:00Z",
       "https://www.pitdebrief.com/post/fia-outlines-further-technical-details-for-2030-wec-hypercar-regulations/": "2026-12-10T12:13:00Z",
       "https://www.pitdebrief.com/post/lord-speaks-on-mercedes-understanding-of-w17-upgrades-after-2026-f1-abu-dhabi-gp/": "2026-12-10T15:00:00Z",
       "https://www.pitdebrief.com/post/montoya-mercedes-the-most-fair-f1-team-with-both-drivers/": "2026-12-10T16:12:36Z",
-      "https://www.pitdebrief.com/post/jonathan-wheatley-appointed-aston-martin-f1-team-principal/": "2026-12-10T16:40:00Z"
+      "https://www.pitdebrief.com/post/jonathan-wheatley-appointed-aston-martin-f1-team-principal/": "2026-12-10T16:40:00Z",
+      "https://www.pitdebrief.com/post/scott-kin-lindblom-joins-van-amersfoort-racing-for-2027-frec-season/": "2026-12-10T10:00:00Z"
     },
     "items": [
       {
@@ -8167,23 +8176,12 @@
         ],
         "circuit": "las-vegas",
         "photo": null
-      },
-      {
-        "title": "Beganovic targets strong finish to 2026 F2 season ahead of Qatar round",
-        "source": "Pit Debrief",
-        "time": "2026-11-26T20:03:00Z",
-        "url": "https://www.pitdebrief.com/post/beganovic-targets-strong-finish-to-2026-f2-season-ahead-of-qatar-round/",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"76e7e5d5fbc3d460c5a32c7744318afb\"",
-    "last_modified": "Thu, 10 Dec 2026 18:00:14 GMT"
+    "etag": "\"df02e6fbac7a0f6927ff8a4f1e31588d\"",
+    "last_modified": "Thu, 10 Dec 2026 22:16:54 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -8399,10 +8397,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 07:40:18 GMT"
+    "last_modified": "Thu, 10 Dec 2026 07:40:48 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8780,7 +8778,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "etag": "W/\"1796935198-zstd\"",
     "last_modified": "Thu, 10 Dec 2026 20:39:58 GMT"
   },
@@ -10823,7 +10821,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "etag": "W/\"1796935134-zstd\"",
     "last_modified": "Thu, 10 Dec 2026 20:38:54 GMT"
   },
@@ -12003,13 +12001,12 @@
     "last_ok": "2026-12-10T20:21:46Z",
     "etag": null,
     "last_modified": null,
-    "last_error": "ParseError: mismatched tag: line 93, column 2",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "stale_since": "2026-12-10T21:21:42Z"
   },
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1094042/f1-news-today-fred-vasseur-ferrari-zak-brown-mclaren-lies-team/": "2026-12-10T06:29:00Z",
-      "https://www.gpfans.com/en/f1-news/1094040/f1-broadcaster-tom-clarkson-podcast-presenter-announces-departure/": "2026-12-10T09:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094038/f1-christian-horner-return-ferrari-cadillac-red-bull-every-team/": "2026-12-10T11:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094065/f1-max-verstappen-daytona-24-hours-livery-red-bull-2005-mercedes/": "2026-12-10T12:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094091/f1-lego-launches-2027-collection-with-pre-orders-open-for-top-teams/": "2026-12-10T15:00:00Z",
@@ -12017,9 +12014,21 @@
       "https://www.gpfans.com/en/f1-news/1094083/f1-fia-v8-engines-max-verstappen-red-bull-2030/": "2026-12-10T16:28:00Z",
       "https://www.gpfans.com/en/f1-news/1094073/lewis-hamilton-kim-kardashian-ferrari-f1-relationship-start-family-approval/": "2026-12-10T18:33:00Z",
       "https://www.gpfans.com/en/f1-news/1094088/f1-insider-ralf-schumacher-aston-martin-analysis-lawrence-stroll/": "2026-12-10T19:43:00Z",
-      "https://www.gpfans.com/en/f1-news/1094097/f1-mclaren-mcl41-sold-9m-2027-season-lando-norris-oscar-piastri/": "2026-12-10T20:44:00Z"
+      "https://www.gpfans.com/en/f1-news/1094097/f1-mclaren-mcl41-sold-9m-2027-season-lando-norris-oscar-piastri/": "2026-12-10T20:44:00Z",
+      "https://www.gpfans.com/en/f1-news/1094095/kelly-piquet-celebrates-birthday-max-verstappen-f1-colleague-fernando-alonso/": "2026-12-10T21:28:00Z"
     },
     "items": [
+      {
+        "title": "Kelly Piquet celebrates birthday with Max Verstappen as well as one surprise F1 star",
+        "source": "GPFans",
+        "time": "2026-12-10T21:28:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094095/kelly-piquet-celebrates-birthday-max-verstappen-f1-colleague-fernando-alonso/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "McLaren have just sold their 2027 F1 car for $9m and it's not even been unveiled yet",
         "source": "GPFans",
@@ -14296,23 +14305,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Sebastian Vettel shares relationship secret after 20 years with wife Hanna",
-        "source": "GPFans",
-        "time": "2026-11-26T21:28:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093415/sebastian-vettel-f1-relationship-secret-wife-hanna-prater/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-10T21:21:42Z",
-    "etag": "W/\"6b1b17fa-1fc3\"",
-    "last_modified": "Thu, 10 Dec 2026 21:22:02 GMT"
+    "last_ok": "2026-12-10T22:22:17Z",
+    "etag": "W/\"6b1b2647-202c\"",
+    "last_modified": "Thu, 10 Dec 2026 22:23:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14385,9 +14383,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:18 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14438,9 +14436,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 21:22:31 GMT"
+    "last_modified": "Thu, 10 Dec 2026 22:23:14 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14513,9 +14511,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 21:22:32 GMT"
+    "last_modified": "Thu, 10 Dec 2026 22:23:15 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14552,9 +14550,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 21:22:32 GMT"
+    "last_modified": "Thu, 10 Dec 2026 22:23:15 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14627,9 +14625,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 21:22:32 GMT"
+    "last_modified": "Thu, 10 Dec 2026 22:23:16 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14669,9 +14667,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 21:22:32 GMT"
+    "last_modified": "Thu, 10 Dec 2026 22:23:16 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14972,7 +14970,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "etag": "W/\"2d8bfc31756dde3371fdc728f9e24cc8\"",
     "last_modified": "Thu, 10 Dec 2026 19:05:48 GMT"
   },
@@ -15238,7 +15236,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "etag": "W/\"2d8bfc31756dde3371fdc728f9e24cc8\"",
     "last_modified": "Thu, 10 Dec 2026 19:05:48 GMT"
   },
@@ -15471,11 +15469,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-10T20:21:46Z",
-    "etag": "\"713c5082a5ff91281db6c433a4226449\"",
-    "last_modified": "Thu, 10 Dec 2026 20:21:51 GMT",
-    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-    "stale_since": "2026-12-10T21:21:42Z"
+    "last_ok": "2026-12-10T22:22:17Z",
+    "etag": "\"4f62355863bf250076af2c0ed4845df6\"",
+    "last_modified": "Thu, 10 Dec 2026 21:01:58 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -15575,11 +15571,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-10T20:21:46Z",
-    "etag": "\"713c5082a5ff91281db6c433a4226449\"",
-    "last_modified": "Thu, 10 Dec 2026 20:21:51 GMT",
-    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-    "stale_since": "2026-12-10T21:21:42Z"
+    "last_ok": "2026-12-10T22:22:17Z",
+    "etag": "\"4f62355863bf250076af2c0ed4845df6\"",
+    "last_modified": "Thu, 10 Dec 2026 21:01:58 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -15596,7 +15590,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-10T21:21:42Z",
+    "last_ok": "2026-12-10T22:22:17Z",
     "etag": null,
     "last_modified": null
   }
