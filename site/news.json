@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10T16:22:35Z",
+  "updated": "2026-12-10T17:23:06Z",
   "items": [
+    {
+      "title": "Is Wheatley the missing piece Aston Martin needs?",
+      "source": "RACER",
+      "time": "2026-12-10T17:05:27Z",
+      "url": "https://racer.com/2026/12/10/is-wheatley-the-missing-piece-aston-martin-needs-",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Aston Martin lands major F1 coup with new leadership addition",
+      "source": "Motorsport Week",
+      "time": "2026-12-10T16:32:44Z",
+      "url": "https://www.motorsportweek.com/2026/12/10/aston-martin-f1-leadership-announcement/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Taponen fastest for ART on final day of Formula 2 Post-Season Testing",
+      "source": "Formula Scout",
+      "time": "2026-12-10T16:29:32Z",
+      "url": "https://formulascout.com/taponen-fastest-for-art-on-final-day-of-formula-2-post-season-testing/141804",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Max Verstappen's big F1 wish comes closer as FIA removes major obstacle",
+      "source": "GPFans",
+      "time": "2026-12-10T16:28:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094083/f1-fia-v8-engines-max-verstappen-red-bull-2030/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Ferrari boss admits crucial mistake as F1 team principal reveals drivers' lies to the team - F1 News Today",
       "source": "GPFans",
@@ -25,6 +73,34 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Aston Martin appoints Wheatley as team principal",
+      "source": "RACER",
+      "time": "2026-12-10T15:30:46Z",
+      "url": "https://racer.com/2026/12/10/aston-martin-appoints-wheatley-as-team-principal",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027",
+          "time": "2026-12-10T16:31:25Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094099/adrian-newey-replaced-aston-martin-f1-team-principal-jonathan-wheatley-confirmed/",
+          "time": "2026-12-10T17:00:00Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/12/10/aston-martin-confirms-appointment-of-wheatley-as-team-principal/",
+          "time": "2026-12-10T17:05:30Z"
+        }
+      ]
     },
     {
       "title": "Lord speaks on Mercedes’ understanding of W17 upgrades after 2026 F1 Abu Dhabi GP",
@@ -334,13 +410,7 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/10/gianpiero-lambiase-max-verstappen-apology-f1/",
-          "time": "2026-12-10T15:49:37Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "F1’s highest-paid drivers in 2026 revealed: Where Max Verstappen, Lewis Hamilton and Kimi Antonelli rank?",
@@ -1439,7 +1509,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/10/gianpiero-lambiase-max-verstappen-apology-f1/",
+          "time": "2026-12-10T15:49:37Z"
+        }
+      ]
     },
     {
       "title": "Lewis Hamilton hits back after Elon Musk criticism: “I'm going to keep speaking up”",
@@ -8522,18 +8598,6 @@
       ]
     },
     {
-      "title": "George Russell’s private talks with Mercedes revealed amid Max Verstappen feud",
-      "source": "Crash.net",
-      "time": "2026-12-01T12:00:00Z",
-      "url": "https://www.crash.net/f1/news/1111690/1/george-russells-private-talks-mercedes-revealed-amid-max-verstappen-feud",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Lewis Hamilton reveals remarkable Angela Cullen exchange",
       "source": "GPFans",
       "time": "2026-12-01T11:27:00Z",
@@ -9801,7 +9865,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093510/george-russell-toto-wolff-off-the-record-opinion-max-verstappen/",
+          "time": "2026-11-30T10:57:00Z"
+        }
+      ]
     },
     {
       "title": "George Russell rails against 'unacceptable' decision which caused Qatar disaster",
@@ -10282,6 +10352,24 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Mercedes warned George Russell to end Max Verstappen feud after feisty Las Vegas exchange",
+      "source": "GPFans",
+      "time": "2026-11-29T08:14:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093514/mercedes-warned-george-russell-to-end-max-verstappen-feud-las-vegas-row/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "las-vegas",
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111690/1/george-russells-private-talks-mercedes-revealed-amid-max-verstappen-feud",
+          "time": "2026-12-01T12:00:00Z"
+        }
+      ]
     },
     {
       "title": "Max Verstappen-Gianpiero Lambiase era already over? Theory shared for Qatar GP absence",
@@ -11664,6 +11752,16 @@
       "photo": null,
       "also": [
         {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093531/f1-race-today-2026-qatar-grand-prix-start-time-tv-channel/",
+          "time": "2026-11-29T08:59:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111358/1/f1-2026-qatar-grand-prix-starting-grid-after-penalties",
+          "time": "2026-11-29T09:16:00Z"
+        },
+        {
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/29/abu-dhabi-grand-prix-2026-predictions-whats-left-to-settle-after-qatar/",
           "time": "2026-11-29T21:39:00Z"
@@ -11780,24 +11878,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Max Verstappen issues final verdict on George Russell spat",
-      "source": "Motorsport Week",
-      "time": "2026-11-27T15:17:54Z",
-      "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-spat/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093510/george-russell-toto-wolff-off-the-record-opinion-max-verstappen/",
-          "time": "2026-11-30T10:57:00Z"
-        }
-      ]
     },
     {
       "title": "Lewis Hamilton power shift as Leclerc linked with Ferrari exit - F1 News Today",
@@ -11954,6 +12034,18 @@
       "also": []
     },
     {
+      "title": "Martin Brundle reminded of Ayrton Senna rivalry with Max Verstappen-George Russell “bad blood”",
+      "source": "Crash.net",
+      "time": "2026-11-27T13:35:35Z",
+      "url": "https://www.crash.net/f1/news/1110992/1/martin-brundle-reminded-ayrton-senna-rivalry-max-verstappen-george-russell-bad",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Live Updates: Formula 1 Qatar Grand Prix",
       "source": "Speedcafe",
       "time": "2026-11-27T13:15:55Z",
@@ -11971,6 +12063,11 @@
           "time": "2026-11-28T13:30:00Z"
         },
         {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-qualifying-updates",
+          "time": "2026-11-28T17:00:00Z"
+        },
+        {
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/28/f2-qatar-grand-prix-sprint-race-results/",
           "time": "2026-11-28T17:11:45Z"
@@ -11979,6 +12076,11 @@
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/results/1111355/1/f1-qatar-grand-prix-full-qualifying-results",
           "time": "2026-11-28T19:12:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole",
+          "time": "2026-11-29T15:00:00Z"
         },
         {
           "source": "RaceFans",
@@ -12103,6 +12205,11 @@
       "circuit": null,
       "photo": null,
       "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093519/f1-qualifying-results-qatar-grand-prix-2026-times-positions/",
+          "time": "2026-11-28T19:09:00Z"
+        },
         {
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093564/f1-qatar-grand-prix-2026-results-times-positions/",
@@ -12237,24 +12344,6 @@
       "also": []
     },
     {
-      "title": "Ex-F1 driver slams Max Verstappen over George Russell feud: ‘That disgusts me’",
-      "source": "Motorsport Week",
-      "time": "2026-11-27T09:30:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-ex-f1-driver/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093514/mercedes-warned-george-russell-to-end-max-verstappen-feud-las-vegas-row/",
-          "time": "2026-11-29T08:14:00Z"
-        }
-      ]
-    },
-    {
       "title": "GT500 Standings Finalised After ROOKIE Racing Appeal Dismissed",
       "source": "Dailysportscar",
       "time": "2026-11-27T09:10:41Z",
@@ -12291,11 +12380,22 @@
       "time": "2026-11-27T08:50:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1093394/f1-practice-today-2026-qatar-grand-prix-schedule-start-times-and-tv-channel/",
       "series": [
-        "f1"
+        "f1",
+        "f2"
       ],
       "circuit": null,
       "photo": null,
       "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/f1-2026-qatar-grand-prix-fp1-results/",
+          "time": "2026-11-27T14:32:08Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/f2-2026-qatar-grand-prix-qualifying-results/",
+          "time": "2026-11-27T15:46:17Z"
+        },
         {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-updates-friday-practice",
@@ -12303,8 +12403,38 @@
         },
         {
           "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1111050/1/2026-f1-qatar-grand-prix-friday-practice-results",
+          "time": "2026-11-27T18:15:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/f1-2026-qatar-grand-prix-fp2-results/",
+          "time": "2026-11-27T18:26:16Z"
+        },
+        {
+          "source": "Crash.net",
           "url": "https://www.crash.net/f1/results/1111286/1/f1-qatar-grand-prix-full-final-practice-results",
           "time": "2026-11-28T15:35:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-fp3-results/",
+          "time": "2026-11-28T15:38:01Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
+          "time": "2026-11-28T19:02:19Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/",
+          "time": "2026-11-28T19:04:32Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-in-pictures/",
+          "time": "2026-11-29T16:05:37Z"
         },
         {
           "source": "Motorsport Week",
@@ -12403,6 +12533,18 @@
       "also": []
     },
     {
+      "title": "‘We need to find a solution’ to Ferrari clashes, Leclerc admits",
+      "source": "RACER",
+      "time": "2026-11-27T01:58:47Z",
+      "url": "https://racer.com/2026/11/26/-we-need-to-find-a-solution-to-ferrari-clashes-leclerc-admits",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Title contenders split Adelaide GT World Challenge pole positions",
       "source": "Speedcafe",
       "time": "2026-11-27T01:33:58Z",
@@ -12486,6 +12628,18 @@
       "source": "Speedcafe",
       "time": "2026-11-26T21:18:22Z",
       "url": "https://speedcafe.com/f1-news-2026-qatar-grand-prix-liam-lawson-reaction-comments-preview-racing-bulls-season-proud/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Russell shrugs off Verstappen’s ‘amusing’ Vegas tirade",
+      "source": "Speedcafe",
+      "time": "2026-11-26T20:56:20Z",
+      "url": "https://speedcafe.com/f1-news-2026-qatar-grand-prix-george-russell-max-verstappen-response-comments-reaction-las-vegas/",
       "series": [
         "f1"
       ],
@@ -12649,22 +12803,10 @@
       ]
     },
     {
-      "title": "Lewis Hamilton answers biggest question about Ferrari rules after Charles Leclerc clash",
-      "source": "Crash.net",
-      "time": "2026-11-26T17:42:01Z",
-      "url": "https://www.crash.net/f1/news/1110924/1/lewis-hamilton-answers-biggest-question-about-ferrari-rules-after-charles-leclerc",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Charles Leclerc reveals truth behind number one driver contract clause rumours",
-      "source": "Motorsport Week",
-      "time": "2026-11-26T17:30:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/26/charles-leclerc-reveals-truth-behind-contract-clause-rumours/",
+      "title": "George Russell doubles down on Max Verstappen criticism: 'I stand by what I said'",
+      "source": "GPFans",
+      "time": "2026-11-26T17:45:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093408/f1-george-russell-max-verstappen-criticism-breaks-silence-qatar-gp/",
       "series": [
         "f1"
       ],
@@ -12672,29 +12814,22 @@
       "photo": null,
       "also": [
         {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/26/leclerc-denies-claim-he-has-a-number-one-clause-in-his-ferrari-contract/",
-          "time": "2026-11-26T21:14:39Z"
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-ex-f1-driver/",
+          "time": "2026-11-27T09:30:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-spat/",
+          "time": "2026-11-27T15:17:54Z"
         }
       ]
     },
     {
-      "title": "Inception Completes Rolex 24 Lineup with Ben Green",
-      "source": "Sportscar365",
-      "time": "2026-11-26T17:29:44Z",
-      "url": "https://sportscar365.com/imsa/iwsc/inception-completes-rolex-24-lineup-with-ben-green/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Charles Leclerc “not allowed” to disclose Ferrari’s solution for Lewis Hamilton crash",
+      "title": "Lewis Hamilton answers biggest question about Ferrari rules after Charles Leclerc clash",
       "source": "Crash.net",
-      "time": "2026-11-26T17:13:55Z",
-      "url": "https://www.crash.net/f1/news/1110922/1/charles-leclerc-not-allowed-disclose-ferraris-solution-lewis-hamilton-crash",
+      "time": "2026-11-26T17:42:01Z",
+      "url": "https://www.crash.net/f1/news/1110924/1/lewis-hamilton-answers-biggest-question-about-ferrari-rules-after-charles-leclerc",
       "series": [
         "f1"
       ],
@@ -12729,203 +12864,34 @@
       ]
     },
     {
-      "title": "Russell shrugs off ‘amusing’ Verstappen comments",
-      "source": "RACER",
-      "time": "2026-11-26T17:07:04Z",
-      "url": "https://racer.com/2026/11/26/russell-shrugs-off-amusing-verstappen-comments",
+      "title": "Charles Leclerc reveals truth behind number one driver contract clause rumours",
+      "source": "Motorsport Week",
+      "time": "2026-11-26T17:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/26/charles-leclerc-reveals-truth-behind-contract-clause-rumours/",
       "series": [
         "f1"
       ],
       "circuit": null,
       "photo": null,
       "also": [
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-qatar-grand-prix-george-russell-max-verstappen-response-comments-reaction-las-vegas/",
-          "time": "2026-11-26T20:56:20Z"
-        }
-      ]
-    },
-    {
-      "title": "Minì and Beganovic on getting used to the F2 car again after F1 outings",
-      "source": "Feeder Series",
-      "time": "2026-11-26T17:04:00Z",
-      "url": "https://feederseries.net/2026/11/26/mini-and-beganovic-on-getting-used-to-the-f2-car-again-after-f1-outings/",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Fernando Alonso misses Qatar GP media day",
-      "source": "Motorsport Week",
-      "time": "2026-11-26T17:00:37Z",
-      "url": "https://www.motorsportweek.com/2026/11/26/fernando-alonso-misses-qatar-gp-media-day/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "George Russell calls out Ted Kravitz and Will Buxton for ‘spinning the truth’ amid F1 media admission",
-      "source": "Crash.net",
-      "time": "2026-11-26T16:42:36Z",
-      "url": "https://www.crash.net/f1/news/1110918/1/george-russell-calls-out-ted-kravitz-and-will-buxton-spinning-truth-amid-media",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Oliver Bearman issues declaration to F1’s ‘top teams’ amid Haas team leader position",
-      "source": "Motorsport Week",
-      "time": "2026-11-26T16:38:05Z",
-      "url": "https://www.motorsportweek.com/2026/11/26/oliver-bearman-f1-top-teams/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 - 2026 Qatar Grand Prix - Thursday Press Conference Transcript",
-      "source": "FIA",
-      "time": "2026-11-26T16:37:00Z",
-      "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-thursday-press-conference-transcript",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/f1-2026-qatar-grand-prix-fp1-results/",
-          "time": "2026-11-27T14:32:08Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/f2-2026-qatar-grand-prix-qualifying-results/",
-          "time": "2026-11-27T15:46:17Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1111050/1/2026-f1-qatar-grand-prix-friday-practice-results",
-          "time": "2026-11-27T18:15:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/f1-2026-qatar-grand-prix-fp2-results/",
-          "time": "2026-11-27T18:26:16Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-fp3-results/",
-          "time": "2026-11-28T15:38:01Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-qualifying-updates",
-          "time": "2026-11-28T17:00:00Z"
-        },
         {
           "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
-          "time": "2026-11-28T19:02:19Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/",
-          "time": "2026-11-28T19:04:32Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093519/f1-qualifying-results-qatar-grand-prix-2026-times-positions/",
-          "time": "2026-11-28T19:09:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093531/f1-race-today-2026-qatar-grand-prix-start-time-tv-channel/",
-          "time": "2026-11-29T08:59:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111358/1/f1-2026-qatar-grand-prix-starting-grid-after-penalties",
-          "time": "2026-11-29T09:16:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole",
-          "time": "2026-11-29T15:00:00Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-in-pictures/",
-          "time": "2026-11-29T16:05:37Z"
+          "url": "https://www.racefans.net/2026/11/26/leclerc-denies-claim-he-has-a-number-one-clause-in-his-ferrari-contract/",
+          "time": "2026-11-26T21:14:39Z"
         }
       ]
     },
     {
-      "title": "George Russell gives first reaction to Max Verstappen rivalry jibes",
-      "source": "Motorsport Week",
-      "time": "2026-11-26T16:33:10Z",
-      "url": "https://www.motorsportweek.com/2026/11/26/george-russell-max-vertappen-rivalry-jibe/",
+      "title": "Inception Completes Rolex 24 Lineup with Ben Green",
+      "source": "Sportscar365",
+      "time": "2026-11-26T17:29:44Z",
+      "url": "https://sportscar365.com/imsa/iwsc/inception-completes-rolex-24-lineup-with-ben-green/",
       "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093408/f1-george-russell-max-verstappen-criticism-breaks-silence-qatar-gp/",
-          "time": "2026-11-26T17:45:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1110992/1/martin-brundle-reminded-ayrton-senna-rivalry-max-verstappen-george-russell-bad",
-          "time": "2026-11-27T13:35:35Z"
-        }
-      ]
-    },
-    {
-      "title": "F1 Italian GP result could be changed as FIA hold hearing after team protest",
-      "source": "GPFans",
-      "time": "2026-11-26T16:28:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093404/f1-italian-grand-prix-result-change-protest-audi-fia-hearing-held-yuki-tsunoda/",
-      "series": [
-        "f1"
+        "imsa"
       ],
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "“We need to find another solution” to Ferrari driver clashes, admits Leclerc | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-26T16:22:48Z",
-      "url": "https://www.racefans.net/2026/11/26/we-need-to-find-another-solution-to-ferrari-driver-clashes-admits-leclerc/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/11/26/-we-need-to-find-a-solution-to-ferrari-clashes-leclerc-admits",
-          "time": "2026-11-27T01:58:47Z"
-        }
-      ]
     }
   ],
   "photos": {}
