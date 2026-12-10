@@ -1,7 +1,43 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10T09:25:22Z",
+  "updated": "2026-12-10T10:23:18Z",
   "items": [
+    {
+      "title": "Which F3 drivers improved the most during the second half of 2026?",
+      "source": "Pit Debrief",
+      "time": "2026-12-10T10:00:00Z",
+      "url": "https://www.pitdebrief.com/post/which-f3-drivers-improved-the-most-during-the-second-half-of-2026/",
+      "series": [
+        "f3"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "British F1 broadcaster confirms shock exit: 'Off to pastures new'",
+      "source": "GPFans",
+      "time": "2026-12-10T09:57:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094040/f1-broadcaster-tom-clarkson-podcast-presenter-announces-departure/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Max Verstappen apology before Abu Dhabi GP revealed by outgoing F1 race engineer Gianpiero Lambiase",
+      "source": "Crash.net",
+      "time": "2026-12-10T09:54:32Z",
+      "url": "https://www.crash.net/f1/news/1112307/1/max-verstappen-apology-abu-dhabi-gp-revealed-gianpiero-lambiase",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "F1’s highest-paid drivers in 2026 revealed: Where Max Verstappen, Lewis Hamilton and Kimi Antonelli rank?",
       "source": "Crash.net",
@@ -507,7 +543,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112306/1/helmut-marko-fires-back-lewis-hamilton-over-brutal-old-guy-jibe",
+          "time": "2026-12-10T09:31:23Z"
+        }
+      ]
     },
     {
       "title": "Vasseur admits Ferrari was ‘a bit too drastic’ on some of its F1 car choices for 2026",
@@ -12594,6 +12636,18 @@
       "also": []
     },
     {
+      "title": "Bearman finally gets 2027 Haas deal confirmed",
+      "source": "RACER",
+      "time": "2026-11-26T14:15:21Z",
+      "url": "https://racer.com/2026/11/26/bearman-finally-gets-2027-haas-deal-confirmed",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Nico Rosberg writes off George Russell F1 2027 title with brutal verdict",
       "source": "Crash.net",
       "time": "2026-11-26T14:00:24Z",
@@ -12863,55 +12917,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Michel outlines global expansion plans for F2 and F3 ahead of 2027",
-      "source": "Pit Debrief",
-      "time": "2026-11-26T10:00:00Z",
-      "url": "https://www.pitdebrief.com/post/michel-outlines-global-expansion-plans-for-f2-and-f3-ahead-of-2027/",
-      "series": [
-        "f2",
-        "f3"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Best/Worst: Sebastien Bourdais",
-      "source": "RACER",
-      "time": "2026-11-26T10:00:00Z",
-      "url": "https://racer.com/2026/11/25/best-worst-sebastien-bourdais",
-      "series": [
-        "wec",
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Haas retains Bearman to complete 2027 F1 grid",
-      "source": "Speedcafe",
-      "time": "2026-11-26T09:33:02Z",
-      "url": "https://speedcafe.com/f1-news-2026-oliver-bearman-haas-contract-confirmed-signed-haas-2027-grid-silly-season/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093383/haas-f1-ollie-bearman-2027-contract-confirmed-announced/",
-          "time": "2026-11-26T09:35:00Z"
-        },
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/11/26/bearman-finally-gets-2027-haas-deal-confirmed",
-          "time": "2026-11-26T14:15:21Z"
-        }
-      ]
     }
   ],
   "photos": {}
