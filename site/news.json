@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10T13:24:13Z",
+  "updated": "2026-12-10T14:24:13Z",
   "items": [
+    {
+      "title": "Aitken Could Drive for Action Express at 24H Le Mans",
+      "source": "Sportscar365",
+      "time": "2026-12-10T14:12:08Z",
+      "url": "https://sportscar365.com/lemans/wec/aitken-could-drive-for-action-express-at-24h-le-mans/",
+      "series": [
+        "wec"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "F1 veteran reveals when he will retire: “This is my last contract”",
+      "source": "Crash.net",
+      "time": "2026-12-10T13:35:43Z",
+      "url": "https://www.crash.net/f1/news/1112318/1/f1-veteran-reveals-when-he-will-retire-my-last-contract",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "The tech behind Cadillac's title-winning LMDh program",
       "source": "RACER",
@@ -57,6 +81,19 @@
       "url": "https://sportscar365.com/imsa/lamborghini-st/pirelli-named-tire-provider-for-new-temerario-super-trofeo/",
       "series": [
         "super-trofeo"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "FIA outlines further technical details for 2030 WEC Hypercar regulations",
+      "source": "Pit Debrief",
+      "time": "2026-12-10T12:13:00Z",
+      "url": "https://www.pitdebrief.com/post/fia-outlines-further-technical-details-for-2030-wec-hypercar-regulations/",
+      "series": [
+        "wec",
+        "imsa"
       ],
       "circuit": null,
       "photo": null,
@@ -319,7 +356,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/10/liam-lawson-f1-critics-comments/",
+          "time": "2026-12-10T13:29:30Z"
+        }
+      ]
     },
     {
       "title": "Inthraphuvasak confirmed for second season in Formula 2 with ART",
@@ -561,6 +604,18 @@
       "series": [
         "f1",
         "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Max Verstappen reveals ‘perfect send-off’ after emotional F1 Abu Dhabi GP win",
+      "source": "Motorsport Week",
+      "time": "2026-12-09T16:33:15Z",
+      "url": "https://www.motorsportweek.com/2026/12/09/max-verstappen-perfect-f1-abu-dhabi-gp-win/",
+      "series": [
+        "f1"
       ],
       "circuit": null,
       "photo": null,
@@ -3061,24 +3116,6 @@
       "also": []
     },
     {
-      "title": "Verstappen on “fun” final stint after emotional win at 2026 F1 Abu Dhabi GP",
-      "source": "Pit Debrief",
-      "time": "2026-12-06T17:45:10Z",
-      "url": "https://www.pitdebrief.com/post/verstappen-it-was-a-perfect-send-off-after-emotional-win-at-2026-f1-abu-dhabi-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/09/max-verstappen-perfect-f1-abu-dhabi-gp-win/",
-          "time": "2026-12-09T16:33:15Z"
-        }
-      ]
-    },
-    {
       "title": "F1 stewards drop verdict to decide McLaren-Red Bull P3 battle",
       "source": "Crash.net",
       "time": "2026-12-06T17:36:29Z",
@@ -3185,18 +3222,6 @@
           "time": "2026-12-07T18:30:00Z"
         }
       ]
-    },
-    {
-      "title": "2026 Abu Dhabi Grand Prix interactive data: lap charts, times and tyres | 2026 Abu Dhabi Grand Prix interactive data",
-      "source": "RaceFans",
-      "time": "2026-12-06T16:44:31Z",
-      "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-interactive-data-lap-charts-times-and-tyres/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     },
     {
       "title": "Max Verstappen “wanted to retire car” in Abu Dhabi but “GP kept me going”",
@@ -3395,6 +3420,24 @@
       ]
     },
     {
+      "title": "Verstappen passes Piastri to win his final race with Lambiase | 2026 Abu Dhabi Grand Prix report",
+      "source": "RaceFans",
+      "time": "2026-12-06T14:53:33Z",
+      "url": "https://www.racefans.net/2026/12/06/verstappen-passes-piastri-to-win-his-final-race-with-lambiase/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/verstappen-it-was-a-perfect-send-off-after-emotional-win-at-2026-f1-abu-dhabi-gp/",
+          "time": "2026-12-06T17:45:10Z"
+        }
+      ]
+    },
+    {
       "title": "Formula 1 2026: Final world championship standings",
       "source": "Crash.net",
       "time": "2026-12-06T14:49:16Z",
@@ -3430,10 +3473,10 @@
       "also": []
     },
     {
-      "title": "F1 | 2026 Abu Dhabi GP | Race | Verstappen takes thrilling win from Piastri",
-      "source": "Pit Debrief",
-      "time": "2026-12-06T14:38:31Z",
-      "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-race-verstappen-takes-thrilling-win-from-piastri/",
+      "title": "Max Verstappen wins thrilling Abu Dhabi GP with daring Oscar Piastri overtake",
+      "source": "Crash.net",
+      "time": "2026-12-06T14:39:01Z",
+      "url": "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake",
       "series": [
         "f1"
       ],
@@ -3441,9 +3484,9 @@
       "photo": null,
       "also": [
         {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/12/06/verstappen-passes-piastri-to-win-his-final-race-with-lambiase/",
-          "time": "2026-12-06T14:53:33Z"
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-max-verstappen-red-bull-win-victory-oscar-piastri-kimi-antonelli/",
+          "time": "2026-12-06T14:50:50Z"
         }
       ]
     },
@@ -3617,6 +3660,18 @@
       "also": []
     },
     {
+      "title": "What time is the F1 Abu Dhabi GP? Full schedule and how to watch",
+      "source": "Crash.net",
+      "time": "2026-12-06T10:55:00Z",
+      "url": "https://www.crash.net/f1/news/1111577/1/what-time-next-f1-race-full-abu-dhabi-gp-schedule-and-how-watch",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Max Verstappen reflects on family bereavement ahead of F1 season finale",
       "source": "Crash.net",
       "time": "2026-12-06T10:45:00Z",
@@ -3649,6 +3704,16 @@
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/12/06/ugo-ugochukwu-disqualified-from-f2-abu-dhabi-feature-race/",
           "time": "2026-12-06T16:17:46Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
+          "time": "2026-12-06T17:39:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093900/f1-abu-dhabi-grand-prix-2026-results-final-classification-all-penalties-applied/",
+          "time": "2026-12-07T07:15:00Z"
         },
         {
           "source": "Motorsport Week",
@@ -3893,18 +3958,6 @@
       "also": []
     },
     {
-      "title": "Beganovic reflects on “all or nothing” move to win F2 Sprint Race at 2026 Abu Dhabi GP",
-      "source": "Pit Debrief",
-      "time": "2026-12-06T06:28:36Z",
-      "url": "https://www.pitdebrief.com/post/beganovic-reflects-on-all-or-nothing-move-to-win-f2-sprint-race-at-2026-abu-dhabi-gp/",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "What does Alex Dunne need to win the 2026 F2 Drivers’ Championship?",
       "source": "Pit Debrief",
       "time": "2026-12-06T01:29:14Z",
@@ -3958,11 +4011,18 @@
       "time": "2026-12-05T23:53:23Z",
       "url": "https://www.pitdebrief.com/post/2026-f2-championship-standings-after-the-abu-dhabi-gp-sprint-race/",
       "series": [
-        "f2"
+        "f2",
+        "f1"
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-race-press-conference-transcript",
+          "time": "2026-12-06T19:45:00Z"
+        }
+      ]
     },
     {
       "title": "2027 Porsche Factory Drivers Confirmed",
@@ -4154,30 +4214,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Beganovic wins thrilling Abu Dhabi F2 sprint with late double overtake",
-      "source": "Feeder Series",
-      "time": "2026-12-05T17:48:52Z",
-      "url": "https://feederseries.net/2026/12/05/beganovic-wins-thrilling-abu-dhabi-f2-sprint-with-late-double-overtake/",
-      "series": [
-        "f2",
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake",
-          "time": "2026-12-06T14:39:01Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-max-verstappen-red-bull-win-victory-oscar-piastri-kimi-antonelli/",
-          "time": "2026-12-06T14:50:50Z"
-        }
-      ]
     },
     {
       "title": "Antonelli was “distracted” by Russell’s error at turn five on final flying lap | Formula 1",
@@ -4501,7 +4537,8 @@
       "time": "2026-12-05T15:08:38Z",
       "url": "https://www.pitdebrief.com/post/2026-f1-abu-dhabi-gp-qualifying-results/",
       "series": [
-        "f1"
+        "f1",
+        "f2"
       ],
       "circuit": null,
       "photo": null,
@@ -4515,6 +4552,16 @@
           "source": "Speedcafe",
           "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-oscar-piastri-reaction-comments-what-happened-result-lando-norris-mclaren-pace-why/",
           "time": "2026-12-05T16:47:40Z"
+        },
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-qualifying-press-conference-transcript",
+          "time": "2026-12-05T19:55:00Z"
+        },
+        {
+          "source": "Feeder Series",
+          "url": "https://feederseries.net/2026/12/07/5-things-we-learned-from-the-2026-abu-dhabi-f2-round/",
+          "time": "2026-12-07T18:28:44Z"
         },
         {
           "source": "Crash.net",
@@ -4550,6 +4597,45 @@
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/12/05/dino-beganovic-f2-sprint-victory-abu-dhabi/",
           "time": "2026-12-05T13:49:07Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/06/f2-2026-abu-dhabi-gp-feature-race-results/",
+          "time": "2026-12-06T10:35:25Z"
+        }
+      ]
+    },
+    {
+      "title": "Beganovic claims thrilling win in final Formula 2 sprint race in Abu Dhabi",
+      "source": "Formula Scout",
+      "time": "2026-12-05T13:16:29Z",
+      "url": "https://formulascout.com/beganovic-claims-thrilling-win-in-final-formula-2-sprint-race-in-abu-dhabi/141660",
+      "series": [
+        "f2",
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/05/dino-beganovic-snatches-victory-in-abu-dhabi-at-chaotic-f2-sprint-race/",
+          "time": "2026-12-05T13:49:07Z"
+        },
+        {
+          "source": "Feeder Series",
+          "url": "https://feederseries.net/2026/12/05/beganovic-wins-thrilling-abu-dhabi-f2-sprint-with-late-double-overtake/",
+          "time": "2026-12-05T17:48:52Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/beganovic-reflects-on-all-or-nothing-move-to-win-f2-sprint-race-at-2026-abu-dhabi-gp/",
+          "time": "2026-12-06T06:28:36Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-race-verstappen-takes-thrilling-win-from-piastri/",
+          "time": "2026-12-06T14:38:31Z"
         }
       ]
     },
@@ -4564,45 +4650,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "2026 F2 Abu Dhabi GP | Sprint Race results",
-      "source": "Pit Debrief",
-      "time": "2026-12-05T13:04:49Z",
-      "url": "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-sprint-race-results/",
-      "series": [
-        "f2",
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Formula Scout",
-          "url": "https://formulascout.com/beganovic-claims-thrilling-win-in-final-formula-2-sprint-race-in-abu-dhabi/141660",
-          "time": "2026-12-05T13:16:29Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/05/dino-beganovic-snatches-victory-in-abu-dhabi-at-chaotic-f2-sprint-race/",
-          "time": "2026-12-05T13:49:07Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
-          "time": "2026-12-06T17:39:00Z"
-        },
-        {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-race-press-conference-transcript",
-          "time": "2026-12-06T19:45:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093900/f1-abu-dhabi-grand-prix-2026-results-final-classification-all-penalties-applied/",
-          "time": "2026-12-07T07:15:00Z"
-        }
-      ]
     },
     {
       "title": "Toto Wolff offers contrition and rationale to ‘harsh’ Cadillac sale comments",
@@ -4655,30 +4702,6 @@
           "source": "FIA",
           "url": "https://www.fia.com/news/f1-norris-tops-final-practice-yas-marina-ahead-russell-and-piastri",
           "time": "2026-12-05T11:59:00Z"
-        }
-      ]
-    },
-    {
-      "title": "2026 F1 Abu Dhabi GP | FP3 results",
-      "source": "Pit Debrief",
-      "time": "2026-12-05T11:35:00Z",
-      "url": "https://www.pitdebrief.com/post/2026-f1-abu-dhabi-gp-fp3-results/",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/06/f2-2026-abu-dhabi-gp-feature-race-results/",
-          "time": "2026-12-06T10:35:25Z"
-        },
-        {
-          "source": "Feeder Series",
-          "url": "https://feederseries.net/2026/12/07/5-things-we-learned-from-the-2026-abu-dhabi-f2-round/",
-          "time": "2026-12-07T18:28:44Z"
         }
       ]
     },
@@ -4795,18 +4818,6 @@
       "also": []
     },
     {
-      "title": "F1 Abu Dhabi Grand Prix weather forecast: Latest from Yas Marina",
-      "source": "GPFans",
-      "time": "2026-12-05T09:50:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093746/f1-abu-dhabi-grand-prix-weather-forecast-latest/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "yas-marina",
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Alex Dunne rues ‘tricky’ conditions after F2 showdown qualifying",
       "source": "Motorsport Week",
       "time": "2026-12-05T09:30:00Z",
@@ -4859,34 +4870,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "F1 Qualifying Today: Abu Dhabi Grand Prix 2026 start time, schedule and how to watch live and FREE",
-      "source": "GPFans",
-      "time": "2026-12-05T08:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093778/f1-qualifying-today-abu-dhabi-grand-prix-2026-start-time-schedule-watch-live-free/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-qualifying-press-conference-transcript",
-          "time": "2026-12-05T19:55:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111577/1/what-time-next-f1-race-full-abu-dhabi-gp-schedule-and-how-watch",
-          "time": "2026-12-06T10:55:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1092987/1/all-time-f1-winners-list",
-          "time": "2026-12-07T09:49:00Z"
-        }
-      ]
     },
     {
       "title": "Freddie Slater relief to bounce back from Qatar woe with ‘special’ maiden F2 pole position",
@@ -5289,6 +5272,29 @@
       "also": []
     },
     {
+      "title": "F1 - 2026 Abu Dhabi Grand Prix - Friday Press Conference Transcript",
+      "source": "FIA",
+      "time": "2026-12-04T16:00:00Z",
+      "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-friday-press-conference-transcript",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-interactive-data-lap-charts-times-and-tyres/",
+          "time": "2026-12-06T16:44:31Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1092987/1/all-time-f1-winners-list",
+          "time": "2026-12-07T09:49:00Z"
+        }
+      ]
+    },
+    {
       "title": "Hamilton reveals Ferrari plan as Antonelli claims 'high chance' of teaming with F1 star - F1 News Today",
       "source": "GPFans",
       "time": "2026-12-04T15:42:00Z",
@@ -5497,11 +5503,18 @@
       "time": "2026-12-04T13:14:13Z",
       "url": "https://racer.com/2026/12/04/slater-grabs-f2-pole-for-abu-dhabi-finale",
       "series": [
-        "f2"
+        "f2",
+        "f1"
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-contract-extension-season-finale-how-long-calendar/",
+          "time": "2026-12-07T04:00:52Z"
+        }
+      ]
     },
     {
       "title": "Verstappen Ruled Out of IMSA-Sanctioned Daytona Test",
@@ -5879,44 +5892,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "F1 Abu Dhabi Grand Prix LIVE: Friday practice updates from season finale",
-      "source": "Crash.net",
-      "time": "2026-12-04T08:30:00Z",
-      "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-friday-practice-updates-season-finale",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093755/f1-results-today-abu-dhabi-grand-prix-practice-times-positions-2026/",
-          "time": "2026-12-04T14:07:00Z"
-        },
-        {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-friday-press-conference-transcript",
-          "time": "2026-12-04T16:00:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093783/f1-abu-dhabi-last-grand-prix-axed-interlagos-suzuka-needs-change/",
-          "time": "2026-12-04T19:55:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093808/f1-results-today-abu-dhabi-grand-prix-2026-practice-fp3-times/",
-          "time": "2026-12-05T11:43:00Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-contract-extension-season-finale-how-long-calendar/",
-          "time": "2026-12-07T04:00:52Z"
-        }
-      ]
     },
     {
       "title": "F2 | 2026 Abu Dhabi GP | Free Practice | Ugochukwu tops first session at the Yas Marina Circuit",
@@ -6447,57 +6422,11 @@
       "time": "2026-12-03T16:00:00Z",
       "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript",
       "series": [
-        "f1",
-        "f2"
+        "f1"
       ],
       "circuit": null,
       "photo": null,
       "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-friday-practice-updates-from-season-finale",
-          "time": "2026-12-04T12:00:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1111876/1/2026-f1-abu-dhabi-grand-prix-friday-practice-results",
-          "time": "2026-12-04T14:10:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-fp3-and-qualifying-updates",
-          "time": "2026-12-05T09:30:00Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-formula-1-abu-dhabi-grand-prix-live-updates-practice-qualifying-race/",
-          "time": "2026-12-05T10:17:17Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/05/f1-2026-abu-dhabi-grand-prix-fp3-results/",
-          "time": "2026-12-05T11:33:52Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1112019/1/f1-abu-dhabi-grand-prix-full-final-practice-results",
-          "time": "2026-12-05T11:40:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093780/channel-4-f1-highlights-today-2026-abu-dhabi-grand-prix-free-uk/",
-          "time": "2026-12-05T12:57:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-qualifying-updates",
-          "time": "2026-12-05T13:00:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/05/f2-2026-abu-dhabi-grand-prix-sprint-results/",
-          "time": "2026-12-05T13:01:44Z"
-        },
         {
           "source": "RaceFans",
           "url": "https://www.racefans.net/2026/12/05/hadjar-claims-first-pole-position-for-abu-dhabi-grand-prix/",
@@ -7136,13 +7065,7 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093708/aston-martin-confirm-lance-stroll-fernando-alonso-replaced-abu-dhabi-grand-prix-fp1/",
-          "time": "2026-12-03T12:57:00Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "Dunne or Tsolov? The Drivers’ Championship permutations for the 2026 F2 finale at Yas Marina",
@@ -7511,6 +7434,115 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "F1 - 2026 Abu Dhabi Grand Prix Preview",
+      "source": "FIA",
+      "time": "2026-12-02T13:30:00Z",
+      "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview",
+      "series": [
+        "f1",
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/tuukka-taponen-to-make-early-f2-debut-with-art-grand-prix-at-2026-abu-dhabi-gp/",
+          "time": "2026-12-02T13:50:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093708/aston-martin-confirm-lance-stroll-fernando-alonso-replaced-abu-dhabi-grand-prix-fp1/",
+          "time": "2026-12-03T12:57:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-friday-practice-updates-season-finale",
+          "time": "2026-12-04T08:30:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-friday-practice-updates-from-season-finale",
+          "time": "2026-12-04T12:00:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093755/f1-results-today-abu-dhabi-grand-prix-practice-times-positions-2026/",
+          "time": "2026-12-04T14:07:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1111876/1/2026-f1-abu-dhabi-grand-prix-friday-practice-results",
+          "time": "2026-12-04T14:10:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093783/f1-abu-dhabi-last-grand-prix-axed-interlagos-suzuka-needs-change/",
+          "time": "2026-12-04T19:55:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093778/f1-qualifying-today-abu-dhabi-grand-prix-2026-start-time-schedule-watch-live-free/",
+          "time": "2026-12-05T08:57:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-fp3-and-qualifying-updates",
+          "time": "2026-12-05T09:30:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093746/f1-abu-dhabi-grand-prix-weather-forecast-latest/",
+          "time": "2026-12-05T09:50:00Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-formula-1-abu-dhabi-grand-prix-live-updates-practice-qualifying-race/",
+          "time": "2026-12-05T10:17:17Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/05/f1-2026-abu-dhabi-grand-prix-fp3-results/",
+          "time": "2026-12-05T11:33:52Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/2026-f1-abu-dhabi-gp-fp3-results/",
+          "time": "2026-12-05T11:35:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1112019/1/f1-abu-dhabi-grand-prix-full-final-practice-results",
+          "time": "2026-12-05T11:40:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093808/f1-results-today-abu-dhabi-grand-prix-2026-practice-fp3-times/",
+          "time": "2026-12-05T11:43:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093780/channel-4-f1-highlights-today-2026-abu-dhabi-grand-prix-free-uk/",
+          "time": "2026-12-05T12:57:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-qualifying-updates",
+          "time": "2026-12-05T13:00:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/05/f2-2026-abu-dhabi-grand-prix-sprint-results/",
+          "time": "2026-12-05T13:01:44Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-sprint-race-results/",
+          "time": "2026-12-05T13:04:49Z"
+        }
+      ]
     },
     {
       "title": "10 years of F2: Marco Codello, director of operations",
@@ -9392,30 +9424,6 @@
       "also": []
     },
     {
-      "title": "How to watch the 2026 Abu Dhabi Grand Prix live this weekend | TV Times",
-      "source": "RaceFans",
-      "time": "2026-11-30T06:58:58Z",
-      "url": "https://www.racefans.net/2026/11/30/how-to-watch-the-2026-abu-dhabi-grand-prix-live-this-weekend/",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview",
-          "time": "2026-12-02T13:30:00Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/tuukka-taponen-to-make-early-f2-debut-with-art-grand-prix-at-2026-abu-dhabi-gp/",
-          "time": "2026-12-02T13:50:00Z"
-        }
-      ]
-    },
-    {
       "title": "Leclerc hints Hamilton ignored Ferrari orders as F1 star blasts unacceptable decision - F1 News Today",
       "source": "GPFans",
       "time": "2026-11-30T06:29:00Z",
@@ -9638,18 +9646,6 @@
       ]
     },
     {
-      "title": "2026 Qatar Grand Prix interactive data: lap charts, times and tyres | 2026 Qatar Grand Prix interactive data",
-      "source": "RaceFans",
-      "time": "2026-11-29T19:32:12Z",
-      "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-interactive-data-lap-charts-times-and-tyres/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Wolff explains why he told Russell and Antonelli to stop racing each other | Formula 1",
       "source": "RaceFans",
       "time": "2026-11-29T19:04:33Z",
@@ -9833,18 +9829,6 @@
       "source": "RaceFans",
       "time": "2026-11-29T17:44:29Z",
       "url": "https://www.racefans.net/2026/11/29/antonelli-wins-in-losail-after-debris-destroys-russells-victory-hopes/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "2026 Qatar Grand Prix race result and championship points | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-29T17:37:48Z",
-      "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/",
       "series": [
         "f1"
       ],
@@ -10326,6 +10310,18 @@
       "source": "RACER",
       "time": "2026-11-28T23:59:15Z",
       "url": "https://racer.com/2026/11/28/mercedes-sends-a-message-to-the-f1-paddock",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "FIA announce late penalty for F1 star at Qatar Grand Prix",
+      "source": "GPFans",
+      "time": "2026-11-28T21:42:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093532/f1-fia-grid-penalty-qatar-grand-prix-rafael-camara-haas/",
       "series": [
         "f1"
       ],
@@ -10856,13 +10852,7 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
-          "time": "2026-11-29T17:35:00Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "Kimi Antonelli completes assertive Qatar GP practice clean sweep",
@@ -10961,6 +10951,18 @@
       "also": []
     },
     {
+      "title": "Channel 4 F1 highlights today: How to watch the 2026 Qatar Grand Prix FREE in the UK",
+      "source": "GPFans",
+      "time": "2026-11-28T12:57:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093473/channel-4-f1-highlights-today-2026-qatar-grand-prix-free-tv-uk/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Maximum Points For Rosser Sets Up Winner-Takes-All GTWC Australia Finale",
       "source": "Dailysportscar",
       "time": "2026-11-28T12:01:53Z",
@@ -11013,6 +11015,24 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "F1 Qualifying Today: Qatar Grand Prix 2026 start time, schedule and how to watch live and FREE",
+      "source": "GPFans",
+      "time": "2026-11-28T10:57:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093472/f1-qualifying-today-qatar-grand-prix-2026-start-time-schedule-watch-live-free/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/30/how-to-watch-the-2026-abu-dhabi-grand-prix-live-this-weekend/",
+          "time": "2026-11-30T06:58:58Z"
+        }
+      ]
     },
     {
       "title": "Lance Stroll claims Adrian Newey's plans are working for Aston Martin",
@@ -11564,21 +11584,6 @@
       "photo": null,
       "also": [
         {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/29/rate-the-race-2026-qatar-grand-prix/",
-          "time": "2026-11-29T17:30:47Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/29/vote-for-your-2026-qatar-grand-prix-driver-of-the-weekend/",
-          "time": "2026-11-29T17:47:26Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1111539/1/new-f1-championship-standings-after-qatar-grand-prix",
-          "time": "2026-11-29T17:55:14Z"
-        },
-        {
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/29/abu-dhabi-grand-prix-2026-predictions-whats-left-to-settle-after-qatar/",
           "time": "2026-11-29T21:39:00Z"
@@ -11839,6 +11844,18 @@
       "also": []
     },
     {
+      "title": "F1 Qatar Grand Prix weather forecast: Latest from the Lusail Circuit",
+      "source": "GPFans",
+      "time": "2026-11-27T13:36:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093397/f1-qatar-vegas-grand-prix-weather-forecast-latest/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "lusail",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Martin Brundle reminded of Ayrton Senna rivalry with Max Verstappen-George Russell “bad blood”",
       "source": "Crash.net",
       "time": "2026-11-27T13:35:35Z",
@@ -11849,6 +11866,60 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Live Updates: Formula 1 Qatar Grand Prix",
+      "source": "Speedcafe",
+      "time": "2026-11-27T13:15:55Z",
+      "url": "https://speedcafe.com/f1-news-2026-formula-1-qatar-grand-prix-live-updates-practice-qualifying-race/",
+      "series": [
+        "f1",
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-fp3-and-qualifying-updates",
+          "time": "2026-11-28T13:30:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f2-qatar-grand-prix-sprint-race-results/",
+          "time": "2026-11-28T17:11:45Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1111355/1/f1-qatar-grand-prix-full-qualifying-results",
+          "time": "2026-11-28T19:12:00Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/rate-the-race-2026-qatar-grand-prix/",
+          "time": "2026-11-29T17:30:47Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
+          "time": "2026-11-29T17:35:00Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/",
+          "time": "2026-11-29T17:37:48Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/vote-for-your-2026-qatar-grand-prix-driver-of-the-weekend/",
+          "time": "2026-11-29T17:47:26Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1111539/1/new-f1-championship-standings-after-qatar-grand-prix",
+          "time": "2026-11-29T17:55:14Z"
+        }
+      ]
     },
     {
       "title": "Isack Hadjar drops Red Bull revelation after bizarre Las Vegas issue",
@@ -11946,11 +12017,6 @@
       "circuit": null,
       "photo": null,
       "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
-          "time": "2026-11-29T17:30:11Z"
-        },
         {
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093564/f1-qatar-grand-prix-2026-results-times-positions/",
@@ -12114,6 +12180,39 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "F1 Practice Today: 2026 Qatar Grand Prix schedule, start times and TV channel",
+      "source": "GPFans",
+      "time": "2026-11-27T08:50:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093394/f1-practice-today-2026-qatar-grand-prix-schedule-start-times-and-tv-channel/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-updates-friday-practice",
+          "time": "2026-11-27T16:00:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1111286/1/f1-qatar-grand-prix-full-final-practice-results",
+          "time": "2026-11-28T15:35:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
+          "time": "2026-11-29T17:30:11Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-interactive-data-lap-charts-times-and-tyres/",
+          "time": "2026-11-29T19:32:12Z"
+        }
+      ]
     },
     {
       "title": "Hamilton remains optimistic Ferrari can overcome internal struggles ahead of 2026 F1 Qatar GP",
@@ -12574,11 +12673,67 @@
       "time": "2026-11-26T16:37:00Z",
       "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-thursday-press-conference-transcript",
       "series": [
-        "f1"
+        "f1",
+        "f2"
       ],
       "circuit": null,
       "photo": null,
       "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/f1-2026-qatar-grand-prix-fp1-results/",
+          "time": "2026-11-27T14:32:08Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/f2-2026-qatar-grand-prix-qualifying-results/",
+          "time": "2026-11-27T15:46:17Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1111050/1/2026-f1-qatar-grand-prix-friday-practice-results",
+          "time": "2026-11-27T18:15:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/f1-2026-qatar-grand-prix-fp2-results/",
+          "time": "2026-11-27T18:26:16Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-fp3-results/",
+          "time": "2026-11-28T15:38:01Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-qualifying-updates",
+          "time": "2026-11-28T17:00:00Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
+          "time": "2026-11-28T19:02:19Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/",
+          "time": "2026-11-28T19:04:32Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093519/f1-qualifying-results-qatar-grand-prix-2026-times-positions/",
+          "time": "2026-11-28T19:09:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093531/f1-race-today-2026-qatar-grand-prix-start-time-tv-channel/",
+          "time": "2026-11-29T08:59:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111358/1/f1-2026-qatar-grand-prix-starting-grid-after-penalties",
+          "time": "2026-11-29T09:16:00Z"
+        },
         {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole",
@@ -12717,9 +12872,29 @@
       "photo": null,
       "also": [
         {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/26/george-russell-max-vertappen-rivalry-jibe/",
+          "time": "2026-11-26T16:33:10Z"
+        },
+        {
           "source": "RACER",
           "url": "https://racer.com/2026/11/26/russell-shrugs-off-amusing-verstappen-comments",
           "time": "2026-11-26T17:07:04Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093408/f1-george-russell-max-verstappen-criticism-breaks-silence-qatar-gp/",
+          "time": "2026-11-26T17:45:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-ex-f1-driver/",
+          "time": "2026-11-27T09:30:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-spat/",
+          "time": "2026-11-27T15:17:54Z"
         }
       ]
     },
@@ -12819,187 +12994,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Bearman finally gets 2027 Haas deal confirmed",
-      "source": "RACER",
-      "time": "2026-11-26T14:15:21Z",
-      "url": "https://racer.com/2026/11/26/bearman-finally-gets-2027-haas-deal-confirmed",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Nico Rosberg writes off George Russell F1 2027 title with brutal verdict",
-      "source": "Crash.net",
-      "time": "2026-11-26T14:00:24Z",
-      "url": "https://www.crash.net/f1/news/1110907/1/nico-rosberg-writes-george-russell-f1-2027-title-brutal-verdict",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 - 2026 Qatar Grand Prix Preview",
-      "source": "FIA",
-      "time": "2026-11-26T14:00:00Z",
-      "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-preview-0",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093394/f1-practice-today-2026-qatar-grand-prix-schedule-start-times-and-tv-channel/",
-          "time": "2026-11-27T08:50:00Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-formula-1-qatar-grand-prix-live-updates-practice-qualifying-race/",
-          "time": "2026-11-27T13:15:55Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093397/f1-qatar-vegas-grand-prix-weather-forecast-latest/",
-          "time": "2026-11-27T13:36:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/f1-2026-qatar-grand-prix-fp1-results/",
-          "time": "2026-11-27T14:32:08Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/f2-2026-qatar-grand-prix-qualifying-results/",
-          "time": "2026-11-27T15:46:17Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-updates-friday-practice",
-          "time": "2026-11-27T16:00:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1111050/1/2026-f1-qatar-grand-prix-friday-practice-results",
-          "time": "2026-11-27T18:15:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/f1-2026-qatar-grand-prix-fp2-results/",
-          "time": "2026-11-27T18:26:16Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093472/f1-qualifying-today-qatar-grand-prix-2026-start-time-schedule-watch-live-free/",
-          "time": "2026-11-28T10:57:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093473/channel-4-f1-highlights-today-2026-qatar-grand-prix-free-tv-uk/",
-          "time": "2026-11-28T12:57:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-fp3-and-qualifying-updates",
-          "time": "2026-11-28T13:30:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1111286/1/f1-qatar-grand-prix-full-final-practice-results",
-          "time": "2026-11-28T15:35:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-fp3-results/",
-          "time": "2026-11-28T15:38:01Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-qualifying-updates",
-          "time": "2026-11-28T17:00:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f2-qatar-grand-prix-sprint-race-results/",
-          "time": "2026-11-28T17:11:45Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
-          "time": "2026-11-28T19:02:19Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/",
-          "time": "2026-11-28T19:04:32Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093519/f1-qualifying-results-qatar-grand-prix-2026-times-positions/",
-          "time": "2026-11-28T19:09:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1111355/1/f1-qatar-grand-prix-full-qualifying-results",
-          "time": "2026-11-28T19:12:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093532/f1-fia-grid-penalty-qatar-grand-prix-rafael-camara-haas/",
-          "time": "2026-11-28T21:42:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093531/f1-race-today-2026-qatar-grand-prix-start-time-tv-channel/",
-          "time": "2026-11-29T08:59:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111358/1/f1-2026-qatar-grand-prix-starting-grid-after-penalties",
-          "time": "2026-11-29T09:16:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Lando Norris weighs in on Max Verstappen and George Russell conflict",
-      "source": "Crash.net",
-      "time": "2026-11-26T13:37:54Z",
-      "url": "https://www.crash.net/f1/news/1110905/1/lando-norris-weighs-max-verstappen-and-george-russell-conflict",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/26/george-russell-max-vertappen-rivalry-jibe/",
-          "time": "2026-11-26T16:33:10Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093408/f1-george-russell-max-verstappen-criticism-breaks-silence-qatar-gp/",
-          "time": "2026-11-26T17:45:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-ex-f1-driver/",
-          "time": "2026-11-27T09:30:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-spat/",
-          "time": "2026-11-27T15:17:54Z"
-        }
-      ]
     }
   ],
   "photos": {}
