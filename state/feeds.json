@@ -2,7 +2,6 @@
   "sportscar365": {
     "first_seen": {
       "https://sportscar365.com/photography/check-out-first-photos-as-teams-unload-for-daytona-test/": "2026-12-09T13:30:01Z",
-      "https://sportscar365.com/imsa/iwsc/leinders-inception-already-reasonably-comfortable-with-corvette/": "2026-12-09T16:18:18Z",
       "https://sportscar365.com/imsa/iwsc/bourdais-relishing-unseen-option-at-jdc-miller/": "2026-12-09T17:54:28Z",
       "https://sportscar365.com/imsa/iwsc/61-car-rolex-24-entry-list-released-2/": "2026-12-09T21:00:05Z",
       "https://sportscar365.com/imsa/iwsc/daytona-wednesday-notebook-19/": "2026-12-09T21:50:09Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/lemans/wec/fia-wmsc-approves-general-principles-of-2030-rules/": "2026-12-10T12:11:34Z",
       "https://sportscar365.com/imsa/iwsc/lone-star-taking-lessons-from-indy-8h-for-verstappen-entry/": "2026-12-10T12:27:09Z",
       "https://sportscar365.com/lemans/wec/aitken-could-drive-for-action-express-at-24h-le-mans/": "2026-12-10T14:12:08Z",
-      "https://sportscar365.com/lemans/elms/latorre-takes-majority-share-of-algarve-pro-racing/": "2026-12-10T14:42:35Z"
+      "https://sportscar365.com/lemans/elms/latorre-takes-majority-share-of-algarve-pro-racing/": "2026-12-10T14:42:35Z",
+      "https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona/": "2026-12-10T17:59:43Z"
     },
     "items": [
+      {
+        "title": "Andlauer Leads Penske Porsche 1-2 in First Session at Daytona",
+        "source": "Sportscar365",
+        "time": "2026-12-10T17:59:43Z",
+        "url": "https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona/",
+        "series": [
+          "imsa"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
       {
         "title": "Latorre Takes Majority Share of Algarve Pro Racing",
         "source": "Sportscar365",
@@ -1051,56 +1062,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Rushbrook: Ford GT41 Name Builds on Company’s Lineage",
-        "source": "Sportscar365",
-        "time": "2026-11-26T18:01:45Z",
-        "url": "https://sportscar365.com/lemans/wec/rushbrook-ford-gt41-name-builds-on-companys-lineage/",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Ford Unveils GT41 Hypercar at Detroit Lions NFL Game",
-        "source": "Sportscar365",
-        "time": "2026-11-26T18:00:50Z",
-        "url": "https://sportscar365.com/lemans/wec/ford-unveils-gt41-hypercar-at-detroit-lions-nfl-game/",
-        "series": [
-          "wec"
-        ],
-        "circuit": "detroit",
-        "photo": null
-      },
-      {
-        "title": "Watch ‘Hyper Trip: Go Like Hell’ as Ford GT41 Launches",
-        "source": "Sportscar365",
-        "time": "2026-11-26T18:00:05Z",
-        "url": "https://sportscar365.com/lemans/wec/watch-hyper-trip-go-like-hell-as-ford-gt41-launches/",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Inception Completes Rolex 24 Lineup with Ben Green",
-        "source": "Sportscar365",
-        "time": "2026-11-26T17:29:44Z",
-        "url": "https://sportscar365.com/imsa/iwsc/inception-completes-rolex-24-lineup-with-ben-green/",
-        "series": [
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"b1d3d42f0c4f9a5c03d4ea9b6f172e56\"",
-    "last_modified": "Thu, 10 Dec 2026 15:48:48 GMT"
+    "etag": "W/\"1e93cc63569a437489f0b48da0f42dc0\"",
+    "last_modified": "Thu, 10 Dec 2026 18:08:55 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2185,20 +2152,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ford GT41 Hypercar gets big-ticket launch in Detroit",
-        "source": "RACER",
-        "time": "2026-11-26T18:00:57Z",
-        "url": "https://racer.com/2026/11/25/ford-gt41-hypercar-gets-big-ticket-launch-in-detroit",
-        "series": [
-          "wec"
-        ],
-        "circuit": "detroit",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2262,7 +2218,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -2270,7 +2226,6 @@
   "motorsportweek": {
     "first_seen": {
       "https://www.motorsportweek.com/2026/12/10/nasser-al-attiyah-joins-ford-racing-for-2027-dakar-rally/": "2026-12-10T07:09:41Z",
-      "https://www.motorsportweek.com/2026/12/10/johan-kristofferson-goes-back-to-dakar-in-a-toyota-hilux-t1/": "2026-12-10T07:08:03Z",
       "https://www.motorsportweek.com/2026/12/10/valtteri-bottas-cadillac-concern/": "2026-12-10T10:42:54Z",
       "https://www.motorsportweek.com/2026/12/10/fia-f1-v8-meeting/": "2026-12-10T11:30:50Z",
       "https://www.motorsportweek.com/2026/12/10/wrc-to-introduce-super-licence-for-rally1-drivers-in-2027/": "2026-12-10T13:18:31Z",
@@ -2278,9 +2233,21 @@
       "https://www.motorsportweek.com/2026/12/10/fred-vasseur-ferrari-f1-mistake/": "2026-12-10T14:30:00Z",
       "https://www.motorsportweek.com/2026/12/10/motogp-radio-communication-for-the-show-or-the-riders/": "2026-12-10T16:00:00Z",
       "https://www.motorsportweek.com/2026/12/10/gianpiero-lambiase-max-verstappen-apology-f1/": "2026-12-10T15:49:37Z",
-      "https://www.motorsportweek.com/2026/12/10/aston-martin-f1-leadership-announcement/": "2026-12-10T16:32:44Z"
+      "https://www.motorsportweek.com/2026/12/10/aston-martin-f1-leadership-announcement/": "2026-12-10T16:32:44Z",
+      "https://www.motorsportweek.com/2026/12/10/red-bull-reveal-striking-max-verstappen-daytona-livery/": "2026-12-10T18:02:24Z"
     },
     "items": [
+      {
+        "title": "Red Bull reveal striking Max Verstappen Daytona livery",
+        "source": "Motorsport Week",
+        "time": "2026-12-10T18:02:24Z",
+        "url": "https://www.motorsportweek.com/2026/12/10/red-bull-reveal-striking-max-verstappen-daytona-livery/",
+        "series": [
+          "f1"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
       {
         "title": "Aston Martin lands major F1 coup with new leadership addition",
         "source": "Motorsport Week",
@@ -4119,30 +4086,18 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Charles Leclerc reveals truth behind number one driver contract clause rumours",
-        "source": "Motorsport Week",
-        "time": "2026-11-26T17:30:00Z",
-        "url": "https://www.motorsportweek.com/2026/11/26/charles-leclerc-reveals-truth-behind-contract-clause-rumours/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"355d8938f260b9655f0becac2b233b72\"",
-    "last_modified": "Thu, 10 Dec 2026 16:40:44 GMT"
+    "etag": "\"5d6cb29e30e61fbe4800b56d209a58a3\"",
+    "last_modified": "Thu, 10 Dec 2026 18:02:38 GMT"
   },
   "dailysportscar": {
     "first_seen": {
       "https://www.dailysportscar.com/2026/12/09/harper-on-mission-to-pay-back-deliver-after-gtp-promotion.html": "2026-12-09T14:05:20Z",
       "https://www.dailysportscar.com/2026/12/09/gr-gt3-appears-at-imsa-sanctioned-test.html": "2026-12-09T13:57:58Z",
       "https://www.dailysportscar.com/2026/12/09/updated-aston-martin-valkyrie-amr-lmh-unloads-at-daytona.html": "2026-12-09T13:55:54Z",
-      "https://www.dailysportscar.com/2026/12/09/corvette-z06-gt3-r-evo-set-for-first-run-at-daytona.html": "2026-12-09T13:40:41Z",
       "https://www.dailysportscar.com/2026/12/09/thiim-joins-car-blanche-for-rolex-24.html": "2026-12-09T16:22:26Z",
       "https://www.dailysportscar.com/2026/12/09/verstappen-racing-livery-revealed-at-daytona.html": "2026-12-09T15:55:18Z",
       "https://www.dailysportscar.com/2026/12/09/hanley-returns-to-2-united-crew-for-rolex-24.html": "2026-12-09T16:30:30Z",
@@ -4150,9 +4105,21 @@
       "https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-gt-notebook.html": "2026-12-09T19:00:45Z",
       "https://www.dailysportscar.com/2026/12/09/imsa-publishes-61-car-daytona-24-hours-entry-list.html": "2026-12-09T21:17:17Z",
       "https://www.dailysportscar.com/2026/12/10/double-tt-racing-commits-ferrari-to-2027-gt-open-campaign.html": "2026-12-10T10:36:59Z",
-      "https://www.dailysportscar.com/2026/12/10/fia-approves-2030-hypercar-concept-at-wmsc-meeting.html": "2026-12-10T11:35:37Z"
+      "https://www.dailysportscar.com/2026/12/10/fia-approves-2030-hypercar-concept-at-wmsc-meeting.html": "2026-12-10T11:35:37Z",
+      "https://www.dailysportscar.com/2026/12/10/penske-porsches-lead-opening-test-session-at-daytona.html": "2026-12-10T17:58:28Z"
     },
     "items": [
+      {
+        "title": "Penske Porsches Lead Opening Test Session At Daytona",
+        "source": "Dailysportscar",
+        "time": "2026-12-10T17:58:28Z",
+        "url": "https://www.dailysportscar.com/2026/12/10/penske-porsches-lead-opening-test-session-at-daytona.html",
+        "series": [
+          "imsa"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
       {
         "title": "FIA Approves 2030 Hypercar Concept At WMSC Meeting",
         "source": "Dailysportscar",
@@ -4975,23 +4942,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ford’s New Hypercar Officially Christened GT41",
-        "source": "Dailysportscar",
-        "time": "2026-11-26T18:00:00Z",
-        "url": "https://www.dailysportscar.com/2026/11/26/fords-new-hypercar-officially-christened-gt41.html",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"3c8a542f6c44298fb879335f42a0d667\"",
-    "last_modified": "Thu, 10 Dec 2026 17:01:40 GMT"
+    "etag": "\"cf363f0a91432edb419e443da9210ca4\"",
+    "last_modified": "Thu, 10 Dec 2026 18:08:15 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -5857,7 +5813,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"a4364ceba4da543d03fc66de4c7ccd2d-gzip\"",
     "last_modified": null
@@ -6086,10 +6042,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 17:21:29 GMT"
+    "last_modified": "Thu, 10 Dec 2026 18:27:01 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6128,10 +6084,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 17:23:11 GMT"
+    "last_modified": "Thu, 10 Dec 2026 18:26:44 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6147,7 +6103,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6189,14 +6145,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
   },
   "pitdebrief": {
     "first_seen": {
-      "https://www.pitdebrief.com/post/bearman-i-was-on-the-limit-in-hulkenberg-battle-to-secure-p7-for-haas-at-2026-f1-abu-dhabi-gp/": "2026-12-09T16:17:31Z",
       "https://www.pitdebrief.com/post/ferraris-vasseur-disagrees-with-assessment-of-late-2026-f1-season-pace-struggles-following-abu-dhabi-gp/": "2026-12-09T20:30:49Z",
       "https://www.pitdebrief.com/post/verstappen-nasr-and-zilisch-headline-61-car-2027-rolex-24-at-daytona-entry-list/": "2026-12-09T22:07:40Z",
       "https://www.pitdebrief.com/post/andre-rodriguez-joins-invicta-racing-for-2027-frec-campaign/": "2026-12-09T16:44:00Z",
@@ -6205,9 +6160,21 @@
       "https://www.pitdebrief.com/post/fia-tightens-young-driver-regulations-and-confirms-2027-karting-world-cup-in-uzbekistan/": "2026-12-10T13:16:00Z",
       "https://www.pitdebrief.com/post/fia-outlines-further-technical-details-for-2030-wec-hypercar-regulations/": "2026-12-10T12:13:00Z",
       "https://www.pitdebrief.com/post/lord-speaks-on-mercedes-understanding-of-w17-upgrades-after-2026-f1-abu-dhabi-gp/": "2026-12-10T15:00:00Z",
-      "https://www.pitdebrief.com/post/montoya-mercedes-the-most-fair-f1-team-with-both-drivers/": "2026-12-10T16:12:36Z"
+      "https://www.pitdebrief.com/post/montoya-mercedes-the-most-fair-f1-team-with-both-drivers/": "2026-12-10T16:12:36Z",
+      "https://www.pitdebrief.com/post/jonathan-wheatley-appointed-aston-martin-f1-team-principal/": "2026-12-10T16:40:00Z"
     },
     "items": [
+      {
+        "title": "Jonathan Wheatley appointed Aston Martin F1 Team Principal",
+        "source": "Pit Debrief",
+        "time": "2026-12-10T16:40:00Z",
+        "url": "https://www.pitdebrief.com/post/jonathan-wheatley-appointed-aston-martin-f1-team-principal/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Montoya: Mercedes the “most fair” F1 team with both drivers",
         "source": "Pit Debrief",
@@ -8233,10 +8200,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"ae7f008b7565b2ffd6c3a4a2e3ade1db\"",
-    "last_modified": "Thu, 10 Dec 2026 16:12:42 GMT"
+    "etag": "\"76e7e5d5fbc3d460c5a32c7744318afb\"",
+    "last_modified": "Thu, 10 Dec 2026 18:00:14 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -8452,10 +8419,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 07:41:55 GMT"
+    "last_modified": "Thu, 10 Dec 2026 07:40:48 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8783,7 +8750,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"8b14fe8a77cfe7ffdf9605de535fc24b\"",
     "last_modified": "Thu, 10 Dec 2026 16:29:32 GMT"
@@ -8843,9 +8810,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-10T17:23:06Z",
-    "etag": "W/\"1796922314-zstd\"",
-    "last_modified": "Thu, 10 Dec 2026 17:05:14 GMT"
+    "last_ok": "2026-12-10T18:26:22Z",
+    "etag": "W/\"1796927213-zstd\"",
+    "last_modified": "Thu, 10 Dec 2026 18:26:53 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -10905,23 +10872,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lewis Hamilton answers biggest question about Ferrari rules after Charles Leclerc clash",
-        "source": "Crash.net",
-        "time": "2026-11-26T17:42:01Z",
-        "url": "https://www.crash.net/f1/news/1110924/1/lewis-hamilton-answers-biggest-question-about-ferrari-rules-after-charles-leclerc",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-10T17:23:06Z",
-    "etag": "W/\"1796922179-zstd\"",
-    "last_modified": "Thu, 10 Dec 2026 17:02:59 GMT"
+    "last_ok": "2026-12-10T18:26:22Z",
+    "etag": "W/\"1796927210-zstd\"",
+    "last_modified": "Thu, 10 Dec 2026 18:26:50 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -12098,7 +12054,9 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-10T17:23:06Z",
     "etag": "W/\"356cadac8434aa830df786cf32bbb359\"",
-    "last_modified": "Thu, 10 Dec 2026 17:05:30 GMT"
+    "last_modified": "Thu, 10 Dec 2026 17:05:30 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-10T18:26:22Z"
   },
   "gpfans": {
     "first_seen": {
@@ -14401,23 +14359,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "George Russell doubles down on Max Verstappen criticism: 'I stand by what I said'",
-        "source": "GPFans",
-        "time": "2026-11-26T17:45:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093408/f1-george-russell-max-verstappen-criticism-breaks-silence-qatar-gp/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-10T17:23:06Z",
-    "etag": "W/\"6b1adff7-1f83\"",
-    "last_modified": "Thu, 10 Dec 2026 17:23:03 GMT"
+    "last_ok": "2026-12-10T18:26:22Z",
+    "etag": "W/\"6b1aeebb-1f91\"",
+    "last_modified": "Thu, 10 Dec 2026 18:26:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14490,9 +14437,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:20 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14543,9 +14490,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 17:23:22 GMT"
+    "last_modified": "Thu, 10 Dec 2026 18:26:55 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14618,9 +14565,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 17:23:22 GMT"
+    "last_modified": "Thu, 10 Dec 2026 18:26:56 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14657,9 +14604,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 17:23:23 GMT"
+    "last_modified": "Thu, 10 Dec 2026 18:26:56 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14732,9 +14679,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 17:23:23 GMT"
+    "last_modified": "Thu, 10 Dec 2026 18:26:57 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14774,9 +14721,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 17:23:24 GMT"
+    "last_modified": "Thu, 10 Dec 2026 18:26:57 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -15074,45 +15021,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Rushbrook: Ford GT41 Name Builds on Company’s Lineage",
-        "source": "Sportscar365",
-        "time": "2026-11-26T18:01:45Z",
-        "url": "https://sportscar365.com/lemans/wec/rushbrook-ford-gt41-name-builds-on-companys-lineage/",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Ford Unveils GT41 Hypercar at Detroit Lions NFL Game",
-        "source": "Sportscar365",
-        "time": "2026-11-26T18:00:50Z",
-        "url": "https://sportscar365.com/lemans/wec/ford-unveils-gt41-hypercar-at-detroit-lions-nfl-game/",
-        "series": [
-          "wec"
-        ],
-        "circuit": "detroit",
-        "photo": null
-      },
-      {
-        "title": "Watch ‘Hyper Trip: Go Like Hell’ as Ford GT41 Launches",
-        "source": "Sportscar365",
-        "time": "2026-11-26T18:00:05Z",
-        "url": "https://sportscar365.com/lemans/wec/watch-hyper-trip-go-like-hell-as-ford-gt41-launches/",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-10T17:23:06Z",
-    "etag": "W/\"b1d3d42f0c4f9a5c03d4ea9b6f172e56\"",
-    "last_modified": "Thu, 10 Dec 2026 15:48:48 GMT"
+    "last_ok": "2026-12-10T18:26:22Z",
+    "etag": "W/\"1e93cc63569a437489f0b48da0f42dc0\"",
+    "last_modified": "Thu, 10 Dec 2026 18:08:55 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -15376,9 +15290,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-10T17:23:06Z",
-    "etag": "W/\"b1d3d42f0c4f9a5c03d4ea9b6f172e56\"",
-    "last_modified": "Thu, 10 Dec 2026 15:48:48 GMT"
+    "last_ok": "2026-12-10T18:26:22Z",
+    "etag": "W/\"1e93cc63569a437489f0b48da0f42dc0\"",
+    "last_modified": "Thu, 10 Dec 2026 18:08:55 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -15606,23 +15520,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ford’s New Hypercar Officially Christened GT41",
-        "source": "Dailysportscar",
-        "time": "2026-11-26T18:00:00Z",
-        "url": "https://www.dailysportscar.com/2026/11/26/fords-new-hypercar-officially-christened-gt41.html",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-10T17:23:06Z",
-    "etag": "\"3c8a542f6c44298fb879335f42a0d667\"",
-    "last_modified": "Thu, 10 Dec 2026 17:01:40 GMT"
+    "last_ok": "2026-12-10T18:26:22Z",
+    "etag": "\"cf363f0a91432edb419e443da9210ca4\"",
+    "last_modified": "Thu, 10 Dec 2026 18:08:15 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -15722,9 +15625,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-10T17:23:06Z",
-    "etag": "\"3c8a542f6c44298fb879335f42a0d667\"",
-    "last_modified": "Thu, 10 Dec 2026 17:01:40 GMT"
+    "last_ok": "2026-12-10T18:26:22Z",
+    "etag": "\"cf363f0a91432edb419e443da9210ca4\"",
+    "last_modified": "Thu, 10 Dec 2026 18:08:15 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -15741,7 +15644,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-10T17:23:06Z",
+    "last_ok": "2026-12-10T18:26:22Z",
     "etag": null,
     "last_modified": null
   }

@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10T17:23:06Z",
+  "updated": "2026-12-10T18:26:22Z",
   "items": [
+    {
+      "title": "Andlauer Leads Penske Porsche 1-2 in First Session at Daytona",
+      "source": "Sportscar365",
+      "time": "2026-12-10T17:59:43Z",
+      "url": "https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona/",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Penske Porsches Lead Opening Test Session At Daytona",
+      "source": "Dailysportscar",
+      "time": "2026-12-10T17:58:28Z",
+      "url": "https://www.dailysportscar.com/2026/12/10/penske-porsches-lead-opening-test-session-at-daytona.html",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Is Wheatley the missing piece Aston Martin needs?",
       "source": "RACER",
@@ -89,6 +113,11 @@
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027",
           "time": "2026-12-10T16:31:25Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/jonathan-wheatley-appointed-aston-martin-f1-team-principal/",
+          "time": "2026-12-10T16:40:00Z"
         },
         {
           "source": "GPFans",
@@ -915,6 +944,11 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1094065/f1-max-verstappen-daytona-24-hours-livery-red-bull-2005-mercedes/",
           "time": "2026-12-10T12:57:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/10/red-bull-reveal-striking-max-verstappen-daytona-livery/",
+          "time": "2026-12-10T18:02:24Z"
         }
       ]
     },
@@ -7376,29 +7410,6 @@
       "also": []
     },
     {
-      "title": "FIA summon Lewis Hamilton and Ferrari boss for media grilling as Charles Leclerc rivalry escalates",
-      "source": "GPFans",
-      "time": "2026-12-02T17:42:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093677/fia-lewis-hamilton-fred-vasseur-ferrari-abu-dhabi-grand-prix-f1-press-conference/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111798/1/lewis-hamilton-presented-plan-ferrari-about-how-stop-charles-leclerc-clashes",
-          "time": "2026-12-03T11:48:41Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111809/1/charles-leclerc-backpedals-claim-lewis-hamilton-broke-ferrari-rule",
-          "time": "2026-12-03T15:56:22Z"
-        }
-      ]
-    },
-    {
       "title": "Taponen to replace Maini for final Formula 2 round in Abu Dhabi",
       "source": "Formula Scout",
       "time": "2026-12-02T17:26:15Z",
@@ -8598,6 +8609,18 @@
       ]
     },
     {
+      "title": "George Russell’s private talks with Mercedes revealed amid Max Verstappen feud",
+      "source": "Crash.net",
+      "time": "2026-12-01T12:00:00Z",
+      "url": "https://www.crash.net/f1/news/1111690/1/george-russells-private-talks-mercedes-revealed-amid-max-verstappen-feud",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Lewis Hamilton reveals remarkable Angela Cullen exchange",
       "source": "GPFans",
       "time": "2026-12-01T11:27:00Z",
@@ -8863,6 +8886,29 @@
       "also": []
     },
     {
+      "title": "Could Lewis Hamilton and Charles Leclerc ignore Ferrari to deliver the perfect solution?",
+      "source": "Motorsport Week",
+      "time": "2026-11-30T18:45:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/30/could-lewis-hamilton-and-charles-leclerc-ignore-ferrari-to-deliver-the-perfect-solution/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093677/fia-lewis-hamilton-fred-vasseur-ferrari-abu-dhabi-grand-prix-f1-press-conference/",
+          "time": "2026-12-02T17:42:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093695/f1-lewis-hamilton-ferrari-changes-copied-charles-leclerc/",
+          "time": "2026-12-02T19:54:00Z"
+        }
+      ]
+    },
+    {
       "title": "Charles Leclerc reveals crucial Ferrari contract detail he never wanted",
       "source": "GPFans",
       "time": "2026-11-30T18:45:00Z",
@@ -8937,6 +8983,29 @@
           "source": "Pit Debrief",
           "url": "https://www.pitdebrief.com/post/tf-sport-confirms-jonny-edgar-james-cottingham-charlie-eastwood-and-blake-mcdonald-for-2027-wec/",
           "time": "2026-11-30T21:19:00Z"
+        }
+      ]
+    },
+    {
+      "title": "Charles Leclerc hints at Lewis Hamilton disobedience at Qatar",
+      "source": "Motorsport Week",
+      "time": "2026-11-30T17:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/30/charles-leclerc-hints-at-lewis-hamilton-disobedience-at-qatar/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111798/1/lewis-hamilton-presented-plan-ferrari-about-how-stop-charles-leclerc-clashes",
+          "time": "2026-12-03T11:48:41Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111809/1/charles-leclerc-backpedals-claim-lewis-hamilton-broke-ferrari-rule",
+          "time": "2026-12-03T15:56:22Z"
         }
       ]
     },
@@ -9431,34 +9500,6 @@
       "also": []
     },
     {
-      "title": "Charles Leclerc suggests Lewis Hamilton broke Ferrari’s new racing rules at Qatar GP",
-      "source": "Crash.net",
-      "time": "2026-11-30T10:00:12Z",
-      "url": "https://www.crash.net/f1/news/1111557/1/charles-leclerc-suggests-lewis-hamilton-broke-ferraris-new-racing-rules-qatar-gp",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/30/charles-leclerc-hints-at-lewis-hamilton-disobedience-at-qatar/",
-          "time": "2026-11-30T17:00:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/30/could-lewis-hamilton-and-charles-leclerc-ignore-ferrari-to-deliver-the-perfect-solution/",
-          "time": "2026-11-30T18:45:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093695/f1-lewis-hamilton-ferrari-changes-copied-charles-leclerc/",
-          "time": "2026-12-02T19:54:00Z"
-        }
-      ]
-    },
-    {
       "title": "How Alisha Palmowski conquered F1 Academy to become the 2026 champion",
       "source": "Pit Debrief",
       "time": "2026-11-30T10:00:00Z",
@@ -9865,13 +9906,7 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093510/george-russell-toto-wolff-off-the-record-opinion-max-verstappen/",
-          "time": "2026-11-30T10:57:00Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "George Russell rails against 'unacceptable' decision which caused Qatar disaster",
@@ -10352,24 +10387,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Mercedes warned George Russell to end Max Verstappen feud after feisty Las Vegas exchange",
-      "source": "GPFans",
-      "time": "2026-11-29T08:14:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093514/mercedes-warned-george-russell-to-end-max-verstappen-feud-las-vegas-row/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "las-vegas",
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111690/1/george-russells-private-talks-mercedes-revealed-amid-max-verstappen-feud",
-          "time": "2026-12-01T12:00:00Z"
-        }
-      ]
     },
     {
       "title": "Max Verstappen-Gianpiero Lambiase era already over? Theory shared for Qatar GP absence",
@@ -11880,6 +11897,24 @@
       "also": []
     },
     {
+      "title": "Max Verstappen issues final verdict on George Russell spat",
+      "source": "Motorsport Week",
+      "time": "2026-11-27T15:17:54Z",
+      "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-spat/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093510/george-russell-toto-wolff-off-the-record-opinion-max-verstappen/",
+          "time": "2026-11-30T10:57:00Z"
+        }
+      ]
+    },
+    {
       "title": "Lewis Hamilton power shift as Leclerc linked with Ferrari exit - F1 News Today",
       "source": "GPFans",
       "time": "2026-11-27T15:16:00Z",
@@ -11926,24 +11961,6 @@
           "source": "Speedcafe",
           "url": "https://speedcafe.com/f1-news-2026-qatar-grand-prix-fp3-practice-results-mercedes-kimi-antonelli-george-russell/",
           "time": "2026-11-28T15:44:22Z"
-        }
-      ]
-    },
-    {
-      "title": "Martin Brundle says Lewis Hamilton and Charles Leclerc “jockeying for dominance” at Ferrari",
-      "source": "Crash.net",
-      "time": "2026-11-27T15:00:00Z",
-      "url": "https://www.crash.net/f1/news/1111014/1/martin-brundle-says-lewis-hamilton-and-charles-leclerc-jockeying-dominance",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093572/f1-lewis-hamilton-charles-leclerc-ferrari-2027-title-battle-enemy-bad-reliablity/",
-          "time": "2026-11-29T19:14:00Z"
         }
       ]
     },
@@ -12278,6 +12295,49 @@
       "also": []
     },
     {
+      "title": "Lewis Hamilton confirms intention to ‘shoot the s**t’ with Charles Leclerc",
+      "source": "Motorsport Week",
+      "time": "2026-11-27T10:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/27/lewis-hamilton-confirms-intention-to-shoot-the-st-with-charles-leclerc/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093412/charles-leclerc-f1-qatar-gp-press-conference-lewis-hamilton-ferrari/",
+          "time": "2026-11-27T11:28:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111014/1/martin-brundle-says-lewis-hamilton-and-charles-leclerc-jockeying-dominance",
+          "time": "2026-11-27T15:00:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093364/ferrari-fred-vasseur-lewis-hamilton-charles-leclerc-demand-qatar-grand-prix/",
+          "time": "2026-11-27T16:28:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093462/f1-lewis-hamilton-ferrari-charles-leclerc-talks-qatar-grand-prix-update/",
+          "time": "2026-11-28T11:57:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093572/f1-lewis-hamilton-charles-leclerc-ferrari-2027-title-battle-enemy-bad-reliablity/",
+          "time": "2026-11-29T19:14:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111557/1/charles-leclerc-suggests-lewis-hamilton-broke-ferraris-new-racing-rules-qatar-gp",
+          "time": "2026-11-30T10:00:12Z"
+        }
+      ]
+    },
+    {
       "title": "Dan Cammish signs new two-year deal with Alliance Racing",
       "source": "TouringCarTimes",
       "time": "2026-11-27T10:21:00Z",
@@ -12342,6 +12402,24 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Ex-F1 driver slams Max Verstappen over George Russell feud: ‘That disgusts me’",
+      "source": "Motorsport Week",
+      "time": "2026-11-27T09:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-ex-f1-driver/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093514/mercedes-warned-george-russell-to-end-max-verstappen-feud-las-vegas-row/",
+          "time": "2026-11-29T08:14:00Z"
+        }
+      ]
     },
     {
       "title": "GT500 Standings Finalised After ROOKIE Racing Appeal Dismissed",
@@ -12636,6 +12714,18 @@
       "also": []
     },
     {
+      "title": "Leclerc denies claim he has a ‘number one’ clause in his Ferrari contract | Formula 1",
+      "source": "RaceFans",
+      "time": "2026-11-26T21:14:39Z",
+      "url": "https://www.racefans.net/2026/11/26/leclerc-denies-claim-he-has-a-number-one-clause-in-his-ferrari-contract/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Russell shrugs off Verstappen’s ‘amusing’ Vegas tirade",
       "source": "Speedcafe",
       "time": "2026-11-26T20:56:20Z",
@@ -12652,6 +12742,18 @@
       "source": "GPFans",
       "time": "2026-11-26T20:45:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1093407/f1-ollie-bearman-ferrari-new-deal-2028-lewis-hamilton-charles-leclerc-haas/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Leclerc ‘not allowed’ to reveal Ferrari’s response to Hamilton clash",
+      "source": "Speedcafe",
+      "time": "2026-11-26T20:26:17Z",
+      "url": "https://speedcafe.com/f1-news-2026-qatar-grand-prix-ferrari-situation-latest-charles-leclerc-lewis-hamilton-comments-update/",
       "series": [
         "f1"
       ],
@@ -12726,6 +12828,18 @@
       "also": []
     },
     {
+      "title": "Spotlight: Ford reveals the GT41 Hypercar it will race in WEC | Brief",
+      "source": "RaceFans",
+      "time": "2026-11-26T19:12:30Z",
+      "url": "https://www.racefans.net/2026/11/26/spotlight-ford-reveals-the-gt41-hypercar-it-will-race-in-wec/",
+      "series": [
+        "wec"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Christian Horner seals move with £52m purchase of Pride and Prejudice mansion",
       "source": "Crash.net",
       "time": "2026-11-26T18:59:37Z",
@@ -12745,149 +12859,6 @@
       "series": [
         "f2",
         "f3"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Rushbrook: Ford GT41 Name Builds on Company’s Lineage",
-      "source": "Sportscar365",
-      "time": "2026-11-26T18:01:45Z",
-      "url": "https://sportscar365.com/lemans/wec/rushbrook-ford-gt41-name-builds-on-companys-lineage/",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Watch ‘Hyper Trip: Go Like Hell’ as Ford GT41 Launches",
-      "source": "Sportscar365",
-      "time": "2026-11-26T18:00:05Z",
-      "url": "https://sportscar365.com/lemans/wec/watch-hyper-trip-go-like-hell-as-ford-gt41-launches/",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Ford’s New Hypercar Officially Christened GT41",
-      "source": "Dailysportscar",
-      "time": "2026-11-26T18:00:00Z",
-      "url": "https://www.dailysportscar.com/2026/11/26/fords-new-hypercar-officially-christened-gt41.html",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/lemans/wec/ford-unveils-gt41-hypercar-at-detroit-lions-nfl-game/",
-          "time": "2026-11-26T18:00:50Z"
-        },
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/11/25/ford-gt41-hypercar-gets-big-ticket-launch-in-detroit",
-          "time": "2026-11-26T18:00:57Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/26/spotlight-ford-reveals-the-gt41-hypercar-it-will-race-in-wec/",
-          "time": "2026-11-26T19:12:30Z"
-        }
-      ]
-    },
-    {
-      "title": "George Russell doubles down on Max Verstappen criticism: 'I stand by what I said'",
-      "source": "GPFans",
-      "time": "2026-11-26T17:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093408/f1-george-russell-max-verstappen-criticism-breaks-silence-qatar-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-ex-f1-driver/",
-          "time": "2026-11-27T09:30:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/max-verstappen-george-russell-spat/",
-          "time": "2026-11-27T15:17:54Z"
-        }
-      ]
-    },
-    {
-      "title": "Lewis Hamilton answers biggest question about Ferrari rules after Charles Leclerc clash",
-      "source": "Crash.net",
-      "time": "2026-11-26T17:42:01Z",
-      "url": "https://www.crash.net/f1/news/1110924/1/lewis-hamilton-answers-biggest-question-about-ferrari-rules-after-charles-leclerc",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-qatar-grand-prix-ferrari-situation-latest-charles-leclerc-lewis-hamilton-comments-update/",
-          "time": "2026-11-26T20:26:17Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/27/lewis-hamilton-confirms-intention-to-shoot-the-st-with-charles-leclerc/",
-          "time": "2026-11-27T10:30:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093412/charles-leclerc-f1-qatar-gp-press-conference-lewis-hamilton-ferrari/",
-          "time": "2026-11-27T11:28:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093364/ferrari-fred-vasseur-lewis-hamilton-charles-leclerc-demand-qatar-grand-prix/",
-          "time": "2026-11-27T16:28:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093462/f1-lewis-hamilton-ferrari-charles-leclerc-talks-qatar-grand-prix-update/",
-          "time": "2026-11-28T11:57:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Charles Leclerc reveals truth behind number one driver contract clause rumours",
-      "source": "Motorsport Week",
-      "time": "2026-11-26T17:30:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/26/charles-leclerc-reveals-truth-behind-contract-clause-rumours/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/26/leclerc-denies-claim-he-has-a-number-one-clause-in-his-ferrari-contract/",
-          "time": "2026-11-26T21:14:39Z"
-        }
-      ]
-    },
-    {
-      "title": "Inception Completes Rolex 24 Lineup with Ben Green",
-      "source": "Sportscar365",
-      "time": "2026-11-26T17:29:44Z",
-      "url": "https://sportscar365.com/imsa/iwsc/inception-completes-rolex-24-lineup-with-ben-green/",
-      "series": [
-        "imsa"
       ],
       "circuit": null,
       "photo": null,
