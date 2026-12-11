@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/imsa/iwsc/lone-star-taking-lessons-from-indy-8h-for-verstappen-entry/": "2026-12-10T12:27:09Z",
       "https://sportscar365.com/lemans/wec/aitken-could-drive-for-action-express-at-24h-le-mans/": "2026-12-10T14:12:08Z",
       "https://sportscar365.com/lemans/elms/latorre-takes-majority-share-of-algarve-pro-racing/": "2026-12-10T14:42:35Z",
       "https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona/": "2026-12-10T17:59:43Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/imsa/iwsc/nato-leads-cadillac-top-three-in-second-session-at-daytona/": "2026-12-10T23:28:30Z",
       "https://sportscar365.com/imsa/iwsc/bmws-vanthoor-paces-night-session-at-daytona/": "2026-12-11T02:16:44Z",
       "https://sportscar365.com/imsa/iwsc/harper-daytona-test-biggest-learning-curve-in-gtp-debut/": "2026-12-11T12:08:06Z",
-      "https://sportscar365.com/imsa/impc/bell-to-join-workman-in-rafa-gr-supra-gt4-evo2/": "2026-12-11T12:00:36Z"
+      "https://sportscar365.com/imsa/impc/bell-to-join-workman-in-rafa-gr-supra-gt4-evo2/": "2026-12-11T12:00:36Z",
+      "https://sportscar365.com/imsa/vp-racing-sportscar-challenge/toney-confirms-buffomante-bogle-for-lmp3-season/": "2026-12-11T14:11:55Z"
     },
     "items": [
+      {
+        "title": "Toney Confirms Bogle, Buffomante for LMP3 Season",
+        "source": "Sportscar365",
+        "time": "2026-12-11T14:11:55Z",
+        "url": "https://sportscar365.com/imsa/vp-racing-sportscar-challenge/toney-confirms-buffomante-bogle-for-lmp3-season/",
+        "series": [
+          "imsa"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Harper: Daytona Test “Biggest Learning Curve” in GTP Debut",
         "source": "Sportscar365",
@@ -1097,25 +1108,37 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"261142917f6a4bb65b61ad5ccb9cb876\"",
-    "last_modified": "Fri, 11 Dec 2026 12:24:25 GMT"
+    "etag": "W/\"37eb089e8e2783e432a35ab556b37027\"",
+    "last_modified": "Fri, 11 Dec 2026 14:15:05 GMT"
   },
   "racer": {
     "first_seen": {
       "https://racer.com/2026/12/10/nhra-announces-opportunity-for-competitors-to-race-in-two-pro-categories": "2026-12-10T15:12:12Z",
-      "https://racer.com/2026/12/09/what-happens-when-paul-tracy-and-jacques-villeneuve-take-a-champ-car-to-area-27-": "2026-12-10T15:01:18Z",
-      "https://racer.com/2026/12/10/gordon-reflects-on-remarkable-debut-top-fuel-season": "2026-12-10T14:11:10Z",
       "https://racer.com/2026/12/10/aston-martin-appoints-wheatley-as-team-principal": "2026-12-10T15:30:46Z",
       "https://racer.com/2026/12/10/is-wheatley-the-missing-piece-aston-martin-needs-": "2026-12-10T17:05:27Z",
       "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc": "2026-12-10T17:32:00Z",
       "https://racer.com/2026/12/10/ilott-ready-to-start-a-new-chapter-in-imsa": "2026-12-11T00:50:44Z",
       "https://racer.com/2026/12/11/imsa-teams-collect-precious-data-in-mixed-conditions-on-opening-day-of-daytona-test": "2026-12-11T12:15:02Z",
       "https://racer.com/2026/12/10/why-chevrolet-believes-fitness-has-become-an-essential-part-of-nascar-s-performance-equation": "2026-12-11T13:00:00Z",
-      "https://racer.com/2026/12/11/lime-rock-park-to-host-collegiate-racing-series": "2026-12-11T09:32:59Z"
+      "https://racer.com/2026/12/11/lime-rock-park-to-host-collegiate-racing-series": "2026-12-11T09:32:59Z",
+      "https://racer.com/2026/12/11/bryan-herta-leaves-andretti-global": "2026-12-11T13:37:04Z",
+      "https://racer.com/2026/12/11/oreca-appointed-engine-supplier-to-fia-f2-and-f3": "2026-12-11T13:22:48Z"
     },
     "items": [
+      {
+        "title": "ORECA appointed engine supplier to FIA F2 and F3",
+        "source": "RACER",
+        "time": "2026-12-11T13:22:48Z",
+        "url": "https://racer.com/2026/12/11/oreca-appointed-engine-supplier-to-fia-f2-and-f3",
+        "series": [
+          "f2",
+          "f3"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "IMSA teams collect precious data in mixed conditions on opening day of Daytona test",
         "source": "RACER",
@@ -2209,7 +2232,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2273,14 +2296,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/10/wrc-to-introduce-super-licence-for-rally1-drivers-in-2027/": "2026-12-10T13:18:31Z",
       "https://www.motorsportweek.com/2026/12/10/liam-lawson-f1-critics-comments/": "2026-12-10T13:29:30Z",
       "https://www.motorsportweek.com/2026/12/10/fred-vasseur-ferrari-f1-mistake/": "2026-12-10T14:30:00Z",
       "https://www.motorsportweek.com/2026/12/10/motogp-radio-communication-for-the-show-or-the-riders/": "2026-12-10T16:00:00Z",
@@ -2289,9 +2311,21 @@
       "https://www.motorsportweek.com/2026/12/10/red-bull-reveal-striking-max-verstappen-daytona-livery/": "2026-12-10T18:02:24Z",
       "https://www.motorsportweek.com/2026/12/11/kimi-antonelli-mercedes-f1-inner-circle/": "2026-12-11T09:48:02Z",
       "https://www.motorsportweek.com/2026/12/11/jacques-villeneuve-lewis-hamilton-charles-leclerc-ferrari/": "2026-12-11T12:00:00Z",
-      "https://www.motorsportweek.com/2026/12/11/jonathan-wheatley-aston-martin-f1/": "2026-12-11T11:13:11Z"
+      "https://www.motorsportweek.com/2026/12/11/jonathan-wheatley-aston-martin-f1/": "2026-12-11T11:13:11Z",
+      "https://www.motorsportweek.com/2026/12/11/sergio-perez-f1-retirement-plans/": "2026-12-11T13:30:00Z"
     },
     "items": [
+      {
+        "title": "Sergio Perez lays bare his F1 retirement plan with ‘last chapter’ pledge",
+        "source": "Motorsport Week",
+        "time": "2026-12-11T13:30:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/11/sergio-perez-f1-retirement-plans/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F1 World Champion gives blunt verdict on Lewis Hamilton’s Ferrari power play",
         "source": "Motorsport Week",
@@ -4132,10 +4166,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"9203f885d3ab6a0b249bbd4cb595ae11\"",
-    "last_modified": "Fri, 11 Dec 2026 13:05:09 GMT"
+    "etag": "\"233221fa705d1f14ce8fba90c339123c\"",
+    "last_modified": "Fri, 11 Dec 2026 13:58:19 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -5009,7 +5043,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"53bfef6b011a42ddb8a98f678aac9e54\"",
     "last_modified": "Fri, 11 Dec 2026 13:16:27 GMT"
@@ -5878,7 +5912,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"d16c22f4daa512b3c71856c785b4df17-gzip\"",
     "last_modified": null
@@ -6107,10 +6141,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 13:21:38 GMT"
+    "last_modified": "Fri, 11 Dec 2026 14:25:05 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6149,10 +6183,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 13:23:16 GMT"
+    "last_modified": "Fri, 11 Dec 2026 14:24:54 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6168,7 +6202,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6199,7 +6233,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -8144,7 +8178,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"79ddc258dc320a99241064a71e58983a\"",
     "last_modified": "Fri, 11 Dec 2026 11:30:00 GMT"
@@ -8352,10 +8386,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 07:40:48 GMT"
+    "last_modified": "Thu, 10 Dec 2026 07:40:18 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8694,7 +8728,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"cf9e5c2604bf0db974a69d224413d218\"",
     "last_modified": "Fri, 11 Dec 2026 12:27:55 GMT"
@@ -8754,9 +8788,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-11T13:23:11Z",
-    "etag": "W/\"1796995374-zstd\"",
-    "last_modified": "Fri, 11 Dec 2026 13:22:54 GMT"
+    "last_ok": "2026-12-11T14:24:49Z",
+    "etag": "W/\"1796998036-zstd\"",
+    "last_modified": "Fri, 11 Dec 2026 14:07:16 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -10783,23 +10817,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Martin Brundle reminded of Ayrton Senna rivalry with Max Verstappen-George Russell “bad blood”",
-        "source": "Crash.net",
-        "time": "2026-11-27T13:35:35Z",
-        "url": "https://www.crash.net/f1/news/1110992/1/martin-brundle-reminded-ayrton-senna-rivalry-max-verstappen-george-russell-bad",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-11T13:23:11Z",
-    "etag": "W/\"1796995219-zstd\"",
-    "last_modified": "Fri, 11 Dec 2026 13:20:19 GMT"
+    "last_ok": "2026-12-11T14:24:49Z",
+    "etag": "W/\"1796997838-zstd\"",
+    "last_modified": "Fri, 11 Dec 2026 14:03:58 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -14271,23 +14294,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 Qatar Grand Prix weather forecast: Latest from the Lusail Circuit",
-        "source": "GPFans",
-        "time": "2026-11-27T13:36:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093397/f1-qatar-vegas-grand-prix-weather-forecast-latest/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "lusail",
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-11T13:23:11Z",
-    "etag": "W/\"6b1bf937-2118\"",
-    "last_modified": "Fri, 11 Dec 2026 13:23:03 GMT"
+    "last_ok": "2026-12-11T14:24:49Z",
+    "etag": "W/\"6b1c0783-2118\"",
+    "last_modified": "Fri, 11 Dec 2026 14:24:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14360,9 +14372,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:18 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14413,9 +14425,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 13:23:24 GMT"
+    "last_modified": "Fri, 11 Dec 2026 14:25:01 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14488,9 +14500,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 13:23:25 GMT"
+    "last_modified": "Fri, 11 Dec 2026 14:25:02 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14527,9 +14539,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 13:23:25 GMT"
+    "last_modified": "Fri, 11 Dec 2026 14:25:02 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14591,9 +14603,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 13:23:26 GMT"
+    "last_modified": "Fri, 11 Dec 2026 14:25:02 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14633,9 +14645,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 13:23:26 GMT"
+    "last_modified": "Fri, 11 Dec 2026 14:25:03 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14925,9 +14937,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-11T13:23:11Z",
-    "etag": "W/\"261142917f6a4bb65b61ad5ccb9cb876\"",
-    "last_modified": "Fri, 11 Dec 2026 12:24:25 GMT"
+    "last_ok": "2026-12-11T14:24:49Z",
+    "etag": "W/\"37eb089e8e2783e432a35ab556b37027\"",
+    "last_modified": "Fri, 11 Dec 2026 14:15:05 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -15191,9 +15203,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-11T13:23:11Z",
-    "etag": "W/\"261142917f6a4bb65b61ad5ccb9cb876\"",
-    "last_modified": "Fri, 11 Dec 2026 12:24:25 GMT"
+    "last_ok": "2026-12-11T14:24:49Z",
+    "etag": "W/\"37eb089e8e2783e432a35ab556b37027\"",
+    "last_modified": "Fri, 11 Dec 2026 14:15:05 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -15424,7 +15436,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "etag": "\"53bfef6b011a42ddb8a98f678aac9e54\"",
     "last_modified": "Fri, 11 Dec 2026 13:16:27 GMT"
   },
@@ -15515,7 +15527,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "etag": "\"53bfef6b011a42ddb8a98f678aac9e54\"",
     "last_modified": "Fri, 11 Dec 2026 13:16:27 GMT"
   },
@@ -15534,7 +15546,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-11T13:23:11Z",
+    "last_ok": "2026-12-11T14:24:49Z",
     "etag": null,
     "last_modified": null
   }
