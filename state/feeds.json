@@ -1108,7 +1108,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"0c9b016c72cd9a8da36fe9d9a5752480\"",
     "last_modified": "Fri, 11 Dec 2026 02:20:20 GMT"
@@ -2209,7 +2209,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2273,7 +2273,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4143,7 +4143,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"5d6cb29e30e61fbe4800b56d209a58a3\"",
     "last_modified": "Thu, 10 Dec 2026 18:02:38 GMT"
@@ -5043,25 +5043,58 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"519954a734494a1101589eae697e67c4\"",
     "last_modified": "Fri, 11 Dec 2026 03:24:15 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/f1-news-2026-aston-martin-signs-jonathan-wheatley-team-principal-announcement-comments-reaction-details/": "2026-12-10T19:46:52Z",
-      "https://speedcafe.com/supercars-news-2026-documentary-road-to-glory-season-two-trailer-released-adelaide-finals-series/": "2026-12-10T20:43:12Z",
-      "https://speedcafe.com/motorsport-news-2026-trans-am-cup-ta2-muscle-car-series-2027-calendar-details/": "2026-12-10T20:23:09Z",
       "https://speedcafe.com/supercars-news-2026-grove-racing-snap-on-tools-mcgrath-foundation-socket-to-cancer-fundraising-goal-achieved-details/": "2026-12-10T23:14:44Z",
-      "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-new-chief-executive-officer-ceo-pirtek-stephen-dutton-ryan-story-comments/": "2026-12-10T23:00:17Z",
       "https://speedcafe.com/supercars-news-2026-broc-feeney-indycar-test-evaluation-nascar-cup-series-comments-reaction/": "2026-12-11T00:43:10Z",
       "https://speedcafe.com/motorsport-news-v8-superute-series-2027-calendar-revealed-confirmed-townsville-the-bend-return-details/": "2026-12-11T01:01:33Z",
       "https://speedcafe.com/f1-news-2026-colton-herta-cadillac-split-twg-motorsport-explained-update-comments-reaction/": "2026-12-11T01:41:18Z",
       "https://speedcafe.com/supercars-news-2026-tom-bewley-winton-test-grove-racing-ford-mustang-comments-exclusive-interview/": "2026-12-11T03:15:16Z",
-      "https://speedcafe.com/f1-news-2026-v8-2030-formula-1-latest-update-confirm-when-approval-fia/": "2026-12-11T02:58:29Z"
+      "https://speedcafe.com/f1-news-2026-v8-2030-formula-1-latest-update-confirm-when-approval-fia/": "2026-12-11T02:58:29Z",
+      "https://speedcafe.com/f1-news-2026-cadillac-sale-fia-comments-latest-update-general-motors-mohammed-ben-sulayem/": "2026-12-11T04:17:02Z",
+      "https://speedcafe.com/motorsport-news-2026-gt4-australia-cooper-barnes-joins-method-motorsport-jett-murray-tom-hayman-out-details/": "2026-12-11T04:00:35Z",
+      "https://speedcafe.com/motorsport-news-2026-shift-nation-aasa-sports-compact-joins-support-undercard-details-2027/": "2026-12-11T04:00:18Z",
+      "https://speedcafe.com/f1-news-2026-australian-grand-prix-concert-details-major-act-saturday-shaboozey-2027/": "2026-12-11T03:58:04Z"
     },
     "items": [
+      {
+        "title": "FIA seeks General Motors takeover of Cadillac F1 team",
+        "source": "Speedcafe",
+        "time": "2026-12-11T04:17:02Z",
+        "url": "https://speedcafe.com/f1-news-2026-cadillac-sale-fia-comments-latest-update-general-motors-mohammed-ben-sulayem/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Mostert’s Method squad signs Super2-bound up-and-comer",
+        "source": "Speedcafe",
+        "time": "2026-12-11T04:00:35Z",
+        "url": "https://speedcafe.com/motorsport-news-2026-gt4-australia-cooper-barnes-joins-method-motorsport-jett-murray-tom-hayman-out-details/",
+        "series": [
+          "gt4"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Major US artist confirmed for Australian Grand Prix concert",
+        "source": "Speedcafe",
+        "time": "2026-12-11T03:58:04Z",
+        "url": "https://speedcafe.com/f1-news-2026-australian-grand-prix-concert-details-major-act-saturday-shaboozey-2027/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F1’s V8 return approved by FIA as new details emerge",
         "source": "Speedcafe",
@@ -5890,9 +5923,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"9d66beb2098dab9d8b982136eb461b5a-gzip\"",
+    "etag": "W/\"343f5ff9f5c60bf0ad4119c03986ddfc-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -6119,10 +6152,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 03:27:18 GMT"
+    "last_modified": "Fri, 11 Dec 2026 04:25:55 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6161,10 +6194,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 03:27:00 GMT"
+    "last_modified": "Fri, 11 Dec 2026 04:25:41 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6180,7 +6213,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6222,7 +6255,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -8222,7 +8255,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"cd24511b34ae1e424b143f422bbfd862\"",
     "last_modified": "Fri, 11 Dec 2026 03:06:24 GMT"
@@ -8441,10 +8474,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 07:40:48 GMT"
+    "last_modified": "Thu, 10 Dec 2026 07:40:18 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8771,7 +8804,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"f28b29bc6d309179d7a99c9604ee55c1\"",
     "last_modified": "Thu, 10 Dec 2026 20:32:06 GMT"
@@ -8831,7 +8864,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": "W/\"1796958602-zstd\"",
     "last_modified": "Fri, 11 Dec 2026 03:10:02 GMT"
   },
@@ -10874,7 +10907,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": "W/\"1796935134-zstd\"",
     "last_modified": "Thu, 10 Dec 2026 20:38:54 GMT"
   },
@@ -14361,9 +14394,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-11T03:26:56Z",
-    "etag": "W/\"6b1b6d87-202c\"",
-    "last_modified": "Fri, 11 Dec 2026 03:27:03 GMT"
+    "last_ok": "2026-12-11T04:25:37Z",
+    "etag": "W/\"6b1b7b1f-202c\"",
+    "last_modified": "Fri, 11 Dec 2026 04:25:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14436,9 +14469,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:18 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14489,9 +14522,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 03:27:12 GMT"
+    "last_modified": "Fri, 11 Dec 2026 04:25:50 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14564,9 +14597,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 03:27:13 GMT"
+    "last_modified": "Fri, 11 Dec 2026 04:25:51 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14603,9 +14636,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 03:27:13 GMT"
+    "last_modified": "Fri, 11 Dec 2026 04:25:51 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14667,9 +14700,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 03:27:14 GMT"
+    "last_modified": "Fri, 11 Dec 2026 04:25:51 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14709,9 +14742,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 03:27:14 GMT"
+    "last_modified": "Fri, 11 Dec 2026 04:25:52 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -15012,7 +15045,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": "W/\"0c9b016c72cd9a8da36fe9d9a5752480\"",
     "last_modified": "Fri, 11 Dec 2026 02:20:20 GMT"
   },
@@ -15278,7 +15311,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": "W/\"0c9b016c72cd9a8da36fe9d9a5752480\"",
     "last_modified": "Fri, 11 Dec 2026 02:20:20 GMT"
   },
@@ -15511,7 +15544,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": "\"519954a734494a1101589eae697e67c4\"",
     "last_modified": "Fri, 11 Dec 2026 03:24:15 GMT"
   },
@@ -15613,7 +15646,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": "\"519954a734494a1101589eae697e67c4\"",
     "last_modified": "Fri, 11 Dec 2026 03:24:15 GMT"
   },
@@ -15632,7 +15665,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-11T03:26:56Z",
+    "last_ok": "2026-12-11T04:25:37Z",
     "etag": null,
     "last_modified": null
   }
