@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11T00:43:49Z",
+  "updated": "2026-12-11T01:26:50Z",
   "items": [
+    {
+      "title": "Ilott ready to start a new chapter in IMSA",
+      "source": "RACER",
+      "time": "2026-12-11T00:50:44Z",
+      "url": "https://racer.com/2026/12/10/ilott-ready-to-start-a-new-chapter-in-imsa",
+      "series": [
+        "imsa"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Daytona Thursday Notebook",
       "source": "Sportscar365",
@@ -12,7 +24,13 @@
       ],
       "circuit": "daytona",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/12/11/daytona-sanctioned-test-thursday-notebook.html",
+          "time": "2026-12-11T01:06:49Z"
+        }
+      ]
     },
     {
       "title": "Cadillac Locks Out Top Three In Second Session",
@@ -12783,30 +12801,6 @@
           "time": "2026-11-30T00:00:00Z"
         }
       ]
-    },
-    {
-      "title": "Leclerc addresses Ferrari tensions with Hamilton and calls for a solution ahead of the 2026 F1 Qatar GP",
-      "source": "Pit Debrief",
-      "time": "2026-11-27T01:22:40Z",
-      "url": "https://www.pitdebrief.com/post/leclerc-addresses-ferrari-tensions-with-hamilton-and-calls-for-a-solution-ahead-of-the-2026-f1-qatar-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Norris believes tyre stint and pit stop strategy for 2026 F1 Qatar GP is not “simple”; says McLaren upgrades are working",
-      "source": "Pit Debrief",
-      "time": "2026-11-27T00:45:28Z",
-      "url": "https://www.pitdebrief.com/post/norris-believes-tyre-stint-and-pit-stop-strategy-for-2026-f1-qatar-gp-is-not-simple-says-mclaren-upgrades-are-working/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
