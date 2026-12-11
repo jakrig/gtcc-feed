@@ -1,8 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona/": "2026-12-10T17:59:43Z",
-      "https://sportscar365.com/imsa/iwsc/millroy-ready-to-move-forward-after-return-to-wheel/": "2026-12-10T18:59:26Z",
       "https://sportscar365.com/imsa/iwsc/daytona-thursday-notebook-24/": "2026-12-10T23:35:03Z",
       "https://sportscar365.com/imsa/iwsc/nato-leads-cadillac-top-three-in-second-session-at-daytona/": "2026-12-10T23:28:30Z",
       "https://sportscar365.com/imsa/iwsc/bmws-vanthoor-paces-night-session-at-daytona/": "2026-12-11T02:16:44Z",
@@ -10,14 +8,27 @@
       "https://sportscar365.com/imsa/impc/bell-to-join-workman-in-rafa-gr-supra-gt4-evo2/": "2026-12-11T12:00:36Z",
       "https://sportscar365.com/imsa/vp-racing-sportscar-challenge/toney-confirms-buffomante-bogle-for-lmp3-season/": "2026-12-11T14:11:55Z",
       "https://sportscar365.com/imsa/iwsc/imsa-investigating-implementing-driver-compensation-weight/": "2026-12-11T16:44:54Z",
-      "https://sportscar365.com/imsa/iwsc/bmws-vanthoor-tops-friday-morning-session-at-daytona/": "2026-12-11T18:10:12Z"
+      "https://sportscar365.com/imsa/iwsc/bmws-vanthoor-tops-friday-morning-session-at-daytona/": "2026-12-11T18:10:12Z",
+      "https://sportscar365.com/imsa/iwsc/daytona-friday-notebook-26/": "2026-12-11T22:38:40Z",
+      "https://sportscar365.com/imsa/iwsc/natos-thursday-time-stays-fastest-as-daytona-test-concludes/": "2026-12-11T22:19:53Z"
     },
     "items": [
       {
-        "title": "Vanthoor Keeps BMW on Top in Friday Morning Session",
+        "title": "Daytona Friday Notebook",
         "source": "Sportscar365",
-        "time": "2026-12-11T18:10:12Z",
-        "url": "https://sportscar365.com/imsa/iwsc/bmws-vanthoor-tops-friday-morning-session-at-daytona/",
+        "time": "2026-12-11T22:38:40Z",
+        "url": "https://sportscar365.com/imsa/iwsc/daytona-friday-notebook-26/",
+        "series": [
+          "imsa"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
+      {
+        "title": "IMSA Investigating Implementing Driver Compensation Weight",
+        "source": "Sportscar365",
+        "time": "2026-12-11T22:24:54Z",
+        "url": "https://sportscar365.com/imsa/iwsc/imsa-investigating-implementing-driver-compensation-weight/",
         "series": [
           "imsa"
         ],
@@ -25,10 +36,21 @@
         "photo": null
       },
       {
-        "title": "IMSA Investigating Implementing Driver Compensation Weight",
+        "title": "Nato’s Thursday Time Tops IMSA-Sanctioned Daytona Test",
         "source": "Sportscar365",
-        "time": "2026-12-11T16:44:54Z",
-        "url": "https://sportscar365.com/imsa/iwsc/imsa-investigating-implementing-driver-compensation-weight/",
+        "time": "2026-12-11T22:19:53Z",
+        "url": "https://sportscar365.com/imsa/iwsc/natos-thursday-time-stays-fastest-as-daytona-test-concludes/",
+        "series": [
+          "imsa"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
+      {
+        "title": "Vanthoor Keeps BMW on Top in Friday Morning Session",
+        "source": "Sportscar365",
+        "time": "2026-12-11T18:10:12Z",
+        "url": "https://sportscar365.com/imsa/iwsc/bmws-vanthoor-tops-friday-morning-session-at-daytona/",
         "series": [
           "imsa"
         ],
@@ -1117,27 +1139,15 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "GT500 Standings Finalized as Rookie Appeal Thrown Out",
-        "source": "Sportscar365",
-        "time": "2026-11-27T22:33:46Z",
-        "url": "https://sportscar365.com/other-series/super-gt/gt500-standings-finalized-as-rookie-appeal-thrown-out/",
-        "series": [
-          "super-gt"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"bb42ca5ef0bd7d4ad616267cb1a9a116\"",
-    "last_modified": "Fri, 11 Dec 2026 20:26:44 GMT"
+    "etag": "W/\"57b75970c5705ec39b670606e42aedb8\"",
+    "last_modified": "Fri, 11 Dec 2026 22:57:57 GMT"
   },
   "racer": {
     "first_seen": {
-      "https://racer.com/2026/12/10/ilott-ready-to-start-a-new-chapter-in-imsa": "2026-12-11T00:50:44Z",
       "https://racer.com/2026/12/11/imsa-teams-collect-precious-data-in-mixed-conditions-on-opening-day-of-daytona-test": "2026-12-11T12:15:02Z",
       "https://racer.com/2026/12/10/why-chevrolet-believes-fitness-has-become-an-essential-part-of-nascar-s-performance-equation": "2026-12-11T13:00:00Z",
       "https://racer.com/2026/12/11/lime-rock-park-to-host-collegiate-racing-series": "2026-12-11T09:32:59Z",
@@ -1146,9 +1156,21 @@
       "https://racer.com/2026/12/11/daytona-offers-front-stretch-grandstand-tickets-for-rolex-24": "2026-12-11T14:40:19Z",
       "https://racer.com/2026/12/11/why-riding-a-mustang-at-daytona-gives-campbell-a-leg-up-on-his-fresh-start-in-prototype-racing-with-ford": "2026-12-11T17:33:47Z",
       "https://racer.com/2026/12/11/what-should-bryan-herta-do-next-": "2026-12-11T18:38:03Z",
-      "https://racer.com/2026/12/11/hp-tuners-partners-with-gridlife-for-trackbattle-time-attack": "2026-12-11T18:41:29Z"
+      "https://racer.com/2026/12/11/hp-tuners-partners-with-gridlife-for-trackbattle-time-attack": "2026-12-11T18:41:29Z",
+      "https://racer.com/2026/12/11/bmw-porsche-penske-top-final-imsa-test-sessions-at-daytona": "2026-12-11T22:18:54Z"
     },
     "items": [
+      {
+        "title": "BMW, Porsche Penske top final IMSA test sessions at Daytona",
+        "source": "RACER",
+        "time": "2026-12-11T22:18:54Z",
+        "url": "https://racer.com/2026/12/11/bmw-porsche-penske-top-final-imsa-test-sessions-at-daytona",
+        "series": [
+          "imsa"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
       {
         "title": "What should Bryan Herta do next?",
         "source": "RACER",
@@ -2221,7 +2243,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2285,7 +2307,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4133,7 +4155,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"a6dd605740b5c028dc132c70b586b204\"",
     "last_modified": "Fri, 11 Dec 2026 17:00:00 GMT"
@@ -4141,7 +4163,6 @@
   "dailysportscar": {
     "first_seen": {
       "https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-prototype-notebook.html": "2026-12-09T19:01:40Z",
-      "https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-gt-notebook.html": "2026-12-09T19:00:45Z",
       "https://www.dailysportscar.com/2026/12/09/imsa-publishes-61-car-daytona-24-hours-entry-list.html": "2026-12-09T21:17:17Z",
       "https://www.dailysportscar.com/2026/12/10/double-tt-racing-commits-ferrari-to-2027-gt-open-campaign.html": "2026-12-10T10:36:59Z",
       "https://www.dailysportscar.com/2026/12/10/fia-approves-2030-hypercar-concept-at-wmsc-meeting.html": "2026-12-10T11:35:37Z",
@@ -4151,9 +4172,21 @@
       "https://www.dailysportscar.com/2026/12/11/daytona-sanctioned-test-thursday-notebook.html": "2026-12-11T01:06:49Z",
       "https://www.dailysportscar.com/2026/12/11/24-wrt-bmw-leads-daytona-test-session-3.html": "2026-12-11T02:14:37Z",
       "https://www.dailysportscar.com/2026/12/11/le-mans-24-hours-2027-best-rental-accommodation-options.html": "2026-12-11T08:24:55Z",
-      "https://www.dailysportscar.com/2026/12/11/bmw-m-team-wrt-opens-second-test-day-with-top-time.html": "2026-12-11T18:01:21Z"
+      "https://www.dailysportscar.com/2026/12/11/bmw-m-team-wrt-opens-second-test-day-with-top-time.html": "2026-12-11T18:01:21Z",
+      "https://www.dailysportscar.com/2026/12/11/porsche-penske-bookends-imsa-sanctioned-test-with-1-2-in-final-session.html": "2026-12-11T22:47:16Z"
     },
     "items": [
+      {
+        "title": "Porsche Penske Bookends IMSA Sanctioned Test With 1-2 In Final Session",
+        "source": "Dailysportscar",
+        "time": "2026-12-11T22:47:16Z",
+        "url": "https://www.dailysportscar.com/2026/12/11/porsche-penske-bookends-imsa-sanctioned-test-with-1-2-in-final-session.html",
+        "series": [
+          "imsa"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "BMW M Team WRT Opens Second Test Day With Top Time",
         "source": "Dailysportscar",
@@ -5021,10 +5054,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"66d9750a86aaed43dec92f9eb125d6ba\"",
-    "last_modified": "Fri, 11 Dec 2026 21:37:40 GMT"
+    "etag": "\"90e9a77e1906a9a8c3e345ab333a5a5d\"",
+    "last_modified": "Fri, 11 Dec 2026 22:47:16 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -5844,20 +5877,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Crash spells cruel end for Supercars-bound Carrera Cup ace",
-        "source": "Speedcafe",
-        "time": "2026-11-27T22:36:48Z",
-        "url": "https://speedcafe.com/motorsport-news-2026-adelaide-grand-final-harri-jones-withdrawn-carrera-cup-crash-damage-details-comments/",
-        "series": [
-          "carrera-cup"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"c3466c89dcbb857090f44b9aa8f814e3-gzip\"",
     "last_modified": null
@@ -6053,10 +6075,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 22:22:06 GMT"
+    "last_modified": "Fri, 11 Dec 2026 23:21:54 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6095,10 +6117,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 22:21:52 GMT"
+    "last_modified": "Fri, 11 Dec 2026 23:21:51 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6114,7 +6136,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6145,7 +6167,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -8025,7 +8047,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"e58eaf55db5cb2409937bc7ce459174b\"",
     "last_modified": "Fri, 11 Dec 2026 21:24:54 GMT"
@@ -8222,10 +8244,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 20:24:03 GMT"
+    "last_modified": "Fri, 11 Dec 2026 20:24:10 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8553,7 +8575,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"1adfa2818801536abf065bb8ee696e8d\"",
     "last_modified": "Fri, 11 Dec 2026 21:21:42 GMT"
@@ -8613,9 +8635,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-11T22:21:47Z",
-    "etag": "W/\"1797020872-zstd\"",
-    "last_modified": "Fri, 11 Dec 2026 20:27:52 GMT"
+    "last_ok": "2026-12-11T23:21:47Z",
+    "etag": "W/\"1797028260-zstd\"",
+    "last_modified": "Fri, 11 Dec 2026 22:31:00 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -10557,7 +10579,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "etag": "W/\"1797020869-zstd\"",
     "last_modified": "Fri, 11 Dec 2026 20:27:49 GMT"
   },
@@ -14023,9 +14045,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-11T22:21:47Z",
-    "etag": "W/\"6b1c774f-1f5a\"",
-    "last_modified": "Fri, 11 Dec 2026 22:21:03 GMT"
+    "last_ok": "2026-12-11T23:21:47Z",
+    "etag": "W/\"6b1c859b-1f5a\"",
+    "last_modified": "Fri, 11 Dec 2026 23:22:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14087,9 +14109,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:18 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14140,9 +14162,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 22:22:00 GMT"
+    "last_modified": "Fri, 11 Dec 2026 23:22:04 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14215,9 +14237,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 22:22:01 GMT"
+    "last_modified": "Fri, 11 Dec 2026 23:22:04 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14254,9 +14276,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 22:22:01 GMT"
+    "last_modified": "Fri, 11 Dec 2026 23:22:05 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14318,9 +14340,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 22:22:01 GMT"
+    "last_modified": "Fri, 11 Dec 2026 23:22:05 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14360,9 +14382,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 22:22:02 GMT"
+    "last_modified": "Fri, 11 Dec 2026 23:22:06 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14652,9 +14674,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-11T22:21:47Z",
-    "etag": "W/\"c9207685b56c0f88fc944fbae05ee71b\"",
-    "last_modified": "Fri, 11 Dec 2026 22:19:53 GMT"
+    "last_ok": "2026-12-11T23:21:47Z",
+    "etag": "W/\"57b75970c5705ec39b670606e42aedb8\"",
+    "last_modified": "Fri, 11 Dec 2026 22:57:57 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -14918,9 +14940,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-11T22:21:47Z",
-    "etag": "W/\"c9207685b56c0f88fc944fbae05ee71b\"",
-    "last_modified": "Fri, 11 Dec 2026 22:19:53 GMT"
+    "last_ok": "2026-12-11T23:21:47Z",
+    "etag": "W/\"57b75970c5705ec39b670606e42aedb8\"",
+    "last_modified": "Fri, 11 Dec 2026 22:57:57 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -15151,9 +15173,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-11T22:21:47Z",
-    "etag": "\"66d9750a86aaed43dec92f9eb125d6ba\"",
-    "last_modified": "Fri, 11 Dec 2026 21:37:40 GMT"
+    "last_ok": "2026-12-11T23:21:47Z",
+    "etag": "\"90e9a77e1906a9a8c3e345ab333a5a5d\"",
+    "last_modified": "Fri, 11 Dec 2026 22:47:16 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -15242,9 +15264,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-11T22:21:47Z",
-    "etag": "\"66d9750a86aaed43dec92f9eb125d6ba\"",
-    "last_modified": "Fri, 11 Dec 2026 21:37:40 GMT"
+    "last_ok": "2026-12-11T23:21:47Z",
+    "etag": "\"90e9a77e1906a9a8c3e345ab333a5a5d\"",
+    "last_modified": "Fri, 11 Dec 2026 22:47:16 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -15261,7 +15283,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-11T22:21:47Z",
+    "last_ok": "2026-12-11T23:21:47Z",
     "etag": null,
     "last_modified": null
   }

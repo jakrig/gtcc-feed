@@ -1,7 +1,43 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11T22:21:47Z",
+  "updated": "2026-12-11T23:21:47Z",
   "items": [
+    {
+      "title": "Daytona Friday Notebook",
+      "source": "Sportscar365",
+      "time": "2026-12-11T22:38:40Z",
+      "url": "https://sportscar365.com/imsa/iwsc/daytona-friday-notebook-26/",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "IMSA Investigating Implementing Driver Compensation Weight",
+      "source": "Sportscar365",
+      "time": "2026-12-11T22:24:54Z",
+      "url": "https://sportscar365.com/imsa/iwsc/imsa-investigating-implementing-driver-compensation-weight/",
+      "series": [
+        "imsa"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "BMW, Porsche Penske top final IMSA test sessions at Daytona",
+      "source": "RACER",
+      "time": "2026-12-11T22:18:54Z",
+      "url": "https://racer.com/2026/12/11/bmw-porsche-penske-top-final-imsa-test-sessions-at-daytona",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Liam Lawson admits taking Lewis Hamilton advice: 'Fly off at the end of the straight'",
       "source": "GPFans",
@@ -129,18 +165,6 @@
       "url": "https://www.gpfans.com/en/f1-news/1094152/sky-sports-f1-officially-gets-new-name-darts-coverage-takes-over/",
       "series": [
         "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "IMSA Investigating Implementing Driver Compensation Weight",
-      "source": "Sportscar365",
-      "time": "2026-12-11T16:44:54Z",
-      "url": "https://sportscar365.com/imsa/iwsc/imsa-investigating-implementing-driver-compensation-weight/",
-      "series": [
-        "imsa"
       ],
       "circuit": null,
       "photo": null,
@@ -731,7 +755,13 @@
       ],
       "circuit": "daytona",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/12/11/porsche-penske-bookends-imsa-sanctioned-test-with-1-2-in-final-session.html",
+          "time": "2026-12-11T22:47:16Z"
+        }
+      ]
     },
     {
       "title": "Penske Porsches Lead Opening Test Session At Daytona",
@@ -1809,6 +1839,11 @@
           "source": "Sportscar365",
           "url": "https://sportscar365.com/photography/check-out-first-photos-as-teams-unload-for-daytona-test/",
           "time": "2026-12-09T20:00:01Z"
+        },
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/imsa/iwsc/natos-thursday-time-stays-fastest-as-daytona-test-concludes/",
+          "time": "2026-12-11T22:19:53Z"
         }
       ]
     },
@@ -12452,54 +12487,6 @@
           "time": "2026-11-28T00:45:09Z"
         }
       ]
-    },
-    {
-      "title": "Crash spells cruel end for Supercars-bound Carrera Cup ace",
-      "source": "Speedcafe",
-      "time": "2026-11-27T22:36:48Z",
-      "url": "https://speedcafe.com/motorsport-news-2026-adelaide-grand-final-harri-jones-withdrawn-carrera-cup-crash-damage-details-comments/",
-      "series": [
-        "carrera-cup"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "GT500 Standings Finalized as Rookie Appeal Thrown Out",
-      "source": "Sportscar365",
-      "time": "2026-11-27T22:33:46Z",
-      "url": "https://sportscar365.com/other-series/super-gt/gt500-standings-finalized-as-rookie-appeal-thrown-out/",
-      "series": [
-        "super-gt"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Norris and Singh assess McLaren’s deficit to Mercedes after Friday practice at the 2026 F1 Qatar GP",
-      "source": "Pit Debrief",
-      "time": "2026-11-27T22:31:37Z",
-      "url": "https://www.pitdebrief.com/post/norris-and-singh-assess-mclarens-deficit-to-mercedes-after-friday-practice-at-the-2026-f1-qatar-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Mini and Dunne realistic about championship chances as F2 set for grand finale",
-      "source": "Formula Scout",
-      "time": "2026-11-27T22:26:47Z",
-      "url": "https://formulascout.com/mini-and-dunne-realistic-about-championship-chances-as-f2-set-for-grand-finale/141504",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
