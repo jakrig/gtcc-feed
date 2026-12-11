@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10T23:22:36Z",
+  "updated": "2026-12-11T00:43:49Z",
   "items": [
+    {
+      "title": "Daytona Thursday Notebook",
+      "source": "Sportscar365",
+      "time": "2026-12-10T23:35:03Z",
+      "url": "https://sportscar365.com/imsa/iwsc/daytona-thursday-notebook-24/",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Cadillac Locks Out Top Three In Second Session",
       "source": "Dailysportscar",
@@ -12,7 +24,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/imsa/iwsc/nato-leads-cadillac-top-three-in-second-session-at-daytona/",
+          "time": "2026-12-10T23:28:30Z"
+        }
+      ]
     },
     {
       "title": "Kelly Piquet celebrates birthday with Max Verstappen as well as one surprise F1 star",
@@ -131,6 +149,18 @@
         "imsa"
       ],
       "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "F1’s return to V8s in 2030, NASCAR and IndyCar global expansion officially ratified by WMSC",
+      "source": "RACER",
+      "time": "2026-12-10T17:32:00Z",
+      "url": "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
       "photo": null,
       "also": []
     },
@@ -12773,18 +12803,6 @@
       "url": "https://www.pitdebrief.com/post/norris-believes-tyre-stint-and-pit-stop-strategy-for-2026-f1-qatar-gp-is-not-simple-says-mclaren-upgrades-are-working/",
       "series": [
         "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Thrilling Qualifying sets up epic season-ending weekend",
-      "source": "GT World Challenge Australia",
-      "time": "2026-11-27T00:00:00Z",
-      "url": "https://www.gt-world-challenge-australia.com/news/556/thrilling-qualifying-sets-up-epic-season-ending-weekend",
-      "series": [
-        "gtwc-australia"
       ],
       "circuit": null,
       "photo": null,
