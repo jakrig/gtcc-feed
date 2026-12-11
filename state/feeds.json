@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/imsa/iwsc/daytona-wednesday-notebook-19/": "2026-12-09T21:50:09Z",
       "https://sportscar365.com/imsa/lamborghini-st/pirelli-named-tire-provider-for-new-temerario-super-trofeo/": "2026-12-10T12:13:04Z",
       "https://sportscar365.com/lemans/wec/fia-wmsc-approves-general-principles-of-2030-rules/": "2026-12-10T12:11:34Z",
       "https://sportscar365.com/imsa/iwsc/lone-star-taking-lessons-from-indy-8h-for-verstappen-entry/": "2026-12-10T12:27:09Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona/": "2026-12-10T17:59:43Z",
       "https://sportscar365.com/imsa/iwsc/millroy-ready-to-move-forward-after-return-to-wheel/": "2026-12-10T18:59:26Z",
       "https://sportscar365.com/imsa/iwsc/daytona-thursday-notebook-24/": "2026-12-10T23:35:03Z",
-      "https://sportscar365.com/imsa/iwsc/nato-leads-cadillac-top-three-in-second-session-at-daytona/": "2026-12-10T23:28:30Z"
+      "https://sportscar365.com/imsa/iwsc/nato-leads-cadillac-top-three-in-second-session-at-daytona/": "2026-12-10T23:28:30Z",
+      "https://sportscar365.com/imsa/iwsc/bmws-vanthoor-paces-night-session-at-daytona/": "2026-12-11T02:16:44Z"
     },
     "items": [
+      {
+        "title": "BMW’s Vanthoor Paces Night Session at Daytona",
+        "source": "Sportscar365",
+        "time": "2026-12-11T02:16:44Z",
+        "url": "https://sportscar365.com/imsa/iwsc/bmws-vanthoor-paces-night-session-at-daytona/",
+        "series": [
+          "imsa"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
       {
         "title": "Daytona Thursday Notebook",
         "source": "Sportscar365",
@@ -25,7 +36,7 @@
         "photo": null
       },
       {
-        "title": "Nato Leads Cadillac Top Three in Second Session at Daytona",
+        "title": "Nato Quickest for WTR in Second Session at Daytona",
         "source": "Sportscar365",
         "time": "2026-12-10T23:28:30Z",
         "url": "https://sportscar365.com/imsa/iwsc/nato-leads-cadillac-top-three-in-second-session-at-daytona/",
@@ -47,7 +58,7 @@
         "photo": null
       },
       {
-        "title": "Andlauer Leads Penske Porsche 1-2 in First Session at Daytona",
+        "title": "Andlauer Leads Porsche Penske 1-2 in First Session at Daytona",
         "source": "Sportscar365",
         "time": "2026-12-10T17:59:43Z",
         "url": "https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona/",
@@ -1097,10 +1108,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"c9ad6bcfbb297ff90f28dbee48b4778d\"",
-    "last_modified": "Fri, 11 Dec 2026 00:23:38 GMT"
+    "etag": "W/\"0c9b016c72cd9a8da36fe9d9a5752480\"",
+    "last_modified": "Fri, 11 Dec 2026 02:20:20 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2196,20 +2207,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "‘We need to find a solution’ to Ferrari clashes, Leclerc admits",
-        "source": "RACER",
-        "time": "2026-11-27T01:58:47Z",
-        "url": "https://racer.com/2026/11/26/-we-need-to-find-a-solution-to-ferrari-clashes-leclerc-admits",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2273,7 +2273,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4143,7 +4143,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"5d6cb29e30e61fbe4800b56d209a58a3\"",
     "last_modified": "Thu, 10 Dec 2026 18:02:38 GMT"
@@ -4151,7 +4151,6 @@
   "dailysportscar": {
     "first_seen": {
       "https://www.dailysportscar.com/2026/12/09/thiim-joins-car-blanche-for-rolex-24.html": "2026-12-09T16:22:26Z",
-      "https://www.dailysportscar.com/2026/12/09/verstappen-racing-livery-revealed-at-daytona.html": "2026-12-09T15:55:18Z",
       "https://www.dailysportscar.com/2026/12/09/hanley-returns-to-2-united-crew-for-rolex-24.html": "2026-12-09T16:30:30Z",
       "https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-prototype-notebook.html": "2026-12-09T19:01:40Z",
       "https://www.dailysportscar.com/2026/12/09/daytona-sanctioned-test-wednesday-gt-notebook.html": "2026-12-09T19:00:45Z",
@@ -4161,9 +4160,21 @@
       "https://www.dailysportscar.com/2026/12/10/penske-porsches-lead-opening-test-session-at-daytona.html": "2026-12-10T17:58:28Z",
       "https://www.dailysportscar.com/2026/12/10/millroy-back-behind-the-wheel-for-the-first-time-since-shanghai-accident.html": "2026-12-10T20:21:51Z",
       "https://www.dailysportscar.com/2026/12/11/cadillac-locks-out-top-three-in-second-session.html": "2026-12-10T23:02:19Z",
-      "https://www.dailysportscar.com/2026/12/11/daytona-sanctioned-test-thursday-notebook.html": "2026-12-11T01:06:49Z"
+      "https://www.dailysportscar.com/2026/12/11/daytona-sanctioned-test-thursday-notebook.html": "2026-12-11T01:06:49Z",
+      "https://www.dailysportscar.com/2026/12/11/24-wrt-bmw-leads-daytona-test-session-3.html": "2026-12-11T02:14:37Z"
     },
     "items": [
+      {
+        "title": "#24 WRT BMW Leads Daytona Test Session 3",
+        "source": "Dailysportscar",
+        "time": "2026-12-11T02:14:37Z",
+        "url": "https://www.dailysportscar.com/2026/12/11/24-wrt-bmw-leads-daytona-test-session-3.html",
+        "series": [
+          "imsa"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
       {
         "title": "Daytona Sanctioned Test, Thursday Notebook",
         "source": "Dailysportscar",
@@ -5032,14 +5043,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"95e6450277fc4b4cc220ee96cb3496f1\"",
-    "last_modified": "Fri, 11 Dec 2026 01:06:49 GMT"
+    "etag": "\"fd41ccf2e26273796c7f97c33e41b5b3\"",
+    "last_modified": "Fri, 11 Dec 2026 02:14:37 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/motorsport-news-2026-aussie-racing-cars-dash-for-cash-sydney-liam-carr-winner-reuben-goodall-penalty-upheld-details/": "2026-12-10T06:30:58Z",
       "https://speedcafe.com/supercars-news-2026-team-18-winton-test-chevrolet-racing-helio-meza-evaluation-de-pasquale-comments-reaction/": "2026-12-10T07:24:08Z",
       "https://speedcafe.com/motorsport-news-2026-queensland-raceway-new-alternate-layout-extension-earthworks-details-ipswich/": "2026-12-10T18:55:07Z",
       "https://speedcafe.com/f1-news-2026-aston-martin-signs-jonathan-wheatley-team-principal-announcement-comments-reaction-details/": "2026-12-10T19:46:52Z",
@@ -5048,9 +5058,21 @@
       "https://speedcafe.com/supercars-news-2026-grove-racing-snap-on-tools-mcgrath-foundation-socket-to-cancer-fundraising-goal-achieved-details/": "2026-12-10T23:14:44Z",
       "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-new-chief-executive-officer-ceo-pirtek-stephen-dutton-ryan-story-comments/": "2026-12-10T23:00:17Z",
       "https://speedcafe.com/supercars-news-2026-broc-feeney-indycar-test-evaluation-nascar-cup-series-comments-reaction/": "2026-12-11T00:43:10Z",
-      "https://speedcafe.com/motorsport-news-v8-superute-series-2027-calendar-revealed-confirmed-townsville-the-bend-return-details/": "2026-12-11T01:01:33Z"
+      "https://speedcafe.com/motorsport-news-v8-superute-series-2027-calendar-revealed-confirmed-townsville-the-bend-return-details/": "2026-12-11T01:01:33Z",
+      "https://speedcafe.com/f1-news-2026-colton-herta-cadillac-split-twg-motorsport-explained-update-comments-reaction/": "2026-12-11T01:41:18Z"
     },
     "items": [
+      {
+        "title": "F1 dream dashed as Herta formally splits with Cadillac",
+        "source": "Speedcafe",
+        "time": "2026-12-11T01:41:18Z",
+        "url": "https://speedcafe.com/f1-news-2026-colton-herta-cadillac-split-twg-motorsport-explained-update-comments-reaction/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Aston Martin reunites Red Bull legends with major F1 signing",
         "source": "Speedcafe",
@@ -5855,28 +5877,16 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Title contenders split Adelaide GT World Challenge pole positions",
-        "source": "Speedcafe",
-        "time": "2026-11-27T01:33:58Z",
-        "url": "https://speedcafe.com/motorsport-news-2026-adelaide-grand-final-gt-world-challenge-qualifying-friday-frederic-vervisch-mark-rosser-results-report/",
-        "series": [
-          "gtwc-australia"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"3ed184f763f2ea688dcf2689c9f257b3-gzip\"",
+    "etag": "W/\"56aae67127ff27858c3e6565b23d3b80-gzip\"",
     "last_modified": null
   },
   "fia": {
     "first_seen": {
       "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-qualifying-press-conference-transcript": "2026-12-05T19:55:00Z",
-      "https://www.fia.com/news/f1-hadjar-takes-maiden-pole-abu-dhabi-ahead-antonelli-and-russell": "2026-12-05T16:20:00Z",
       "https://www.fia.com/news/kristoffersson-crowned-inaugural-fia-rallycross-world-cup-winner-jakarta": "2026-12-06T14:25:00Z",
       "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-race-press-conference-transcript": "2026-12-06T19:45:00Z",
       "https://www.fia.com/news/f1-verstappen-takes-dramatic-abu-dhabi-victory-after-late-pass-piastri": "2026-12-06T17:35:00Z",
@@ -5884,7 +5894,8 @@
       "https://www.fia.com/news/fia-esports-global-rally-tour-crown-its-first-champion-shanghai": "2026-12-08T12:26:00Z",
       "https://www.fia.com/news/two-winners-crowned-fia-reveals-its-2026-girls-track-rising-stars": "2026-12-08T12:00:00Z",
       "https://www.fia.com/news/victory-carbon-neutral-future-co2-neutrale-zukunft-receives-2026-fia-founding-members-club": "2026-12-09T16:40:00Z",
-      "https://www.fia.com/news/bringing-motor-sport-history-life-historic-minardi-day-awarded-2026-fia-founding-members-club": "2026-12-09T16:32:00Z"
+      "https://www.fia.com/news/bringing-motor-sport-history-life-historic-minardi-day-awarded-2026-fia-founding-members-club": "2026-12-09T16:32:00Z",
+      "https://www.fia.com/news/2026-fia-presidents-awards-winners-celebrated-shanghai": "2026-12-11T02:23:00Z"
     },
     "items": [
       {
@@ -6097,10 +6108,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 01:26:51 GMT"
+    "last_modified": "Fri, 11 Dec 2026 02:29:50 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6139,10 +6150,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 01:26:53 GMT"
+    "last_modified": "Fri, 11 Dec 2026 02:29:40 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6158,7 +6169,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6200,7 +6211,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -8233,7 +8244,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"68c559e5c54849747f4bc4c02eae0ecb\"",
     "last_modified": "Thu, 10 Dec 2026 23:40:04 GMT"
@@ -8452,10 +8463,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 07:40:18 GMT"
+    "last_modified": "Thu, 10 Dec 2026 07:40:48 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8782,7 +8793,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"f28b29bc6d309179d7a99c9604ee55c1\"",
     "last_modified": "Thu, 10 Dec 2026 20:32:06 GMT"
@@ -8842,7 +8853,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "etag": "W/\"1796945887-zstd\"",
     "last_modified": "Thu, 10 Dec 2026 23:38:07 GMT"
   },
@@ -10885,7 +10896,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "etag": "W/\"1796935134-zstd\"",
     "last_modified": "Thu, 10 Dec 2026 20:38:54 GMT"
   },
@@ -14372,9 +14383,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-11T01:26:50Z",
-    "etag": "W/\"6b1b512b-202c\"",
-    "last_modified": "Fri, 11 Dec 2026 01:26:03 GMT"
+    "last_ok": "2026-12-11T02:29:35Z",
+    "etag": "W/\"6b1b5fee-202c\"",
+    "last_modified": "Fri, 11 Dec 2026 02:29:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14447,9 +14458,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:18 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14500,9 +14511,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 01:27:00 GMT"
+    "last_modified": "Fri, 11 Dec 2026 02:29:50 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14575,9 +14586,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 01:27:01 GMT"
+    "last_modified": "Fri, 11 Dec 2026 02:29:50 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14614,9 +14625,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 01:27:01 GMT"
+    "last_modified": "Fri, 11 Dec 2026 02:29:51 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14678,9 +14689,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 01:27:01 GMT"
+    "last_modified": "Fri, 11 Dec 2026 02:29:51 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14720,9 +14731,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 01:27:02 GMT"
+    "last_modified": "Fri, 11 Dec 2026 02:29:52 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -15023,9 +15034,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-11T01:26:50Z",
-    "etag": "W/\"c9ad6bcfbb297ff90f28dbee48b4778d\"",
-    "last_modified": "Fri, 11 Dec 2026 00:23:38 GMT"
+    "last_ok": "2026-12-11T02:29:35Z",
+    "etag": "W/\"44f262e2eff784055c8166f5cdae9785\"",
+    "last_modified": "Fri, 11 Dec 2026 02:16:44 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -15289,9 +15300,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-11T01:26:50Z",
-    "etag": "W/\"c9ad6bcfbb297ff90f28dbee48b4778d\"",
-    "last_modified": "Fri, 11 Dec 2026 00:23:38 GMT"
+    "last_ok": "2026-12-11T02:29:35Z",
+    "etag": "W/\"0c9b016c72cd9a8da36fe9d9a5752480\"",
+    "last_modified": "Fri, 11 Dec 2026 02:20:20 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -15522,9 +15533,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-11T01:26:50Z",
-    "etag": "\"95e6450277fc4b4cc220ee96cb3496f1\"",
-    "last_modified": "Fri, 11 Dec 2026 01:06:49 GMT"
+    "last_ok": "2026-12-11T02:29:35Z",
+    "etag": "\"fd41ccf2e26273796c7f97c33e41b5b3\"",
+    "last_modified": "Fri, 11 Dec 2026 02:14:37 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -15624,9 +15635,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-11T01:26:50Z",
-    "etag": "\"95e6450277fc4b4cc220ee96cb3496f1\"",
-    "last_modified": "Fri, 11 Dec 2026 01:06:49 GMT"
+    "last_ok": "2026-12-11T02:29:35Z",
+    "etag": "\"fd41ccf2e26273796c7f97c33e41b5b3\"",
+    "last_modified": "Fri, 11 Dec 2026 02:14:37 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -15643,7 +15654,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-11T01:26:50Z",
+    "last_ok": "2026-12-11T02:29:35Z",
     "etag": null,
     "last_modified": null
   }

@@ -1,7 +1,43 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11T01:26:50Z",
+  "updated": "2026-12-11T02:29:35Z",
   "items": [
+    {
+      "title": "BMW’s Vanthoor Paces Night Session at Daytona",
+      "source": "Sportscar365",
+      "time": "2026-12-11T02:16:44Z",
+      "url": "https://sportscar365.com/imsa/iwsc/bmws-vanthoor-paces-night-session-at-daytona/",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "#24 WRT BMW Leads Daytona Test Session 3",
+      "source": "Dailysportscar",
+      "time": "2026-12-11T02:14:37Z",
+      "url": "https://www.dailysportscar.com/2026/12/11/24-wrt-bmw-leads-daytona-test-session-3.html",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "F1 dream dashed as Herta formally splits with Cadillac",
+      "source": "Speedcafe",
+      "time": "2026-12-11T01:41:18Z",
+      "url": "https://speedcafe.com/f1-news-2026-colton-herta-cadillac-split-twg-motorsport-explained-update-comments-reaction/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Ilott ready to start a new chapter in IMSA",
       "source": "RACER",
@@ -33,6 +69,18 @@
       ]
     },
     {
+      "title": "Nato Quickest for WTR in Second Session at Daytona",
+      "source": "Sportscar365",
+      "time": "2026-12-10T23:28:30Z",
+      "url": "https://sportscar365.com/imsa/iwsc/nato-leads-cadillac-top-three-in-second-session-at-daytona/",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Cadillac Locks Out Top Three In Second Session",
       "source": "Dailysportscar",
       "time": "2026-12-10T23:02:19Z",
@@ -42,13 +90,7 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/imsa/iwsc/nato-leads-cadillac-top-three-in-second-session-at-daytona/",
-          "time": "2026-12-10T23:28:30Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "Kelly Piquet celebrates birthday with Max Verstappen as well as one surprise F1 star",
@@ -147,7 +189,7 @@
       "also": []
     },
     {
-      "title": "Andlauer Leads Penske Porsche 1-2 in First Session at Daytona",
+      "title": "Andlauer Leads Porsche Penske 1-2 in First Session at Daytona",
       "source": "Sportscar365",
       "time": "2026-12-10T17:59:43Z",
       "url": "https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona/",
@@ -9740,31 +9782,6 @@
       "also": []
     },
     {
-      "title": "GT WORLD CHALLENGE GLOBAL: Porsche crowns title success with victory in Adelaide",
-      "source": "GT World Challenge Asia",
-      "time": "2026-11-30T08:00:00Z",
-      "url": "https://www.gt-world-challenge-asia.com/news/1043/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide",
-      "series": [
-        "gtwc-asia",
-        "gtwc-australia",
-        "gtwc-america"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GT World Challenge Australia",
-          "url": "https://www.gt-world-challenge-australia.com/news/560/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide",
-          "time": "2026-11-30T09:00:00Z"
-        },
-        {
-          "source": "GT World Challenge America",
-          "url": "https://www.gt-world-challenge-america.com/news/1611/porsche-crowns-title-success",
-          "time": "2026-11-30T09:50:00Z"
-        }
-      ]
-    },
-    {
       "title": "F1 Qatar Grand Prix 2026 results: FIA announce final classification after scrutineering checks",
       "source": "GPFans",
       "time": "2026-11-30T07:14:00Z",
@@ -9823,6 +9840,37 @@
       "circuit": "monza",
       "photo": null,
       "also": []
+    },
+    {
+      "title": "GT WORLD CHALLENGE GLOBAL: Porsche crowns title success with victory in Adelaide",
+      "source": "GT World Challenge Europe",
+      "time": "2026-11-30T00:00:00Z",
+      "url": "https://www.gt-world-challenge-europe.com/news/3352/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide",
+      "series": [
+        "gtwc-europe",
+        "gtwc-asia",
+        "gtwc-australia",
+        "gtwc-america"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GT World Challenge Asia",
+          "url": "https://www.gt-world-challenge-asia.com/news/1043/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide",
+          "time": "2026-11-30T08:00:00Z"
+        },
+        {
+          "source": "GT World Challenge Australia",
+          "url": "https://www.gt-world-challenge-australia.com/news/560/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide",
+          "time": "2026-11-30T09:00:00Z"
+        },
+        {
+          "source": "GT World Challenge America",
+          "url": "https://www.gt-world-challenge-america.com/news/1611/porsche-crowns-title-success",
+          "time": "2026-11-30T09:50:00Z"
+        }
+      ]
     },
     {
       "title": "Hamilton says he was stuck in VSC mode after the restart | Formula 1",
@@ -12758,49 +12806,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Bearman pleased with Haas F1 contract extension for 2027 ahead of 2026 Qatar GP",
-      "source": "Pit Debrief",
-      "time": "2026-11-27T02:24:39Z",
-      "url": "https://www.pitdebrief.com/post/bearman-pleased-with-haas-f1-contract-extension-for-2027-ahead-of-2026-qatar-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "‘We need to find a solution’ to Ferrari clashes, Leclerc admits",
-      "source": "RACER",
-      "time": "2026-11-27T01:58:47Z",
-      "url": "https://racer.com/2026/11/26/-we-need-to-find-a-solution-to-ferrari-clashes-leclerc-admits",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Title contenders split Adelaide GT World Challenge pole positions",
-      "source": "Speedcafe",
-      "time": "2026-11-27T01:33:58Z",
-      "url": "https://speedcafe.com/motorsport-news-2026-adelaide-grand-final-gt-world-challenge-qualifying-friday-frederic-vervisch-mark-rosser-results-report/",
-      "series": [
-        "gtwc-australia",
-        "gtwc-europe"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GT World Challenge Europe",
-          "url": "https://www.gt-world-challenge-europe.com/news/3352/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide",
-          "time": "2026-11-30T00:00:00Z"
-        }
-      ]
     }
   ],
   "photos": {}
