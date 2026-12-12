@@ -1130,7 +1130,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"5b24a478d3a41e02939643a5feddf5e8\"",
     "last_modified": "Sat, 12 Dec 2026 02:42:35 GMT"
@@ -2232,7 +2232,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2296,7 +2296,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4144,7 +4144,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"a6dd605740b5c028dc132c70b586b204\"",
     "last_modified": "Fri, 11 Dec 2026 17:00:00 GMT"
@@ -5043,7 +5043,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"90e9a77e1906a9a8c3e345ab333a5a5d\"",
     "last_modified": "Fri, 11 Dec 2026 22:47:16 GMT"
@@ -5868,7 +5868,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"f60ea9fd68da33e678f252d73ade14b2-gzip\"",
     "last_modified": null
@@ -6064,10 +6064,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 07:22:16 GMT"
+    "last_modified": "Sat, 12 Dec 2026 08:25:51 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6106,10 +6106,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 07:22:43 GMT"
+    "last_modified": "Sat, 12 Dec 2026 08:25:52 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6125,7 +6125,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6156,7 +6156,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -8027,7 +8027,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"445fbef2a51f728bba0aee98c8a0c267\"",
     "last_modified": "Sat, 12 Dec 2026 01:39:55 GMT"
@@ -8224,10 +8224,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 20:24:03 GMT"
+    "last_modified": "Fri, 11 Dec 2026 20:25:44 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8558,7 +8558,9 @@
     "last_ok": "2026-12-12T07:22:40Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"1adfa2818801536abf065bb8ee696e8d\"",
-    "last_modified": "Fri, 11 Dec 2026 21:21:42 GMT"
+    "last_modified": "Fri, 11 Dec 2026 21:21:42 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-12T08:25:48Z"
   },
   "crash-btcc": {
     "first_seen": {
@@ -8615,13 +8617,12 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-12T07:22:40Z",
-    "etag": "W/\"1797051724-zstd\"",
-    "last_modified": "Sat, 12 Dec 2026 05:02:04 GMT"
+    "last_ok": "2026-12-12T08:25:48Z",
+    "etag": "W/\"1797062553-zstd\"",
+    "last_modified": "Sat, 12 Dec 2026 08:02:33 GMT"
   },
   "crash-f1": {
     "first_seen": {
-      "https://www.crash.net/f1/news/1111966/1/mclaren-reveals-plan-place-red-bull-gianpiero-lambiase-move": "2026-12-05T09:52:28Z",
       "https://www.crash.net/f1/news/1112103/1/mclaren-join-mercedes-questioning-cadillac-f1-ownership-amid-sale-speculation": "2026-12-06T09:40:00Z",
       "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going": "2026-12-06T16:15:01Z",
       "https://www.crash.net/f1/news/1112220/1/not-good-charles-leclerc-slams-ferrari-f1-struggles": "2026-12-06T16:10:58Z",
@@ -8670,9 +8671,21 @@
       "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala": "2026-12-11T16:55:35Z",
       "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren": "2026-12-11T16:35:00Z",
       "https://www.crash.net/f1/news/1112353/1/fia-and-kimi-antonelli-team-game-changing-karting-initiative": "2026-12-12T04:00:00Z",
-      "https://www.crash.net/f1/news/1112246/1/charles-leclerc-makes-telling-statement-over-mounting-pressure-ferrari": "2026-12-07T12:40:00Z"
+      "https://www.crash.net/f1/news/1112246/1/charles-leclerc-makes-telling-statement-over-mounting-pressure-ferrari": "2026-12-07T12:40:00Z",
+      "https://www.crash.net/f1/feature/1112242/1/how-f1-has-changed-five-years-2021-abu-dhabi-gp-controversy": "2026-12-12T08:00:00Z"
     },
     "items": [
+      {
+        "title": "How F1 has changed in the five years since the 2021 Abu Dhabi GP controversy",
+        "source": "Crash.net",
+        "time": "2026-12-12T08:00:00Z",
+        "url": "https://www.crash.net/f1/feature/1112242/1/how-f1-has-changed-five-years-2021-abu-dhabi-gp-controversy",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "FIA and Kimi Antonelli team up for ‘game-changing’ karting initiative",
         "source": "Crash.net",
@@ -10570,9 +10583,9 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-12T07:22:40Z",
-    "etag": "W/\"1797051724-zstd\"",
-    "last_modified": "Sat, 12 Dec 2026 05:02:04 GMT"
+    "last_ok": "2026-12-12T08:25:48Z",
+    "etag": "W/\"1797062522-zstd\"",
+    "last_modified": "Sat, 12 Dec 2026 08:02:02 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -11746,17 +11759,39 @@
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1094100/f1-news-today-adrian-newey-replacement-confirmed-as-max-verstappen-team-mate-slams-lewis-hamilton/": "2026-12-11T06:30:00Z",
-      "https://www.gpfans.com/en/f1-news/1094093/alpine-discussions-alex-dunne-2027-f1-driver-lineup-reserve-driver/": "2026-12-11T12:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1094150/2026-fia-prizegiving-gala-f1-trophy-kimi-antonelli-watch-live/": "2026-12-11T14:50:00Z",
       "https://www.gpfans.com/en/f1-news/1094152/sky-sports-f1-officially-gets-new-name-darts-coverage-takes-over/": "2026-12-11T16:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094131/cadillac-star-sergio-perez-announces-f1-retirement-date/": "2026-12-11T17:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094125/f1-legend-adrian-newey-statement-replaced-aston-martin-team-principal/": "2026-12-11T18:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094144/christian-horner-f1-exile-remarkable-turn-2027/": "2026-12-11T19:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094153/mercedes-set-sign-sky-f1-pundit-matteo-bobbi-kimi-antonelli-personal-staff/": "2026-12-11T20:44:00Z",
       "https://www.gpfans.com/en/f1-news/1094137/f1-liam-lawson-racing-bulls-lewis-hamilton-advice-straight-braking-father/": "2026-12-11T21:29:00Z",
-      "https://www.gpfans.com/en/f1-news/1094158/f1-news-today-christian-horner-red-bull-adrian-newey-aston-martin-lewis-hamilton/": "2026-12-12T06:45:00Z"
+      "https://www.gpfans.com/en/f1-news/1094158/f1-news-today-christian-horner-red-bull-adrian-newey-aston-martin-lewis-hamilton/": "2026-12-12T06:45:00Z",
+      "https://www.gpfans.com/en/f1-news/1094155/lewis-hamilton-comeback-ferrari-2026-praise-italian-media/": "2026-12-12T08:14:00Z",
+      "https://www.gpfans.com/en/f1-news/1094142/max-verstappen-takes-shot-george-russell-kimi-antonelli-title-reference/": "2026-12-12T07:28:00Z"
     },
     "items": [
+      {
+        "title": "Lewis Hamilton renaissance stuns Ferrari insider: 'He's found himself again'",
+        "source": "GPFans",
+        "time": "2026-12-12T08:14:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094155/lewis-hamilton-comeback-ferrari-2026-praise-italian-media/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Max Verstappen takes fresh shot at F1 rival George Russell with Kimi Antonelli title reference",
+        "source": "GPFans",
+        "time": "2026-12-12T07:28:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094142/max-verstappen-takes-shot-george-russell-kimi-antonelli-title-reference/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Christian Horner's 'remarkable F1 turn' as Adrian Newey issues statement - F1 News Today",
         "source": "GPFans",
@@ -14022,23 +14057,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 drivers vote on Hamilton vs Leclerc penalties in FIA meeting",
-        "source": "GPFans",
-        "time": "2026-11-28T08:15:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093465/f1-drivers-vote-charles-leclerc-lewis-hamilton-ferrari-penalty/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-12T07:22:40Z",
-    "etag": "W/\"6b1cf61b-1f4a\"",
-    "last_modified": "Sat, 12 Dec 2026 07:22:03 GMT"
+    "last_ok": "2026-12-12T08:25:48Z",
+    "etag": "W/\"6b1d04df-1f16\"",
+    "last_modified": "Sat, 12 Dec 2026 08:25:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14100,9 +14124,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:18 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:20 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14142,9 +14166,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 07:22:51 GMT"
+    "last_modified": "Sat, 12 Dec 2026 08:26:01 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14217,9 +14241,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 07:22:51 GMT"
+    "last_modified": "Sat, 12 Dec 2026 08:26:01 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14256,9 +14280,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 07:22:52 GMT"
+    "last_modified": "Sat, 12 Dec 2026 08:26:02 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14309,9 +14333,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 07:22:52 GMT"
+    "last_modified": "Sat, 12 Dec 2026 08:26:02 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14351,9 +14375,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 07:22:52 GMT"
+    "last_modified": "Sat, 12 Dec 2026 08:26:02 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14643,7 +14667,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "etag": "W/\"5b24a478d3a41e02939643a5feddf5e8\"",
     "last_modified": "Sat, 12 Dec 2026 02:42:35 GMT"
   },
@@ -14898,7 +14922,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "etag": "W/\"5b24a478d3a41e02939643a5feddf5e8\"",
     "last_modified": "Sat, 12 Dec 2026 02:42:35 GMT"
   },
@@ -15131,7 +15155,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "etag": "\"90e9a77e1906a9a8c3e345ab333a5a5d\"",
     "last_modified": "Fri, 11 Dec 2026 22:47:16 GMT"
   },
@@ -15222,7 +15246,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "etag": "\"90e9a77e1906a9a8c3e345ab333a5a5d\"",
     "last_modified": "Fri, 11 Dec 2026 22:47:16 GMT"
   },
@@ -15241,7 +15265,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-12T07:22:40Z",
+    "last_ok": "2026-12-12T08:25:48Z",
     "etag": null,
     "last_modified": null
   }
