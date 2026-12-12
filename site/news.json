@@ -1,9 +1,33 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12T13:20:40Z",
+  "updated": "2026-12-12T14:21:03Z",
   "items": [
     {
-      "title": "Max Verstappen absent from FIA gala for second consecutive year",
+      "title": "McLaren will use Mercedes V8 engines for F1 2030 season, says CEO Zak Brown",
+      "source": "Motorsport Week",
+      "time": "2026-12-12T14:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Lewis Hamilton demands investigation in untelevised Ferrari team radio",
+      "source": "GPFans",
+      "time": "2026-12-12T13:57:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094170/lewis-hamilton-f1-abu-dhabi-grand-prix-ferrari-untelevised-team-radio/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Max Verstappen absent from FIA gala for personal reasons",
       "source": "GPFans",
       "time": "2026-12-12T13:15:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1094173/max-verstappen-fia-gala-awards-ceremony-2026-absent/",
@@ -532,6 +556,11 @@
       "circuit": null,
       "photo": null,
       "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
+          "time": "2026-12-11T15:11:18Z"
+        },
         {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
@@ -11939,7 +11968,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole",
+          "time": "2026-11-29T15:00:00Z"
+        }
+      ]
     },
     {
       "title": "George Russell reveals how he secured F1 Qatar GP pole position",
@@ -12242,6 +12277,11 @@
           "time": "2026-11-28T19:02:19Z"
         },
         {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-qualifying-press-conference-transcript",
+          "time": "2026-11-28T19:47:00Z"
+        },
+        {
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093532/f1-fia-grid-penalty-qatar-grand-prix-rafael-camara-haas/",
           "time": "2026-11-28T21:42:00Z"
@@ -12354,7 +12394,8 @@
       "time": "2026-11-28T15:35:00Z",
       "url": "https://www.crash.net/f1/results/1111286/1/f1-qatar-grand-prix-full-final-practice-results",
       "series": [
-        "f1"
+        "f1",
+        "f2"
       ],
       "circuit": null,
       "photo": null,
@@ -12363,6 +12404,16 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093504/f1-results-today-qatar-grand-prix-2026-practice-fp3-times/",
           "time": "2026-11-28T15:36:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f2-qatar-grand-prix-sprint-race-results/",
+          "time": "2026-11-28T17:11:45Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-in-pictures/",
+          "time": "2026-11-29T16:05:37Z"
         },
         {
           "source": "GPFans",
@@ -12406,6 +12457,16 @@
       "photo": null,
       "also": [
         {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-fp3-results/",
+          "time": "2026-11-28T15:38:01Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
+          "time": "2026-11-29T17:30:11Z"
+        },
+        {
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093564/f1-qatar-grand-prix-2026-results-times-positions/",
           "time": "2026-11-29T17:34:00Z"
@@ -12418,76 +12479,12 @@
       "time": "2026-11-28T14:23:00Z",
       "url": "https://www.pitdebrief.com/post/alex-dunne-aims-to-maximise-results-after-challenging-f2-qualifying-at-the-2026-qatar-gp/",
       "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lance Stroll set to be assessed by Aston Martin after Qatar Grand Prix injury",
-      "source": "GPFans",
-      "time": "2026-11-28T14:15:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093493/f1-lance-stroll-aston-martin-back-injury-qatar-grand-prix/",
-      "series": [
+        "f2",
         "f1"
       ],
       "circuit": null,
       "photo": null,
       "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole",
-          "time": "2026-11-29T15:00:00Z"
-        }
-      ]
-    },
-    {
-      "title": "F1 set for tyre supply battle as rival manufacturer emerges",
-      "source": "Crash.net",
-      "time": "2026-11-28T13:40:00Z",
-      "url": "https://www.crash.net/f1/news/1111208/1/f1-set-tyre-supply-battle-rival-manufacturer-emerges",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Charles Leclerc airs concerns at problematic Ferrari ‘outlier’ in Qatar",
-      "source": "Motorsport Week",
-      "time": "2026-11-28T13:30:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/28/charles-leclerc-ferrari-outlier-qatar-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 Qatar Grand Prix LIVE: FP3 and Qualifying updates",
-      "source": "Crash.net",
-      "time": "2026-11-28T13:30:00Z",
-      "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-fp3-and-qualifying-updates",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-fp3-results/",
-          "time": "2026-11-28T15:38:01Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f2-qatar-grand-prix-sprint-race-results/",
-          "time": "2026-11-28T17:11:45Z"
-        },
         {
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/",
@@ -12497,21 +12494,6 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093519/f1-qualifying-results-qatar-grand-prix-2026-times-positions/",
           "time": "2026-11-28T19:09:00Z"
-        },
-        {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-qualifying-press-conference-transcript",
-          "time": "2026-11-28T19:47:00Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-in-pictures/",
-          "time": "2026-11-29T16:05:37Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
-          "time": "2026-11-29T17:30:11Z"
         }
       ]
     }
