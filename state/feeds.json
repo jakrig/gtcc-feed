@@ -1141,7 +1141,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
     "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
@@ -2208,20 +2208,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Red Bull’s Qatar struggles helping to highlight where 2027 focus should be, says Verstappen",
-        "source": "RACER",
-        "time": "2026-11-28T21:32:24Z",
-        "url": "https://racer.com/2026/11/28/red-bull-s-qatar-struggles-helping-to-highlight-where-2027-focus-should-be-says-verstappen",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2285,7 +2274,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4112,7 +4101,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"0defb60698f2ace5513609a4e3100c8e\"",
     "last_modified": "Sat, 12 Dec 2026 18:00:00 GMT"
@@ -5011,14 +5000,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"274b0ad1a48f3c4c8775a1522058c1ab\"",
     "last_modified": "Sat, 12 Dec 2026 18:04:43 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/motogp-news-2026-grand-prix-of-australia-adelaide-start-time-every-race-2027-calendar-schedule/": "2026-12-11T10:59:08Z",
       "https://speedcafe.com/supercars-news-2026-erebus-motorsport-james-white-fabrication-chassis-builder-departure/": "2026-12-11T18:55:36Z",
       "https://speedcafe.com/f1-news-2026-spanish-grand-prix-trophy-madring-design-compeititon-enter/": "2026-12-11T21:00:38Z",
       "https://speedcafe.com/supercars-news-2026-super2-series-brad-vaughan-on-future-brad-jones-racing-2027-plans/": "2026-12-11T22:00:48Z",
@@ -5027,9 +5015,22 @@
       "https://speedcafe.com/motorsport-news-nick-percat-jnd-motorsport-new-gold-coast-workshop-facility-grand-opening-2027-gt4-australia-expansion/": "2026-12-12T03:00:52Z",
       "https://speedcafe.com/f1-news-2026-lando-norris-abu-dhabi-penalty-appeal-update-latest-fia-findings-why-how/": "2026-12-12T11:24:29Z",
       "https://speedcafe.com/nascar-news-2026-broc-feeney-on-shane-van-gisbergen-cup-series-move-pioneer-comments-reaction/": "2026-12-12T18:55:41Z",
-      "https://speedcafe.com/f1-news-2026-dale-earnhardt-jr-on-max-verstappen-daytona-24-hour-entry-mercedes-comments-reaction/": "2026-12-12T21:00:11Z"
+      "https://speedcafe.com/f1-news-2026-dale-earnhardt-jr-on-max-verstappen-daytona-24-hour-entry-mercedes-comments-reaction/": "2026-12-12T21:00:11Z",
+      "https://speedcafe.com/motorsport-news-gt-world-challenge-australia-oscar-targett-sro-academy-24-hours-of-spa-drive-comments-reaction-details/": "2026-12-12T21:55:50Z"
     },
     "items": [
+      {
+        "title": "Aussie GT racer hails unexpected Spa 24 Hour chance",
+        "source": "Speedcafe",
+        "time": "2026-12-12T21:55:50Z",
+        "url": "https://speedcafe.com/motorsport-news-gt-world-challenge-australia-oscar-targett-sro-academy-24-hours-of-spa-drive-comments-reaction-details/",
+        "series": [
+          "gtwc-europe",
+          "gtwc-australia"
+        ],
+        "circuit": "spa",
+        "photo": null
+      },
       {
         "title": "Max Verstappen tipped to break Daytona 24 records",
         "source": "Speedcafe",
@@ -5790,22 +5791,11 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "MotoGP part of SA premier’s plan to bring F1 back to Adelaide",
-        "source": "Speedcafe",
-        "time": "2026-11-28T21:28:15Z",
-        "url": "https://speedcafe.com/f1-news-2026-south-australia-premier-peter-malinauskas-comments-formula-1-return-motogp-redevelopment/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"14112afa990932755b091749453f381f-gzip\"",
+    "etag": "W/\"6bcb1854a83fe8edf275fba50bedbb7b-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5966,10 +5956,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 21:19:32 GMT"
+    "last_modified": "Sat, 12 Dec 2026 22:19:21 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6008,10 +5998,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 21:20:23 GMT"
+    "last_modified": "Sat, 12 Dec 2026 22:20:51 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6027,7 +6017,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6058,7 +6048,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -6073,10 +6063,21 @@
       "https://www.pitdebrief.com/post/four-weeks-four-circuits-the-challenge-of-ctfrot/": "2026-12-12T16:00:00Z",
       "https://www.pitdebrief.com/post/nissan-formula-e-debriefs-madrid-pre-season-testing-ahead-of-2027/": "2026-12-12T15:41:47Z",
       "https://www.pitdebrief.com/post/ln4-fusion-expands-into-ginetta-junior-and-gb4-with-r-racing-partnership/": "2026-12-12T13:00:00Z",
-      "https://www.pitdebrief.com/post/kabir-anurag-joins-ln4-fusion-for-2027-frec-campaign/": "2026-12-11T15:00:00Z",
-      "https://www.pitdebrief.com/post/colton-herta-explains-decision-to-decline-2027-cadillac-f1-reserve-role/": "2026-12-12T20:00:00Z"
+      "https://www.pitdebrief.com/post/colton-herta-explains-decision-to-decline-2027-cadillac-f1-reserve-role/": "2026-12-12T20:00:00Z",
+      "https://www.pitdebrief.com/post/mercedes-celebrates-dominant-2026-f1-season-at-the-fia-awards/": "2026-12-12T22:06:27Z"
     },
     "items": [
+      {
+        "title": "Mercedes celebrates dominant 2026 F1 season at the FIA Awards",
+        "source": "Pit Debrief",
+        "time": "2026-12-12T22:06:27Z",
+        "url": "https://www.pitdebrief.com/post/mercedes-celebrates-dominant-2026-f1-season-at-the-fia-awards/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Colton Herta explains decision to decline 2027 Cadillac F1 reserve role",
         "source": "Pit Debrief",
@@ -7828,23 +7829,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Antonelli bemoans soft tyre and S2 struggles in 2026 F1 Qatar GP Qualifying",
-        "source": "Pit Debrief",
-        "time": "2026-11-28T21:30:00Z",
-        "url": "https://www.pitdebrief.com/post/antonelli-bemoans-soft-tyre-and-s2-struggles-in-2026-f1-qatar-gp-qualifying/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"84dcf47bb73495111310e6b56c0d334e\"",
-    "last_modified": "Sat, 12 Dec 2026 20:00:00 GMT"
+    "etag": "\"8cf60e6249b2dc6da59aeddaa6b85661\"",
+    "last_modified": "Sat, 12 Dec 2026 22:16:55 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -8027,7 +8017,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Sat, 12 Dec 2026 13:39:16 GMT"
@@ -8347,7 +8337,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"26a3a2a785c4278aa5f5efab34876b68\"",
     "last_modified": "Sat, 12 Dec 2026 20:21:17 GMT"
@@ -8407,9 +8397,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-12T21:20:19Z",
-    "etag": "W/\"1797102997-zstd\"",
-    "last_modified": "Sat, 12 Dec 2026 19:16:37 GMT"
+    "last_ok": "2026-12-12T22:20:46Z",
+    "etag": "W/\"1797112053-zstd\"",
+    "last_modified": "Sat, 12 Dec 2026 21:47:33 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -10238,32 +10228,16 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lewis Hamilton says Ferrari searching \"for something that’s invisible” after Qatar GP pace woes",
-        "source": "Crash.net",
-        "time": "2026-11-28T21:34:00Z",
-        "url": "https://www.crash.net/f1/news/1111366/1/lewis-hamilton-says-ferrari-searching-something-thats-invisible-after-qatar-gp",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": "W/\"1797094739-zstd\"",
     "last_modified": "Sat, 12 Dec 2026 16:58:59 GMT"
   },
   "racefans": {
     "first_seen": {
-      "https://www.racefans.net/2026/12/07/social-media-aston-martins-chief-trackside-officer-krack-leaves-team/": "2026-12-07T11:49:50Z",
-      "https://www.racefans.net/2026/12/07/stop-telling-me-useless-s-and-put-me-in-front-piastri-urged-mclaren-to-swap-places/": "2026-12-07T14:23:00Z",
-      "https://www.racefans.net/2026/12/07/stay-ahead-mclarens-instruction-to-norris-which-led-to-costly-post-race-penalty/": "2026-12-07T16:19:02Z",
-      "https://www.racefans.net/2026/12/08/formula-2s-newest-driver-is-older-than-most-formula-1-racers/": "2026-12-08T09:49:32Z",
       "https://www.racefans.net/2026/12/08/how-am-i-so-unlucky-why-hamilton-was-so-frustrated-by-his-final-race-of-2026/": "2026-12-08T11:07:27Z",
-      "https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/": "2026-12-08T10:36:47Z",
       "https://www.racefans.net/2026/12/08/pictures-hadjar-leads-final-test-of-2026-at-yas-marina/": "2026-12-08T16:42:41Z",
       "https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/": "2026-12-08T20:27:23Z",
       "https://www.racefans.net/2026/12/08/spotlight-penske-adds-fourth-car-to-run-herta-in-2027-indianapolis-500/": "2026-12-08T21:35:11Z",
@@ -10277,9 +10251,69 @@
       "https://www.racefans.net/2026/12/10/featured-comment-hamilton-focused-attention-where-it-belongs-in-row-with-musk/": "2026-12-10T13:27:41Z",
       "https://www.racefans.net/2026/12/10/aston-martin-confirms-appointment-of-wheatley-as-team-principal/": "2026-12-10T17:05:30Z",
       "https://www.racefans.net/2026/12/11/mclaren-is-first-racing-team-to-exceed-a-billion-dollars-in-revenue-brown/": "2026-12-11T07:15:18Z",
-      "https://www.racefans.net/2026/12/11/social-media-f2-and-f3-replace-mecachrome-with-oreca-as-engine-supplier/": "2026-12-11T10:25:20Z"
+      "https://www.racefans.net/2026/12/11/social-media-f2-and-f3-replace-mecachrome-with-oreca-as-engine-supplier/": "2026-12-11T10:25:20Z",
+      "https://www.racefans.net/2026/12/12/mclaren-questions-stewards-decision-not-to-penalise-hadjar-after-norris-petition-defeat/": "2026-12-12T11:15:40Z",
+      "https://www.racefans.net/2026/12/12/mclaren-fails-in-bid-to-overturn-norriss-abu-dhabi-grand-prix-penalty/": "2026-12-12T08:53:42Z",
+      "https://www.racefans.net/2026/12/12/enzo-ferrari-the-photographic-biography-by-doug-nye-reviewed/": "2026-12-12T07:15:42Z",
+      "https://www.racefans.net/2026/12/12/on-this-day-2021-abu-dhabi-grand-prix/": "2026-12-12T00:01:00Z",
+      "https://www.racefans.net/2026/12/11/cadillac-f1-reserve-role-wasnt-super-appetising-herta/": "2026-12-11T17:41:02Z"
     },
     "items": [
+      {
+        "title": "McLaren questions stewards’ decision not to penalise Hadjar after Norris petition defeat | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-12T11:15:40Z",
+        "url": "https://www.racefans.net/2026/12/12/mclaren-questions-stewards-decision-not-to-penalise-hadjar-after-norris-petition-defeat/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "McLaren fails in bid to overturn Norris’s Abu Dhabi Grand Prix penalty | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-12T08:53:42Z",
+        "url": "https://www.racefans.net/2026/12/12/mclaren-fails-in-bid-to-overturn-norriss-abu-dhabi-grand-prix-penalty/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "“Enzo Ferrari – The Photographic Biography 1898-1988” by Doug Nye reviewed | Reviews",
+        "source": "RaceFans",
+        "time": "2026-12-12T07:15:42Z",
+        "url": "https://www.racefans.net/2026/12/12/enzo-ferrari-the-photographic-biography-by-doug-nye-reviewed/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "On This Day: Race director’s error swings outcome of 2021 F1 championship fight | Brief",
+        "source": "RaceFans",
+        "time": "2026-12-12T00:01:00Z",
+        "url": "https://www.racefans.net/2026/12/12/on-this-day-2021-abu-dhabi-grand-prix/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Cadillac F1 reserve role “wasn’t super-appetising” to Herta | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-11T17:41:02Z",
+        "url": "https://www.racefans.net/2026/12/11/cadillac-f1-reserve-role-wasnt-super-appetising-herta/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Social Media: F2 and F3 replace Mecachrome with ORECA as engine supplier | Brief",
         "source": "RaceFans",
@@ -11218,212 +11252,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "“Substantially quicker” turn 12 approach causing “immense” tyre wear – Russell | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-28T21:39:52Z",
-        "url": "https://www.racefans.net/2026/11/28/substantially-quicker-turn-12-approach-causing-immense-tyre-wear-russell/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Hadjar says Red Bull “could have done better” despite beating Verstappen | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-28T21:14:51Z",
-        "url": "https://www.racefans.net/2026/11/28/hadjar-says-red-bull-could-have-done-better-despite-beating-verstappen/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Video: Ben Sulayem asks drivers if Qatar is more dangerous than other F1 venues | Brief",
-        "source": "RaceFans",
-        "time": "2026-11-28T20:27:57Z",
-        "url": "https://www.racefans.net/2026/11/28/video-ben-sulayem-asks-drivers-if-qatar-is-more-dangerous-than-other-f1-venues/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Camara handed three-place grid drop for impeding Bortoleto | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-28T20:08:51Z",
-        "url": "https://www.racefans.net/2026/11/28/camara-handed-three-place-grid-drop-for-impeding-bortoleto/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Wolff explains why Mercedes did not follow Antonelli’s request in qualifying | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-28T19:36:24Z",
-        "url": "https://www.racefans.net/2026/11/28/wolff-explains-why-mercedes-did-not-follow-antonellis-request-in-qualifying/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Russell beats frustrated Antonelli for pole as Mercedes dominate Losail qualifying | 2026 Qatar Grand Prix qualifying report",
-        "source": "RaceFans",
-        "time": "2026-11-28T19:11:19Z",
-        "url": "https://www.racefans.net/2026/11/28/russell-beats-frustrated-antonelli-for-pole-as-mercedes-dominate-losail-qualifying/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "2026 Qatar Grand Prix grid | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-28T19:02:19Z",
-        "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Spotlight: Formula 1 could reintroduce DRS along with V8 turbo hybrids in 2030 | Brief",
-        "source": "RaceFans",
-        "time": "2026-11-28T15:56:50Z",
-        "url": "https://www.racefans.net/2026/11/28/spotlight-formula-1-could-reintroduce-drs-along-with-v8-turbo-hybrids-in-2030/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Antonelli and Mercedes complete clean sweep of practice sessions in Losail | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-28T15:41:14Z",
-        "url": "https://www.racefans.net/2026/11/28/antonelli-and-mercedes-complete-clean-sweep-of-practice-sessions-in-losail/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Formula 1 planning new engine development freeze before 2030 rules change | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-28T07:15:08Z",
-        "url": "https://www.racefans.net/2026/11/28/formula-1-planning-new-engine-development-freeze-before-2030-rules-change/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Vowles explains why Williams exceeded F1’s cost cap by £627,000 | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-27T21:02:37Z",
-        "url": "https://www.racefans.net/2026/11/27/vowles-explains-why-williams-exceeded-f1s-cost-cap-by-627000/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "F1’s ‘NASCAR-style’ racing at Las Vegas won’t disappear in 2027, say teams | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-27T20:46:32Z",
-        "url": "https://www.racefans.net/2026/11/27/f1s-nascar-style-racing-at-las-vegas-wont-disappear-in-2027-say-teams/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
-      },
-      {
-        "title": "“Not worth thinking about” being able to beat Mercedes even with new floor – Norris | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-27T19:36:06Z",
-        "url": "https://www.racefans.net/2026/11/27/not-worth-thinking-about-being-able-to-beat-mercedes-even-with-new-floor-norris/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Antonelli leads another Mercedes one-two despite red flag interruptions | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-27T18:15:44Z",
-        "url": "https://www.racefans.net/2026/11/27/antonelli-leads-another-mercedes-one-two-despite-red-flag-interruptions/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Court of Appeal rejects Audi’s call for Tsunoda penalty in Italian Grand Prix | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-27T17:09:21Z",
-        "url": "https://www.racefans.net/2026/11/27/court-of-appeal-rejects-audis-call-for-tsunoda-penalty-in-italian-grand-prix/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Spotlight: Some F1 broadcasters choose not to attend Qatar Grand Prix | Brief",
-        "source": "RaceFans",
-        "time": "2026-11-27T15:27:27Z",
-        "url": "https://www.racefans.net/2026/11/27/spotlight-some-f1-broadcasters-choose-not-to-attend-qatar-grand-prix/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Antonelli quickest by half a second on medium tyre compound in first practice | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-27T14:40:22Z",
-        "url": "https://www.racefans.net/2026/11/27/antonelli-quickest-by-half-a-second-on-medium-tyre-compound-in-first-practice/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Spotlight: Why the best thing about Las Vegas for Antonelli is its F1 track | Brief",
-        "source": "RaceFans",
-        "time": "2026-11-27T12:09:47Z",
-        "url": "https://www.racefans.net/2026/11/27/spotlight-why-the-best-thing-about-las-vegas-for-antonelli-is-its-f1-track/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "las-vegas",
-        "photo": null
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-11T11:22:14Z",
-    "etag": "W/\"01cdd277f6fe4549424452b98e141326\"",
-    "last_modified": "Fri, 11 Dec 2026 10:52:45 GMT",
-    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-    "stale_since": "2026-12-11T12:29:14Z"
+    "last_ok": "2026-12-12T22:20:46Z",
+    "etag": "W/\"863e1a43149c037c65b4f298f8e57151\"",
+    "last_modified": "Sat, 12 Dec 2026 11:15:40 GMT"
   },
   "gpfans": {
     "first_seen": {
@@ -13726,23 +13560,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "FIA announce late penalty for F1 star at Qatar Grand Prix",
-        "source": "GPFans",
-        "time": "2026-11-28T21:42:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093532/f1-fia-grid-penalty-qatar-grand-prix-rafael-camara-haas/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-12T21:20:19Z",
-    "etag": "W/\"6b1dba83-1e2e\"",
-    "last_modified": "Sat, 12 Dec 2026 21:20:03 GMT"
+    "last_ok": "2026-12-12T22:20:46Z",
+    "etag": "W/\"6b1dc893-1e2e\"",
+    "last_modified": "Sat, 12 Dec 2026 22:20:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -13804,7 +13627,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": null,
     "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
   },
@@ -13846,9 +13669,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 21:20:31 GMT"
+    "last_modified": "Sat, 12 Dec 2026 22:21:00 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -13921,9 +13744,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 21:20:32 GMT"
+    "last_modified": "Sat, 12 Dec 2026 22:21:01 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -13960,9 +13783,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 21:20:32 GMT"
+    "last_modified": "Sat, 12 Dec 2026 22:21:01 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14013,9 +13836,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 21:20:33 GMT"
+    "last_modified": "Sat, 12 Dec 2026 22:21:02 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14055,9 +13878,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 21:20:33 GMT"
+    "last_modified": "Sat, 12 Dec 2026 22:21:02 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14358,7 +14181,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
     "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
   },
@@ -14613,7 +14436,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
     "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
   },
@@ -14857,7 +14680,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": "\"274b0ad1a48f3c4c8775a1522058c1ab\"",
     "last_modified": "Sat, 12 Dec 2026 18:04:43 GMT"
   },
@@ -14937,7 +14760,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": "\"274b0ad1a48f3c4c8775a1522058c1ab\"",
     "last_modified": "Sat, 12 Dec 2026 18:04:43 GMT"
   },
@@ -14956,7 +14779,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-12T21:20:19Z",
+    "last_ok": "2026-12-12T22:20:46Z",
     "etag": null,
     "last_modified": null
   }
