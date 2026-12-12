@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12T10:20:46Z",
+  "updated": "2026-12-12T11:19:55Z",
   "items": [
+    {
+      "title": "Oliver Bearman acknowledges clear goals ahead of Ferrari junior fight",
+      "source": "Motorsport Week",
+      "time": "2026-12-12T11:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/12/oliver-bearman-acknowledges-clear-goals-ahead-of-ferrari-junior-fight/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "FIA's controversial rule change strengthens Ben Sulayem hold on presidency",
+      "source": "GPFans",
+      "time": "2026-12-12T10:57:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094167/fia-mohammed-ben-sulayem-presidency-rule-change-age/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "‘We would have won the championship’: Lewis Hamilton makes bold Ferrari engine F1 claim",
       "source": "Motorsport Week",
@@ -27,7 +51,7 @@
       "also": []
     },
     {
-      "title": "OFFICIAL: FIA announce McLaren protest verdict after Abu Dhabi Grand Prix",
+      "title": "OFFICIAL: FIA announce McLaren protest verdict after Abu Dhabi GP",
       "source": "GPFans",
       "time": "2026-12-12T09:43:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1094163/f1-official-fia-mclaren-protest-verdict-abu-dhabi-grand-prix-2026-championship/",
@@ -10652,6 +10676,11 @@
       "photo": null,
       "also": [
         {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/30/how-to-watch-the-2026-abu-dhabi-grand-prix-live-this-weekend/",
+          "time": "2026-11-30T06:58:58Z"
+        },
+        {
           "source": "FIA",
           "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview",
           "time": "2026-12-02T13:30:00Z"
@@ -11086,7 +11115,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1111539/1/new-f1-championship-standings-after-qatar-grand-prix",
+          "time": "2026-11-29T17:55:14Z"
+        }
+      ]
     },
     {
       "title": "Kimi Antonelli demolishes the competition to win F1 Qatar GP",
@@ -11573,24 +11608,6 @@
       "also": []
     },
     {
-      "title": "FIA announce late penalty for F1 star at Qatar Grand Prix",
-      "source": "GPFans",
-      "time": "2026-11-28T21:42:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093532/f1-fia-grid-penalty-qatar-grand-prix-rafael-camara-haas/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1111539/1/new-f1-championship-standings-after-qatar-grand-prix",
-          "time": "2026-11-29T17:55:14Z"
-        }
-      ]
-    },
-    {
       "title": "“Substantially quicker” turn 12 approach causing “immense” tyre wear – Russell | Formula 1",
       "source": "RaceFans",
       "time": "2026-11-28T21:39:52Z",
@@ -12030,11 +12047,6 @@
           "time": "2026-11-28T19:32:49Z"
         },
         {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/29/rate-the-race-2026-qatar-grand-prix/",
-          "time": "2026-11-29T17:30:47Z"
-        },
-        {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
           "time": "2026-11-29T17:35:00Z"
@@ -12052,6 +12064,29 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "F1 Qatar Grand Prix Qualifying as it happened",
+      "source": "Crash.net",
+      "time": "2026-11-28T17:00:00Z",
+      "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-qualifying-updates",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093532/f1-fia-grid-penalty-qatar-grand-prix-rafael-camara-haas/",
+          "time": "2026-11-28T21:42:00Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/rate-the-race-2026-qatar-grand-prix/",
+          "time": "2026-11-29T17:30:47Z"
+        }
+      ]
     },
     {
       "title": "FIA announce Sergio Perez penalty verdict at Qatar GP as F1 star blames insurance issue",
@@ -12154,8 +12189,7 @@
       "time": "2026-11-28T15:35:00Z",
       "url": "https://www.crash.net/f1/results/1111286/1/f1-qatar-grand-prix-full-final-practice-results",
       "series": [
-        "f1",
-        "f2"
+        "f1"
       ],
       "circuit": null,
       "photo": null,
@@ -12164,11 +12198,6 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093504/f1-results-today-qatar-grand-prix-2026-practice-fp3-times/",
           "time": "2026-11-28T15:36:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f2-qatar-grand-prix-sprint-race-results/",
-          "time": "2026-11-28T17:11:45Z"
         },
         {
           "source": "GPFans",
@@ -12224,18 +12253,11 @@
       "time": "2026-11-28T14:23:00Z",
       "url": "https://www.pitdebrief.com/post/alex-dunne-aims-to-maximise-results-after-challenging-f2-qualifying-at-the-2026-qatar-gp/",
       "series": [
-        "f2",
-        "f1"
+        "f2"
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093519/f1-qualifying-results-qatar-grand-prix-2026-times-positions/",
-          "time": "2026-11-28T19:09:00Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "Lance Stroll set to be assessed by Aston Martin after Qatar Grand Prix injury",
@@ -12266,6 +12288,35 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "F1 Qatar Grand Prix LIVE: FP3 and Qualifying updates",
+      "source": "Crash.net",
+      "time": "2026-11-28T13:30:00Z",
+      "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-fp3-and-qualifying-updates",
+      "series": [
+        "f1",
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f2-qatar-grand-prix-sprint-race-results/",
+          "time": "2026-11-28T17:11:45Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093519/f1-qualifying-results-qatar-grand-prix-2026-times-positions/",
+          "time": "2026-11-28T19:09:00Z"
+        },
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-qualifying-press-conference-transcript",
+          "time": "2026-11-28T19:47:00Z"
+        }
+      ]
     },
     {
       "title": "Qatar F1 tyre problem worse than expected with “100% wear after 15 laps”",
@@ -12311,6 +12362,16 @@
           "source": "RaceFans",
           "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
           "time": "2026-11-28T19:02:19Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/",
+          "time": "2026-11-28T19:04:32Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-in-pictures/",
+          "time": "2026-11-29T16:05:37Z"
         },
         {
           "source": "Motorsport Week",
@@ -12398,73 +12459,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Bruni Returns To GT Open With Apex Competition",
-      "source": "Dailysportscar",
-      "time": "2026-11-28T11:05:51Z",
-      "url": "https://www.dailysportscar.com/2026/11/28/bruni-returns-to-gt-open-with-apex-competition.html",
-      "series": [
-        "gt-open"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Carlos Sainz becomes latest F1 driver to call for an FIA penalty review ahead of 2027",
-      "source": "Motorsport Week",
-      "time": "2026-11-28T11:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/28/sainz-calls-for-2027-f1-penalty-review/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 Qualifying Today: Qatar Grand Prix 2026 start time, schedule and how to watch live and FREE",
-      "source": "GPFans",
-      "time": "2026-11-28T10:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093472/f1-qualifying-today-qatar-grand-prix-2026-start-time-schedule-watch-live-free/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-fp3-and-qualifying-updates",
-          "time": "2026-11-28T13:30:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-qualifying-updates",
-          "time": "2026-11-28T17:00:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/",
-          "time": "2026-11-28T19:04:32Z"
-        },
-        {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-qualifying-press-conference-transcript",
-          "time": "2026-11-28T19:47:00Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-in-pictures/",
-          "time": "2026-11-29T16:05:37Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/30/how-to-watch-the-2026-abu-dhabi-grand-prix-live-this-weekend/",
-          "time": "2026-11-30T06:58:58Z"
-        }
-      ]
     }
   ],
   "photos": {}
