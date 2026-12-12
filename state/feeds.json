@@ -1141,7 +1141,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
     "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
@@ -2232,7 +2232,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2296,7 +2296,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4123,7 +4123,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"0defb60698f2ace5513609a4e3100c8e\"",
     "last_modified": "Sat, 12 Dec 2026 18:00:00 GMT"
@@ -5022,7 +5022,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"274b0ad1a48f3c4c8775a1522058c1ab\"",
     "last_modified": "Sat, 12 Dec 2026 18:04:43 GMT"
@@ -5836,7 +5836,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"2659e2fe23ddac018a7f354d17f1315c-gzip\"",
     "last_modified": null
@@ -5997,34 +5997,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 – Russell claims pole in Qatar as Mercedes lock out front row",
-        "source": "FIA",
-        "time": "2026-11-28T20:08:00Z",
-        "url": "https://www.fia.com/news/f1-russell-claims-pole-qatar-mercedes-lock-out-front-row",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "F1 - 2026 Qatar Grand Prix Post-Qualifying Press Conference Transcript",
-        "source": "FIA",
-        "time": "2026-11-28T19:47:00Z",
-        "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-qualifying-press-conference-transcript",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 19:19:12 GMT"
+    "last_modified": "Sat, 12 Dec 2026 20:19:05 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6063,10 +6041,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 19:19:31 GMT"
+    "last_modified": "Sat, 12 Dec 2026 20:21:21 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6082,7 +6060,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6113,14 +6091,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
   },
   "pitdebrief": {
     "first_seen": {
-      "https://www.pitdebrief.com/post/oreca-replaces-mecachrome-as-f2-and-f3-engine-supplier-from-2027/": "2026-12-11T12:00:00Z",
       "https://www.pitdebrief.com/post/lawson-takes-responsibility-for-stupid-track-limits-penalty-at-2026-f1-abu-dhabi-gp/": "2026-12-11T16:00:00Z",
       "https://www.pitdebrief.com/post/corvette-prioritises-reliability-and-reduced-operating-costs-with-z06-gt3-r-evo/": "2026-12-11T16:28:00Z",
       "https://www.pitdebrief.com/post/mclarens-right-of-review-from-2026-f1-abu-dhabi-gp-rejected-team-releases-punchy-statement/": "2026-12-12T09:19:00Z",
@@ -6129,9 +6106,21 @@
       "https://www.pitdebrief.com/post/four-weeks-four-circuits-the-challenge-of-ctfrot/": "2026-12-12T16:00:00Z",
       "https://www.pitdebrief.com/post/nissan-formula-e-debriefs-madrid-pre-season-testing-ahead-of-2027/": "2026-12-12T15:41:47Z",
       "https://www.pitdebrief.com/post/ln4-fusion-expands-into-ginetta-junior-and-gb4-with-r-racing-partnership/": "2026-12-12T13:00:00Z",
-      "https://www.pitdebrief.com/post/kabir-anurag-joins-ln4-fusion-for-2027-frec-campaign/": "2026-12-11T15:00:00Z"
+      "https://www.pitdebrief.com/post/kabir-anurag-joins-ln4-fusion-for-2027-frec-campaign/": "2026-12-11T15:00:00Z",
+      "https://www.pitdebrief.com/post/colton-herta-explains-decision-to-decline-2027-cadillac-f1-reserve-role/": "2026-12-12T20:00:00Z"
     },
     "items": [
+      {
+        "title": "Colton Herta explains decision to decline 2027 Cadillac F1 reserve role",
+        "source": "Pit Debrief",
+        "time": "2026-12-12T20:00:00Z",
+        "url": "https://www.pitdebrief.com/post/colton-herta-explains-decision-to-decline-2027-cadillac-f1-reserve-role/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026 F3 | Season Review | Ernesto Rivera & Patrick Heuzenroeder",
         "source": "Pit Debrief",
@@ -7883,23 +7872,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Russell on “best” car feeling he has had in 2026 to take pole for F1 Qatar GP",
-        "source": "Pit Debrief",
-        "time": "2026-11-28T19:55:00Z",
-        "url": "https://www.pitdebrief.com/post/russell-on-best-car-feeling-he-has-had-in-2026-to-take-pole-for-f1-qatar-gp/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"abb012b950c37d787cdfe849610d857d\"",
-    "last_modified": "Sat, 12 Dec 2026 19:02:36 GMT"
+    "etag": "\"84dcf47bb73495111310e6b56c0d334e\"",
+    "last_modified": "Sat, 12 Dec 2026 20:00:00 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -8080,28 +8058,16 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Stenshorne dominates F2’s 250th race with victory in Qatar sprint",
-        "source": "Feeder Series",
-        "time": "2026-11-28T19:32:49Z",
-        "url": "https://feederseries.net/2026/11/28/stenshorne-dominates-f2s-250th-race-with-victory-in-qatar-sprint/",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 13:39:16 GMT"
+    "last_modified": "Sat, 12 Dec 2026 13:37:50 GMT"
   },
   "formulascout": {
     "first_seen": {
       "https://formulascout.com/italian-f4-e4-review-sammalisto-dominates-as-rookie-craigie-shines/141517": "2026-12-09T19:35:57Z",
-      "https://formulascout.com/victor-martins-makes-super-formula-debut-as-super-formula-lights-test-line-up-confirmed/141775": "2026-12-09T19:20:09Z",
       "https://formulascout.com/inthraphuvasak-confirmed-for-second-season-in-formula-2-with-art/141780": "2026-12-09T21:31:37Z",
       "https://formulascout.com/third-generation-racer-bleekemolen-wins-fia-girls-on-track-rising-stars/141785": "2026-12-10T13:55:36Z",
       "https://formulascout.com/fia-cracks-down-on-under-15s-racing-in-blow-to-new-eurocup-5/141797": "2026-12-10T15:10:38Z",
@@ -8109,9 +8075,21 @@
       "https://formulascout.com/lindblom-join-var-in-frec-as-invicta-adds-rodriguez-and-campos/141807": "2026-12-10T19:22:40Z",
       "https://formulascout.com/mercedes-junior-kenzo-craigie-confirmed-at-r-ace-gp-for-frec-title-bid/141814": "2026-12-10T20:32:06Z",
       "https://formulascout.com/oreca-takes-over-from-mecachrome-as-engine-supplier-for-f2-and-f3-from-2027/141840": "2026-12-11T12:27:55Z",
-      "https://formulascout.com/how-super-formula-aspirant-giltaire-made-his-move-to-japan-pay-off/141106": "2026-12-11T16:29:05Z"
+      "https://formulascout.com/how-super-formula-aspirant-giltaire-made-his-move-to-japan-pay-off/141106": "2026-12-11T16:29:05Z",
+      "https://formulascout.com/us-racing-boss-ungar-if-we-do-something-we-want-to-be-competitive/141645": "2026-12-12T20:09:18Z"
     },
     "items": [
+      {
+        "title": "US Racing boss Ungar: “If we do something, we want to be competitive”",
+        "source": "Formula Scout",
+        "time": "2026-12-12T20:09:18Z",
+        "url": "https://formulascout.com/us-racing-boss-ungar-if-we-do-something-we-want-to-be-competitive/141645",
+        "series": [
+          "f3"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "ORECA takes over from Mecachrome as F2/F3 engine supplier for 2027",
         "source": "Formula Scout",
@@ -8400,34 +8378,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Stenshorne produces dominant display to win F2 Qatar sprint",
-        "source": "Formula Scout",
-        "time": "2026-11-28T17:32:26Z",
-        "url": "https://formulascout.com/stenshorne-produces-dominant-display-to-win-f2-qatar-sprint/141507",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Mini and Dunne realistic about championship chances as F2 set for grand finale",
-        "source": "Formula Scout",
-        "time": "2026-11-27T22:26:47Z",
-        "url": "https://formulascout.com/mini-and-dunne-realistic-about-championship-chances-as-f2-set-for-grand-finale/141504",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "rules": "f53e591d9470eebd",
-    "etag": "W/\"1adfa2818801536abf065bb8ee696e8d\"",
-    "last_modified": "Fri, 11 Dec 2026 21:21:42 GMT"
+    "etag": "W/\"26a3a2a785c4278aa5f5efab34876b68\"",
+    "last_modified": "Sat, 12 Dec 2026 20:21:17 GMT"
   },
   "crash-btcc": {
     "first_seen": {
@@ -8484,7 +8440,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": "W/\"1797102997-zstd\"",
     "last_modified": "Sat, 12 Dec 2026 19:16:37 GMT"
   },
@@ -10359,32 +10315,10 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Angry Kimi Antonelli demands Mercedes review after Qatar GP qualifying request denied",
-        "source": "Crash.net",
-        "time": "2026-11-28T20:04:00Z",
-        "url": "https://www.crash.net/f1/news/1111361/1/angry-kimi-antonelli-demands-mercedes-review-after-qatar-gp-qualifying-request",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Max Verstappen details Red Bull deficit after rare qualifying defeat to Isack Hadjar",
-        "source": "Crash.net",
-        "time": "2026-11-28T20:00:00Z",
-        "url": "https://www.crash.net/f1/news/1111360/1/max-verstappen-details-red-bull-deficit-after-rare-qualifying-defeat-isack-hadjar",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": "W/\"1797094739-zstd\"",
     "last_modified": "Sat, 12 Dec 2026 16:58:59 GMT"
   },
@@ -11559,7 +11493,6 @@
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094163/f1-official-fia-mclaren-protest-verdict-abu-dhabi-grand-prix-2026-championship/": "2026-12-12T09:43:00Z",
       "https://www.gpfans.com/en/f1-news/1094167/fia-mohammed-ben-sulayem-presidency-rule-change-age/": "2026-12-12T10:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094173/max-verstappen-fia-gala-awards-ceremony-2026-absent/": "2026-12-12T13:15:00Z",
       "https://www.gpfans.com/en/f1-news/1094174/f1-mclaren-fia-statement-lando-norris-penalty-abu-dhabi-grand-prix/": "2026-12-12T12:30:00Z",
@@ -11568,9 +11501,21 @@
       "https://www.gpfans.com/en/f1-news/1094166/f1-red-bull-return-yuki-tsunoda-plans-indycar-formula-e/": "2026-12-12T15:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094157/f1-toto-wolff-mercedes-2027-red-bull-ferrari-mclaren-not-confiendent-championship/": "2026-12-12T16:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094154/f1-max-verstappen-red-bull-title-2027-kimi-anotnelli-mercedes-ferrari-mclaren/": "2026-12-12T17:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1094172/f1-cadillac-chief-colton-herta-exit-andretti-penske-indy-500/": "2026-12-12T18:45:00Z"
+      "https://www.gpfans.com/en/f1-news/1094172/f1-cadillac-chief-colton-herta-exit-andretti-penske-indy-500/": "2026-12-12T18:45:00Z",
+      "https://www.gpfans.com/en/f1-news/1094156/christian-horner-ferrari-intervention-backfires-unpleasant-outburst-verdict/": "2026-12-12T19:58:00Z"
     },
     "items": [
+      {
+        "title": "Christian Horner's Ferrari intervention backfires after 'unpleasant outburst'",
+        "source": "GPFans",
+        "time": "2026-12-12T19:58:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094156/christian-horner-ferrari-intervention-backfires-unpleasant-outburst-verdict/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Cadillac chief issues statement after F1 driver exit",
         "source": "GPFans",
@@ -13858,23 +13803,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Kimi Antonelli demands Mercedes review after angry outburst at Qatar Grand Prix",
-        "source": "GPFans",
-        "time": "2026-11-28T19:58:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093525/f1-kimi-antonelli-mercedes-angry-qualifying-qatar-grand-prix-george-russell/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-12T19:19:26Z",
-    "etag": "W/\"6b1d9e27-1e25\"",
-    "last_modified": "Sat, 12 Dec 2026 19:19:03 GMT"
+    "last_ok": "2026-12-12T20:21:18Z",
+    "etag": "W/\"6b1dacaf-1e9b\"",
+    "last_modified": "Sat, 12 Dec 2026 20:21:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -13936,9 +13870,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:18 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -13978,9 +13912,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 19:19:41 GMT"
+    "last_modified": "Sat, 12 Dec 2026 20:21:34 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14053,9 +13987,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 19:19:42 GMT"
+    "last_modified": "Sat, 12 Dec 2026 20:21:34 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14092,9 +14026,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 19:19:42 GMT"
+    "last_modified": "Sat, 12 Dec 2026 20:21:35 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14145,9 +14079,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 19:19:43 GMT"
+    "last_modified": "Sat, 12 Dec 2026 20:21:35 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14187,9 +14121,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 19:19:43 GMT"
+    "last_modified": "Sat, 12 Dec 2026 20:21:35 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14490,7 +14424,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
     "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
   },
@@ -14745,7 +14679,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
     "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
   },
@@ -14989,7 +14923,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": "\"274b0ad1a48f3c4c8775a1522058c1ab\"",
     "last_modified": "Sat, 12 Dec 2026 18:04:43 GMT"
   },
@@ -15069,7 +15003,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": "\"274b0ad1a48f3c4c8775a1522058c1ab\"",
     "last_modified": "Sat, 12 Dec 2026 18:04:43 GMT"
   },
@@ -15088,7 +15022,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-12T19:19:26Z",
+    "last_ok": "2026-12-12T20:21:18Z",
     "etag": null,
     "last_modified": null
   }
