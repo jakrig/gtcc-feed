@@ -1,7 +1,55 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12T11:19:55Z",
+  "updated": "2026-12-12T12:27:19Z",
   "items": [
+    {
+      "title": "Sergio Perez hints at F1 rehabilitation with pointed Red Bull remarks",
+      "source": "Motorsport Week",
+      "time": "2026-12-12T12:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/12/sergio-perez-red-bull-unique/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "McLaren responds to FIA rejection of F1 Right to Review",
+      "source": "Motorsport Week",
+      "time": "2026-12-12T11:25:54Z",
+      "url": "https://www.motorsportweek.com/2026/12/12/mclaren-responds-to-fia-rejection-of-f1-right-to-review/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "McLaren fails in bid to reverse Abu Dhabi penalty",
+      "source": "Speedcafe",
+      "time": "2026-12-12T11:24:29Z",
+      "url": "https://speedcafe.com/f1-news-2026-lando-norris-abu-dhabi-penalty-appeal-update-latest-fia-findings-why-how/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "McLaren wants “two fundamental questions” answered after penalty review denied",
+      "source": "Crash.net",
+      "time": "2026-12-12T11:18:42Z",
+      "url": "https://www.crash.net/f1/news/1112365/1/mclaren-wants-two-fundamental-questions-answered-after-penalty-review-denied",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Oliver Bearman acknowledges clear goals ahead of Ferrari junior fight",
       "source": "Motorsport Week",
@@ -55,6 +103,18 @@
       "source": "GPFans",
       "time": "2026-12-12T09:43:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1094163/f1-official-fia-mclaren-protest-verdict-abu-dhabi-grand-prix-2026-championship/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "McLaren’s Right of Review from 2026 F1 Abu Dhabi GP rejected, team releases punchy statement",
+      "source": "Pit Debrief",
+      "time": "2026-12-12T09:19:00Z",
+      "url": "https://www.pitdebrief.com/post/mclarens-right-of-review-from-2026-f1-abu-dhabi-gp-rejected-team-releases-punchy-statement/",
       "series": [
         "f1"
       ],
@@ -169,7 +229,13 @@
       ],
       "circuit": "daytona",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/12/12/daytona-sanctioned-test-friday-notebook.html",
+          "time": "2026-12-12T11:56:01Z"
+        }
+      ]
     },
     {
       "title": "IMSA Investigating Implementing Driver Compensation Weight",
@@ -10525,18 +10591,6 @@
       "also": []
     },
     {
-      "title": "Lance Stroll hints at doubts over racing in Abu Dhabi",
-      "source": "Motorsport Week",
-      "time": "2026-11-30T09:30:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/30/lance-stroll-hints-at-doubts-over-racing-in-abu-dhabi/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "George Russell shows off Qatar GP damage that Mercedes needed a “chainsaw” to remove",
       "source": "Crash.net",
       "time": "2026-11-30T09:20:39Z",
@@ -10729,6 +10783,24 @@
       "also": []
     },
     {
+      "title": "Lance Stroll in doubt for Abu Dhabi GP after back injury forces Qatar retirement",
+      "source": "Crash.net",
+      "time": "2026-11-29T20:52:29Z",
+      "url": "https://www.crash.net/f1/news/1111553/1/lance-stroll-doubt-abu-dhabi-gp-after-back-injury-forces-qatar-retirement",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/30/lance-stroll-hints-at-doubts-over-racing-in-abu-dhabi/",
+          "time": "2026-11-30T09:30:00Z"
+        }
+      ]
+    },
+    {
       "title": "Lando Norris frustrated as McLaren admit fault over Qatar GP setback",
       "source": "Crash.net",
       "time": "2026-11-29T20:40:00Z",
@@ -10900,7 +10972,23 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111557/1/charles-leclerc-suggests-lewis-hamilton-broke-ferraris-new-racing-rules-qatar-gp",
+          "time": "2026-11-30T10:00:12Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/30/charles-leclerc-hints-at-lewis-hamilton-disobedience-at-qatar/",
+          "time": "2026-11-30T17:00:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/30/could-lewis-hamilton-and-charles-leclerc-ignore-ferrari-to-deliver-the-perfect-solution/",
+          "time": "2026-11-30T18:45:00Z"
+        }
+      ]
     },
     {
       "title": "Wolff explains why he told Russell and Antonelli to stop racing each other | Formula 1",
@@ -11411,6 +11499,18 @@
       "source": "GPFans",
       "time": "2026-11-29T09:56:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1093512/f1-fia-red-bull-mclaren-curfew-qatar-grand-prix-breach-engine-change/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Ferrari’s Leclerc and Hamilton on grip issues in Qualifying for 2026 F1 Qatar GP",
+      "source": "Pit Debrief",
+      "time": "2026-11-29T09:30:00Z",
+      "url": "https://www.pitdebrief.com/post/ferraris-leclerc-and-hamilton-on-grip-issues-in-qualifying-for-2026-f1-qatar-gp/",
       "series": [
         "f1"
       ],
@@ -12290,6 +12390,18 @@
       "also": []
     },
     {
+      "title": "Charles Leclerc airs concerns at problematic Ferrari ‘outlier’ in Qatar",
+      "source": "Motorsport Week",
+      "time": "2026-11-28T13:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/28/charles-leclerc-ferrari-outlier-qatar-gp/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "F1 Qatar Grand Prix LIVE: FP3 and Qualifying updates",
       "source": "Crash.net",
       "time": "2026-11-28T13:30:00Z",
@@ -12379,86 +12491,6 @@
           "time": "2026-11-29T17:30:11Z"
         }
       ]
-    },
-    {
-      "title": "Maximum Points For Rosser Sets Up Winner-Takes-All GTWC Australia Finale",
-      "source": "Dailysportscar",
-      "time": "2026-11-28T12:01:53Z",
-      "url": "https://www.dailysportscar.com/2026/11/28/maximum-points-for-rosser-sets-up-winner-takes-all-gtwc-australia-finale.html",
-      "series": [
-        "gtwc-australia"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lance Stroll reveals ‘difficult’ back injury suffered early in F1 Qatar GP",
-      "source": "Motorsport Week",
-      "time": "2026-11-28T12:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/28/stroll-injured-during-f1-qatar-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111553/1/lance-stroll-doubt-abu-dhabi-gp-after-back-injury-forces-qatar-retirement",
-          "time": "2026-11-29T20:52:29Z"
-        }
-      ]
-    },
-    {
-      "title": "Lewis Hamilton reveals Ferrari showdown talks with Charles Leclerc in Qatar",
-      "source": "GPFans",
-      "time": "2026-11-28T11:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093462/f1-lewis-hamilton-ferrari-charles-leclerc-talks-qatar-grand-prix-update/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/charles-leclerc-ferrari-outlier-qatar-gp/",
-          "time": "2026-11-28T13:30:00Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/ferraris-leclerc-and-hamilton-on-grip-issues-in-qualifying-for-2026-f1-qatar-gp/",
-          "time": "2026-11-29T09:30:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111557/1/charles-leclerc-suggests-lewis-hamilton-broke-ferraris-new-racing-rules-qatar-gp",
-          "time": "2026-11-30T10:00:12Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/30/charles-leclerc-hints-at-lewis-hamilton-disobedience-at-qatar/",
-          "time": "2026-11-30T17:00:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/30/could-lewis-hamilton-and-charles-leclerc-ignore-ferrari-to-deliver-the-perfect-solution/",
-          "time": "2026-11-30T18:45:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Ugo Ugochukwu praises ‘pretty amazing’ F2 debut pole in Qatar",
-      "source": "Motorsport Week",
-      "time": "2026-11-28T11:34:53Z",
-      "url": "https://www.motorsportweek.com/2026/11/28/ugo-ugochukwu-praises-pretty-amazing-f2-debut-pole-in-qatar/",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
