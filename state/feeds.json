@@ -1128,23 +1128,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Heinrich, Shahin Win Opening Race in Adelaide",
-        "source": "Sportscar365",
-        "time": "2026-11-28T00:45:09Z",
-        "url": "https://sportscar365.com/sro/australian-gt/heinrich-shahin-win-opening-race-in-adelaide/",
-        "series": [
-          "gtwc-australia"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"15de72530a29f16c4a998bce0cda9871\"",
-    "last_modified": "Fri, 11 Dec 2026 23:57:23 GMT"
+    "etag": "W/\"5b24a478d3a41e02939643a5feddf5e8\"",
+    "last_modified": "Sat, 12 Dec 2026 02:42:35 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2243,7 +2232,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2307,7 +2296,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4155,7 +4144,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"a6dd605740b5c028dc132c70b586b204\"",
     "last_modified": "Fri, 11 Dec 2026 17:00:00 GMT"
@@ -5054,7 +5043,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"90e9a77e1906a9a8c3e345ab333a5a5d\"",
     "last_modified": "Fri, 11 Dec 2026 22:47:16 GMT"
@@ -5062,7 +5051,6 @@
   "speedcafe": {
     "first_seen": {
       "https://speedcafe.com/f1-news-2026-cadillac-sale-fia-comments-latest-update-general-motors-mohammed-ben-sulayem/": "2026-12-11T04:17:02Z",
-      "https://speedcafe.com/motorsport-news-2026-gt4-australia-cooper-barnes-joins-method-motorsport-jett-murray-tom-hayman-out-details/": "2026-12-11T04:00:35Z",
       "https://speedcafe.com/supercars-news-2026-erebus-motorsport-cars-sold-new-owner-handover-norwell-barry-ryan-betty-klimenko-ytg/": "2026-12-11T04:28:53Z",
       "https://speedcafe.com/supercars-news-2026-super2-series-alice-buckley-new-chassis-triple-eight-race-engineering-2027/": "2026-12-11T06:02:25Z",
       "https://speedcafe.com/motogp-news-2026-grand-prix-of-australia-adelaide-start-time-every-race-2027-calendar-schedule/": "2026-12-11T10:59:08Z",
@@ -5070,9 +5058,21 @@
       "https://speedcafe.com/f1-news-2026-spanish-grand-prix-trophy-madring-design-compeititon-enter/": "2026-12-11T21:00:38Z",
       "https://speedcafe.com/supercars-news-2026-super2-series-brad-vaughan-on-future-brad-jones-racing-2027-plans/": "2026-12-11T22:00:48Z",
       "https://speedcafe.com/supercars-news-2027-testing-regulations-enduro-cup-co-drivers-bend-500-bathurst-1000/": "2026-12-11T23:55:48Z",
-      "https://speedcafe.com/motorsport-news-trans-am-cup-ta2-muscle-car-series-2027-calendar-changes-explained-details/": "2026-12-12T00:55:23Z"
+      "https://speedcafe.com/motorsport-news-trans-am-cup-ta2-muscle-car-series-2027-calendar-changes-explained-details/": "2026-12-12T00:55:23Z",
+      "https://speedcafe.com/motorsport-news-nick-percat-jnd-motorsport-new-gold-coast-workshop-facility-grand-opening-2027-gt4-australia-expansion/": "2026-12-12T03:00:52Z"
     },
     "items": [
+      {
+        "title": "Nick Percat’s team launches new workshop, GT4 expansion",
+        "source": "Speedcafe",
+        "time": "2026-12-12T03:00:52Z",
+        "url": "https://speedcafe.com/motorsport-news-nick-percat-jnd-motorsport-new-gold-coast-workshop-facility-grand-opening-2027-gt4-australia-expansion/",
+        "series": [
+          "gt4"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Spanish GP launches unique trophy competition",
         "source": "Speedcafe",
@@ -5879,9 +5879,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"b6defba861d2d34baf0ef9048d51d943-gzip\"",
+    "etag": "W/\"f60ea9fd68da33e678f252d73ade14b2-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -6075,10 +6075,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 02:28:37 GMT"
+    "last_modified": "Sat, 12 Dec 2026 03:25:09 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -6117,10 +6117,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 02:27:41 GMT"
+    "last_modified": "Sat, 12 Dec 2026 03:25:22 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -6136,7 +6136,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -6167,7 +6167,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -8038,7 +8038,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"445fbef2a51f728bba0aee98c8a0c267\"",
     "last_modified": "Sat, 12 Dec 2026 01:39:55 GMT"
@@ -8235,10 +8235,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 20:24:10 GMT"
+    "last_modified": "Fri, 11 Dec 2026 20:24:03 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8566,12 +8566,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-12T01:25:50Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"1adfa2818801536abf065bb8ee696e8d\"",
-    "last_modified": "Fri, 11 Dec 2026 21:21:42 GMT",
-    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "stale_since": "2026-12-12T02:27:37Z"
+    "last_modified": "Fri, 11 Dec 2026 21:21:42 GMT"
   },
   "crash-btcc": {
     "first_seen": {
@@ -8628,7 +8626,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "etag": "W/\"1797040954-zstd\"",
     "last_modified": "Sat, 12 Dec 2026 02:02:34 GMT"
   },
@@ -10572,7 +10570,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "etag": "W/\"1797040923-zstd\"",
     "last_modified": "Sat, 12 Dec 2026 02:02:03 GMT"
   },
@@ -14038,9 +14036,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-12T02:27:37Z",
-    "etag": "W/\"6b1cb133-1f5a\"",
-    "last_modified": "Sat, 12 Dec 2026 02:28:03 GMT"
+    "last_ok": "2026-12-12T03:25:18Z",
+    "etag": "W/\"6b1cbe8f-1f5a\"",
+    "last_modified": "Sat, 12 Dec 2026 03:25:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -14102,9 +14100,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:18 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -14144,9 +14142,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 02:28:32 GMT"
+    "last_modified": "Sat, 12 Dec 2026 03:25:29 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -14219,9 +14217,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 02:28:32 GMT"
+    "last_modified": "Sat, 12 Dec 2026 03:25:29 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -14258,9 +14256,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 02:28:33 GMT"
+    "last_modified": "Sat, 12 Dec 2026 03:25:29 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -14311,9 +14309,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 02:28:33 GMT"
+    "last_modified": "Sat, 12 Dec 2026 03:25:30 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -14353,9 +14351,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 02:28:34 GMT"
+    "last_modified": "Sat, 12 Dec 2026 03:25:30 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14645,9 +14643,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-12T02:27:37Z",
-    "etag": "W/\"15de72530a29f16c4a998bce0cda9871\"",
-    "last_modified": "Fri, 11 Dec 2026 23:57:23 GMT"
+    "last_ok": "2026-12-12T03:25:18Z",
+    "etag": "W/\"5b24a478d3a41e02939643a5feddf5e8\"",
+    "last_modified": "Sat, 12 Dec 2026 02:42:35 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -14897,23 +14895,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Heinrich, Shahin Win Opening Race in Adelaide",
-        "source": "Sportscar365",
-        "time": "2026-11-28T00:45:09Z",
-        "url": "https://sportscar365.com/sro/australian-gt/heinrich-shahin-win-opening-race-in-adelaide/",
-        "series": [
-          "gtwc-australia"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-12T02:27:37Z",
-    "etag": "W/\"15de72530a29f16c4a998bce0cda9871\"",
-    "last_modified": "Fri, 11 Dec 2026 23:57:23 GMT"
+    "last_ok": "2026-12-12T03:25:18Z",
+    "etag": "W/\"5b24a478d3a41e02939643a5feddf5e8\"",
+    "last_modified": "Sat, 12 Dec 2026 02:42:35 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -15144,7 +15131,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "etag": "\"90e9a77e1906a9a8c3e345ab333a5a5d\"",
     "last_modified": "Fri, 11 Dec 2026 22:47:16 GMT"
   },
@@ -15235,7 +15222,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "etag": "\"90e9a77e1906a9a8c3e345ab333a5a5d\"",
     "last_modified": "Fri, 11 Dec 2026 22:47:16 GMT"
   },
@@ -15254,7 +15241,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-12T02:27:37Z",
+    "last_ok": "2026-12-12T03:25:18Z",
     "etag": null,
     "last_modified": null
   }
