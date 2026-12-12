@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12T12:27:19Z",
+  "updated": "2026-12-12T13:20:40Z",
   "items": [
     {
-      "title": "Sergio Perez hints at F1 rehabilitation with pointed Red Bull remarks",
-      "source": "Motorsport Week",
-      "time": "2026-12-12T12:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/12/sergio-perez-red-bull-unique/",
+      "title": "Max Verstappen absent from FIA gala for second consecutive year",
+      "source": "GPFans",
+      "time": "2026-12-12T13:15:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094173/max-verstappen-fia-gala-awards-ceremony-2026-absent/",
       "series": [
         "f1"
       ],
@@ -15,10 +15,46 @@
       "also": []
     },
     {
-      "title": "McLaren responds to FIA rejection of F1 Right to Review",
+      "title": "2026 F3 | Season Review | Ernesto Rivera & Patrick Heuzenroeder",
+      "source": "Pit Debrief",
+      "time": "2026-12-12T13:00:00Z",
+      "url": "https://www.pitdebrief.com/post/2026-f3-season-review-ernesto-rivera-patrick-heuzenroeder/",
+      "series": [
+        "f3"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Dino Beganovic reminisces on his time in F2 after final race in Abu Dhabi",
       "source": "Motorsport Week",
-      "time": "2026-12-12T11:25:54Z",
-      "url": "https://www.motorsportweek.com/2026/12/12/mclaren-responds-to-fia-rejection-of-f1-right-to-review/",
+      "time": "2026-12-12T13:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/12/dino-beganovic-f2-final-race-abu-dhabi/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "McLaren question FIA in statement after controversial Lando Norris penalty verdict",
+      "source": "GPFans",
+      "time": "2026-12-12T12:30:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094174/f1-mclaren-fia-statement-lando-norris-penalty-abu-dhabi-grand-prix/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Sergio Perez hints at F1 rehabilitation with pointed Red Bull remarks",
+      "source": "Motorsport Week",
+      "time": "2026-12-12T12:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/12/sergio-perez-red-bull-unique/",
       "series": [
         "f1"
       ],
@@ -109,6 +145,24 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "The final 2026 F1 standings after McLaren Right of Review rejected",
+      "source": "Pit Debrief",
+      "time": "2026-12-12T09:36:00Z",
+      "url": "https://www.pitdebrief.com/post/the-final-2026-f1-standings-after-mclaren-right-of-review-rejected/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/12/mclaren-responds-to-fia-rejection-of-f1-right-to-review/",
+          "time": "2026-12-12T11:25:54Z"
+        }
+      ]
     },
     {
       "title": "McLaren’s Right of Review from 2026 F1 Abu Dhabi GP rejected, team releases punchy statement",
@@ -1526,7 +1580,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/12/norris-abu-dhabi-penalty-stands-as-mclaren-petition-dismissed",
+          "time": "2026-12-12T12:56:57Z"
+        }
+      ]
     },
     {
       "title": "Verstappen has now won as many grands prix as the first seven world champions combined | 2026 Abu Dhabi GP stats and facts",
@@ -12177,6 +12237,11 @@
       "photo": null,
       "also": [
         {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
+          "time": "2026-11-28T19:02:19Z"
+        },
+        {
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093532/f1-fia-grid-penalty-qatar-grand-prix-rafael-camara-haas/",
           "time": "2026-11-28T21:42:00Z"
@@ -12415,8 +12480,18 @@
       "also": [
         {
           "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-fp3-results/",
+          "time": "2026-11-28T15:38:01Z"
+        },
+        {
+          "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/28/f2-qatar-grand-prix-sprint-race-results/",
           "time": "2026-11-28T17:11:45Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/",
+          "time": "2026-11-28T19:04:32Z"
         },
         {
           "source": "GPFans",
@@ -12427,58 +12502,6 @@
           "source": "FIA",
           "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-qualifying-press-conference-transcript",
           "time": "2026-11-28T19:47:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Qatar F1 tyre problem worse than expected with “100% wear after 15 laps”",
-      "source": "Crash.net",
-      "time": "2026-11-28T13:15:00Z",
-      "url": "https://www.crash.net/f1/news/1111202/1/qatar-f1-tyre-problem-worse-expected-100-wear-after-15-laps",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Pirelli ‘evaluating’ changes to tyres after F1 Qatar GP practice incidents",
-      "source": "Motorsport Week",
-      "time": "2026-11-28T13:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/28/pirelli-evaluating-changes-to-tyres/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Channel 4 F1 highlights today: How to watch the 2026 Qatar Grand Prix FREE in the UK",
-      "source": "GPFans",
-      "time": "2026-11-28T12:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093473/channel-4-f1-highlights-today-2026-qatar-grand-prix-free-tv-uk/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-fp3-results/",
-          "time": "2026-11-28T15:38:01Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
-          "time": "2026-11-28T19:02:19Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/",
-          "time": "2026-11-28T19:04:32Z"
         },
         {
           "source": "RaceFans",
