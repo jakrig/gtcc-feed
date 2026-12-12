@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12T15:20:08Z",
+  "updated": "2026-12-12T16:22:49Z",
   "items": [
+    {
+      "title": "Red Bull star plots stunning F1 comeback: 'I'm still only aiming for it'",
+      "source": "GPFans",
+      "time": "2026-12-12T15:45:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094166/f1-red-bull-return-yuki-tsunoda-plans-indycar-formula-e/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Rafael Camara reveals Lewis Hamilton help after Qatar exhaustion",
       "source": "Motorsport Week",
@@ -1082,7 +1094,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/12/lawrence-stroll-praises-important-aston-martin-appointment/",
+          "time": "2026-12-12T16:00:00Z"
+        }
+      ]
     },
     {
       "title": "Millroy Ready to “Move Forward” After Return to Wheel",
@@ -11833,18 +11851,6 @@
       "also": []
     },
     {
-      "title": "Kimi Antonelli calls for Mercedes ‘review’ after major Qatar qualifying decision",
-      "source": "Motorsport Week",
-      "time": "2026-11-28T21:35:21Z",
-      "url": "https://www.motorsportweek.com/2026/11/28/kimi-antonelli-mercedes-qatar-gp-qualifying-review/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Lewis Hamilton says Ferrari searching \"for something that’s invisible” after Qatar GP pace woes",
       "source": "Crash.net",
       "time": "2026-11-28T21:34:00Z",
@@ -12084,6 +12090,29 @@
       ]
     },
     {
+      "title": "Kimi Antonelli demands Mercedes review after angry outburst at Qatar Grand Prix",
+      "source": "GPFans",
+      "time": "2026-11-28T19:58:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093525/f1-kimi-antonelli-mercedes-angry-qualifying-qatar-grand-prix-george-russell/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111361/1/angry-kimi-antonelli-demands-mercedes-review-after-qatar-gp-qualifying-request",
+          "time": "2026-11-28T20:04:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/kimi-antonelli-mercedes-qatar-gp-qualifying-review/",
+          "time": "2026-11-28T21:35:21Z"
+        }
+      ]
+    },
+    {
       "title": "Wolff explains why Mercedes did not follow Antonelli’s request in qualifying | Formula 1",
       "source": "RaceFans",
       "time": "2026-11-28T19:36:24Z",
@@ -12110,6 +12139,11 @@
           "source": "Pit Debrief",
           "url": "https://www.pitdebrief.com/post/2026-f1-qatar-gp-qualifying-results/",
           "time": "2026-11-28T19:14:54Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093587/f1-qatar-grand-prix-2026-results-final-classification-all-penalties-applied/",
+          "time": "2026-11-30T07:14:00Z"
         }
       ]
     },
@@ -12290,15 +12324,31 @@
       "time": "2026-11-28T17:00:00Z",
       "url": "https://www.crash.net/f1/live/1044272/f1-qatar-grand-prix-live-qualifying-updates",
       "series": [
-        "f1"
+        "f1",
+        "f2"
       ],
       "circuit": null,
       "photo": null,
       "also": [
         {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f2-qatar-grand-prix-sprint-race-results/",
+          "time": "2026-11-28T17:11:45Z"
+        },
+        {
           "source": "RaceFans",
           "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
           "time": "2026-11-28T19:02:19Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/",
+          "time": "2026-11-28T19:04:32Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093519/f1-qualifying-results-qatar-grand-prix-2026-times-positions/",
+          "time": "2026-11-28T19:09:00Z"
         },
         {
           "source": "FIA",
@@ -12312,8 +12362,23 @@
         },
         {
           "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-in-pictures/",
+          "time": "2026-11-29T16:05:37Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
+          "time": "2026-11-29T17:30:11Z"
+        },
+        {
+          "source": "RaceFans",
           "url": "https://www.racefans.net/2026/11/29/rate-the-race-2026-qatar-grand-prix/",
           "time": "2026-11-29T17:30:47Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093564/f1-qatar-grand-prix-2026-results-times-positions/",
+          "time": "2026-11-29T17:34:00Z"
         }
       ]
     },
@@ -12340,172 +12405,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Spotlight: Formula 1 could reintroduce DRS along with V8 turbo hybrids in 2030 | Brief",
-      "source": "RaceFans",
-      "time": "2026-11-28T15:56:50Z",
-      "url": "https://www.racefans.net/2026/11/28/spotlight-formula-1-could-reintroduce-drs-along-with-v8-turbo-hybrids-in-2030/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 – Antonelli tops final practice in Qatar as Mercedes continue to dominate",
-      "source": "FIA",
-      "time": "2026-11-28T15:53:00Z",
-      "url": "https://www.fia.com/news/f1-antonelli-tops-final-practice-qatar-mercedes-continue-dominate",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Kimi Antonelli shows off Mercedes pace in F1 Qatar GP FP3",
-      "source": "Motorsport Week",
-      "time": "2026-11-28T15:45:41Z",
-      "url": "https://www.motorsportweek.com/2026/11/28/kimi-antonelli-shows-off-mercedes-pace-qatar-fp3/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093525/f1-kimi-antonelli-mercedes-angry-qualifying-qatar-grand-prix-george-russell/",
-          "time": "2026-11-28T19:58:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111361/1/angry-kimi-antonelli-demands-mercedes-review-after-qatar-gp-qualifying-request",
-          "time": "2026-11-28T20:04:00Z"
-        }
-      ]
-    },
-    {
-      "title": "F1 | 2026 Qatar GP | FP3 | Antonelli leads from Russell and Red Bull",
-      "source": "Pit Debrief",
-      "time": "2026-11-28T15:42:15Z",
-      "url": "https://www.pitdebrief.com/post/f1-2026-qatar-gp-fp3-report-and-results/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Antonelli and Mercedes complete clean sweep of practice sessions in Losail | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-28T15:41:14Z",
-      "url": "https://www.racefans.net/2026/11/28/antonelli-and-mercedes-complete-clean-sweep-of-practice-sessions-in-losail/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 Qatar Grand Prix: Full final practice results",
-      "source": "Crash.net",
-      "time": "2026-11-28T15:35:00Z",
-      "url": "https://www.crash.net/f1/results/1111286/1/f1-qatar-grand-prix-full-final-practice-results",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093504/f1-results-today-qatar-grand-prix-2026-practice-fp3-times/",
-          "time": "2026-11-28T15:36:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f2-qatar-grand-prix-sprint-race-results/",
-          "time": "2026-11-28T17:11:45Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-in-pictures/",
-          "time": "2026-11-29T16:05:37Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093587/f1-qatar-grand-prix-2026-results-final-classification-all-penalties-applied/",
-          "time": "2026-11-30T07:14:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Kimi Antonelli completes assertive Qatar GP practice clean sweep",
-      "source": "Crash.net",
-      "time": "2026-11-28T15:33:53Z",
-      "url": "https://www.crash.net/f1/news/1111285/1/kimi-antonelli-completes-assertive-qatar-gp-practice-clean-sweep",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/11/28/antonelli-completes-sweep-of-qatar-gp-practice",
-          "time": "2026-11-28T15:36:09Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-qatar-grand-prix-fp3-practice-results-mercedes-kimi-antonelli-george-russell/",
-          "time": "2026-11-28T15:44:22Z"
-        }
-      ]
-    },
-    {
-      "title": "2026 F1 Qatar GP | FP3 Results",
-      "source": "Pit Debrief",
-      "time": "2026-11-28T15:33:40Z",
-      "url": "https://www.pitdebrief.com/post/2026-f1-qatar-gp-fp3-results/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-fp3-results/",
-          "time": "2026-11-28T15:38:01Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/28/f1-2026-qatar-grand-prix-qualifying-results/",
-          "time": "2026-11-28T19:04:32Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093519/f1-qualifying-results-qatar-grand-prix-2026-times-positions/",
-          "time": "2026-11-28T19:09:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
-          "time": "2026-11-29T17:30:11Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093564/f1-qatar-grand-prix-2026-results-times-positions/",
-          "time": "2026-11-29T17:34:00Z"
-        }
-      ]
     }
   ],
   "photos": {}
