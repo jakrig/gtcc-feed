@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/imsa/iwsc/bmws-vanthoor-paces-night-session-at-daytona/": "2026-12-11T02:16:44Z",
       "https://sportscar365.com/imsa/iwsc/harper-daytona-test-biggest-learning-curve-in-gtp-debut/": "2026-12-11T12:08:06Z",
       "https://sportscar365.com/imsa/impc/bell-to-join-workman-in-rafa-gr-supra-gt4-evo2/": "2026-12-11T12:00:36Z",
       "https://sportscar365.com/imsa/vp-racing-sportscar-challenge/toney-confirms-buffomante-bogle-for-lmp3-season/": "2026-12-11T14:11:55Z",
@@ -10,9 +9,26 @@
       "https://sportscar365.com/imsa/iwsc/daytona-friday-notebook-26/": "2026-12-11T22:38:40Z",
       "https://sportscar365.com/imsa/iwsc/natos-thursday-time-stays-fastest-as-daytona-test-concludes/": "2026-12-11T22:19:53Z",
       "https://sportscar365.com/industry/watch-build-to-win-s1-e7-inside-orecas-engine-facility/": "2026-12-12T05:01:07Z",
-      "https://sportscar365.com/lemans/wec/wec-champions-crowned-at-fia-awards-in-shanghai/": "2026-12-12T17:23:59Z"
+      "https://sportscar365.com/lemans/wec/wec-champions-crowned-at-fia-awards-in-shanghai/": "2026-12-12T17:23:59Z",
+      "https://sportscar365.com/sro/world-challenge-europe/champions-crowned-at-sro-awards-in-new-york-city/": "2026-12-13T17:21:37Z"
     },
     "items": [
+      {
+        "title": "Champions Crowned at SRO Awards in New York City",
+        "source": "Sportscar365",
+        "time": "2026-12-13T17:21:37Z",
+        "url": "https://sportscar365.com/sro/world-challenge-europe/champions-crowned-at-sro-awards-in-new-york-city/",
+        "series": [
+          "gtwc-europe",
+          "gtwc-america",
+          "gtwc-asia",
+          "gtwc-australia",
+          "igtc",
+          "gt4"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "WEC Champions Crowned at FIA Awards in Shanghai",
         "source": "Sportscar365",
@@ -1128,23 +1144,12 @@
         ],
         "circuit": "monza",
         "photo": null
-      },
-      {
-        "title": "Schumacher Champion as Arise Ferrari Wins Adelaide Finale",
-        "source": "Sportscar365",
-        "time": "2026-11-29T00:34:08Z",
-        "url": "https://sportscar365.com/sro/australian-gt/schumacher-champion-as-arise-ferrari-wins-adelaide-finale/",
-        "series": [
-          "gtwc-australia"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
-    "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
+    "etag": "W/\"046207916088ce8aa305575c65ef95ec\"",
+    "last_modified": "Sun, 13 Dec 2026 17:36:50 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2186,20 +2191,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Antonelli takes 10th win of the season as luck deserts Russell again in Qatar GP",
-        "source": "RACER",
-        "time": "2026-11-29T17:52:53Z",
-        "url": "https://racer.com/2026/11/29/antonelli-takes-10th-win-of-the-season-as-luck-deserts-russell-again-in-qatar-gp",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2263,15 +2257,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/12/mclaren-will-use-mercedes-v8-engines-for-f1-2030-season-says-ceo-zak-brown/": "2026-12-12T14:00:00Z",
-      "https://www.motorsportweek.com/2026/12/12/rafael-camara-reveals-lewis-hamilton-help-after-qatar-exhaustion/": "2026-12-12T15:00:00Z",
       "https://www.motorsportweek.com/2026/12/12/lawrence-stroll-praises-important-aston-martin-appointment/": "2026-12-12T16:00:00Z",
       "https://www.motorsportweek.com/2026/12/12/liam-lawson-racing-bulls-contract-pressure-f1/": "2026-12-12T17:05:38Z",
       "https://www.motorsportweek.com/2026/12/12/bryan-herta-exits-andretti-global-colton-penske/": "2026-12-12T18:00:00Z",
@@ -2279,9 +2271,33 @@
       "https://www.motorsportweek.com/2026/12/13/kimi-antonelli-f1-awards/": "2026-12-13T11:23:40Z",
       "https://www.motorsportweek.com/2026/12/13/the-best-worst-travel-stories-from-motorsport-week-in-2026/": "2026-12-13T15:00:00Z",
       "https://www.motorsportweek.com/2026/12/13/max-verstappen-beaten-in-greatest-driver-debate/": "2026-12-13T17:00:00Z",
-      "https://www.motorsportweek.com/2026/12/13/carlos-sainz-james-vowles-williams/": "2026-12-13T16:32:32Z"
+      "https://www.motorsportweek.com/2026/12/13/carlos-sainz-james-vowles-williams/": "2026-12-13T16:32:32Z",
+      "https://www.motorsportweek.com/2026/12/13/did-you-ever-hear-the-tragedy-of-george-russell-in-f1-2026/": "2026-12-13T18:00:00Z",
+      "https://www.motorsportweek.com/2026/12/13/oscar-piastri-handed-crucial-f1-career-advice-start-to-look-around/": "2026-12-13T17:32:06Z"
     },
     "items": [
+      {
+        "title": "Did you ever hear the tragedy of George Russell in F1 2026?",
+        "source": "Motorsport Week",
+        "time": "2026-12-13T18:00:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/13/did-you-ever-hear-the-tragedy-of-george-russell-in-f1-2026/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Oscar Piastri handed crucial F1 career advice: ‘Start to look around’",
+        "source": "Motorsport Week",
+        "time": "2026-12-13T17:32:06Z",
+        "url": "https://www.motorsportweek.com/2026/12/13/oscar-piastri-handed-crucial-f1-career-advice-start-to-look-around/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Max Verstappen gets beaten in ‘greatest driver’ debate",
         "source": "Motorsport Week",
@@ -4000,34 +4016,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Kimi Antonelli demolishes the competition to win F1 Qatar GP",
-        "source": "Motorsport Week",
-        "time": "2026-11-29T17:32:34Z",
-        "url": "https://www.motorsportweek.com/2026/11/29/kimi-antonelli-demolishes-the-competition-to-win-f1-qatar-gp/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "F1 2026 Qatar Grand Prix – Race results",
-        "source": "Motorsport Week",
-        "time": "2026-11-29T17:30:11Z",
-        "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"9273c2b4515a649ac51ef2f718557dc7\"",
-    "last_modified": "Sun, 13 Dec 2026 17:00:00 GMT"
+    "etag": "\"e2297aa37c9f8672b6036d880a7327b1\"",
+    "last_modified": "Sun, 13 Dec 2026 18:00:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -4923,7 +4917,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"7e039e709f11cdca780e79ddec61184d\"",
     "last_modified": "Sun, 13 Dec 2026 16:31:27 GMT"
@@ -5681,20 +5675,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Antonelli wins Qatar GP amid Russell woes, Piastri on podium",
-        "source": "Speedcafe",
-        "time": "2026-11-29T17:42:37Z",
-        "url": "https://speedcafe.com/f1-news-2026-qatar-grand-prix-kimi-antonelli-mercedes-win-victory-george-russell-oscar-piastri/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"f3184def2c2e38c9861b44d826e75ab2-gzip\"",
     "last_modified": null
@@ -5857,10 +5840,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 17:20:33 GMT"
+    "last_modified": "Sun, 13 Dec 2026 18:24:41 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5910,10 +5893,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 17:20:19 GMT"
+    "last_modified": "Sun, 13 Dec 2026 18:24:30 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5929,7 +5912,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5960,7 +5943,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -7655,7 +7638,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"0fcc4ffc9fbd1880eed5ea0df53616fb\"",
     "last_modified": "Sun, 13 Dec 2026 16:15:07 GMT"
@@ -7828,23 +7811,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Dunne snatches F2 championship lead with Qatar feature race win",
-        "source": "Feeder Series",
-        "time": "2026-11-29T18:19:25Z",
-        "url": "https://feederseries.net/2026/11/29/dunne-snatches-f2-championship-lead-with-qatar-feature-race-win/",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 13:39:16 GMT"
+    "last_modified": "Sat, 12 Dec 2026 13:37:50 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8161,7 +8133,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"26a3a2a785c4278aa5f5efab34876b68\"",
     "last_modified": "Sat, 12 Dec 2026 20:21:17 GMT"
@@ -8221,9 +8193,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-13T17:20:14Z",
-    "etag": "W/\"1797178549-zstd\"",
-    "last_modified": "Sun, 13 Dec 2026 16:15:49 GMT"
+    "last_ok": "2026-12-13T18:24:27Z",
+    "etag": "W/\"1797185560-zstd\"",
+    "last_modified": "Sun, 13 Dec 2026 18:12:40 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -9953,54 +9925,10 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "George Russell hits out at ‘unacceptable’ incident that cost him Qatar GP victory",
-        "source": "Crash.net",
-        "time": "2026-11-29T18:10:00Z",
-        "url": "https://www.crash.net/f1/news/1111541/1/george-russell-hits-out-unacceptable-incident-cost-him-qatar-gp-victory",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "New F1 championship standings after the Qatar Grand Prix",
-        "source": "Crash.net",
-        "time": "2026-11-29T17:55:14Z",
-        "url": "https://www.crash.net/f1/results/1111539/1/new-f1-championship-standings-after-qatar-grand-prix",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "F1 Qatar Grand Prix: Full race results",
-        "source": "Crash.net",
-        "time": "2026-11-29T17:35:00Z",
-        "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Kimi Antonelli wins Qatar GP after damage robs George Russell",
-        "source": "Crash.net",
-        "time": "2026-11-29T17:29:23Z",
-        "url": "https://www.crash.net/f1/race-report/1111534/1/kimi-antonelli-wins-qatar-gp-after-damage-robs-george-russell",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "etag": "W/\"1797175444-zstd\"",
     "last_modified": "Sun, 13 Dec 2026 15:24:04 GMT"
   },
@@ -11035,16 +10963,13 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-13T16:22:44Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "etag": "W/\"81d22fcd203c28bbd542c1261a20c3e9\"",
-    "last_modified": "Sun, 13 Dec 2026 08:15:49 GMT",
-    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-    "stale_since": "2026-12-13T17:20:14Z"
+    "last_modified": "Sun, 13 Dec 2026 08:15:49 GMT"
   },
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/": "2026-12-13T06:27:00Z",
-      "https://www.gpfans.com/en/f1-news/1094164/racing-bulls-f1-liam-lawson-qualifying-pace-2026/": "2026-12-13T07:14:00Z",
       "https://www.gpfans.com/en/f1-news/1094183/f1-george-russell-mercedes-replaced-toto-wolff-guenther-steiner/": "2026-12-13T07:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094176/ferrari-luce-mistake-colour-benedetto-vigna-boss-blue/": "2026-12-13T08:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094128/martin-brundle-f1-grid-walks-florence-pugh-kim-kardashian/": "2026-12-13T09:57:00Z",
@@ -11052,9 +10977,21 @@
       "https://www.gpfans.com/en/f1-news/1094184/max-verstappen-kelly-piquet-birthday-party-special-f1-guest-fernando-alonso/": "2026-12-13T11:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094186/max-verstappen-f1-title-2027-statistics-jolyon-palmer/": "2026-12-13T12:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094185/f1-testing-2027-bahrain-schedule-dates-session-times/": "2026-12-13T14:27:00Z",
-      "https://www.gpfans.com/en/f1-news/1094190/kim-kardashian-lewis-hamilton-intimate-question-what-has-changed/": "2026-12-13T16:45:00Z"
+      "https://www.gpfans.com/en/f1-news/1094190/kim-kardashian-lewis-hamilton-intimate-question-what-has-changed/": "2026-12-13T16:45:00Z",
+      "https://www.gpfans.com/en/f1-news/1094189/f1-kimi-antonelli-fan-backlash-georgia-meloni-video-atreju/": "2026-12-13T17:45:00Z"
     },
     "items": [
+      {
+        "title": "Kimi Antonelli faces fan backlash as Meloni video sparks political storm",
+        "source": "GPFans",
+        "time": "2026-12-13T17:45:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094189/f1-kimi-antonelli-fan-backlash-georgia-meloni-video-atreju/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Kim Kardashian reveals Lewis Hamilton's intimate question: 'What has changed?'",
         "source": "GPFans",
@@ -13320,34 +13257,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 standings after Qatar Grand Prix: Max Verstappen forces Lewis Hamilton into third place finale",
-        "source": "GPFans",
-        "time": "2026-11-29T17:44:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093566/f1-2026-standings-after-qatar-grand-prix/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "F1 Results Today: Qatar Grand Prix 2026 times and positions",
-        "source": "GPFans",
-        "time": "2026-11-29T17:34:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093564/f1-qatar-grand-prix-2026-results-times-positions/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-13T17:20:14Z",
-    "etag": "W/\"6b1ed3c3-1e61\"",
-    "last_modified": "Sun, 13 Dec 2026 17:20:03 GMT"
+    "last_ok": "2026-12-13T18:24:27Z",
+    "etag": "W/\"6b1ee2c3-1ed7\"",
+    "last_modified": "Sun, 13 Dec 2026 18:24:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -13409,9 +13324,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:18 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -13451,9 +13366,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 17:20:28 GMT"
+    "last_modified": "Sun, 13 Dec 2026 18:24:38 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -13526,9 +13441,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 17:20:28 GMT"
+    "last_modified": "Sun, 13 Dec 2026 18:24:38 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -13576,9 +13491,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 17:20:29 GMT"
+    "last_modified": "Sun, 13 Dec 2026 18:24:38 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -13618,9 +13533,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 17:20:29 GMT"
+    "last_modified": "Sun, 13 Dec 2026 18:24:39 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -13671,9 +13586,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 17:20:30 GMT"
+    "last_modified": "Sun, 13 Dec 2026 18:24:39 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -13974,13 +13889,12 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-13T17:20:14Z",
-    "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
-    "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
+    "last_ok": "2026-12-13T18:24:27Z",
+    "etag": "W/\"046207916088ce8aa305575c65ef95ec\"",
+    "last_modified": "Sun, 13 Dec 2026 17:36:50 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
-      "https://sportscar365.com/sro/igtc/grove-switches-to-ford-for-bathurst-12h-return/": "2026-12-04T04:51:19Z",
       "https://sportscar365.com/lemans/wec/pera-wins-porsche-cup-hartog-honored/": "2026-12-05T22:01:28Z",
       "https://sportscar365.com/lemans/wec/bmw-confirms-evo2-versions-of-m4-gt3-gt4-models-for-2028/": "2026-12-06T14:36:15Z",
       "https://sportscar365.com/lemans/wec/wrt-random-vandals-honored-at-bmw-m-night-of-trophies/": "2026-12-06T14:25:45Z",
@@ -13989,9 +13903,26 @@
       "https://sportscar365.com/sro/toyota-gr-cup-na/toyota-re-brands-gr-cup-north-america-to-gr86-cup-usa/": "2026-12-08T12:03:23Z",
       "https://sportscar365.com/lemans/wec/corvette-reveals-more-details-about-z06-gt3-r-evo/": "2026-12-08T14:25:34Z",
       "https://sportscar365.com/sro/igtc/team-brm-adds-second-audi-to-bathurst-12h-assault/": "2026-12-09T06:07:32Z",
-      "https://sportscar365.com/imsa/lamborghini-st/pirelli-named-tire-provider-for-new-temerario-super-trofeo/": "2026-12-10T12:13:04Z"
+      "https://sportscar365.com/imsa/lamborghini-st/pirelli-named-tire-provider-for-new-temerario-super-trofeo/": "2026-12-10T12:13:04Z",
+      "https://sportscar365.com/sro/world-challenge-europe/champions-crowned-at-sro-awards-in-new-york-city/": "2026-12-13T17:21:37Z"
     },
     "items": [
+      {
+        "title": "Champions Crowned at SRO Awards in New York City",
+        "source": "Sportscar365",
+        "time": "2026-12-13T17:21:37Z",
+        "url": "https://sportscar365.com/sro/world-challenge-europe/champions-crowned-at-sro-awards-in-new-york-city/",
+        "series": [
+          "gtwc-europe",
+          "gtwc-america",
+          "gtwc-asia",
+          "gtwc-australia",
+          "igtc",
+          "gt4"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Pirelli Named Tire Provider for New Temerario Super Trofeo",
         "source": "Sportscar365",
@@ -14215,23 +14146,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Schumacher Champion as Arise Ferrari Wins Adelaide Finale",
-        "source": "Sportscar365",
-        "time": "2026-11-29T00:34:08Z",
-        "url": "https://sportscar365.com/sro/australian-gt/schumacher-champion-as-arise-ferrari-wins-adelaide-finale/",
-        "series": [
-          "gtwc-australia"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-13T17:20:14Z",
-    "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
-    "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
+    "last_ok": "2026-12-13T18:24:27Z",
+    "etag": "W/\"046207916088ce8aa305575c65ef95ec\"",
+    "last_modified": "Sun, 13 Dec 2026 17:36:50 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -14462,7 +14382,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "etag": "\"7e039e709f11cdca780e79ddec61184d\"",
     "last_modified": "Sun, 13 Dec 2026 16:31:27 GMT"
   },
@@ -14542,7 +14462,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "etag": "\"7e039e709f11cdca780e79ddec61184d\"",
     "last_modified": "Sun, 13 Dec 2026 16:31:27 GMT"
   },
@@ -14561,7 +14481,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-13T17:20:14Z",
+    "last_ok": "2026-12-13T18:24:27Z",
     "etag": null,
     "last_modified": null
   }
