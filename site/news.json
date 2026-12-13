@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13T21:20:15Z",
+  "updated": "2026-12-13T22:20:33Z",
   "items": [
     {
       "title": "Colton Herta explains call to do 2027 Indy 500 with Team Penske",
@@ -16,7 +16,7 @@
       "also": []
     },
     {
-      "title": "Aston Martin terminates controversial sponsorship deal with Israel-linked defence firm",
+      "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations",
       "source": "Crash.net",
       "time": "2026-12-13T20:59:13Z",
       "url": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
@@ -393,31 +393,6 @@
       "also": []
     },
     {
-      "title": "Global stars of GT racing descend on NYC for spectacular SRO Motorsports Group Awards",
-      "source": "GT World Challenge Asia",
-      "time": "2026-12-13T08:00:00Z",
-      "url": "https://www.gt-world-challenge-asia.com/news/1045/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards",
-      "series": [
-        "gtwc-asia",
-        "igtc",
-        "gtwc-america"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Intercontinental GT Challenge",
-          "url": "https://www.intercontinentalgtchallenge.com/news/2001/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards",
-          "time": "2026-12-13T08:00:00Z"
-        },
-        {
-          "source": "GT World Challenge America",
-          "url": "https://www.gt-world-challenge-america.com/news/1616/sro-motorsports-group-awards",
-          "time": "2026-12-13T13:48:00Z"
-        }
-      ]
-    },
-    {
       "title": "Barnicoat wins Allan Simonsen Award as SRO’s global stars gather in New York",
       "source": "British GT",
       "time": "2026-12-13T08:00:00Z",
@@ -440,6 +415,37 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Global stars of GT racing descend on NYC for spectacular SRO Motorsports Group Awards",
+      "source": "GT World Challenge Europe",
+      "time": "2026-12-13T00:00:00Z",
+      "url": "https://www.gt-world-challenge-europe.com/news/3356/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards",
+      "series": [
+        "gtwc-europe",
+        "gtwc-asia",
+        "igtc",
+        "gtwc-america"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GT World Challenge Asia",
+          "url": "https://www.gt-world-challenge-asia.com/news/1045/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards",
+          "time": "2026-12-13T08:00:00Z"
+        },
+        {
+          "source": "Intercontinental GT Challenge",
+          "url": "https://www.intercontinentalgtchallenge.com/news/2001/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards",
+          "time": "2026-12-13T08:00:00Z"
+        },
+        {
+          "source": "GT World Challenge America",
+          "url": "https://www.gt-world-challenge-america.com/news/1616/sro-motorsports-group-awards",
+          "time": "2026-12-13T13:48:00Z"
+        }
+      ]
     },
     {
       "title": "Mercedes celebrates dominant 2026 F1 season at the FIA Awards",
@@ -10560,7 +10566,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/02/kimi-antonelli-sends-clear-message-about-racing-george-russell-at-f1-qatar-gp/",
+          "time": "2026-12-02T10:30:00Z"
+        }
+      ]
     },
     {
       "title": "FIA reviews procedures after Qatar GP started with a marshal on the grid | Formula 1",
@@ -11628,6 +11640,30 @@
       "also": []
     },
     {
+      "title": "How to watch the 2026 Abu Dhabi Grand Prix live this weekend | TV Times",
+      "source": "RaceFans",
+      "time": "2026-11-30T06:58:58Z",
+      "url": "https://www.racefans.net/2026/11/30/how-to-watch-the-2026-abu-dhabi-grand-prix-live-this-weekend/",
+      "series": [
+        "f1",
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview",
+          "time": "2026-12-02T13:30:00Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/tuukka-taponen-to-make-early-f2-debut-with-art-grand-prix-at-2026-abu-dhabi-gp/",
+          "time": "2026-12-02T13:50:00Z"
+        }
+      ]
+    },
+    {
       "title": "Leclerc hints Hamilton ignored Ferrari orders as F1 star blasts unacceptable decision - F1 News Today",
       "source": "GPFans",
       "time": "2026-11-30T06:29:00Z",
@@ -11691,65 +11727,6 @@
           "source": "GT World Challenge America",
           "url": "https://www.gt-world-challenge-america.com/news/1611/porsche-crowns-title-success",
           "time": "2026-11-30T09:50:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Hamilton says he was stuck in VSC mode after the restart | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-29T22:11:00Z",
-      "url": "https://www.racefans.net/2026/11/29/hamilton-says-he-was-stuck-in-vsc-mode-after-the-restart/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Abu Dhabi Grand Prix 2026 predictions: What’s left to settle after Qatar",
-      "source": "Motorsport Week",
-      "time": "2026-11-29T21:39:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/29/abu-dhabi-grand-prix-2026-predictions-whats-left-to-settle-after-qatar/",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/30/how-to-watch-the-2026-abu-dhabi-grand-prix-live-this-weekend/",
-          "time": "2026-11-30T06:58:58Z"
-        },
-        {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview",
-          "time": "2026-12-02T13:30:00Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/tuukka-taponen-to-make-early-f2-debut-with-art-grand-prix-at-2026-abu-dhabi-gp/",
-          "time": "2026-12-02T13:50:00Z"
-        }
-      ]
-    },
-    {
-      "title": "George Russell says he wouldn't have accepted Qatar Grand Prix win from Kimi Antonelli",
-      "source": "GPFans",
-      "time": "2026-11-29T21:29:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093578/f1-george-russell-mercedes-kimi-antonelli-qatar-grand-prix-team-orders/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/02/kimi-antonelli-sends-clear-message-about-racing-george-russell-at-f1-qatar-gp/",
-          "time": "2026-12-02T10:30:00Z"
         }
       ]
     }
