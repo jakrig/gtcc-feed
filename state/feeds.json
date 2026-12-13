@@ -1146,7 +1146,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"86dffece2c8d6c9c0f017d61803479f3\"",
     "last_modified": "Sun, 13 Dec 2026 19:31:09 GMT"
@@ -2171,7 +2171,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2202,7 +2202,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "046337ec7127b475",
     "etag": "\"1b2248ae4be7e96b55734eebe7c5a8dc\"",
     "last_modified": "Sun, 13 Dec 2026 21:06:01 GMT"
@@ -3985,7 +3985,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"f0e5cfe1e4293c7976c1493b5736cfa0\"",
     "last_modified": "Sun, 13 Dec 2026 19:03:34 GMT"
@@ -4884,15 +4884,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"7e039e709f11cdca780e79ddec61184d\"",
     "last_modified": "Sun, 13 Dec 2026 16:31:27 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/supercars-news-2027-testing-regulations-enduro-cup-co-drivers-bend-500-bathurst-1000/": "2026-12-11T23:55:48Z",
-      "https://speedcafe.com/motorsport-news-trans-am-cup-ta2-muscle-car-series-2027-calendar-changes-explained-details/": "2026-12-12T00:55:23Z",
       "https://speedcafe.com/motorsport-news-nick-percat-jnd-motorsport-new-gold-coast-workshop-facility-grand-opening-2027-gt4-australia-expansion/": "2026-12-12T03:00:52Z",
       "https://speedcafe.com/f1-news-2026-lando-norris-abu-dhabi-penalty-appeal-update-latest-fia-findings-why-how/": "2026-12-12T11:24:29Z",
       "https://speedcafe.com/nascar-news-2026-broc-feeney-on-shane-van-gisbergen-cup-series-move-pioneer-comments-reaction/": "2026-12-12T18:55:41Z",
@@ -4900,9 +4898,22 @@
       "https://speedcafe.com/motorsport-news-gt-world-challenge-australia-oscar-targett-sro-academy-24-hours-of-spa-drive-comments-reaction-details/": "2026-12-12T21:55:50Z",
       "https://speedcafe.com/supercars-news-2027-gen3-testing-rules-super2-driver-development-tim-edwards/": "2026-12-12T23:28:59Z",
       "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-brodie-kostecki-management-future-ryan-story-comments/": "2026-12-13T03:55:04Z",
-      "https://speedcafe.com/supercars-news-2026-marcos-ambrose-on-nascar-movement-shane-van-gisbergen-broc-feeney-exodus-comments-exclusive/": "2026-12-13T18:55:14Z"
+      "https://speedcafe.com/supercars-news-2026-marcos-ambrose-on-nascar-movement-shane-van-gisbergen-broc-feeney-exodus-comments-exclusive/": "2026-12-13T18:55:14Z",
+      "https://speedcafe.com/f1-news-2026-aston-martin-sponsor-ondas-split-reason-staff-boycott-israel-drones-controversy/": "2026-12-13T23:01:36Z",
+      "https://speedcafe.com/motogp-news-2026-ducati-trackhouse-raul-fernandez-deal-report-cost-agreement-marc-marquez-replacement-update/": "2026-12-13T22:46:08Z"
     },
     "items": [
+      {
+        "title": "Aston Martin dumps F1 sponsor following staff boycott",
+        "source": "Speedcafe",
+        "time": "2026-12-13T23:01:36Z",
+        "url": "https://speedcafe.com/f1-news-2026-aston-martin-sponsor-ondas-split-reason-staff-boycott-israel-drones-controversy/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Aussie GT racer hails unexpected Spa 24 Hour chance",
         "source": "Speedcafe",
@@ -5600,9 +5611,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"4ae94c104f734053178e661d13b4f52c-gzip\"",
+    "etag": "W/\"7d1fff2e2a5c0cc9b0b0ad768314bde2-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5741,10 +5752,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 22:19:53 GMT"
+    "last_modified": "Sun, 13 Dec 2026 23:18:34 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5794,10 +5805,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 22:20:37 GMT"
+    "last_modified": "Sun, 13 Dec 2026 23:20:11 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5813,7 +5824,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5844,7 +5855,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -7518,7 +7529,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"0168ad7e906b92853b3edb5b19ea3a30\"",
     "last_modified": "Sun, 13 Dec 2026 21:00:00 GMT"
@@ -7704,10 +7715,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 19:11:52 GMT"
+    "last_modified": "Sun, 13 Dec 2026 22:44:35 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8013,7 +8024,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"18d14e0e59474898139f3748f3b4e315\"",
     "last_modified": "Sun, 13 Dec 2026 21:12:12 GMT"
@@ -8073,7 +8084,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": "W/\"1797197490-zstd\"",
     "last_modified": "Sun, 13 Dec 2026 21:31:30 GMT"
   },
@@ -9731,7 +9742,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": "W/\"1797197443-zstd\"",
     "last_modified": "Sun, 13 Dec 2026 21:30:43 GMT"
   },
@@ -10766,7 +10777,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": "W/\"81d22fcd203c28bbd542c1261a20c3e9\"",
     "last_modified": "Sun, 13 Dec 2026 08:15:49 GMT"
   },
@@ -13041,9 +13052,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-13T22:20:33Z",
-    "etag": "W/\"6b1f1a12-1f70\"",
-    "last_modified": "Sun, 13 Dec 2026 22:20:02 GMT"
+    "last_ok": "2026-12-13T23:20:08Z",
+    "etag": "W/\"6b1f2823-1f70\"",
+    "last_modified": "Sun, 13 Dec 2026 23:20:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -13105,9 +13116,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 10:45:15 GMT"
+    "last_modified": "Thu, 10 Dec 2026 10:45:18 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -13158,9 +13169,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 22:20:47 GMT"
+    "last_modified": "Sun, 13 Dec 2026 23:20:21 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -13244,9 +13255,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 22:20:47 GMT"
+    "last_modified": "Sun, 13 Dec 2026 23:20:21 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -13294,9 +13305,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 22:20:48 GMT"
+    "last_modified": "Sun, 13 Dec 2026 23:20:22 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -13336,9 +13347,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 22:20:48 GMT"
+    "last_modified": "Sun, 13 Dec 2026 23:20:22 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -13389,9 +13400,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 22:20:49 GMT"
+    "last_modified": "Sun, 13 Dec 2026 23:20:22 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -13692,7 +13703,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": "W/\"86dffece2c8d6c9c0f017d61803479f3\"",
     "last_modified": "Sun, 13 Dec 2026 19:31:09 GMT"
   },
@@ -13952,7 +13963,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": "W/\"86dffece2c8d6c9c0f017d61803479f3\"",
     "last_modified": "Sun, 13 Dec 2026 19:31:09 GMT"
   },
@@ -14185,7 +14196,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": "\"7e039e709f11cdca780e79ddec61184d\"",
     "last_modified": "Sun, 13 Dec 2026 16:31:27 GMT"
   },
@@ -14265,7 +14276,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": "\"7e039e709f11cdca780e79ddec61184d\"",
     "last_modified": "Sun, 13 Dec 2026 16:31:27 GMT"
   },
@@ -14284,7 +14295,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-13T22:20:33Z",
+    "last_ok": "2026-12-13T23:20:08Z",
     "etag": null,
     "last_modified": null
   }
