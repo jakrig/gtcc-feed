@@ -1141,14 +1141,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
     "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
   },
   "racer": {
     "first_seen": {
-      "https://racer.com/2026/12/11/daytona-offers-front-stretch-grandstand-tickets-for-rolex-24": "2026-12-11T14:40:19Z",
       "https://racer.com/2026/12/11/why-riding-a-mustang-at-daytona-gives-campbell-a-leg-up-on-his-fresh-start-in-prototype-racing-with-ford": "2026-12-11T17:33:47Z",
       "https://racer.com/2026/12/11/what-should-bryan-herta-do-next-": "2026-12-11T18:38:03Z",
       "https://racer.com/2026/12/11/hp-tuners-partners-with-gridlife-for-trackbattle-time-attack": "2026-12-11T18:41:29Z",
@@ -1157,9 +1156,21 @@
       "https://racer.com/2026/12/12/updated-valkyrie-notches-up-first-laps-at-imsa-daytona-test": "2026-12-12T16:56:37Z",
       "https://racer.com/2026/12/12/andretti-global-unveils-new-indianapolis-headquarters": "2026-12-12T16:51:31Z",
       "https://racer.com/2026/12/12/twg-confirms-split-with-colton-herta": "2026-12-12T17:55:51Z",
-      "https://racer.com/2026/12/12/hocevar-set-for-daytona-indianapolis-o-reilly-series-drives-with-jr-motorsports": "2026-12-13T00:20:55Z"
+      "https://racer.com/2026/12/12/hocevar-set-for-daytona-indianapolis-o-reilly-series-drives-with-jr-motorsports": "2026-12-13T00:20:55Z",
+      "https://racer.com/2026/12/13/phenom-generational-talent-where-does-antonelli-stand-": "2026-12-13T13:15:00Z"
     },
     "items": [
+      {
+        "title": "Phenom? Generational talent? Where does Antonelli stand?",
+        "source": "RACER",
+        "time": "2026-12-13T13:15:00Z",
+        "url": "https://racer.com/2026/12/13/phenom-generational-talent-where-does-antonelli-stand-",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Updated Valkyrie notches up first laps at IMSA Daytona test",
         "source": "RACER",
@@ -2199,7 +2210,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2263,7 +2274,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "046337ec7127b475",
     "etag": "\"ba301f0dec0fe3d188dd611d284ae9bf\"",
     "last_modified": "Tue, 08 Dec 2026 13:17:53 GMT"
@@ -4013,7 +4024,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"312e51209691f82861db22f40e3c8c1f\"",
     "last_modified": "Sun, 13 Dec 2026 12:09:59 GMT"
@@ -4923,7 +4934,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"e83074527502a07f4402c7963ea57dcf\"",
     "last_modified": "Sun, 13 Dec 2026 10:54:21 GMT"
@@ -5694,7 +5705,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"f3184def2c2e38c9861b44d826e75ab2-gzip\"",
     "last_modified": null
@@ -5857,10 +5868,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 13:18:38 GMT"
+    "last_modified": "Sun, 13 Dec 2026 14:18:46 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5869,13 +5880,24 @@
       "https://www.britishgt.com/news/1290/british-gts-sro-gt-academy-winner-waberski-first-to-seal-24-hours-of-spa-seat": "2026-09-28T08:00:00Z",
       "https://www.britishgt.com/news/1289/gt3-battleofbrands-orange-and-clutton-overcome-the-odds-to-claim-victory-and-title": "2026-09-27T17:00:00Z",
       "https://www.britishgt.com/news/1288/gt4-battleofbrands-optimum-wins-as-grange-takes-the-title-in-a-thriller": "2026-09-27T15:20:00Z",
-      "https://www.britishgt.com/news/1287/lulhamtse-and-stantongamble-bag-battleofbrands-pole-positions": "2026-09-26T16:00:00Z",
       "https://www.britishgt.com/news/1293/gt4-manufacturer-ranking-toyota-closing-on-maiden-global-title-in-macau-decider": "2026-11-19T10:00:00Z",
       "https://www.britishgt.com/news/1294/gt4-manufacturer-ranking-toyota-claims-global-title-with-double-podium-in-macau": "2026-11-23T12:00:00Z",
       "https://www.britishgt.com/news/1295/targett-joins-yu-yardley-and-waberski-on-sro-gt-academy-line-up-for-24-hours-of-spa": "2026-11-30T14:00:00Z",
-      "https://www.britishgt.com/news/1297/gt4-contender-collins-selected-for-bmw-m-racing-academy": "2026-12-04T12:00:00Z"
+      "https://www.britishgt.com/news/1297/gt4-contender-collins-selected-for-bmw-m-racing-academy": "2026-12-04T12:00:00Z",
+      "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [
+      {
+        "title": "Barnicoat wins Allan Simonsen Award as SRO’s global stars gather in New York",
+        "source": "British GT",
+        "time": "2026-12-13T08:00:00Z",
+        "url": "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york",
+        "series": [
+          "british-gt"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "GT4 contender Collins selected for BMW M Racing Academy",
         "source": "British GT",
@@ -5899,10 +5921,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 13:20:34 GMT"
+    "last_modified": "Sun, 13 Dec 2026 14:21:07 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5918,7 +5940,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5949,7 +5971,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -7710,7 +7732,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"79ba195034d49399817432cb134b8934\"",
     "last_modified": "Sun, 13 Dec 2026 08:27:45 GMT"
@@ -7896,7 +7918,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Sat, 12 Dec 2026 13:37:50 GMT"
@@ -8216,7 +8238,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"26a3a2a785c4278aa5f5efab34876b68\"",
     "last_modified": "Sat, 12 Dec 2026 20:21:17 GMT"
@@ -8276,9 +8298,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-13T13:20:31Z",
-    "etag": "W/\"1797167154-zstd\"",
-    "last_modified": "Sun, 13 Dec 2026 13:05:54 GMT"
+    "last_ok": "2026-12-13T14:21:04Z",
+    "etag": "W/\"1797170534-zstd\"",
+    "last_modified": "Sun, 13 Dec 2026 14:02:14 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -10085,23 +10107,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "George Russell determined to end ‘pretty rubbish’ run after Qatar GP pole",
-        "source": "Crash.net",
-        "time": "2026-11-29T13:40:00Z",
-        "url": "https://www.crash.net/f1/news/1111420/1/george-russell-determined-end-pretty-rubbish-run-after-qatar-gp-pole",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-13T13:20:31Z",
-    "etag": "W/\"1797167136-zstd\"",
-    "last_modified": "Sun, 13 Dec 2026 13:05:36 GMT"
+    "last_ok": "2026-12-13T14:21:04Z",
+    "etag": "W/\"1797170522-zstd\"",
+    "last_modified": "Sun, 13 Dec 2026 14:02:02 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -11134,7 +11145,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": "W/\"81d22fcd203c28bbd542c1261a20c3e9\"",
     "last_modified": "Sun, 13 Dec 2026 08:15:49 GMT"
   },
@@ -13453,9 +13464,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-13T13:20:31Z",
-    "etag": "W/\"6b1e9b83-1ec6\"",
-    "last_modified": "Sun, 13 Dec 2026 13:20:03 GMT"
+    "last_ok": "2026-12-13T14:21:04Z",
+    "etag": "W/\"6b1ea9cf-1ec6\"",
+    "last_modified": "Sun, 13 Dec 2026 14:21:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -13517,7 +13528,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": null,
     "last_modified": "Thu, 10 Dec 2026 10:45:18 GMT"
   },
@@ -13559,9 +13570,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 13:20:41 GMT"
+    "last_modified": "Sun, 13 Dec 2026 14:21:15 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -13634,21 +13645,32 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 13:20:42 GMT"
+    "last_modified": "Sun, 13 Dec 2026 14:21:16 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
       "https://www.gt-world-challenge-asia.com/news/1037/gt4-manufacturer-ranking-toyota-closing-on-maiden-global-title-in-macau-decider": "2026-11-19T09:00:00Z",
-      "https://www.gt-world-challenge-asia.com/news/1035/sro-gt-cup-macau-bound-for-greater-bay-area-gt-cup-showdown": "2026-11-18T13:00:00Z",
       "https://www.gt-world-challenge-asia.com/news/1038/liang-rains-supreme-in-sodden-sro-gt-cup-qualifying-at-macau": "2026-11-20T11:00:00Z",
       "https://www.gt-world-challenge-asia.com/news/1040/han-and-berrenberg-seal-sro-gt-cup-titles-as-liang-wins-greater-bay-area-gt-cup": "2026-11-22T00:01:00Z",
       "https://www.gt-world-challenge-asia.com/news/1042/gt4-manufacturer-ranking-toyota-claims-global-title-with-double-podium-in-macau": "2026-11-23T12:00:00Z",
       "https://www.gt-world-challenge-asia.com/news/1044/targett-joins-yu-yardley-and-waberski-on-sro-gt-academy-line-up-for-24-hours-of-spa": "2026-11-30T14:00:00Z",
-      "https://www.gt-world-challenge-asia.com/news/1043/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide": "2026-11-30T08:00:00Z"
+      "https://www.gt-world-challenge-asia.com/news/1043/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide": "2026-11-30T08:00:00Z",
+      "https://www.gt-world-challenge-asia.com/news/1045/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards": "2026-12-13T08:00:00Z"
     },
     "items": [
+      {
+        "title": "Global stars of GT racing descend on NYC for spectacular SRO Motorsports Group Awards",
+        "source": "GT World Challenge Asia",
+        "time": "2026-12-13T08:00:00Z",
+        "url": "https://www.gt-world-challenge-asia.com/news/1045/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards",
+        "series": [
+          "gtwc-asia"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Targett joins Yu, Yardley and Waberski on SRO GT Academy line-up for 24 Hours of Spa",
         "source": "GT World Challenge Asia",
@@ -13673,9 +13695,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 13:20:42 GMT"
+    "last_modified": "Sun, 13 Dec 2026 14:21:16 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -13715,9 +13737,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 13:20:43 GMT"
+    "last_modified": "Sun, 13 Dec 2026 14:21:16 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -13728,11 +13750,22 @@
       "https://www.intercontinentalgtchallenge.com/news/1992/indy-8-hour-turner-bmw-leads-10-teams-into-superpole-shootout": "2026-10-09T22:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/1991/indy-8-hour-spinelli-keeps-chicago-performance-and-tunings-lambo-on-top-in-pre-qualifying": "2026-10-09T17:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/1990/indy-8-hour-spinelli-puts-lamborghini-on-top-in-first-official-session": "2026-10-09T00:00:00Z",
-      "https://www.intercontinentalgtchallenge.com/news/1989/preview-absent-engel-leads-four-way-title-battle-into-indys-igtc-season-finale": "2026-10-05T15:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/1997/ford-teams-up-with-supercars-champions-grove-racing-for-bathurst-12-hour-bid": "2026-12-04T09:00:00Z",
-      "https://www.intercontinentalgtchallenge.com/news/1998/team-brm-joins-bathursts-pro-ranks-with-audi": "2026-12-09T09:00:00Z"
+      "https://www.intercontinentalgtchallenge.com/news/1998/team-brm-joins-bathursts-pro-ranks-with-audi": "2026-12-09T09:00:00Z",
+      "https://www.intercontinentalgtchallenge.com/news/2001/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards": "2026-12-13T08:00:00Z"
     },
     "items": [
+      {
+        "title": "Global stars of GT racing descend on NYC for spectacular SRO Motorsports Group Awards",
+        "source": "Intercontinental GT Challenge",
+        "time": "2026-12-13T08:00:00Z",
+        "url": "https://www.intercontinentalgtchallenge.com/news/2001/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards",
+        "series": [
+          "igtc"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Team BRM joins Bathurst's Pro ranks with Audi",
         "source": "Intercontinental GT Challenge",
@@ -13757,9 +13790,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 13:20:43 GMT"
+    "last_modified": "Sun, 13 Dec 2026 14:21:17 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -14060,7 +14093,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
     "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
   },
@@ -14315,7 +14348,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": "W/\"e2bd4f0a82d5cde545b9e101b5274890\"",
     "last_modified": "Sat, 12 Dec 2026 18:25:13 GMT"
   },
@@ -14548,7 +14581,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": "\"e83074527502a07f4402c7963ea57dcf\"",
     "last_modified": "Sun, 13 Dec 2026 10:54:21 GMT"
   },
@@ -14628,7 +14661,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": "\"e83074527502a07f4402c7963ea57dcf\"",
     "last_modified": "Sun, 13 Dec 2026 10:54:21 GMT"
   },
@@ -14647,7 +14680,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-13T13:20:31Z",
+    "last_ok": "2026-12-13T14:21:04Z",
     "etag": null,
     "last_modified": null
   }

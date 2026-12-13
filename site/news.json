@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13T13:20:31Z",
+  "updated": "2026-12-13T14:21:04Z",
   "items": [
+    {
+      "title": "Phenom? Generational talent? Where does Antonelli stand?",
+      "source": "RACER",
+      "time": "2026-12-13T13:15:00Z",
+      "url": "https://racer.com/2026/12/13/phenom-generational-talent-where-does-antonelli-stand-",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "The terrifying stat which makes 'beast' Verstappen favourite for F1 2027 title",
       "source": "GPFans",
@@ -117,6 +129,37 @@
       "url": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2027-racefans-formula-1-driver-of-the-year/",
       "series": [
         "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Global stars of GT racing descend on NYC for spectacular SRO Motorsports Group Awards",
+      "source": "GT World Challenge Asia",
+      "time": "2026-12-13T08:00:00Z",
+      "url": "https://www.gt-world-challenge-asia.com/news/1045/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards",
+      "series": [
+        "gtwc-asia",
+        "igtc"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Intercontinental GT Challenge",
+          "url": "https://www.intercontinentalgtchallenge.com/news/2001/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards",
+          "time": "2026-12-13T08:00:00Z"
+        }
+      ]
+    },
+    {
+      "title": "Barnicoat wins Allan Simonsen Award as SRO’s global stars gather in New York",
+      "source": "British GT",
+      "time": "2026-12-13T08:00:00Z",
+      "url": "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york",
+      "series": [
+        "british-gt"
       ],
       "circuit": null,
       "photo": null,
@@ -11161,30 +11204,6 @@
       "also": []
     },
     {
-      "title": "Russell can’t wait for “atrocious” season to end | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-30T07:15:25Z",
-      "url": "https://www.racefans.net/2026/11/30/russell-cant-wait-for-atrocious-season-to-end/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 Qatar Grand Prix 2026 results: FIA announce final classification after scrutineering checks",
-      "source": "GPFans",
-      "time": "2026-11-30T07:14:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093587/f1-qatar-grand-prix-2026-results-final-classification-all-penalties-applied/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Verstappen explains damage and RB22 struggles following P4 at 2026 F1 Qatar GP",
       "source": "Pit Debrief",
       "time": "2026-11-30T07:00:00Z",
@@ -11291,11 +11310,6 @@
           "source": "RaceFans",
           "url": "https://www.racefans.net/2026/11/30/how-to-watch-the-2026-abu-dhabi-grand-prix-live-this-weekend/",
           "time": "2026-11-30T06:58:58Z"
-        },
-        {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview",
-          "time": "2026-12-02T13:30:00Z"
         },
         {
           "source": "Pit Debrief",
@@ -11437,6 +11451,24 @@
       "also": []
     },
     {
+      "title": "George Russell ‘can’t wait to see the end of the season’ after disappointing F1 Qatar GP",
+      "source": "Motorsport Week",
+      "time": "2026-11-29T20:03:01Z",
+      "url": "https://www.motorsportweek.com/2026/11/29/russell-cant-wait-to-see-the-end-of-the-season-after-disappointing-f1-qatar-gp/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/30/russell-cant-wait-for-atrocious-season-to-end/",
+          "time": "2026-11-30T07:15:25Z"
+        }
+      ]
+    },
+    {
       "title": "How Ferrari’s drivers reacted to Qatar GP team orders after recent tension",
       "source": "Crash.net",
       "time": "2026-11-29T20:00:00Z",
@@ -11501,18 +11533,6 @@
           "time": "2026-11-30T14:42:19Z"
         }
       ]
-    },
-    {
-      "title": "2026 Qatar Grand Prix interactive data: lap charts, times and tyres | 2026 Qatar Grand Prix interactive data",
-      "source": "RaceFans",
-      "time": "2026-11-29T19:32:12Z",
-      "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-interactive-data-lap-charts-times-and-tyres/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     },
     {
       "title": "Lewis Hamilton and Charles Leclerc's biggest F1 title nemesis is Ferrari not each other",
@@ -11722,18 +11742,6 @@
       "also": []
     },
     {
-      "title": "Vote for your 2026 Qatar Grand Prix Driver of the Weekend | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-29T17:47:26Z",
-      "url": "https://www.racefans.net/2026/11/29/vote-for-your-2026-qatar-grand-prix-driver-of-the-weekend/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Antonelli wins in Losail after debris destroys Russell’s victory hopes | 2026 Qatar Grand Prix report",
       "source": "RaceFans",
       "time": "2026-11-29T17:44:29Z",
@@ -11758,42 +11766,6 @@
       "also": []
     },
     {
-      "title": "2026 Qatar Grand Prix race result and championship points | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-29T17:37:48Z",
-      "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1111539/1/new-f1-championship-standings-after-qatar-grand-prix",
-          "time": "2026-11-29T17:55:14Z"
-        }
-      ]
-    },
-    {
-      "title": "2026 F1 Qatar GP | Race results",
-      "source": "Pit Debrief",
-      "time": "2026-11-29T17:33:52Z",
-      "url": "https://www.pitdebrief.com/post/2026-f1-qatar-gp-race-results/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-race-press-conference-transcript",
-          "time": "2026-11-29T18:31:00Z"
-        }
-      ]
-    },
-    {
       "title": "Kimi Antonelli demolishes the competition to win F1 Qatar GP",
       "source": "Motorsport Week",
       "time": "2026-11-29T17:32:34Z",
@@ -11813,6 +11785,74 @@
           "source": "RACER",
           "url": "https://racer.com/2026/11/29/antonelli-was-willing-to-give-up-qatar-gp-win-to-help-russell",
           "time": "2026-11-29T20:45:23Z"
+        }
+      ]
+    },
+    {
+      "title": "F1 2026 Qatar Grand Prix – Race results",
+      "source": "Motorsport Week",
+      "time": "2026-11-29T17:30:11Z",
+      "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/rate-the-race-2026-qatar-grand-prix/",
+          "time": "2026-11-29T17:30:47Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/2026-f1-qatar-gp-race-results/",
+          "time": "2026-11-29T17:33:52Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093564/f1-qatar-grand-prix-2026-results-times-positions/",
+          "time": "2026-11-29T17:34:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
+          "time": "2026-11-29T17:35:00Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/",
+          "time": "2026-11-29T17:37:48Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/vote-for-your-2026-qatar-grand-prix-driver-of-the-weekend/",
+          "time": "2026-11-29T17:47:26Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/results/1111539/1/new-f1-championship-standings-after-qatar-grand-prix",
+          "time": "2026-11-29T17:55:14Z"
+        },
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-race-press-conference-transcript",
+          "time": "2026-11-29T18:31:00Z"
+        },
+        {
+          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-interactive-data-lap-charts-times-and-tyres/",
+          "time": "2026-11-29T19:32:12Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093587/f1-qatar-grand-prix-2026-results-final-classification-all-penalties-applied/",
+          "time": "2026-11-30T07:14:00Z"
+        },
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview",
+          "time": "2026-12-02T13:30:00Z"
         }
       ]
     },
@@ -11887,6 +11927,16 @@
       "circuit": null,
       "photo": null,
       "also": [
+        {
+          "source": "Formula Scout",
+          "url": "https://formulascout.com/dunne-takes-formula-2-championship-lead-with-victory-in-qatar-feature-race/141511",
+          "time": "2026-11-29T17:21:54Z"
+        },
+        {
+          "source": "Feeder Series",
+          "url": "https://feederseries.net/2026/11/29/dunne-snatches-f2-championship-lead-with-qatar-feature-race-win/",
+          "time": "2026-11-29T18:19:25Z"
+        },
         {
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/11/29/alex-dunne-reflects-on-dream-f2-rounds-as-he-takes-championship-lead-in-qatar/",
@@ -11992,80 +12042,6 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093561/ferrari-one-year-behind-f1-rivals-lewis-hamilton-damning-admission-yet/",
           "time": "2026-11-30T20:00:00Z"
-        }
-      ]
-    },
-    {
-      "title": "F2 | 2026 Qatar GP | Feature Race | Dunne seals Rodin double to seize championship lead",
-      "source": "Pit Debrief",
-      "time": "2026-11-29T13:41:21Z",
-      "url": "https://www.pitdebrief.com/post/f2-2026-qatar-gp-feature-race-report/",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "George Russell determined to end ‘pretty rubbish’ run after Qatar GP pole",
-      "source": "Crash.net",
-      "time": "2026-11-29T13:40:00Z",
-      "url": "https://www.crash.net/f1/news/1111420/1/george-russell-determined-end-pretty-rubbish-run-after-qatar-gp-pole",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/29/russell-cant-wait-to-see-the-end-of-the-season-after-disappointing-f1-qatar-gp/",
-          "time": "2026-11-29T20:03:01Z"
-        }
-      ]
-    },
-    {
-      "title": "2026 F2 Qatar GP | Feature Race results",
-      "source": "Pit Debrief",
-      "time": "2026-11-29T13:38:19Z",
-      "url": "https://www.pitdebrief.com/post/2026-f2-qatar-gp-feature-race-results/",
-      "series": [
-        "f2",
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Formula Scout",
-          "url": "https://formulascout.com/dunne-takes-formula-2-championship-lead-with-victory-in-qatar-feature-race/141511",
-          "time": "2026-11-29T17:21:54Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/29/f1-2026-qatar-grand-prix-race-results/",
-          "time": "2026-11-29T17:30:11Z"
-        },
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/29/rate-the-race-2026-qatar-grand-prix/",
-          "time": "2026-11-29T17:30:47Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093564/f1-qatar-grand-prix-2026-results-times-positions/",
-          "time": "2026-11-29T17:34:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
-          "time": "2026-11-29T17:35:00Z"
-        },
-        {
-          "source": "Feeder Series",
-          "url": "https://feederseries.net/2026/11/29/dunne-snatches-f2-championship-lead-with-qatar-feature-race-win/",
-          "time": "2026-11-29T18:19:25Z"
         }
       ]
     }
