@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14T10:23:33Z",
+  "updated": "2026-12-14T11:23:51Z",
   "items": [
+    {
+      "title": "Fernando Alonso reveals Adrian Newey car performance sixth sense",
+      "source": "Motorsport Week",
+      "time": "2026-12-14T10:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/14/fernando-alonso-reveals-adrian-newey-car-performance-sixth-sense/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "FIA president makes major F1 announcement as Chinese team talks emerge",
+      "source": "GPFans",
+      "time": "2026-12-14T10:27:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094192/f1-fia-president-chinese-team-12th-claim-byd-growth/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "JSBM – 14/12/2026 – Issue 26-47 headlines",
       "source": "Joe Saward",
@@ -48,6 +72,11 @@
           "time": "2026-12-14T09:28:00Z"
         },
         {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/vasseur-resigns-as-ferrari-f1-team-principal/",
+          "time": "2026-12-14T09:30:00Z"
+        },
+        {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal",
           "time": "2026-12-14T09:34:32Z"
@@ -61,6 +90,11 @@
           "source": "RACER",
           "url": "https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons",
           "time": "2026-12-14T09:50:24Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/feature/1112377/1/who-will-be-next-ferrari-f1-team-principal-four-options-replace-fred-vasseur",
+          "time": "2026-12-14T10:52:41Z"
         }
       ]
     },
@@ -11489,7 +11523,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111571/1/liam-lawson-bit-rude-say-least-arvid-lindblad-qatar-gp-clash",
+          "time": "2026-11-30T14:42:19Z"
+        }
+      ]
     },
     {
       "title": "Second place ‘not a bad result’ for Ferrari after tension - Leclerc",
@@ -11627,98 +11667,6 @@
       "source": "Motorsport Week",
       "time": "2026-11-30T11:30:00Z",
       "url": "https://www.motorsportweek.com/2026/11/30/ferrari-confirms-tough-driver-team-orders-in-qatar/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "George Russell reveals Toto Wolff has 'off the record' opinion about Max Verstappen",
-      "source": "GPFans",
-      "time": "2026-11-30T10:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093510/george-russell-toto-wolff-off-the-record-opinion-max-verstappen/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Porsche Wins Global GTWC Title, Ends Mercedes-AMG’s Streak",
-      "source": "Sportscar365",
-      "time": "2026-11-30T10:54:09Z",
-      "url": "https://sportscar365.com/sro/world-challenge-europe/porsche-ends-mercedes-amgs-seven-year-global-gtwc-title-streak/",
-      "series": [
-        "gtwc-europe",
-        "gtwc-america",
-        "gtwc-australia"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Systems, Sim Correlation Current “Biggest Focus” on Ford GT41",
-      "source": "Sportscar365",
-      "time": "2026-11-30T10:50:43Z",
-      "url": "https://sportscar365.com/lemans/wec/rockenfeller-developing-ford-gt41s-systems-the-biggest-focus/",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lewis Hamilton ‘can’t wait’ for F1 season to end: “I don’t know how I’m still doing this”",
-      "source": "Crash.net",
-      "time": "2026-11-30T10:34:12Z",
-      "url": "https://www.crash.net/f1/news/1111558/1/lewis-hamilton-cant-wait-f1-season-end-i-dont-know-how-im-still-doing",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Schumacher Secures Back-To-Back Championships With Podium In Finale",
-      "source": "Dailysportscar",
-      "time": "2026-11-30T10:33:59Z",
-      "url": "https://www.dailysportscar.com/2026/11/30/schumacher-secures-back-to-back-championships-with-podium-in-finale.html",
-      "series": [
-        "gtwc-australia"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Liam Lawson issues apology to Arvid Lindblad after F1 Qatar GP clash",
-      "source": "Motorsport Week",
-      "time": "2026-11-30T10:33:02Z",
-      "url": "https://www.motorsportweek.com/2026/11/30/liam-lawson-issues-apology-to-arvid-lindblad/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111571/1/liam-lawson-bit-rude-say-least-arvid-lindblad-qatar-gp-clash",
-          "time": "2026-11-30T14:42:19Z"
-        }
-      ]
-    },
-    {
-      "title": "Formula 1 “will always be hybrid”, says Domenicali | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-11-30T10:26:07Z",
-      "url": "https://www.racefans.net/2026/11/30/formula-1-will-always-be-hybrid-says-domenicali/",
       "series": [
         "f1"
       ],

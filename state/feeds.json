@@ -1136,7 +1136,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"d0c470cb8eb8cb3d37020781d36932ea\"",
     "last_modified": "Mon, 14 Dec 2026 09:00:52 GMT"
@@ -2183,7 +2183,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2214,14 +2214,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "046337ec7127b475",
     "etag": "\"1b2248ae4be7e96b55734eebe7c5a8dc\"",
     "last_modified": "Sun, 13 Dec 2026 21:06:01 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/13/the-best-worst-travel-stories-from-motorsport-week-in-2026/": "2026-12-13T15:00:00Z",
       "https://www.motorsportweek.com/2026/12/13/max-verstappen-beaten-in-greatest-driver-debate/": "2026-12-13T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/13/carlos-sainz-james-vowles-williams/": "2026-12-13T16:32:32Z",
       "https://www.motorsportweek.com/2026/12/13/did-you-ever-hear-the-tragedy-of-george-russell-in-f1-2026/": "2026-12-13T18:00:00Z",
@@ -2230,9 +2229,21 @@
       "https://www.motorsportweek.com/2026/12/13/james-coker-interview/": "2026-12-13T19:00:00Z",
       "https://www.motorsportweek.com/2026/12/13/lando-norris-f1-regulations/": "2026-12-13T18:30:00Z",
       "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/": "2026-12-14T09:19:13Z",
-      "https://www.motorsportweek.com/2026/12/14/charles-leclerc-raises-concerns-over-expanding-f1-calendar/": "2026-12-14T09:08:35Z"
+      "https://www.motorsportweek.com/2026/12/14/charles-leclerc-raises-concerns-over-expanding-f1-calendar/": "2026-12-14T09:08:35Z",
+      "https://www.motorsportweek.com/2026/12/14/fernando-alonso-reveals-adrian-newey-car-performance-sixth-sense/": "2026-12-14T10:30:00Z"
     },
     "items": [
+      {
+        "title": "Fernando Alonso reveals Adrian Newey car performance sixth sense",
+        "source": "Motorsport Week",
+        "time": "2026-12-14T10:30:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/14/fernando-alonso-reveals-adrian-newey-car-performance-sixth-sense/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "BREAKING: Fred Vasseur quits as Ferrari Team Principal",
         "source": "Motorsport Week",
@@ -3918,23 +3929,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Liam Lawson issues apology to Arvid Lindblad after F1 Qatar GP clash",
-        "source": "Motorsport Week",
-        "time": "2026-11-30T10:33:02Z",
-        "url": "https://www.motorsportweek.com/2026/11/30/liam-lawson-issues-apology-to-arvid-lindblad/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"5d012ba9be00ce2ef41fd0b1d3b447f9\"",
-    "last_modified": "Mon, 14 Dec 2026 09:42:50 GMT"
+    "etag": "\"5cdc8e74ace599a0c6adbb1efdb529e6\"",
+    "last_modified": "Mon, 14 Dec 2026 10:30:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -4842,7 +4842,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"8d310ae3252e776cb2b5c754733fc97e\"",
     "last_modified": "Mon, 14 Dec 2026 09:30:40 GMT"
@@ -5615,7 +5615,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"bf77ab8572aed08d6980380a8854895f-gzip\"",
     "last_modified": null
@@ -5756,10 +5756,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:21:27 GMT"
+    "last_modified": "Mon, 14 Dec 2026 11:22:32 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5809,10 +5809,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:23:36 GMT"
+    "last_modified": "Mon, 14 Dec 2026 11:23:56 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5828,7 +5828,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5859,7 +5859,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -5868,14 +5868,14 @@
     "first_seen": {
       "https://www.pitdebrief.com/post/four-weeks-four-circuits-the-challenge-of-ctfrot/": "2026-12-12T16:00:00Z",
       "https://www.pitdebrief.com/post/nissan-formula-e-debriefs-madrid-pre-season-testing-ahead-of-2027/": "2026-12-12T15:41:47Z",
-      "https://www.pitdebrief.com/post/ln4-fusion-expands-into-ginetta-junior-and-gb4-with-r-racing-partnership/": "2026-12-12T13:00:00Z",
       "https://www.pitdebrief.com/post/colton-herta-explains-decision-to-decline-2027-cadillac-f1-reserve-role/": "2026-12-12T20:00:00Z",
       "https://www.pitdebrief.com/post/mercedes-celebrates-dominant-2026-f1-season-at-the-fia-awards/": "2026-12-12T22:06:27Z",
       "https://www.pitdebrief.com/post/invicta-and-ln4-fusion-what-will-the-newcomers-bring-to-frec/": "2026-12-13T02:41:18Z",
       "https://www.pitdebrief.com/post/patrese-raises-concerns-about-ferrari-for-f1-2027-adds-team-must-back-quicker-driver-early/": "2026-12-13T11:00:00Z",
       "https://www.pitdebrief.com/post/lambiase-reflects-on-fantastic-end-to-verstappen-partnership-at-2026-f1-abu-dhabi-gp/": "2026-12-13T19:30:00Z",
       "https://www.pitdebrief.com/post/colton-herta-explains-call-to-do-2027-indy-500-with-team-penske/": "2026-12-13T21:00:00Z",
-      "https://www.pitdebrief.com/post/how-campos-racing-conquered-the-2026-f1-academy-season-to-secure-its-maiden-teams-championship/": "2026-12-14T10:00:00Z"
+      "https://www.pitdebrief.com/post/how-campos-racing-conquered-the-2026-f1-academy-season-to-secure-its-maiden-teams-championship/": "2026-12-14T10:00:00Z",
+      "https://www.pitdebrief.com/post/vasseur-resigns-as-ferrari-f1-team-principal/": "2026-12-14T09:30:00Z"
     },
     "items": [
       {
@@ -5883,6 +5883,17 @@
         "source": "Pit Debrief",
         "time": "2026-12-14T10:00:00Z",
         "url": "https://www.pitdebrief.com/post/how-campos-racing-conquered-the-2026-f1-academy-season-to-secure-its-maiden-teams-championship/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Vasseur resigns as Ferrari F1 Team Principal",
+        "source": "Pit Debrief",
+        "time": "2026-12-14T09:30:00Z",
+        "url": "https://www.pitdebrief.com/post/vasseur-resigns-as-ferrari-f1-team-principal/",
         "series": [
           "f1"
         ],
@@ -7522,10 +7533,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"4e359a42c6aa472df9ca590a12ecc054\"",
-    "last_modified": "Mon, 14 Dec 2026 10:00:00 GMT"
+    "etag": "\"1e1ec264499b8ad6224ddbe712cbf78a\"",
+    "last_modified": "Mon, 14 Dec 2026 11:04:22 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -7721,10 +7732,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 07:40:45 GMT"
+    "last_modified": "Mon, 14 Dec 2026 07:39:34 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8030,7 +8041,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"18d14e0e59474898139f3748f3b4e315\"",
     "last_modified": "Sun, 13 Dec 2026 21:12:12 GMT"
@@ -8090,15 +8101,14 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-14T10:23:33Z",
-    "etag": "W/\"1797242383-zstd\"",
-    "last_modified": "Mon, 14 Dec 2026 09:59:43 GMT"
+    "last_ok": "2026-12-14T11:23:51Z",
+    "etag": "W/\"1797245779-zstd\"",
+    "last_modified": "Mon, 14 Dec 2026 10:56:19 GMT"
   },
   "crash-f1": {
     "first_seen": {
       "https://www.crash.net/f1/news/1112103/1/mclaren-join-mercedes-questioning-cadillac-f1-ownership-amid-sale-speculation": "2026-12-06T09:40:00Z",
       "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going": "2026-12-06T16:15:01Z",
-      "https://www.crash.net/f1/news/1112220/1/not-good-charles-leclerc-slams-ferrari-f1-struggles": "2026-12-06T16:10:58Z",
       "https://www.crash.net/f1/news/1112234/1/red-bull-break-silence-championship-deciding-lando-norris-penalty": "2026-12-07T10:00:00Z",
       "https://www.crash.net/f1/news/1112238/1/lewis-hamilton-makes-bit-fun-admission-over-ferrari-team-orders-abu-dhabi-gp": "2026-12-07T10:45:00Z",
       "https://www.crash.net/f1/news/1112240/1/aston-martin-chief-leaves-f1-team-after-disastrous-2026-season": "2026-12-07T11:44:35Z",
@@ -8145,9 +8155,21 @@
       "https://www.crash.net/f1/news/1112319/1/lando-norris-looking-forward-ditching-current-f1-engines-i-hate-batteries": "2026-12-13T09:00:00Z",
       "https://www.crash.net/f1/news/1112320/1/liam-lawson-questioned-whether-they-were-waiting-me-fail-amid-f1-contract-delay": "2026-12-13T12:00:00Z",
       "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army": "2026-12-13T20:59:13Z",
-      "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal": "2026-12-14T09:34:32Z"
+      "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal": "2026-12-14T09:34:32Z",
+      "https://www.crash.net/f1/feature/1112377/1/who-will-be-next-ferrari-f1-team-principal-four-options-replace-fred-vasseur": "2026-12-14T10:52:41Z"
     },
     "items": [
+      {
+        "title": "Who will be the next Ferrari F1 team principal? Four options to replace Fred Vasseur",
+        "source": "Crash.net",
+        "time": "2026-12-14T10:52:41Z",
+        "url": "https://www.crash.net/f1/feature/1112377/1/who-will-be-next-ferrari-f1-team-principal-four-options-replace-fred-vasseur",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Fred Vasseur resigns as Ferrari F1 team principal",
         "source": "Crash.net",
@@ -9734,23 +9756,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lewis Hamilton ‘can’t wait’ for F1 season to end: “I don’t know how I’m still doing this”",
-        "source": "Crash.net",
-        "time": "2026-11-30T10:34:12Z",
-        "url": "https://www.crash.net/f1/news/1111558/1/lewis-hamilton-cant-wait-f1-season-end-i-dont-know-how-im-still-doing",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-14T10:23:33Z",
-    "etag": "W/\"1797242335-zstd\"",
-    "last_modified": "Mon, 14 Dec 2026 09:58:55 GMT"
+    "last_ok": "2026-12-14T11:23:51Z",
+    "etag": "W/\"1797245721-zstd\"",
+    "last_modified": "Mon, 14 Dec 2026 10:55:21 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -10626,27 +10637,15 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Formula 1 “will always be hybrid”, says Domenicali | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-11-30T10:26:07Z",
-        "url": "https://www.racefans.net/2026/11/30/formula-1-will-always-be-hybrid-says-domenicali/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-14T10:23:33Z",
-    "etag": "W/\"088d1b266d24f9c1d56c30f9185791cf\"",
-    "last_modified": "Mon, 14 Dec 2026 09:46:22 GMT"
+    "last_ok": "2026-12-14T11:23:51Z",
+    "etag": "W/\"f8084821962b98cfb4b78505fb30189f\"",
+    "last_modified": "Mon, 14 Dec 2026 10:55:43 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094190/kim-kardashian-lewis-hamilton-intimate-question-what-has-changed/": "2026-12-13T16:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094189/f1-kimi-antonelli-fan-backlash-georgia-meloni-video-atreju/": "2026-12-13T17:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094187/max-verstappen-mercedes-f1-transfer-revelation-jack-plooij/": "2026-12-13T18:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094188/f1-aston-martin-staff-quit-israeli-drone-manufacturer-concerns/": "2026-12-13T19:58:00Z",
@@ -10655,9 +10654,21 @@
       "https://www.gpfans.com/en/f1-news/1094196/f1-liam-lawson-lewis-hamilton-music-team-up-stress/": "2026-12-14T07:14:00Z",
       "https://www.gpfans.com/en/f1-news/1094198/f1-lewis-hamilton-ferrari-plan-ruined-charles-leclerc/": "2026-12-14T07:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094221/f1-ferrari-fred-vasseur-team-principal-resign-immediately-replacement/": "2026-12-14T09:28:44Z",
-      "https://www.gpfans.com/en/f1-news/1094195/f1-lance-stroll-breaks-silence-esteban-ocon-aston-martin-link/": "2026-12-14T08:45:00Z"
+      "https://www.gpfans.com/en/f1-news/1094195/f1-lance-stroll-breaks-silence-esteban-ocon-aston-martin-link/": "2026-12-14T08:45:00Z",
+      "https://www.gpfans.com/en/f1-news/1094192/f1-fia-president-chinese-team-12th-claim-byd-growth/": "2026-12-14T10:27:00Z"
     },
     "items": [
+      {
+        "title": "FIA president makes major F1 announcement as Chinese team talks emerge",
+        "source": "GPFans",
+        "time": "2026-12-14T10:27:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094192/f1-fia-president-chinese-team-12th-claim-byd-growth/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Ferrari team principal Fred Vasseur resigns with immediate effect",
         "source": "GPFans",
@@ -12901,23 +12912,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "George Russell reveals Toto Wolff has 'off the record' opinion about Max Verstappen",
-        "source": "GPFans",
-        "time": "2026-11-30T10:57:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093510/george-russell-toto-wolff-off-the-record-opinion-max-verstappen/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-14T10:23:33Z",
-    "etag": "W/\"6b1fc387-1fc1\"",
-    "last_modified": "Mon, 14 Dec 2026 10:23:03 GMT"
+    "last_ok": "2026-12-14T11:23:51Z",
+    "etag": "W/\"6b1fd1d3-1f78\"",
+    "last_modified": "Mon, 14 Dec 2026 11:24:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -12990,9 +12990,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:10:52 GMT"
+    "last_modified": "Mon, 14 Dec 2026 10:10:53 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -13032,9 +13032,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:23:44 GMT"
+    "last_modified": "Mon, 14 Dec 2026 11:24:15 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -13107,9 +13107,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:23:44 GMT"
+    "last_modified": "Mon, 14 Dec 2026 11:24:16 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -13146,9 +13146,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:23:44 GMT"
+    "last_modified": "Mon, 14 Dec 2026 11:24:16 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -13177,9 +13177,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:23:45 GMT"
+    "last_modified": "Mon, 14 Dec 2026 11:24:17 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -13230,9 +13230,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:23:45 GMT"
+    "last_modified": "Mon, 14 Dec 2026 11:24:17 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -13511,7 +13511,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "etag": "W/\"d0c470cb8eb8cb3d37020781d36932ea\"",
     "last_modified": "Mon, 14 Dec 2026 09:00:52 GMT"
   },
@@ -13772,7 +13772,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "etag": "W/\"d0c470cb8eb8cb3d37020781d36932ea\"",
     "last_modified": "Mon, 14 Dec 2026 09:00:52 GMT"
   },
@@ -14005,7 +14005,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "etag": "\"8d310ae3252e776cb2b5c754733fc97e\"",
     "last_modified": "Mon, 14 Dec 2026 09:30:40 GMT"
   },
@@ -14097,7 +14097,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "etag": "\"8d310ae3252e776cb2b5c754733fc97e\"",
     "last_modified": "Mon, 14 Dec 2026 09:30:40 GMT"
   },
@@ -14116,7 +14116,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-14T10:23:33Z",
+    "last_ok": "2026-12-14T11:23:51Z",
     "etag": null,
     "last_modified": null
   }
