@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14T17:21:41Z",
+  "updated": "2026-12-14T18:24:32Z",
   "items": [
+    {
+      "title": "IDEC Sport Finalises 2027 Roster",
+      "source": "Dailysportscar",
+      "time": "2026-12-14T18:24:32Z",
+      "url": "https://www.dailysportscar.com/2026/12/14/idec-sport-finalises-2027-roster.html",
+      "series": [
+        "elms"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "The best-sounding cars of F1’s recent history",
+      "source": "Motorsport Week",
+      "time": "2026-12-14T18:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/14/best-sounding-f1-cars-in-recent-history/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Kimi Antonelli makes mouthwatering prediction for ‘very close’ F1 2027 season",
       "source": "Motorsport Week",
@@ -151,7 +175,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094255/f1-lewis-hamilton-charles-leclerc-ferrari-maranello-fred-vasseur-statement-staff/",
+          "time": "2026-12-14T17:44:00Z"
+        }
+      ]
     },
     {
       "title": "JTR Confirms Two Full-Season Porsche GT4 Entries",
@@ -11291,6 +11321,24 @@
       "also": []
     },
     {
+      "title": "Toto Wolff tears into Cadillac owner over $3bn sale reports: 'All show, no substance'",
+      "source": "GPFans",
+      "time": "2026-11-30T21:45:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093609/toto-wolff-cadillac-f1-team-sale-reports-mark-walter-twg-global/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-cadillac-sale-latest-news-toto-wolff-comments-state-shareholder-reason-why-when/",
+          "time": "2026-12-01T00:54:28Z"
+        }
+      ]
+    },
+    {
       "title": "TF Sport confirms Jonny Edgar, James Cottingham, Charlie Eastwood and Blake McDonald for 2027 WEC",
       "source": "Pit Debrief",
       "time": "2026-11-30T21:19:00Z",
@@ -11412,65 +11460,6 @@
       "source": "GPFans",
       "time": "2026-11-30T18:45:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1093445/charles-leclerc-ferrari-f1-contract-detail-he-never-wanted/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "5 things we learned from the 2026 Lusail F2 round",
-      "source": "Feeder Series",
-      "time": "2026-11-30T18:20:33Z",
-      "url": "https://feederseries.net/2026/11/30/5-things-we-learned-from-the-2026-lusail-f2-round/",
-      "series": [
-        "f2"
-      ],
-      "circuit": "lusail",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Hadjar discusses the frustrating damage his RB22 suffered at 2026 F1 Qatar GP",
-      "source": "Pit Debrief",
-      "time": "2026-11-30T18:04:52Z",
-      "url": "https://www.pitdebrief.com/post/hadjar-discusses-the-frustrating-damage-his-rb22-suffered-at-2026-f1-qatar-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Toto Wolff slams Cadillac for being ‘all show, no substance’",
-      "source": "Motorsport Week",
-      "time": "2026-11-30T18:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/30/toto-wolff-slams-cadillac-for-being-all-show-no-substance/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093609/toto-wolff-cadillac-f1-team-sale-reports-mark-walter-twg-global/",
-          "time": "2026-11-30T21:45:00Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-cadillac-sale-latest-news-toto-wolff-comments-state-shareholder-reason-why-when/",
-          "time": "2026-12-01T00:54:28Z"
-        }
-      ]
-    },
-    {
-      "title": "Aston Martin face F1 driver dilemma as Lance Stroll raises injury fears",
-      "source": "GPFans",
-      "time": "2026-11-30T17:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093616/aston-martin-replace-lance-stroll-abu-dhabi-grand-prix-back-injury-qatar-retirement/",
       "series": [
         "f1"
       ],
