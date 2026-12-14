@@ -1,7 +1,43 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14T16:23:52Z",
+  "updated": "2026-12-14T17:21:41Z",
   "items": [
+    {
+      "title": "Kimi Antonelli makes mouthwatering prediction for ‘very close’ F1 2027 season",
+      "source": "Motorsport Week",
+      "time": "2026-12-14T17:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/14/kimi-antonelli-f1-title-defence/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Is Massimo Rivola really the right person to replace Fred Vasseur at Ferrari?",
+      "source": "Crash.net",
+      "time": "2026-12-14T16:37:21Z",
+      "url": "https://www.crash.net/f1/feature/1112388/1/massimo-rivola-really-right-person-replace-fred-vasseur-ferrari",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Mercedes F1 issue statement after Ferrari boss exits team",
+      "source": "GPFans",
+      "time": "2026-12-14T16:28:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094249/f1-ferrari-mercedes-fred-vasseur-statement-exit/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Who is Benedetto Vigna, interim Ferrari F1 Team Principal?",
       "source": "Motorsport Week",
@@ -73,7 +109,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/sro/world-challenge-europe/salikhov-dienst-inherit-combined-bronze-cup-title/",
+          "time": "2026-12-14T16:54:45Z"
+        }
+      ]
     },
     {
       "title": "The big questions hanging over Ferrari after Fred Vasseur’s bombshell exit",
@@ -11249,6 +11291,18 @@
       "also": []
     },
     {
+      "title": "TF Sport confirms Jonny Edgar, James Cottingham, Charlie Eastwood and Blake McDonald for 2027 WEC",
+      "source": "Pit Debrief",
+      "time": "2026-11-30T21:19:00Z",
+      "url": "https://www.pitdebrief.com/post/tf-sport-confirms-jonny-edgar-james-cottingham-charlie-eastwood-and-blake-mcdonald-for-2027-wec/",
+      "series": [
+        "wec"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Honda left red-faced after Aston Martin suffer THIRD retirement from same F1 issue",
       "source": "GPFans",
       "time": "2026-11-30T20:55:00Z",
@@ -11340,6 +11394,16 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093695/f1-lewis-hamilton-ferrari-changes-copied-charles-leclerc/",
           "time": "2026-12-02T19:54:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111798/1/lewis-hamilton-presented-plan-ferrari-about-how-stop-charles-leclerc-clashes",
+          "time": "2026-12-03T11:48:41Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111809/1/charles-leclerc-backpedals-claim-lewis-hamilton-broke-ferrari-rule",
+          "time": "2026-12-03T15:56:22Z"
         }
       ]
     },
@@ -11409,114 +11473,6 @@
       "url": "https://www.gpfans.com/en/f1-news/1093616/aston-martin-replace-lance-stroll-abu-dhabi-grand-prix-back-injury-qatar-retirement/",
       "series": [
         "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "First Four Drivers Revealed For TF Sport’s Title Defence",
-      "source": "Dailysportscar",
-      "time": "2026-11-30T17:15:42Z",
-      "url": "https://www.dailysportscar.com/2026/11/30/first-four-drivers-revealed-for-tf-sport-title-defence.html",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "McDonald, Cottingham Join Eastwood, Edgar at TF Sport",
-      "source": "Sportscar365",
-      "time": "2026-11-30T17:11:55Z",
-      "url": "https://sportscar365.com/lemans/wec/mcdonald-cottingham-join-eastwood-edgar-at-tf/",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/tf-sport-confirms-jonny-edgar-james-cottingham-charlie-eastwood-and-blake-mcdonald-for-2027-wec/",
-          "time": "2026-11-30T21:19:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Charles Leclerc hints at Lewis Hamilton disobedience at Qatar",
-      "source": "Motorsport Week",
-      "time": "2026-11-30T17:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/30/charles-leclerc-hints-at-lewis-hamilton-disobedience-at-qatar/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111798/1/lewis-hamilton-presented-plan-ferrari-about-how-stop-charles-leclerc-clashes",
-          "time": "2026-12-03T11:48:41Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111809/1/charles-leclerc-backpedals-claim-lewis-hamilton-broke-ferrari-rule",
-          "time": "2026-12-03T15:56:22Z"
-        }
-      ]
-    },
-    {
-      "title": "From jobless to Ford factory driver: Mike Rockenfeller's comeback",
-      "source": "RACER",
-      "time": "2026-11-30T17:00:00Z",
-      "url": "https://racer.com/2026/11/30/from-jobless-to-ford-factory-driver-mike-rockenfeller-s-comeback",
-      "series": [
-        "wec",
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Fernando Alonso admits AI doubts after retirement bombshell: 'I was shocked'",
-      "source": "GPFans",
-      "time": "2026-11-30T16:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093560/fernando-alonso-marc-marquez-retirement-ai-announcement-shock-motogp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Heart of Racing confirms 2027 IMSA driver line-ups",
-      "source": "RACER",
-      "time": "2026-11-30T16:33:59Z",
-      "url": "https://racer.com/2026/11/30/heart-of-racing-confirms-2027-imsa-driver-line-ups",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/11/30/heart-of-racing-team-announces-2027-imsa-drivers.html",
-          "time": "2026-11-30T16:34:18Z"
-        }
-      ]
-    },
-    {
-      "title": "AO by TF retains Louis Deletraz, Dane Cameron and PJ Hyett for 2027 ELMS campaign",
-      "source": "Pit Debrief",
-      "time": "2026-11-30T16:25:00Z",
-      "url": "https://www.pitdebrief.com/post/ao-by-tf-retains-louis-deletraz-dane-cameron-and-pj-hyett-for-2027-elms-campaign/",
-      "series": [
-        "elms"
       ],
       "circuit": null,
       "photo": null,
