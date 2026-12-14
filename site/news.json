@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14T21:20:46Z",
+  "updated": "2026-12-14T22:21:10Z",
   "items": [
     {
       "title": "Canadian Corvette squad reveals bold Bathurst 12 Hour scheme",
@@ -923,7 +923,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094254/f1-liam-lawson-stunning-claim-red-bull-contract-drama-racing-bulls-2026/",
+          "time": "2026-12-14T21:28:00Z"
+        }
+      ]
     },
     {
       "title": "Max Verstappen and Kelly Piquet celebrate birthday with a very special F1 guest",
@@ -11416,6 +11422,18 @@
       "also": []
     },
     {
+      "title": "‘All show, no substance’: Wolff hits out at Cadillac owners",
+      "source": "Speedcafe",
+      "time": "2026-12-01T00:54:28Z",
+      "url": "https://speedcafe.com/f1-news-2026-cadillac-sale-latest-news-toto-wolff-comments-state-shareholder-reason-why-when/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "F1 exploring DRS and push-to-pass comeback",
       "source": "Speedcafe",
       "time": "2026-12-01T00:22:08Z",
@@ -11443,36 +11461,6 @@
           "source": "GT World Challenge Europe",
           "url": "https://www.gt-world-challenge-europe.com/news/3353/targett-joins-yu-yardley-and-waberski-on-sro-gt-academy-line-up-for-24-hours-of-spa",
           "time": "2026-12-01T00:00:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Hamilton on team instructions and underwhelming track after P6 at 2026 F1 Qatar GP",
-      "source": "Pit Debrief",
-      "time": "2026-11-30T21:46:09Z",
-      "url": "https://www.pitdebrief.com/post/hamilton-criticises-lusail-circuit-after-frustrating-p6-finish-at-the-2026-f1-qatar-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Toto Wolff tears into Cadillac owner over $3bn sale reports: 'All show, no substance'",
-      "source": "GPFans",
-      "time": "2026-11-30T21:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093609/toto-wolff-cadillac-f1-team-sale-reports-mark-walter-twg-global/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-cadillac-sale-latest-news-toto-wolff-comments-state-shareholder-reason-why-when/",
-          "time": "2026-12-01T00:54:28Z"
         }
       ]
     }
