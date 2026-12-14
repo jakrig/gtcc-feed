@@ -1,18 +1,41 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/sro/world-challenge-europe/champions-crowned-at-sro-awards-in-new-york-city/": "2026-12-13T17:21:37Z",
-      "https://sportscar365.com/videos/watch-the-sights-sounds-from-imsa-sanctioned-daytona-test/": "2026-12-14T05:01:24Z",
-      "https://sportscar365.com/sro/world-challenge-europe/eng-joins-aston-martin-as-factory-driver-for-2027/": "2026-12-14T09:00:52Z",
       "https://sportscar365.com/imsa/impc/jtr-confirms-two-full-season-porsche-gt4-entries/": "2026-12-14T12:45:46Z",
       "https://sportscar365.com/imsa/iwsc/doonan-imsa-still-closely-involved-in-2030-regs-process/": "2026-12-14T12:00:34Z",
       "https://sportscar365.com/imsa/iwsc/triarsi-commits-to-full-endurance-cup-with-ferrari/": "2026-12-14T11:59:42Z",
       "https://sportscar365.com/sro/gt4-america/vpx-plans-expanded-aston-martin-entry-for-2027/": "2026-12-14T16:00:59Z",
       "https://sportscar365.com/imsa/impc/baker-stallion-join-forces-for-two-car-tcr-effort-in-2027/": "2026-12-14T16:00:19Z",
       "https://sportscar365.com/sro/world-challenge-europe/salikhov-dienst-inherit-combined-bronze-cup-title/": "2026-12-14T16:54:45Z",
-      "https://sportscar365.com/lemans/elms/idec-sport-recruits-lomko-pradel-quintarelli/": "2026-12-14T19:52:58Z"
+      "https://sportscar365.com/lemans/elms/idec-sport-recruits-lomko-pradel-quintarelli/": "2026-12-14T19:52:58Z",
+      "https://sportscar365.com/industry/flynt-schuring-job-rogers-promoted-to-porsche-contracted-drivers/": "2026-12-14T21:02:32Z",
+      "https://sportscar365.com/sro/igtc/13-autosport-reveals-livery-for-bathurst-12h-effort/": "2026-12-14T21:00:40Z",
+      "https://sportscar365.com/imsa/impc/flying-lizard-enters-daytona-season-opener-with-bmw/": "2026-12-14T20:38:31Z"
     },
     "items": [
+      {
+        "title": "13 Autosport Reveals Livery for Bathurst 12H Effort",
+        "source": "Sportscar365",
+        "time": "2026-12-14T21:00:40Z",
+        "url": "https://sportscar365.com/sro/igtc/13-autosport-reveals-livery-for-bathurst-12h-effort/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
+      {
+        "title": "Flying Lizard Enters BMW for Daytona Season Opener",
+        "source": "Sportscar365",
+        "time": "2026-12-14T20:38:31Z",
+        "url": "https://sportscar365.com/imsa/impc/flying-lizard-enters-daytona-season-opener-with-bmw/",
+        "series": [
+          "imsa",
+          "pilot-challenge"
+        ],
+        "circuit": "daytona",
+        "photo": null
+      },
       {
         "title": "IDEC Sport Recruits Lomko, Pradel, Quintarelli",
         "source": "Sportscar365",
@@ -1118,10 +1141,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"5bc1751c58ba8b853db544c6e09884b7\"",
-    "last_modified": "Mon, 14 Dec 2026 19:52:58 GMT"
+    "etag": "W/\"07498b80b324e43dc17f1a1367e1e7e8\"",
+    "last_modified": "Mon, 14 Dec 2026 21:03:53 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2109,7 +2132,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2140,7 +2163,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "046337ec7127b475",
     "etag": "\"1b2248ae4be7e96b55734eebe7c5a8dc\"",
     "last_modified": "Sun, 13 Dec 2026 21:06:01 GMT"
@@ -3835,14 +3858,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"de9a86a4dcc260b7de904347a49032a2\"",
     "last_modified": "Mon, 14 Dec 2026 19:00:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/11/bmw-m-team-wrt-opens-second-test-day-with-top-time.html": "2026-12-11T18:01:21Z",
       "https://www.dailysportscar.com/2026/12/11/porsche-penske-bookends-imsa-sanctioned-test-with-1-2-in-final-session.html": "2026-12-11T22:47:16Z",
       "https://www.dailysportscar.com/2026/12/12/daytona-sanctioned-test-friday-notebook.html": "2026-12-12T11:56:01Z",
       "https://www.dailysportscar.com/2026/12/12/gibson-motul-expand-collaboration.html": "2026-12-12T09:52:09Z",
@@ -3853,13 +3875,25 @@
       "https://www.dailysportscar.com/2026/12/14/eng-joins-aston-martin-racing.html": "2026-12-14T09:28:43Z",
       "https://www.dailysportscar.com/2026/12/14/gt-news-notebook-28.html": "2026-12-14T14:43:25Z",
       "https://www.dailysportscar.com/2026/12/14/dienst-salikhov-crowned-gtwc-europe-bronze-cup-champions.html": "2026-12-14T15:32:34Z",
-      "https://www.dailysportscar.com/2026/12/14/idec-sport-finalises-2027-roster.html": "2026-12-14T18:24:33Z"
+      "https://www.dailysportscar.com/2026/12/14/idec-sport-finalises-2027-roster.html": "2026-12-14T18:24:33Z",
+      "https://www.dailysportscar.com/2026/12/14/13-autosport-to-contest-bathurst-12-hour.html": "2026-12-14T21:00:16Z"
     },
     "items": [
       {
+        "title": "13 Autosport To Contest Bathurst 12 Hour",
+        "source": "Dailysportscar",
+        "time": "2026-12-14T21:00:16Z",
+        "url": "https://www.dailysportscar.com/2026/12/14/13-autosport-to-contest-bathurst-12-hour.html",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
+      {
         "title": "IDEC Sport Finalises 2027 Roster",
         "source": "Dailysportscar",
-        "time": "2026-12-14T18:24:32Z",
+        "time": "2026-12-14T18:24:33Z",
         "url": "https://www.dailysportscar.com/2026/12/14/idec-sport-finalises-2027-roster.html",
         "series": [
           "elms"
@@ -4714,14 +4748,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"e2eafd94b79b313e93417824be814860\"",
-    "last_modified": "Mon, 14 Dec 2026 18:24:33 GMT"
+    "etag": "\"500cbf4ea995f4fe3e208b74d1545b07\"",
+    "last_modified": "Mon, 14 Dec 2026 21:00:16 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/business-news-2026-uniden-mobile-announcement-telecommunications-market-expansion-comments/": "2026-12-14T03:05:42Z",
       "https://speedcafe.com/motorsport-news-2026-touring-car-masters-calendar-2027-released-changes-dates-details/": "2026-12-14T04:05:17Z",
       "https://speedcafe.com/motorsport-news-2026-suzuki-international-series-manfeild-death-rider-killed-details-statement/": "2026-12-14T03:38:34Z",
       "https://speedcafe.com/supercars-news-2026-triple-eight-wildcard-oliver-wickham-garry-rogers-motorsport-details-comments/": "2026-12-14T06:30:49Z",
@@ -4730,9 +4763,21 @@
       "https://speedcafe.com/f1-news-2026-fred-vasseur-resigns-ferrari-team-principal-reason-why-replacement/": "2026-12-14T09:34:52Z",
       "https://speedcafe.com/supercars-news-2026-dick-johnson-racing-brodie-kostecki-todd-hazelwood-contract-extension-bathurst-1000/": "2026-12-14T20:00:09Z",
       "https://speedcafe.com/supercars-news-2026-wind-tunnel-test-parity-chevrolet-camaro-team-18-windshear/": "2026-12-14T19:31:47Z",
-      "https://speedcafe.com/nascar-news-2026-cup-series-trackhouse-racing-red-bull-livery-2027-shane-van-gisbergen-connor-zilisch/": "2026-12-14T19:28:41Z"
+      "https://speedcafe.com/nascar-news-2026-cup-series-trackhouse-racing-red-bull-livery-2027-shane-van-gisbergen-connor-zilisch/": "2026-12-14T19:28:41Z",
+      "https://speedcafe.com/motorsport-news-bathurst-12-hour-chevrolet-corvette-13-autosport-imsa-2027-entry-confirmed/": "2026-12-14T21:00:29Z"
     },
     "items": [
+      {
+        "title": "Canadian Corvette squad reveals bold Bathurst 12 Hour scheme",
+        "source": "Speedcafe",
+        "time": "2026-12-14T21:00:29Z",
+        "url": "https://speedcafe.com/motorsport-news-bathurst-12-hour-chevrolet-corvette-13-autosport-imsa-2027-entry-confirmed/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "Fred Vasseur resigns as Ferrari team principal",
         "source": "Speedcafe",
@@ -5476,9 +5521,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"b563f38f7b61f069293d230c167de2fd-gzip\"",
+    "etag": "W/\"5fc765f35baa94ba5367b66cd40878ce-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5617,10 +5662,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 20:22:01 GMT"
+    "last_modified": "Mon, 14 Dec 2026 21:19:25 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5659,10 +5704,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 20:21:44 GMT"
+    "last_modified": "Mon, 14 Dec 2026 21:20:50 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5678,7 +5723,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5709,7 +5754,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -7295,7 +7340,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"8ea7fa3975bebe6b71ca537141e7bf30\"",
     "last_modified": "Mon, 14 Dec 2026 15:28:48 GMT"
@@ -7472,7 +7517,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Mon, 14 Dec 2026 19:00:13 GMT"
@@ -7770,7 +7815,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"b0752d24010ec5f1775092b507b2879b\"",
     "last_modified": "Mon, 14 Dec 2026 20:16:22 GMT"
@@ -7830,9 +7875,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-14T20:21:40Z",
-    "etag": "W/\"1797269256-zstd\"",
-    "last_modified": "Mon, 14 Dec 2026 17:27:36 GMT"
+    "last_ok": "2026-12-14T21:20:46Z",
+    "etag": "W/\"1797281475-zstd\"",
+    "last_modified": "Mon, 14 Dec 2026 20:51:15 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -9510,7 +9555,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "etag": "W/\"1797269200-zstd\"",
     "last_modified": "Mon, 14 Dec 2026 17:26:40 GMT"
   },
@@ -10402,14 +10447,13 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "etag": "W/\"89759519b5655559ce4802519ad91989\"",
     "last_modified": "Mon, 14 Dec 2026 17:16:30 GMT"
   },
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/": "2026-12-14T06:30:00Z",
-      "https://www.gpfans.com/en/f1-news/1094221/f1-ferrari-fred-vasseur-team-principal-resign-immediately-replacement/": "2026-12-14T09:28:44Z",
       "https://www.gpfans.com/en/f1-news/1094192/f1-fia-president-chinese-team-12th-claim-byd-growth/": "2026-12-14T10:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094194/f1-tv-sky-sport-germany-rtl-broadcasters-bidding-exit/": "2026-12-14T11:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094236/controversial-f1-sponsor-ondas-official-statement-aston-martin-axe/": "2026-12-14T13:04:00Z",
@@ -10417,9 +10461,21 @@
       "https://www.gpfans.com/en/f1-news/1094249/f1-ferrari-mercedes-fred-vasseur-statement-exit/": "2026-12-14T16:28:00Z",
       "https://www.gpfans.com/en/f1-news/1094255/f1-lewis-hamilton-charles-leclerc-ferrari-maranello-fred-vasseur-statement-staff/": "2026-12-14T17:44:00Z",
       "https://www.gpfans.com/en/f1-news/1094245/adrian-newey-aston-martin-f1-secret-team-principal-temporary/": "2026-12-14T18:42:00Z",
-      "https://www.gpfans.com/en/f1-news/1094235/f1-christian-horner-ferrari-fred-vasseur-resignation-shock-replacement/": "2026-12-14T19:55:00Z"
+      "https://www.gpfans.com/en/f1-news/1094235/f1-christian-horner-ferrari-fred-vasseur-resignation-shock-replacement/": "2026-12-14T19:55:00Z",
+      "https://www.gpfans.com/en/f1-news/1094253/f1-kim-kardashian-monaco-martin-brundle-gridwalk-controversy/": "2026-12-14T20:44:00Z"
     },
     "items": [
+      {
+        "title": "Kim Kardashian hits back over Martin Brundle controversy: 'Not in a million years'",
+        "source": "GPFans",
+        "time": "2026-12-14T20:44:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094253/f1-kim-kardashian-monaco-martin-brundle-gridwalk-controversy/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "So…let's talk about Christian Horner and Ferrari",
         "source": "GPFans",
@@ -12663,23 +12719,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Honda left red-faced after Aston Martin suffer THIRD retirement from same F1 issue",
-        "source": "GPFans",
-        "time": "2026-11-30T20:55:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093614/honda-aston-martin-f1-retirement-qatar-grand-prix-battery-issue/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-14T20:21:40Z",
-    "etag": "W/\"6b204faf-1e10\"",
-    "last_modified": "Mon, 14 Dec 2026 20:21:03 GMT"
+    "last_ok": "2026-12-14T21:20:46Z",
+    "etag": "W/\"6b205d82-1df2\"",
+    "last_modified": "Mon, 14 Dec 2026 21:20:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -12741,7 +12786,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "etag": null,
     "last_modified": "Mon, 14 Dec 2026 10:10:52 GMT"
   },
@@ -12783,9 +12828,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 20:21:56 GMT"
+    "last_modified": "Mon, 14 Dec 2026 21:21:00 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -12858,9 +12903,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 20:21:57 GMT"
+    "last_modified": "Mon, 14 Dec 2026 21:21:00 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -12886,9 +12931,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 20:21:57 GMT"
+    "last_modified": "Mon, 14 Dec 2026 21:21:01 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -12917,9 +12962,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 20:21:58 GMT"
+    "last_modified": "Mon, 14 Dec 2026 21:21:01 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -12970,9 +13015,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 20:21:58 GMT"
+    "last_modified": "Mon, 14 Dec 2026 21:21:01 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -13206,13 +13251,12 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-14T20:21:40Z",
-    "etag": "W/\"5bc1751c58ba8b853db544c6e09884b7\"",
-    "last_modified": "Mon, 14 Dec 2026 19:52:58 GMT"
+    "last_ok": "2026-12-14T21:20:46Z",
+    "etag": "W/\"07498b80b324e43dc17f1a1367e1e7e8\"",
+    "last_modified": "Mon, 14 Dec 2026 21:03:53 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
-      "https://sportscar365.com/sro/igtc/watch-the-most-dramatic-moments-from-igtc-season/": "2026-12-07T05:01:04Z",
       "https://sportscar365.com/sro/world-challenge-europe/targett-sro-academy-spa-24h-prize-vindicates-gt3-move/": "2026-12-07T07:00:18Z",
       "https://sportscar365.com/sro/toyota-gr-cup-na/toyota-re-brands-gr-cup-north-america-to-gr86-cup-usa/": "2026-12-08T12:03:23Z",
       "https://sportscar365.com/lemans/wec/corvette-reveals-more-details-about-z06-gt3-r-evo/": "2026-12-08T14:25:34Z",
@@ -13221,9 +13265,21 @@
       "https://sportscar365.com/sro/world-challenge-europe/champions-crowned-at-sro-awards-in-new-york-city/": "2026-12-13T17:21:37Z",
       "https://sportscar365.com/sro/world-challenge-europe/eng-joins-aston-martin-as-factory-driver-for-2027/": "2026-12-14T09:00:52Z",
       "https://sportscar365.com/sro/gt4-america/vpx-plans-expanded-aston-martin-entry-for-2027/": "2026-12-14T16:00:59Z",
-      "https://sportscar365.com/sro/world-challenge-europe/salikhov-dienst-inherit-combined-bronze-cup-title/": "2026-12-14T16:54:45Z"
+      "https://sportscar365.com/sro/world-challenge-europe/salikhov-dienst-inherit-combined-bronze-cup-title/": "2026-12-14T16:54:45Z",
+      "https://sportscar365.com/sro/igtc/13-autosport-reveals-livery-for-bathurst-12h-effort/": "2026-12-14T21:00:40Z"
     },
     "items": [
+      {
+        "title": "13 Autosport Reveals Livery for Bathurst 12H Effort",
+        "source": "Sportscar365",
+        "time": "2026-12-14T21:00:40Z",
+        "url": "https://sportscar365.com/sro/igtc/13-autosport-reveals-livery-for-bathurst-12h-effort/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "Salikhov, Dienst Inherit Combined Bronze Cup Title",
         "source": "Sportscar365",
@@ -13438,9 +13494,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-14T20:21:40Z",
-    "etag": "W/\"5bc1751c58ba8b853db544c6e09884b7\"",
-    "last_modified": "Mon, 14 Dec 2026 19:52:58 GMT"
+    "last_ok": "2026-12-14T21:20:46Z",
+    "etag": "W/\"07498b80b324e43dc17f1a1367e1e7e8\"",
+    "last_modified": "Mon, 14 Dec 2026 21:03:53 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -13649,9 +13705,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-14T20:21:40Z",
-    "etag": "\"e2eafd94b79b313e93417824be814860\"",
-    "last_modified": "Mon, 14 Dec 2026 18:24:33 GMT"
+    "last_ok": "2026-12-14T21:20:46Z",
+    "etag": "\"500cbf4ea995f4fe3e208b74d1545b07\"",
+    "last_modified": "Mon, 14 Dec 2026 21:00:16 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -13729,9 +13785,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-14T20:21:40Z",
-    "etag": "\"e2eafd94b79b313e93417824be814860\"",
-    "last_modified": "Mon, 14 Dec 2026 18:24:33 GMT"
+    "last_ok": "2026-12-14T21:20:46Z",
+    "etag": "\"500cbf4ea995f4fe3e208b74d1545b07\"",
+    "last_modified": "Mon, 14 Dec 2026 21:00:16 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -13748,7 +13804,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-14T20:21:40Z",
+    "last_ok": "2026-12-14T21:20:46Z",
     "etag": null,
     "last_modified": null
   }
