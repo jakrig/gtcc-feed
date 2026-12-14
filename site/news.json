@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14T09:29:13Z",
+  "updated": "2026-12-14T10:23:33Z",
   "items": [
+    {
+      "title": "JSBM – 14/12/2026 – Issue 26-47 headlines",
+      "source": "Joe Saward",
+      "time": "2026-12-14T10:10:45Z",
+      "url": "https://joesaward.wordpress.com/2026/12/14/jsbm-14-12-2026-issue-26-47-headlines/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "How Campos Racing conquered the 2026 F1 Academy season to secure its maiden Teams’ Championship",
+      "source": "Pit Debrief",
+      "time": "2026-12-14T10:00:00Z",
+      "url": "https://www.pitdebrief.com/post/how-campos-racing-conquered-the-2026-f1-academy-season-to-secure-its-maiden-teams-championship/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "BREAKING: Fred Vasseur quits as Ferrari Team Principal",
       "source": "Motorsport Week",
@@ -21,7 +45,22 @@
         {
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1094221/f1-ferrari-fred-vasseur-team-principal-resign-immediately-replacement/",
-          "time": "2026-12-14T09:28:44Z"
+          "time": "2026-12-14T09:28:00Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal",
+          "time": "2026-12-14T09:34:32Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-fred-vasseur-resigns-ferrari-team-principal-reason-why-replacement/",
+          "time": "2026-12-14T09:34:52Z"
+        },
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons",
+          "time": "2026-12-14T09:50:24Z"
         }
       ]
     },
@@ -9496,29 +9535,6 @@
       "also": []
     },
     {
-      "title": "FIA summon Lewis Hamilton and Ferrari boss for media grilling as Charles Leclerc rivalry escalates",
-      "source": "GPFans",
-      "time": "2026-12-02T17:42:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093677/fia-lewis-hamilton-fred-vasseur-ferrari-abu-dhabi-grand-prix-f1-press-conference/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111798/1/lewis-hamilton-presented-plan-ferrari-about-how-stop-charles-leclerc-clashes",
-          "time": "2026-12-03T11:48:41Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111809/1/charles-leclerc-backpedals-claim-lewis-hamilton-broke-ferrari-rule",
-          "time": "2026-12-03T15:56:22Z"
-        }
-      ]
-    },
-    {
       "title": "Taponen to replace Maini for final Formula 2 round in Abu Dhabi",
       "source": "Formula Scout",
       "time": "2026-12-02T17:26:15Z",
@@ -11037,6 +11053,29 @@
       "also": []
     },
     {
+      "title": "Could Lewis Hamilton and Charles Leclerc ignore Ferrari to deliver the perfect solution?",
+      "source": "Motorsport Week",
+      "time": "2026-11-30T18:45:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/30/could-lewis-hamilton-and-charles-leclerc-ignore-ferrari-to-deliver-the-perfect-solution/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093677/fia-lewis-hamilton-fred-vasseur-ferrari-abu-dhabi-grand-prix-f1-press-conference/",
+          "time": "2026-12-02T17:42:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093695/f1-lewis-hamilton-ferrari-changes-copied-charles-leclerc/",
+          "time": "2026-12-02T19:54:00Z"
+        }
+      ]
+    },
+    {
       "title": "Charles Leclerc reveals crucial Ferrari contract detail he never wanted",
       "source": "GPFans",
       "time": "2026-11-30T18:45:00Z",
@@ -11111,6 +11150,29 @@
           "source": "Pit Debrief",
           "url": "https://www.pitdebrief.com/post/tf-sport-confirms-jonny-edgar-james-cottingham-charlie-eastwood-and-blake-mcdonald-for-2027-wec/",
           "time": "2026-11-30T21:19:00Z"
+        }
+      ]
+    },
+    {
+      "title": "Charles Leclerc hints at Lewis Hamilton disobedience at Qatar",
+      "source": "Motorsport Week",
+      "time": "2026-11-30T17:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/11/30/charles-leclerc-hints-at-lewis-hamilton-disobedience-at-qatar/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111798/1/lewis-hamilton-presented-plan-ferrari-about-how-stop-charles-leclerc-clashes",
+          "time": "2026-12-03T11:48:41Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111809/1/charles-leclerc-backpedals-claim-lewis-hamilton-broke-ferrari-rule",
+          "time": "2026-12-03T15:56:22Z"
         }
       ]
     },
@@ -11657,94 +11719,6 @@
       "source": "RaceFans",
       "time": "2026-11-30T10:26:07Z",
       "url": "https://www.racefans.net/2026/11/30/formula-1-will-always-be-hybrid-says-domenicali/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Charles Leclerc suggests Lewis Hamilton broke Ferrari’s new racing rules at Qatar GP",
-      "source": "Crash.net",
-      "time": "2026-11-30T10:00:12Z",
-      "url": "https://www.crash.net/f1/news/1111557/1/charles-leclerc-suggests-lewis-hamilton-broke-ferraris-new-racing-rules-qatar-gp",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/30/charles-leclerc-hints-at-lewis-hamilton-disobedience-at-qatar/",
-          "time": "2026-11-30T17:00:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/11/30/could-lewis-hamilton-and-charles-leclerc-ignore-ferrari-to-deliver-the-perfect-solution/",
-          "time": "2026-11-30T18:45:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093695/f1-lewis-hamilton-ferrari-changes-copied-charles-leclerc/",
-          "time": "2026-12-02T19:54:00Z"
-        }
-      ]
-    },
-    {
-      "title": "How Alisha Palmowski conquered F1 Academy to become the 2026 champion",
-      "source": "Pit Debrief",
-      "time": "2026-11-30T10:00:00Z",
-      "url": "https://www.pitdebrief.com/post/how-alisha-palmowski-conquered-f1-academy-to-become-the-2026-champion/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 stars claim Charles Leclerc penalty 'not severe enough'",
-      "source": "GPFans",
-      "time": "2026-11-30T09:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093503/f1-charles-leclerc-penalty-not-severe-enough-carlos-sainz/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "GT World Challenge Global: Porsche crowns title success with victory in Adelaide",
-      "source": "GT World Challenge America",
-      "time": "2026-11-30T09:50:00Z",
-      "url": "https://www.gt-world-challenge-america.com/news/1611/porsche-crowns-title-success",
-      "series": [
-        "gtwc-america"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Spotlight: McLaren and former designer Murray in legal battle over F1 supercar | Brief",
-      "source": "RaceFans",
-      "time": "2026-11-30T09:44:46Z",
-      "url": "https://www.racefans.net/2026/11/30/spotlight-mclaren-and-former-designer-murray-in-legal-battle-over-f1-supercar/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lance Stroll hints at doubts over racing in Abu Dhabi",
-      "source": "Motorsport Week",
-      "time": "2026-11-30T09:30:00Z",
-      "url": "https://www.motorsportweek.com/2026/11/30/lance-stroll-hints-at-doubts-over-racing-in-abu-dhabi/",
       "series": [
         "f1"
       ],
