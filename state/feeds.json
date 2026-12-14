@@ -1,18 +1,40 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/imsa/vp-racing-sportscar-challenge/toney-confirms-buffomante-bogle-for-lmp3-season/": "2026-12-11T14:11:55Z",
       "https://sportscar365.com/imsa/iwsc/imsa-investigating-implementing-driver-compensation-weight/": "2026-12-11T16:44:54Z",
-      "https://sportscar365.com/imsa/iwsc/bmws-vanthoor-tops-friday-morning-session-at-daytona/": "2026-12-11T18:10:12Z",
       "https://sportscar365.com/imsa/iwsc/daytona-friday-notebook-26/": "2026-12-11T22:38:40Z",
       "https://sportscar365.com/imsa/iwsc/natos-thursday-time-stays-fastest-as-daytona-test-concludes/": "2026-12-11T22:19:53Z",
       "https://sportscar365.com/industry/watch-build-to-win-s1-e7-inside-orecas-engine-facility/": "2026-12-12T05:01:07Z",
       "https://sportscar365.com/lemans/wec/wec-champions-crowned-at-fia-awards-in-shanghai/": "2026-12-12T17:23:59Z",
       "https://sportscar365.com/sro/world-challenge-europe/champions-crowned-at-sro-awards-in-new-york-city/": "2026-12-13T17:21:37Z",
       "https://sportscar365.com/videos/watch-the-sights-sounds-from-imsa-sanctioned-daytona-test/": "2026-12-14T05:01:24Z",
-      "https://sportscar365.com/sro/world-challenge-europe/eng-joins-aston-martin-as-factory-driver-for-2027/": "2026-12-14T09:00:52Z"
+      "https://sportscar365.com/sro/world-challenge-europe/eng-joins-aston-martin-as-factory-driver-for-2027/": "2026-12-14T09:00:52Z",
+      "https://sportscar365.com/imsa/impc/jtr-confirms-two-full-season-porsche-gt4-entries/": "2026-12-14T12:45:46Z",
+      "https://sportscar365.com/imsa/iwsc/doonan-imsa-still-closely-involved-in-2030-regs-process/": "2026-12-14T12:00:34Z"
     },
     "items": [
+      {
+        "title": "JTR Confirms Two Full-Season Porsche GT4 Entries",
+        "source": "Sportscar365",
+        "time": "2026-12-14T12:45:46Z",
+        "url": "https://sportscar365.com/imsa/impc/jtr-confirms-two-full-season-porsche-gt4-entries/",
+        "series": [
+          "pilot-challenge"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Doonan: IMSA Still “Closely Involved” in 2030 Regs Process",
+        "source": "Sportscar365",
+        "time": "2026-12-14T12:00:34Z",
+        "url": "https://sportscar365.com/imsa/iwsc/doonan-imsa-still-closely-involved-in-2030-regs-process/",
+        "series": [
+          "imsa"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Eng Joins Aston Martin as Factory Driver for 2027",
         "source": "Sportscar365",
@@ -1110,36 +1132,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Porsche Wins Global GTWC Title, Ends Mercedes-AMG’s Streak",
-        "source": "Sportscar365",
-        "time": "2026-11-30T10:54:09Z",
-        "url": "https://sportscar365.com/sro/world-challenge-europe/porsche-ends-mercedes-amgs-seven-year-global-gtwc-title-streak/",
-        "series": [
-          "gtwc-europe",
-          "gtwc-america",
-          "gtwc-australia"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Systems, Sim Correlation Current “Biggest Focus” on Ford GT41",
-        "source": "Sportscar365",
-        "time": "2026-11-30T10:50:43Z",
-        "url": "https://sportscar365.com/lemans/wec/rockenfeller-developing-ford-gt41s-systems-the-biggest-focus/",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"d0c470cb8eb8cb3d37020781d36932ea\"",
-    "last_modified": "Mon, 14 Dec 2026 09:00:52 GMT"
+    "etag": "W/\"71164b7fce5643ded1d3e6a08c5c809d\"",
+    "last_modified": "Mon, 14 Dec 2026 13:03:45 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2170,20 +2168,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Second place ‘not a bad result’ for Ferrari after tension - Leclerc",
-        "source": "RACER",
-        "time": "2026-11-30T13:01:15Z",
-        "url": "https://racer.com/2026/11/30/second-place-not-a-bad-result-for-ferrari-after-tension---leclerc",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2214,7 +2201,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "046337ec7127b475",
     "etag": "\"1b2248ae4be7e96b55734eebe7c5a8dc\"",
     "last_modified": "Sun, 13 Dec 2026 21:06:01 GMT"
@@ -3920,7 +3907,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"eb59ecf3cfc2d0d90177fe778289f1e9\"",
     "last_modified": "Mon, 14 Dec 2026 12:00:00 GMT"
@@ -4831,7 +4818,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"8d310ae3252e776cb2b5c754733fc97e\"",
     "last_modified": "Mon, 14 Dec 2026 09:30:40 GMT"
@@ -5604,7 +5591,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"bf77ab8572aed08d6980380a8854895f-gzip\"",
     "last_modified": null
@@ -5745,10 +5732,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 12:30:59 GMT"
+    "last_modified": "Mon, 14 Dec 2026 13:25:20 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5798,10 +5785,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 12:30:41 GMT"
+    "last_modified": "Mon, 14 Dec 2026 13:25:31 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5817,7 +5804,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5848,7 +5835,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -7476,56 +7463,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "2026 F3 | Season Review | Bruno del Pino",
-        "source": "Pit Debrief",
-        "time": "2026-11-30T13:00:00Z",
-        "url": "https://www.pitdebrief.com/post/2026-f3-season-review-bruno-del-pino/",
-        "series": [
-          "f3"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "“The car completely came alive”: Dunne hails Rodin’s resurgence after F2 Feature Race victory at 2026 Qatar GP",
-        "source": "Pit Debrief",
-        "time": "2026-11-30T12:34:09Z",
-        "url": "https://www.pitdebrief.com/post/dunne-hails-rodins-resurgance-after-feature-race-victory-at-2026-f2-qatar-gp/",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Mari Boya makes the switch to Van Amersfoort Racing for 2027 F2 season",
-        "source": "Pit Debrief",
-        "time": "2026-11-30T12:29:33Z",
-        "url": "https://www.pitdebrief.com/post/mari-boya-makes-the-switch-to-van-amersfoort-racing-for-2027-f2-season/",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Megan Bruce to continue with Campos Racing and TAG Heuer for 2027 F1 Academy season",
-        "source": "Pit Debrief",
-        "time": "2026-11-30T12:05:37Z",
-        "url": "https://www.pitdebrief.com/post/megan-bruce-to-continue-with-campos-racing-and-tag-heuer-for-2027-f1-academy-campaign/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"1e1ec264499b8ad6224ddbe712cbf78a\"",
-    "last_modified": "Mon, 14 Dec 2026 11:04:22 GMT"
+    "etag": "\"dc5a10dcafcdeae7eeb77b497fc5177e\"",
+    "last_modified": "Mon, 14 Dec 2026 13:00:34 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -7721,7 +7664,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Mon, 14 Dec 2026 07:39:34 GMT"
@@ -8030,7 +7973,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"18d14e0e59474898139f3748f3b4e315\"",
     "last_modified": "Sun, 13 Dec 2026 21:12:12 GMT"
@@ -8090,16 +8033,15 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-14T12:30:36Z",
-    "etag": "W/\"1797251449-zstd\"",
-    "last_modified": "Mon, 14 Dec 2026 12:30:49 GMT"
+    "last_ok": "2026-12-14T13:25:26Z",
+    "etag": "W/\"1797254078-zstd\"",
+    "last_modified": "Mon, 14 Dec 2026 13:14:38 GMT"
   },
   "crash-f1": {
     "first_seen": {
       "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going": "2026-12-06T16:15:01Z",
       "https://www.crash.net/f1/news/1112234/1/red-bull-break-silence-championship-deciding-lando-norris-penalty": "2026-12-07T10:00:00Z",
       "https://www.crash.net/f1/news/1112238/1/lewis-hamilton-makes-bit-fun-admission-over-ferrari-team-orders-abu-dhabi-gp": "2026-12-07T10:45:00Z",
-      "https://www.crash.net/f1/news/1112240/1/aston-martin-chief-leaves-f1-team-after-disastrous-2026-season": "2026-12-07T11:44:35Z",
       "https://www.crash.net/f1/news/1112241/1/mclaren-stand-oscar-piastri-strategy-after-agonising-abu-dhabi-gp-defeat": "2026-12-07T11:50:00Z",
       "https://www.crash.net/f1/news/1112255/1/who-driving-f1s-post-season-abu-dhabi-test-and-why-max-verstappen-isnt": "2026-12-07T16:40:00Z",
       "https://www.crash.net/f1/news/1112260/1/lewis-hamilton-and-charles-leclerc-praised-playing-nice-after-recent-ferrari": "2026-12-08T10:10:00Z",
@@ -8144,15 +8086,38 @@
       "https://www.crash.net/f1/news/1112320/1/liam-lawson-questioned-whether-they-were-waiting-me-fail-amid-f1-contract-delay": "2026-12-13T12:00:00Z",
       "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army": "2026-12-13T20:59:13Z",
       "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal": "2026-12-14T09:34:32Z",
-      "https://www.crash.net/f1/feature/1112377/1/who-will-be-next-ferrari-f1-team-principal-four-options-replace-fred-vasseur": "2026-12-14T10:52:41Z",
-      "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation": "2026-12-14T11:37:33Z"
+      "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation": "2026-12-14T11:37:33Z",
+      "https://www.crash.net/f1/feature/1112377/1/who-will-be-the-next-Ferrari-F1-team-principal-five-options-to-replace-Fred-Vasseur": "2026-12-14T10:52:41Z",
+      "https://www.crash.net/f1/news/1112380/1/heres-who-italian-media-think-getting-top-job-ferrari-new-name-emerges": "2026-12-14T12:37:38Z"
     },
     "items": [
+      {
+        "title": "Here’s who Italian media think is getting the top job at Ferrari as new name emerges",
+        "source": "Crash.net",
+        "time": "2026-12-14T12:37:38Z",
+        "url": "https://www.crash.net/f1/news/1112380/1/heres-who-italian-media-think-getting-top-job-ferrari-new-name-emerges",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Ryanair brutally roasts Ferrari after Fred Vasseur’s resignation",
         "source": "Crash.net",
         "time": "2026-12-14T11:37:33Z",
         "url": "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Who will be the next Ferrari F1 team principal? Five options to replace Fred Vasseur",
+        "source": "Crash.net",
+        "time": "2026-12-14T10:52:41Z",
+        "url": "https://www.crash.net/f1/feature/1112377/1/who-will-be-the-next-Ferrari-F1-team-principal-five-options-to-replace-Fred-Vasseur",
         "series": [
           "f1"
         ],
@@ -9748,9 +9713,9 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-14T12:30:36Z",
-    "etag": "W/\"1797251330-zstd\"",
-    "last_modified": "Mon, 14 Dec 2026 12:28:50 GMT"
+    "last_ok": "2026-12-14T13:25:26Z",
+    "etag": "W/\"1797254046-zstd\"",
+    "last_modified": "Mon, 14 Dec 2026 13:14:06 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -10641,12 +10606,13 @@
     ],
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-14T12:30:36Z",
-    "etag": "W/\"01d0bb876fc43175fa46536599b224bc\"",
-    "last_modified": "Mon, 14 Dec 2026 11:53:02 GMT"
+    "etag": null,
+    "last_modified": null,
+    "last_error": "ParseError: mismatched tag: line 93, column 2",
+    "stale_since": "2026-12-14T13:25:26Z"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094187/max-verstappen-mercedes-f1-transfer-revelation-jack-plooij/": "2026-12-13T18:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094188/f1-aston-martin-staff-quit-israeli-drone-manufacturer-concerns/": "2026-12-13T19:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094191/f1-duo-fia-awards-winners-yuki-tsunoda-mohammed-ben-sulayem/": "2026-12-13T20:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094193/f1-news-today-kimi-antonelli-fan-backlash-aston-martin-staff-quit-over-israeli-deal/": "2026-12-14T06:30:00Z",
@@ -10655,9 +10621,21 @@
       "https://www.gpfans.com/en/f1-news/1094221/f1-ferrari-fred-vasseur-team-principal-resign-immediately-replacement/": "2026-12-14T09:28:44Z",
       "https://www.gpfans.com/en/f1-news/1094195/f1-lance-stroll-breaks-silence-esteban-ocon-aston-martin-link/": "2026-12-14T08:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094192/f1-fia-president-chinese-team-12th-claim-byd-growth/": "2026-12-14T10:27:00Z",
-      "https://www.gpfans.com/en/f1-news/1094194/f1-tv-sky-sport-germany-rtl-broadcasters-bidding-exit/": "2026-12-14T11:57:00Z"
+      "https://www.gpfans.com/en/f1-news/1094194/f1-tv-sky-sport-germany-rtl-broadcasters-bidding-exit/": "2026-12-14T11:57:00Z",
+      "https://www.gpfans.com/en/f1-news/1094236/controversial-f1-sponsor-ondas-official-statement-aston-martin-axe/": "2026-12-14T13:04:00Z"
     },
     "items": [
+      {
+        "title": "Controversial F1 sponsor issues statement after Aston Martin axe",
+        "source": "GPFans",
+        "time": "2026-12-14T13:04:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094236/controversial-f1-sponsor-ondas-official-statement-aston-martin-axe/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F1 TV shock as major broadcasters walk away from the sport",
         "source": "GPFans",
@@ -12901,23 +12879,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "New manufacturer plotting first-ever F1 entry in 2029",
-        "source": "GPFans",
-        "time": "2026-11-30T12:57:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093501/new-manufacturer-hankook-tyres-first-f1-entry-2029-bridgestone-pirelli/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-14T12:30:36Z",
-    "etag": "W/\"6b1fe14b-1f24\"",
-    "last_modified": "Mon, 14 Dec 2026 12:30:03 GMT"
+    "last_ok": "2026-12-14T13:25:26Z",
+    "etag": "W/\"6b1fee2f-1f42\"",
+    "last_modified": "Mon, 14 Dec 2026 13:25:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -12990,7 +12957,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "etag": null,
     "last_modified": "Mon, 14 Dec 2026 10:10:53 GMT"
   },
@@ -13032,9 +12999,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 12:30:53 GMT"
+    "last_modified": "Mon, 14 Dec 2026 13:25:40 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -13107,9 +13074,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 12:30:53 GMT"
+    "last_modified": "Mon, 14 Dec 2026 13:25:40 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -13146,9 +13113,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 12:30:54 GMT"
+    "last_modified": "Mon, 14 Dec 2026 13:25:41 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -13177,9 +13144,9 @@
       }
     ],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 12:30:54 GMT"
+    "last_modified": "Mon, 14 Dec 2026 13:25:41 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -13230,9 +13197,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 12:30:55 GMT"
+    "last_modified": "Mon, 14 Dec 2026 13:25:42 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -13497,23 +13464,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Systems, Sim Correlation Current “Biggest Focus” on Ford GT41",
-        "source": "Sportscar365",
-        "time": "2026-11-30T10:50:43Z",
-        "url": "https://sportscar365.com/lemans/wec/rockenfeller-developing-ford-gt41s-systems-the-biggest-focus/",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-14T12:30:36Z",
-    "etag": "W/\"d0c470cb8eb8cb3d37020781d36932ea\"",
-    "last_modified": "Mon, 14 Dec 2026 09:00:52 GMT"
+    "last_ok": "2026-12-14T13:25:26Z",
+    "etag": "W/\"71164b7fce5643ded1d3e6a08c5c809d\"",
+    "last_modified": "Mon, 14 Dec 2026 13:03:45 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -13756,25 +13712,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Porsche Wins Global GTWC Title, Ends Mercedes-AMG’s Streak",
-        "source": "Sportscar365",
-        "time": "2026-11-30T10:54:09Z",
-        "url": "https://sportscar365.com/sro/world-challenge-europe/porsche-ends-mercedes-amgs-seven-year-global-gtwc-title-streak/",
-        "series": [
-          "gtwc-europe",
-          "gtwc-america",
-          "gtwc-australia"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-14T12:30:36Z",
-    "etag": "W/\"d0c470cb8eb8cb3d37020781d36932ea\"",
-    "last_modified": "Mon, 14 Dec 2026 09:00:52 GMT"
+    "last_ok": "2026-12-14T13:25:26Z",
+    "etag": "W/\"71164b7fce5643ded1d3e6a08c5c809d\"",
+    "last_modified": "Mon, 14 Dec 2026 13:03:45 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -14005,7 +13948,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "etag": "\"8d310ae3252e776cb2b5c754733fc97e\"",
     "last_modified": "Mon, 14 Dec 2026 09:30:40 GMT"
   },
@@ -14097,7 +14040,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "etag": "\"8d310ae3252e776cb2b5c754733fc97e\"",
     "last_modified": "Mon, 14 Dec 2026 09:30:40 GMT"
   },
@@ -14116,7 +14059,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-14T12:30:36Z",
+    "last_ok": "2026-12-14T13:25:26Z",
     "etag": null,
     "last_modified": null
   }
