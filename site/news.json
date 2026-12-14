@@ -1,7 +1,21 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13T23:20:08Z",
+  "updated": "2026-12-14T00:48:16Z",
   "items": [
+    {
+      "title": "F2 and F3 confirm new engine supplier for 2027",
+      "source": "Speedcafe",
+      "time": "2026-12-13T23:50:50Z",
+      "url": "https://speedcafe.com/f1-news-2026-formula-2-3-engine-change-supplier-update-2027-oreca-mecachrome-deal-cars-regulations/",
+      "series": [
+        "f1",
+        "f2",
+        "f3"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Colton Herta explains call to do 2027 Indy 500 with Team Penske",
       "source": "Pit Debrief",
@@ -11598,6 +11612,31 @@
       "also": []
     },
     {
+      "title": "GT WORLD CHALLENGE GLOBAL: Porsche crowns title success with victory in Adelaide",
+      "source": "GT World Challenge Asia",
+      "time": "2026-11-30T08:00:00Z",
+      "url": "https://www.gt-world-challenge-asia.com/news/1043/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide",
+      "series": [
+        "gtwc-asia",
+        "gtwc-australia",
+        "gtwc-america"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GT World Challenge Australia",
+          "url": "https://www.gt-world-challenge-australia.com/news/560/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide",
+          "time": "2026-11-30T09:00:00Z"
+        },
+        {
+          "source": "GT World Challenge America",
+          "url": "https://www.gt-world-challenge-america.com/news/1611/porsche-crowns-title-success",
+          "time": "2026-11-30T09:50:00Z"
+        }
+      ]
+    },
+    {
       "title": "Lewis Hamilton explains 'crazy' Ferrari issue at Qatar Grand Prix",
       "source": "GPFans",
       "time": "2026-11-30T07:58:00Z",
@@ -11704,37 +11743,6 @@
       "circuit": "monza",
       "photo": null,
       "also": []
-    },
-    {
-      "title": "GT WORLD CHALLENGE GLOBAL: Porsche crowns title success with victory in Adelaide",
-      "source": "GT World Challenge Europe",
-      "time": "2026-11-30T00:00:00Z",
-      "url": "https://www.gt-world-challenge-europe.com/news/3352/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide",
-      "series": [
-        "gtwc-europe",
-        "gtwc-asia",
-        "gtwc-australia",
-        "gtwc-america"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GT World Challenge Asia",
-          "url": "https://www.gt-world-challenge-asia.com/news/1043/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide",
-          "time": "2026-11-30T08:00:00Z"
-        },
-        {
-          "source": "GT World Challenge Australia",
-          "url": "https://www.gt-world-challenge-australia.com/news/560/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide",
-          "time": "2026-11-30T09:00:00Z"
-        },
-        {
-          "source": "GT World Challenge America",
-          "url": "https://www.gt-world-challenge-america.com/news/1611/porsche-crowns-title-success",
-          "time": "2026-11-30T09:50:00Z"
-        }
-      ]
     }
   ],
   "photos": {}
