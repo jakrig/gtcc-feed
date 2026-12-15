@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15T19:19:13Z",
+  "updated": "2026-12-15T20:22:31Z",
   "items": [
     {
       "title": "Bernie Ecclestone makes bold Ferrari F1 claim amid Fred Vasseur departure",
@@ -33,6 +33,19 @@
       "url": "https://sportscar365.com/imsa/porsche-carrera-cup-na/kleck-returns-to-topp-racing-for-full-time-campaign/",
       "series": [
         "carrera-cup"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Everything you need to know about the 2027 FIA Formula 3 season",
+      "source": "Pit Debrief",
+      "time": "2026-12-15T17:00:00Z",
+      "url": "https://www.pitdebrief.com/post/everything-you-need-to-know-about-the-2027-fia-formula-3-season/",
+      "series": [
+        "f1",
+        "f3"
       ],
       "circuit": null,
       "photo": null,
@@ -183,6 +196,18 @@
       "url": "https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/",
       "series": [
         "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "2027 | F3 | Meet the Grid | DAMS Lucas Oil",
+      "source": "Pit Debrief",
+      "time": "2026-12-15T15:30:00Z",
+      "url": "https://www.pitdebrief.com/post/2027-f3-meet-the-grid-dams-lucas-oil/",
+      "series": [
+        "f3"
       ],
       "circuit": null,
       "photo": null,
@@ -1227,6 +1252,11 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1094243/fred-vasseur-timeline-ferrari-rise-fall-team-principal-resignation/",
           "time": "2026-12-15T08:43:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094287/f1-ferrari-fred-vasseur-replacements-christian-horner-andrea-stella-lewis-hamilton/",
+          "time": "2026-12-15T19:55:00Z"
         }
       ]
     },
@@ -11633,60 +11663,6 @@
           "time": "2026-12-04T17:57:17Z"
         }
       ]
-    },
-    {
-      "title": "Ferrari's Hamilton-Leclerc F1 truce questioned in scathing Italian commentary",
-      "source": "GPFans",
-      "time": "2026-12-01T19:58:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093610/ferrari-f1-lewis-hamilton-charles-leclerc-truce-questioned-italian-media/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "TOCA publishes list of 2027 BTCC TBL holders",
-      "source": "TouringCars.net",
-      "time": "2026-12-01T19:56:12Z",
-      "url": "https://www.touringcars.net/2026/12/toca-publishes-list-of-2027-btcc-tbl-holders",
-      "series": [
-        "btcc"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Varrone & Eastwood Named Corvette GTD Pro Endurance Drivers",
-      "source": "Dailysportscar",
-      "time": "2026-12-01T19:44:59Z",
-      "url": "https://www.dailysportscar.com/2026/12/01/varrone-eastwood-named-corvette-gtd-pro-endurance-drivers.html",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/12/01/corvette-announces-2027-imsa-gtd-pro-endurance-drivers",
-          "time": "2026-12-01T20:00:17Z"
-        }
-      ]
-    },
-    {
-      "title": "Eastwood, Varrone Complete Pratt Miller Lineups for Enduros",
-      "source": "Sportscar365",
-      "time": "2026-12-01T19:32:46Z",
-      "url": "https://sportscar365.com/imsa/iwsc/eastwood-varrone-complete-pratt-miller-lineups-for-enduros/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
