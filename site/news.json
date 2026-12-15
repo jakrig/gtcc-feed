@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15T02:28:15Z",
+  "updated": "2026-12-15T03:26:48Z",
   "items": [
     {
       "title": "PODCAST: The Golden Credit Awards",
@@ -100,18 +100,6 @@
       "url": "https://www.gpfans.com/en/f1-news/1094235/f1-christian-horner-ferrari-fred-vasseur-resignation-shock-replacement/",
       "series": [
         "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "IDEC Sport Recruits Lomko, Pradel, Quintarelli",
-      "source": "Sportscar365",
-      "time": "2026-12-14T19:52:58Z",
-      "url": "https://sportscar365.com/lemans/elms/idec-sport-recruits-lomko-pradel-quintarelli/",
-      "series": [
-        "elms"
       ],
       "circuit": null,
       "photo": null,
@@ -323,6 +311,18 @@
       ]
     },
     {
+      "title": "Tom Fleming wins 2026 FIA Action of the Year award for WEC Imola overtake",
+      "source": "Pit Debrief",
+      "time": "2026-12-14T13:00:00Z",
+      "url": "https://www.pitdebrief.com/post/tom-fleming-wins-2026-fia-action-of-the-year-award-for-wec-imola-overtake/",
+      "series": [
+        "wec"
+      ],
+      "circuit": "imola",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "JTR Confirms Two Full-Season Porsche GT4 Entries",
       "source": "Sportscar365",
       "time": "2026-12-14T12:45:46Z",
@@ -516,6 +516,24 @@
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/feature/1112377/1/who-will-be-the-next-Ferrari-F1-team-principal-five-options-to-replace-Fred-Vasseur",
           "time": "2026-12-14T10:52:41Z"
+        }
+      ]
+    },
+    {
+      "title": "Pradel, Quintarelli and Lomko join IDEC Sport for 2027 ELMS campaign",
+      "source": "Pit Debrief",
+      "time": "2026-12-14T09:10:00Z",
+      "url": "https://www.pitdebrief.com/post/pradel-quintarelli-and-lomko-join-idec-sport-for-2027-elms-campaign/",
+      "series": [
+        "elms"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/lemans/elms/idec-sport-recruits-lomko-pradel-quintarelli/",
+          "time": "2026-12-14T19:52:58Z"
         }
       ]
     },
