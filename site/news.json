@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15T20:22:31Z",
+  "updated": "2026-12-15T21:21:50Z",
   "items": [
+    {
+      "title": "Fred Vasseur Ferrari exit details emerge as F1 insider says Maranello left stunned",
+      "source": "GPFans",
+      "time": "2026-12-15T20:44:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094296/fred-vasseur-ferrari-exit-details-emerge-f1-insider-maranello-left-stunned/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Dunne and Tsolov among those honoured at the 2026 F2 Prize Giving Ceremony",
+      "source": "Pit Debrief",
+      "time": "2026-12-15T20:24:57Z",
+      "url": "https://www.pitdebrief.com/post/dunne-and-tsolov-among-those-honoured-at-the-2026-f2-prize-giving-ceremony/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Bernie Ecclestone makes bold Ferrari F1 claim amid Fred Vasseur departure",
       "source": "Motorsport Week",
@@ -9578,19 +9602,6 @@
       ]
     },
     {
-      "title": "F1 drivers discuss Verstappen joining the 2027 Rolex 24 at Daytona",
-      "source": "Pit Debrief",
-      "time": "2026-12-04T01:08:11Z",
-      "url": "https://www.pitdebrief.com/post/f1-drivers-discuss-verstappen-joining-the-2027-rolex-24-at-daytona-grid/",
-      "series": [
-        "f1",
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "TDS Rebrands; Shopify Rebellion by TDS Set for Dual Series Effort",
       "source": "Sportscar365",
       "time": "2026-12-03T23:54:10Z",
@@ -10896,6 +10907,18 @@
       "also": []
     },
     {
+      "title": "Verstappen Explains Reasons Behind Rolex 24 Debut",
+      "source": "Sportscar365",
+      "time": "2026-12-02T15:56:12Z",
+      "url": "https://sportscar365.com/videos/verstappen-on-decision-to-make-rolex-24-debut/",
+      "series": [
+        "imsa"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Max Verstappen in major US move as key Red Bull relationship ends - F1 News Today",
       "source": "GPFans",
       "time": "2026-12-02T15:31:00Z",
@@ -10932,6 +10955,25 @@
       "also": []
     },
     {
+      "title": "Verstappen To Race Daytona 24H In 2027",
+      "source": "Dailysportscar",
+      "time": "2026-12-02T15:11:14Z",
+      "url": "https://www.dailysportscar.com/2026/12/02/verstappen-to-race-daytona-24h-in-2027.html",
+      "series": [
+        "imsa",
+        "f1"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/f1-drivers-discuss-verstappen-joining-the-2027-rolex-24-at-daytona-grid/",
+          "time": "2026-12-04T01:08:11Z"
+        }
+      ]
+    },
+    {
       "title": "Mercedes-AMG Confirms Six-Car Daytona 24H Fleet",
       "source": "Dailysportscar",
       "time": "2026-12-02T15:10:39Z",
@@ -10941,13 +10983,7 @@
       ],
       "circuit": "daytona",
       "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/mercedes-amg-confirms-six-car-line-up-for-2027-rolex-24-at-daytona/",
-          "time": "2026-12-02T16:16:13Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "Max Verstappen confirmed for 2027 Rolex 24 at Daytona alongside Juncadella and Gounon",
@@ -10965,6 +11001,50 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093696/f1-max-verstappen-daytona-24-hours-dani-juncadella-jules-gounono-team-mates/",
           "time": "2026-12-02T16:29:00Z"
+        },
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/04/poll-are-you-more-likely-to-follow-the-rolex-24-at-daytona-now-that-max-verstappen-is-in-the-field-",
+          "time": "2026-12-04T17:57:17Z"
+        }
+      ]
+    },
+    {
+      "title": "Verstappen to Contest Rolex 24 in Mercedes-AMG",
+      "source": "Sportscar365",
+      "time": "2026-12-02T14:59:52Z",
+      "url": "https://sportscar365.com/imsa/iwsc/verstappen-to-contest-rolex-24-in-mercedes-amg/",
+      "series": [
+        "imsa",
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111773/1/max-verstappen-make-rolex-24-hours-daytona-debut-january",
+          "time": "2026-12-02T15:28:57Z"
+        },
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/02/max-verstappen-set-for-rolex-24-debut-with-mercedes-gt3",
+          "time": "2026-12-02T15:38:22Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/mercedes-amg-confirms-six-car-line-up-for-2027-rolex-24-at-daytona/",
+          "time": "2026-12-02T16:16:13Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/02/max-verstappen-to-race-in-rolex-24-in-daytona/",
+          "time": "2026-12-02T16:45:00Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-max-verstappen-daytona-entry-confirmation-24-hours-who-when-mercedes-2027-debut/",
+          "time": "2026-12-02T19:13:44Z"
         }
       ]
     },
@@ -11561,108 +11641,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "ELMS moves 2027 4 Hours of Le Castellet to Saturday sunset slot",
-      "source": "Pit Debrief",
-      "time": "2026-12-01T21:18:00Z",
-      "url": "https://www.pitdebrief.com/post/elms-moves-2027-4-hours-of-le-castellet-to-saturday-sunset-slot/",
-      "series": [
-        "elms"
-      ],
-      "circuit": "paul-ricard",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Riley Technologies retains Slade Stewart and Andy Lee for 2027 GTWC America campaign",
-      "source": "Pit Debrief",
-      "time": "2026-12-01T21:07:00Z",
-      "url": "https://www.pitdebrief.com/post/riley-technologies-retains-slade-stewart-and-andy-lee-for-2027-gtwc-america-campaign/",
-      "series": [
-        "gtwc-america"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Wolff reflects on Russell and Antonelli’s intra-team battle and Mercedes’ team orders at the 2026 F1 Qatar GP",
-      "source": "Pit Debrief",
-      "time": "2026-12-01T21:00:00Z",
-      "url": "https://www.pitdebrief.com/post/wolff-reflects-on-russell-and-antonellis-intra-team-battle-and-mercedes-team-orders-at-the-2026-f1-qatar-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Why Lance Stroll's unwanted F1 record is not what it seems",
-      "source": "GPFans",
-      "time": "2026-12-01T20:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093638/lance-stroll-unwanted-f1-record-most-dnfs-single-season-not-what-it-seems/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Verstappen reportedly set for 2027 Rolex 24 at Daytona debut",
-      "source": "Pit Debrief",
-      "time": "2026-12-01T20:35:00Z",
-      "url": "https://www.pitdebrief.com/post/verstappen-reportedly-set-for-2027-rolex-24-at-daytona-debut/",
-      "series": [
-        "f1",
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": [
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/imsa/iwsc/verstappen-to-contest-rolex-24-in-mercedes-amg/",
-          "time": "2026-12-02T14:59:52Z"
-        },
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/12/02/verstappen-to-race-daytona-24h-in-2027.html",
-          "time": "2026-12-02T15:11:14Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1111773/1/max-verstappen-make-rolex-24-hours-daytona-debut-january",
-          "time": "2026-12-02T15:28:57Z"
-        },
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/12/02/max-verstappen-set-for-rolex-24-debut-with-mercedes-gt3",
-          "time": "2026-12-02T15:38:22Z"
-        },
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/videos/verstappen-on-decision-to-make-rolex-24-debut/",
-          "time": "2026-12-02T15:56:12Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/02/max-verstappen-to-race-in-rolex-24-in-daytona/",
-          "time": "2026-12-02T16:45:00Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-max-verstappen-daytona-entry-confirmation-24-hours-who-when-mercedes-2027-debut/",
-          "time": "2026-12-02T19:13:44Z"
-        },
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/12/04/poll-are-you-more-likely-to-follow-the-rolex-24-at-daytona-now-that-max-verstappen-is-in-the-field-",
-          "time": "2026-12-04T17:57:17Z"
-        }
-      ]
     }
   ],
   "photos": {}
