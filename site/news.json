@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15T23:21:27Z",
+  "updated": "2026-12-16T00:37:22Z",
   "items": [
+    {
+      "title": "Ferrari drivers break silence on Vasseur departure",
+      "source": "Speedcafe",
+      "time": "2026-12-15T23:50:13Z",
+      "url": "https://speedcafe.com/f1-news-2026-fred-vasseur-departure-ferrari-driver-comments-latest-lewis-hamilton-charles-leclerc-tribute/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Campbell, Barker Confirmed In Mustang GT3s For 2027 Bathurst 12 Hour",
+      "source": "Dailysportscar",
+      "time": "2026-12-15T23:46:10Z",
+      "url": "https://www.dailysportscar.com/2026/12/16/campbell-barker-confirmed-in-mustang-gt3s-for-2027-bathurst-12-hour.html",
+      "series": [
+        "igtc"
+      ],
+      "circuit": "bathurst",
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Campbell, Barker in Triple Eight, Grove Bathurst 12H Lineups",
       "source": "Sportscar365",
@@ -1053,6 +1077,11 @@
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/12/15/first-lewis-hamilton-reaction-after-fred-vasseur-ferrari-exit/",
           "time": "2026-12-15T14:41:36Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/fred-vasseur-ferrari-exit-hamilton-leclerc/",
+          "time": "2026-12-16T00:22:36Z"
         }
       ]
     },
@@ -9949,6 +9978,19 @@
       ]
     },
     {
+      "title": "Antonelli targets Nürburgring partnership with Verstappen as Wolff gives green light",
+      "source": "Pit Debrief",
+      "time": "2026-12-03T16:45:00Z",
+      "url": "https://www.pitdebrief.com/post/antonelli-targets-nurburgring-partnership-with-verstappen-as-wolff-gives-green-light/",
+      "series": [
+        "f1",
+        "nls"
+      ],
+      "circuit": "nurburgring",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Antonelli looking at the Nordschleife while other F1 drivers look to follow Verstappen’s Daytona lead",
       "source": "RACER",
       "time": "2026-12-03T16:43:06Z",
@@ -11642,49 +11684,6 @@
           "source": "British GT",
           "url": "https://www.britishgt.com/news/1297/gt4-contender-collins-selected-for-bmw-m-racing-academy",
           "time": "2026-12-04T12:00:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Alpine F1 prospect set to contest Formula Regional Oceania",
-      "source": "Speedcafe",
-      "time": "2026-12-02T00:17:51Z",
-      "url": "https://speedcafe.com/motorsport-news-2027-toyota-formula-regional-oceania-trophy-alpine-f1-junior-keanu-al-azhari-hitech-details/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "On This Day: Champion Rosberg shocks Formula 1 by announcing retirement | Brief",
-      "source": "RaceFans",
-      "time": "2026-12-02T00:01:00Z",
-      "url": "https://www.racefans.net/2026/12/02/on-this-day-nico-rosberg-announces-retirement/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Antonelli given green light for Verstappen team-up",
-      "source": "Speedcafe",
-      "time": "2026-12-01T23:28:55Z",
-      "url": "https://speedcafe.com/f1-news-2026-kimi-antonelli-max-verstappen-nurburgring-nordschleife-team-up-teammates-mercedes-red-bull/",
-      "series": [
-        "f1",
-        "nls"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/antonelli-targets-nurburgring-partnership-with-verstappen-as-wolff-gives-green-light/",
-          "time": "2026-12-03T16:45:00Z"
         }
       ]
     }
