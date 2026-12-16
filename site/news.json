@@ -1,7 +1,56 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16T12:22:38Z",
+  "updated": "2026-12-16T13:18:42Z",
   "items": [
+    {
+      "title": "Quinn “Absolutely Gutted” by Peugeot Exit; “Turning Page” in IMSA",
+      "source": "Sportscar365",
+      "time": "2026-12-16T13:00:05Z",
+      "url": "https://sportscar365.com/lemans/wec/quinn-absolutely-gutted-by-peugeot-exit-turning-page-in-imsa/",
+      "series": [
+        "wec",
+        "imsa"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Max Verstappen is already back testing at an F1 track",
+      "source": "GPFans",
+      "time": "2026-12-16T12:58:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094323/f1-max-verstappen-red-bull-dani-juncadella-mercedes-portimao-2026/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Mekies: Hadjar’s 2026 F1 campaign “well beyond our expectations”",
+      "source": "Pit Debrief",
+      "time": "2026-12-16T12:30:00Z",
+      "url": "https://www.pitdebrief.com/post/mekies-hadjars-2026-f1-campaign-well-beyond-our-expectations/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "A 12th team in F1? Here’s how the FIA boss thinks it should happen",
+      "source": "Crash.net",
+      "time": "2026-12-16T12:30:00Z",
+      "url": "https://www.crash.net/f1/news/1112414/1/12th-team-f1-heres-how-fia-boss-thinks-it-should-happen",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Unconventional Racing Remains With ORECA For 2028 LMP2",
       "source": "Dailysportscar",
@@ -9,11 +58,18 @@
       "url": "https://www.dailysportscar.com/2026/12/16/unconventional-racing-remains-with-oreca-for-2028-lmp2.html",
       "series": [
         "elms",
-        "asian-lms"
+        "asian-lms",
+        "imsa"
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/lemans/elms/unconventional-racing-to-continue-with-oreca-for-2028/",
+          "time": "2026-12-16T12:29:17Z"
+        }
+      ]
     },
     {
       "title": "Jack Doohan delivers confident prediction over F1 future",
@@ -11747,66 +11803,6 @@
           "time": "2026-12-05T13:04:49Z"
         }
       ]
-    },
-    {
-      "title": "10 years of F2: Marco Codello, director of operations",
-      "source": "Feeder Series",
-      "time": "2026-12-02T13:13:00Z",
-      "url": "https://feederseries.net/2026/12/02/10-years-of-f2-marco-codello-director-of-operations/",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Drugovich and Zhou to drive for Cadillac in post-season testing | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-12-02T13:12:53Z",
-      "url": "https://www.racefans.net/2026/12/02/drugovich-and-zhou-to-drive-for-cadillac-in-post-season-testing/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lewis Hamilton demands F1 circuit makes huge changes 'or we don't race'",
-      "source": "GPFans",
-      "time": "2026-12-02T12:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093651/lewis-hamilton-demands-f1-host-make-changes-qatar-grand-prix/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Fernando Alonso to miss media day in Abu Dhabi",
-      "source": "Motorsport Week",
-      "time": "2026-12-02T12:30:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/02/fernando-alonso-to-miss-media-day-in-abu-dhabi/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "The Lewis Hamilton Mercedes F1 record Kimi Antonelli can match at Abu Dhabi GP",
-      "source": "Crash.net",
-      "time": "2026-12-02T12:26:35Z",
-      "url": "https://www.crash.net/f1/news/1111782/1/lewis-hamilton-mercedes-f1-record-kimi-antonelli-can-match-abu-dhabi-gp",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
