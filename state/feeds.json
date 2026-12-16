@@ -2,7 +2,6 @@
   "sportscar365": {
     "first_seen": {
       "https://sportscar365.com/imsa/porsche-carrera-cup-na/kleck-returns-to-topp-racing-for-full-time-campaign/": "2026-12-15T17:11:57Z",
-      "https://sportscar365.com/imsa/gurney-among-latest-batch-of-sebring-class-of-75/": "2026-12-15T16:42:01Z",
       "https://sportscar365.com/sro/igtc/campbell-barker-complete-triple-eight-grove-bathurst-lineups/": "2026-12-15T22:00:32Z",
       "https://sportscar365.com/sro/world-challenge-america/watch-beyond-the-machine-a-desder-motorsport-film/": "2026-12-16T05:01:53Z",
       "https://sportscar365.com/sro/igtc/jmr-firms-up-two-car-bathurst-12h-corvette-entry/": "2026-12-16T08:00:10Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/lemans/elms/forestier-racing-by-panis-partners-with-clx-motorsport/": "2026-12-16T10:56:11Z",
       "https://sportscar365.com/other-series/creventic/creventic-to-revive-historic-coppa-florio-race-in-2027/": "2026-12-16T11:19:30Z",
       "https://sportscar365.com/lemans/wec/quinn-absolutely-gutted-by-peugeot-exit-turning-page-in-imsa/": "2026-12-16T13:00:05Z",
-      "https://sportscar365.com/lemans/elms/unconventional-racing-to-continue-with-oreca-for-2028/": "2026-12-16T12:29:17Z"
+      "https://sportscar365.com/lemans/elms/unconventional-racing-to-continue-with-oreca-for-2028/": "2026-12-16T12:29:17Z",
+      "https://sportscar365.com/imsa/porsche-carrera-cup-na/talkie-reunites-with-aci-for-full-time-pro-am-effort/": "2026-12-16T16:13:46Z"
     },
     "items": [
+      {
+        "title": "Talkie Reunites with ACI for Full-Time Pro-Am Effort",
+        "source": "Sportscar365",
+        "time": "2026-12-16T16:13:46Z",
+        "url": "https://sportscar365.com/imsa/porsche-carrera-cup-na/talkie-reunites-with-aci-for-full-time-pro-am-effort/",
+        "series": [
+          "carrera-cup"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Quinn “Gutted” by Peugeot Exit; “Turning the Page” in IMSA",
         "source": "Sportscar365",
@@ -1155,56 +1166,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "TR3 Switches to Lamborghini Temerario GT3s, Adds Pro Entry",
-        "source": "Sportscar365",
-        "time": "2026-12-02T17:00:15Z",
-        "url": "https://sportscar365.com/sro/world-challenge-america/tr3-switches-to-lamborghini-temerario-gt3s-adds-pro-entry/",
-        "series": [
-          "gtwc-america"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Verstappen Explains Reasons Behind Rolex 24 Debut",
-        "source": "Sportscar365",
-        "time": "2026-12-02T15:56:12Z",
-        "url": "https://sportscar365.com/videos/verstappen-on-decision-to-make-rolex-24-debut/",
-        "series": [
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Six Mercedes-AMG Entries Confirmed for Rolex 24",
-        "source": "Sportscar365",
-        "time": "2026-12-02T15:14:38Z",
-        "url": "https://sportscar365.com/imsa/iwsc/six-mercedes-amg-entries-confirmed-for-rolex-24/",
-        "series": [
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Verstappen to Contest Rolex 24 in Mercedes-AMG",
-        "source": "Sportscar365",
-        "time": "2026-12-02T14:59:52Z",
-        "url": "https://sportscar365.com/imsa/iwsc/verstappen-to-contest-rolex-24-in-mercedes-amg/",
-        "series": [
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"02a6e10bb42ed2f3bf6eff2d320c3879\"",
-    "last_modified": "Wed, 16 Dec 2026 14:07:03 GMT"
+    "etag": "W/\"4c927c8cd39656a7c8ab8a46ca53ced8\"",
+    "last_modified": "Wed, 16 Dec 2026 16:44:31 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2166,7 +2133,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2197,14 +2164,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "rules": "046337ec7127b475",
     "etag": "\"1b2248ae4be7e96b55734eebe7c5a8dc\"",
     "last_modified": "Sun, 13 Dec 2026 21:06:01 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/15/indycar-announces-race-broadcast-start-times-for-2027-season/": "2026-12-15T19:47:11Z",
       "https://www.motorsportweek.com/2026/12/16/lancia-returns-to-the-wrc-big-league-in-2027/": "2026-12-16T05:43:40Z",
       "https://www.motorsportweek.com/2026/12/16/charles-leclerc-fred-vasseur-statement/": "2026-12-16T11:00:00Z",
       "https://www.motorsportweek.com/2026/12/16/red-bull-new-racing-structure/": "2026-12-16T10:15:00Z",
@@ -2213,9 +2179,21 @@
       "https://www.motorsportweek.com/2026/12/16/ferrari-team-principals-history-from-jean-todt-to-fred-vasseur-and-who-could-be-next/": "2026-12-16T13:49:09Z",
       "https://www.motorsportweek.com/2026/12/16/m-sport-banks-on-youth-and-experience-for-2027-wrc-campaign/": "2026-12-16T13:33:35Z",
       "https://www.motorsportweek.com/2026/12/16/f2-champion-alex-dunne-makes-move-to-indycar/": "2026-12-16T15:07:57Z",
-      "https://www.motorsportweek.com/2026/12/16/toto-wolff-kimi-antonelli-world-champion/": "2026-12-16T15:00:00Z"
+      "https://www.motorsportweek.com/2026/12/16/toto-wolff-kimi-antonelli-world-champion/": "2026-12-16T15:00:00Z",
+      "https://www.motorsportweek.com/2026/12/16/lewis-hamilton-christian-horner-ferrari-rumour/": "2026-12-16T17:00:00Z"
     },
     "items": [
+      {
+        "title": "Ex-F1 star makes bombshell Lewis Hamilton claim amid Christian Horner Ferrari rumours",
+        "source": "Motorsport Week",
+        "time": "2026-12-16T17:00:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/16/lewis-hamilton-christian-horner-ferrari-rumour/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F2 champion Alex Dunne makes move to IndyCar",
         "source": "Motorsport Week",
@@ -3923,40 +3901,17 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Max Verstappen to race in Rolex 24 in Daytona",
-        "source": "Motorsport Week",
-        "time": "2026-12-02T16:45:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/02/max-verstappen-to-race-in-rolex-24-in-daytona/",
-        "series": [
-          "imsa"
-        ],
-        "circuit": "daytona",
-        "photo": null
-      },
-      {
-        "title": "FIA review F1 start procedures after dangerous marshal incident in Qatar",
-        "source": "Motorsport Week",
-        "time": "2026-12-02T16:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/02/fia-review-f1-start-procedures-after-dangerous-marshal-incident-qatar/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"ada1662f820f31a5ee41eb992d1b9c14\"",
-    "last_modified": "Wed, 16 Dec 2026 15:08:25 GMT"
+    "etag": "\"d9ec5ab7978d70abf3996d58f721b5cd\"",
+    "last_modified": "Wed, 16 Dec 2026 17:00:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
       "https://www.dailysportscar.com/2026/12/15/with-a-corvette-factory-deal-signed-jonny-edgar-is-ready-to-step-up.html": "2026-12-15T10:37:44Z",
       "https://www.dailysportscar.com/2026/12/15/boutsen-vds-exits-gtwc-europe.html": "2026-12-15T11:25:17Z",
-      "https://www.dailysportscar.com/2026/12/15/ogaard-joins-selected-car-racing-for-spa-24h.html": "2026-12-15T08:24:57Z",
       "https://www.dailysportscar.com/2026/12/15/viessmann-sports-group-named-strategic-shareholder-of-united-autosports.html": "2026-12-15T13:14:37Z",
       "https://www.dailysportscar.com/2026/12/15/honda-announces-2027-gt500-drivers.html": "2026-12-15T09:40:30Z",
       "https://www.dailysportscar.com/2026/12/15/double-header-format-confirmed-for-24h-nurburgring-prologue.html": "2026-12-15T13:28:56Z",
@@ -3965,9 +3920,21 @@
       "https://www.dailysportscar.com/2026/12/16/jmr-confirms-unchanged-crew-for-bathurst-12h.html": "2026-12-16T09:57:22Z",
       "https://www.dailysportscar.com/2026/12/16/unconventional-racing-remains-with-oreca-for-2028-lmp2.html": "2026-12-16T12:02:14Z",
       "https://www.dailysportscar.com/2026/12/16/le-mans-classic-reverts-to-biennial-format.html": "2026-12-16T08:28:40Z",
-      "https://www.dailysportscar.com/2026/12/16/2026-dsc-awards-amateur-driver-of-the-year.html": "2026-12-16T13:42:39Z"
+      "https://www.dailysportscar.com/2026/12/16/2026-dsc-awards-amateur-driver-of-the-year.html": "2026-12-16T13:42:39Z",
+      "https://www.dailysportscar.com/2026/12/16/2026-goodbyes-ferraris-499p.html": "2026-12-16T17:08:38Z"
     },
     "items": [
+      {
+        "title": "2026 Goodbyes… Ferrari’s 499P",
+        "source": "Dailysportscar",
+        "time": "2026-12-16T17:08:38Z",
+        "url": "https://www.dailysportscar.com/2026/12/16/2026-goodbyes-ferraris-499p.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026 DSC Awards: Amateur Driver Of The Year",
         "source": "Dailysportscar",
@@ -4877,34 +4844,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Verstappen To Race Daytona 24H In 2027",
-        "source": "Dailysportscar",
-        "time": "2026-12-02T15:11:14Z",
-        "url": "https://www.dailysportscar.com/2026/12/02/verstappen-to-race-daytona-24h-in-2027.html",
-        "series": [
-          "imsa"
-        ],
-        "circuit": "daytona",
-        "photo": null
-      },
-      {
-        "title": "Mercedes-AMG Confirms Six-Car Daytona 24H Fleet",
-        "source": "Dailysportscar",
-        "time": "2026-12-02T15:10:39Z",
-        "url": "https://www.dailysportscar.com/2026/12/02/mercedes-amg-confirms-six-car-daytona-24h-fleet.html",
-        "series": [
-          "imsa"
-        ],
-        "circuit": "daytona",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"9ccb5e8ec80172c803569eea68e46fb7\"",
-    "last_modified": "Wed, 16 Dec 2026 13:42:39 GMT"
+    "etag": "\"edd374cb24ecc236be14d1a7e6e9ad22\"",
+    "last_modified": "Wed, 16 Dec 2026 17:08:38 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -5728,7 +5673,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"091dd0a3f6e60fc3aac87534551ea221-gzip\"",
     "last_modified": null
@@ -5847,10 +5792,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 16:17:34 GMT"
+    "last_modified": "Wed, 16 Dec 2026 17:17:59 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5889,10 +5834,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 16:18:32 GMT"
+    "last_modified": "Wed, 16 Dec 2026 17:18:27 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5908,7 +5853,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5927,7 +5872,7 @@
       "https://www.touringcars.net/2026/12/girolami-and-trappa-give-hyundai-race-wins-whilst-pernia-secures-the-title": "2026-12-06T22:37:28Z"
     },
     "items": [],
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -7620,7 +7565,9 @@
     "last_ok": "2026-12-16T16:18:29Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"8616dd0015de05979675b1f86f4acd05\"",
-    "last_modified": "Wed, 16 Dec 2026 16:00:00 GMT"
+    "last_modified": "Wed, 16 Dec 2026 16:00:00 GMT",
+    "last_error": "TimeoutError: The read operation timed out",
+    "stale_since": "2026-12-16T17:18:23Z"
   },
   "feederseries": {
     "first_seen": {
@@ -7794,10 +7741,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 14:22:04 GMT"
+    "last_modified": "Wed, 16 Dec 2026 14:21:59 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -8095,7 +8042,9 @@
     "last_ok": "2026-12-16T16:18:29Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"3379220e2deab2998847e5d0ef547556\"",
-    "last_modified": "Wed, 16 Dec 2026 15:36:01 GMT"
+    "last_modified": "Wed, 16 Dec 2026 15:36:01 GMT",
+    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "stale_since": "2026-12-16T17:18:23Z"
   },
   "crash-btcc": {
     "first_seen": {
@@ -8152,17 +8101,15 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-16T16:18:29Z",
-    "etag": "W/\"1797437840-zstd\"",
-    "last_modified": "Wed, 16 Dec 2026 16:17:20 GMT"
+    "last_ok": "2026-12-16T17:18:23Z",
+    "etag": "W/\"1797440150-zstd\"",
+    "last_modified": "Wed, 16 Dec 2026 16:55:50 GMT"
   },
   "crash-f1": {
     "first_seen": {
-      "https://www.crash.net/f1/news/1112283/1/lewis-hamilton-hits-back-after-elon-musk-criticism-im-going-keep-speaking": "2026-12-08T17:10:00Z",
       "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m": "2026-12-09T08:21:00Z",
       "https://www.crash.net/f1/news/1112289/1/damon-hill-changes-stance-max-verstappen-abu-dhabi-win-verdict": "2026-12-09T09:07:32Z",
       "https://www.crash.net/f1/news/1112309/1/f1s-v8-return-2030-confirmed-key-framework-details-emerge": "2026-12-10T11:27:18Z",
-      "https://www.crash.net/f1/news/1112310/1/oscar-piastri-demanded-mclaren-get-me-front-lando-norris-unheard-abu-dhabi-radio": "2026-12-10T12:30:00Z",
       "https://www.crash.net/f1/news/1112318/1/f1-veteran-reveals-when-he-will-retire-my-last-contract": "2026-12-10T13:35:43Z",
       "https://www.crash.net/f1/news/1112313/1/will-buxton-compares-lando-norris-penalty-incident-lewis-hamilton-max-verstappen": "2026-12-10T15:00:00Z",
       "https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027": "2026-12-10T16:31:25Z",
@@ -8207,9 +8154,33 @@
       "https://www.crash.net/f1/news/1112414/1/12th-team-f1-heres-how-fia-boss-thinks-it-should-happen": "2026-12-16T12:30:00Z",
       "https://www.crash.net/f1/news/1112415/1/toto-wolff-first-believed-kimi-antonelli-would-be-f1-world-champion-2018": "2026-12-16T13:30:00Z",
       "https://www.crash.net/f1/news/1112418/1/david-coulthard-defends-fred-vasseur-after-unfair-ferrari-treatment": "2026-12-16T15:15:00Z",
-      "https://www.crash.net/f1/news/1112420/1/f2-champion-confirms-next-career-move-major-signing": "2026-12-16T16:00:00Z"
+      "https://www.crash.net/f1/news/1112420/1/f2-champion-confirms-next-career-move-major-signing": "2026-12-16T16:00:00Z",
+      "https://www.crash.net/f1/news/1112422/1/mclarens-2027-f1-car-sells-millions-turning-wheel": "2026-12-16T16:30:00Z",
+      "https://www.crash.net/f1/news/1112421/1/ralf-schumacher-makes-wild-claim-about-lewis-hamiltons-preferred-next-ferrari": "2026-12-16T16:19:54Z"
     },
     "items": [
+      {
+        "title": "McLaren’s 2027 F1 car sells for millions before turning a wheel",
+        "source": "Crash.net",
+        "time": "2026-12-16T16:30:00Z",
+        "url": "https://www.crash.net/f1/news/1112422/1/mclarens-2027-f1-car-sells-millions-turning-wheel",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Ralf Schumacher makes wild claim about Lewis Hamilton’s preferred next Ferrari boss",
+        "source": "Crash.net",
+        "time": "2026-12-16T16:19:54Z",
+        "url": "https://www.crash.net/f1/news/1112421/1/ralf-schumacher-makes-wild-claim-about-lewis-hamiltons-preferred-next-ferrari",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F2 champion confirms next career move with major signing",
         "source": "Crash.net",
@@ -9843,9 +9814,9 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-16T16:18:29Z",
-    "etag": "W/\"1797437796-zstd\"",
-    "last_modified": "Wed, 16 Dec 2026 16:16:36 GMT"
+    "last_ok": "2026-12-16T17:18:23Z",
+    "etag": "W/\"1797440150-zstd\"",
+    "last_modified": "Wed, 16 Dec 2026 16:55:50 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -10748,11 +10719,12 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-16T16:18:29Z",
     "etag": "W/\"c0942dd25d2fea118fce9169b7da04c8\"",
-    "last_modified": "Wed, 16 Dec 2026 15:22:23 GMT"
+    "last_modified": "Wed, 16 Dec 2026 15:22:23 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-16T17:18:23Z"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094296/fred-vasseur-ferrari-exit-details-emerge-f1-insider-maranello-left-stunned/": "2026-12-15T20:44:00Z",
       "https://www.gpfans.com/en/f1-news/1094295/f1-star-sergio-perez-max-verstappen-red-bull-title-favourites-2027/": "2026-12-15T21:28:00Z",
       "https://www.gpfans.com/en/f1-news/1094285/charles-leclerc-breaks-silence-fred-vasseur-ferrari-f1-exit/": "2026-12-16T07:14:00Z",
       "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/": "2026-12-16T06:28:00Z",
@@ -10761,9 +10733,21 @@
       "https://www.gpfans.com/en/f1-news/1094276/ferrari-boss-john-elkann-demand-employees-message-fred-vasseur-shock-exit/": "2026-12-16T09:55:00Z",
       "https://www.gpfans.com/en/f1-news/1094294/f1-ferrari-team-principal-fred-vasseur-30-years-lewis-hamilton-charles-leclerc-decision/": "2026-12-16T11:28:00Z",
       "https://www.gpfans.com/en/f1-news/1094323/f1-max-verstappen-red-bull-dani-juncadella-mercedes-portimao-2026/": "2026-12-16T12:58:00Z",
-      "https://www.gpfans.com/en/f1-news/1094293/f1-first-2027-car-launch-announced-williams-london/": "2026-12-16T14:54:00Z"
+      "https://www.gpfans.com/en/f1-news/1094293/f1-first-2027-car-launch-announced-williams-london/": "2026-12-16T14:54:00Z",
+      "https://www.gpfans.com/en/f1-news/1094265/honda-f1-chief-reveals-fernando-alonso-thoughts-tough-first-aston-martin-season/": "2026-12-16T16:27:00Z"
     },
     "items": [
+      {
+        "title": "Honda F1 chief reveals Fernando Alonso thoughts after tough first Aston Martin season",
+        "source": "GPFans",
+        "time": "2026-12-16T16:27:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094265/honda-f1-chief-reveals-fernando-alonso-thoughts-tough-first-aston-martin-season/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Lewis Hamilton statement issued as Horner Ferrari message revealed - F1 News Today",
         "source": "GPFans",
@@ -13084,23 +13068,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Max Verstappen's team-mates confirmed for Daytona 24 Hours",
-        "source": "GPFans",
-        "time": "2026-12-02T16:29:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093696/f1-max-verstappen-daytona-24-hours-dani-juncadella-jules-gounono-team-mates/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "daytona",
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-16T16:18:29Z",
-    "etag": "W/\"6b22b9bb-1e97\"",
-    "last_modified": "Wed, 16 Dec 2026 16:18:03 GMT"
+    "last_ok": "2026-12-16T17:18:23Z",
+    "etag": "W/\"6b22c807-1e9c\"",
+    "last_modified": "Wed, 16 Dec 2026 17:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -13162,9 +13135,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:10:52 GMT"
+    "last_modified": "Mon, 14 Dec 2026 10:10:53 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -13193,13 +13166,12 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 16:18:43 GMT"
+    "last_modified": "Wed, 16 Dec 2026 17:19:33 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
-      "https://www.gt-world-challenge-america.com/news/1606/why-pirelli": "2026-11-20T12:00:00Z",
       "https://www.gt-world-challenge-america.com/news/1609/texas-8-hour-2027-tickets": "2026-11-24T20:00:00Z",
       "https://www.gt-world-challenge-america.com/news/1610/favorite-moments-from-2026": "2026-11-26T14:30:00Z",
       "https://www.gt-world-challenge-america.com/news/1611/porsche-crowns-title-success": "2026-11-30T09:50:00Z",
@@ -13208,7 +13180,8 @@
       "https://www.gt-world-challenge-america.com/news/1614/road-atlanta-tickets-2027": "2026-12-04T15:15:00Z",
       "https://www.gt-world-challenge-america.com/news/1615/kw-suspension": "2026-12-10T14:00:00Z",
       "https://www.gt-world-challenge-america.com/news/1616/sro-motorsports-group-awards": "2026-12-13T13:48:00Z",
-      "https://www.gt-world-challenge-america.com/news/1618/sro-fan-survey-2026": "2026-12-16T15:00:00Z"
+      "https://www.gt-world-challenge-america.com/news/1618/sro-fan-survey-2026": "2026-12-16T15:00:00Z",
+      "https://www.gt-world-challenge-america.com/news/1619/sro-america-2026-stats": "2026-12-16T14:00:00Z"
     },
     "items": [
       {
@@ -13216,6 +13189,17 @@
         "source": "GT World Challenge America",
         "time": "2026-12-16T15:00:00Z",
         "url": "https://www.gt-world-challenge-america.com/news/1618/sro-fan-survey-2026",
+        "series": [
+          "gtwc-america"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Insights from the 2026 SRO America Season",
+        "source": "GT World Challenge America",
+        "time": "2026-12-16T14:00:00Z",
+        "url": "https://www.gt-world-challenge-america.com/news/1619/sro-america-2026-stats",
         "series": [
           "gtwc-america"
         ],
@@ -13265,23 +13249,12 @@
         ],
         "circuit": "road-atlanta",
         "photo": null
-      },
-      {
-        "title": "TR3 Racing, Lamborghini to Field Double Entries in GT World Challenge America",
-        "source": "GT World Challenge America",
-        "time": "2026-12-02T16:55:00Z",
-        "url": "https://www.gt-world-challenge-america.com/news/1613/tr3-racing-confirms-2027-entry",
-        "series": [
-          "gtwc-america"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 16:18:43 GMT"
+    "last_modified": "Wed, 16 Dec 2026 17:19:33 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -13307,9 +13280,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 16:18:44 GMT"
+    "last_modified": "Wed, 16 Dec 2026 17:19:34 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -13326,9 +13299,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 16:18:44 GMT"
+    "last_modified": "Wed, 16 Dec 2026 17:19:34 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -13401,9 +13374,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 16:18:44 GMT"
+    "last_modified": "Wed, 16 Dec 2026 17:19:34 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -13648,9 +13621,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-16T16:18:29Z",
-    "etag": "W/\"cc445d117dd8a84eab8df86512502cfe\"",
-    "last_modified": "Wed, 16 Dec 2026 16:15:14 GMT"
+    "last_ok": "2026-12-16T17:18:23Z",
+    "etag": "W/\"4c927c8cd39656a7c8ab8a46ca53ced8\"",
+    "last_modified": "Wed, 16 Dec 2026 16:44:31 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -13922,27 +13895,15 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "TR3 Switches to Lamborghini Temerario GT3s, Adds Pro Entry",
-        "source": "Sportscar365",
-        "time": "2026-12-02T17:00:15Z",
-        "url": "https://sportscar365.com/sro/world-challenge-america/tr3-switches-to-lamborghini-temerario-gt3s-adds-pro-entry/",
-        "series": [
-          "gtwc-america"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-16T16:18:29Z",
-    "etag": "W/\"699901cdb227a178ed46c92a558b94ed\"",
-    "last_modified": "Wed, 16 Dec 2026 16:13:46 GMT"
+    "last_ok": "2026-12-16T17:18:23Z",
+    "etag": "W/\"4c927c8cd39656a7c8ab8a46ca53ced8\"",
+    "last_modified": "Wed, 16 Dec 2026 16:44:31 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/05/pera-wins-porsche-cup-for-2027.html": "2026-12-05T22:00:24Z",
       "https://www.dailysportscar.com/2026/12/06/team-qatar-steps-up-to-fia-wec-with-iron-lynx.html": "2026-12-06T10:25:34Z",
       "https://www.dailysportscar.com/2026/12/07/martins-joins-aston-martin-thor-team-for-2027-wec.html": "2026-12-07T09:01:15Z",
       "https://www.dailysportscar.com/2026/12/08/mclaren-confirms-hypercar-car-crews-for-2027-fia-wec.html": "2026-12-08T09:19:54Z",
@@ -13953,9 +13914,21 @@
       "https://www.dailysportscar.com/2026/12/12/world-champions-crowned-at-fia-gala.html": "2026-12-12T18:04:43Z",
       "https://www.dailysportscar.com/2026/12/15/with-a-corvette-factory-deal-signed-jonny-edgar-is-ready-to-step-up.html": "2026-12-15T10:37:44Z",
       "https://www.dailysportscar.com/2026/12/15/viessmann-sports-group-named-strategic-shareholder-of-united-autosports.html": "2026-12-15T13:14:37Z",
-      "https://www.dailysportscar.com/2026/12/16/2026-dsc-awards-amateur-driver-of-the-year.html": "2026-12-16T13:42:39Z"
+      "https://www.dailysportscar.com/2026/12/16/2026-dsc-awards-amateur-driver-of-the-year.html": "2026-12-16T13:42:39Z",
+      "https://www.dailysportscar.com/2026/12/16/2026-goodbyes-ferraris-499p.html": "2026-12-16T17:08:38Z"
     },
     "items": [
+      {
+        "title": "2026 Goodbyes… Ferrari’s 499P",
+        "source": "Dailysportscar",
+        "time": "2026-12-16T17:08:38Z",
+        "url": "https://www.dailysportscar.com/2026/12/16/2026-goodbyes-ferraris-499p.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026 DSC Awards: Amateur Driver Of The Year",
         "source": "Dailysportscar",
@@ -14176,9 +14149,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-16T16:18:29Z",
-    "etag": "\"9ccb5e8ec80172c803569eea68e46fb7\"",
-    "last_modified": "Wed, 16 Dec 2026 13:42:39 GMT"
+    "last_ok": "2026-12-16T17:18:23Z",
+    "etag": "\"edd374cb24ecc236be14d1a7e6e9ad22\"",
+    "last_modified": "Wed, 16 Dec 2026 17:08:38 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -14294,9 +14267,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-16T16:18:29Z",
-    "etag": "\"9ccb5e8ec80172c803569eea68e46fb7\"",
-    "last_modified": "Wed, 16 Dec 2026 13:42:39 GMT"
+    "last_ok": "2026-12-16T17:18:23Z",
+    "etag": "\"edd374cb24ecc236be14d1a7e6e9ad22\"",
+    "last_modified": "Wed, 16 Dec 2026 17:08:38 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -14313,7 +14286,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-16T16:18:29Z",
+    "last_ok": "2026-12-16T17:18:23Z",
     "etag": null,
     "last_modified": null
   }
