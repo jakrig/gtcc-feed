@@ -1143,7 +1143,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"bd48bc9b8b36c3772ae3293a414077e4\"",
     "last_modified": "Wed, 16 Dec 2026 05:01:53 GMT"
@@ -2119,7 +2119,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2150,7 +2150,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "046337ec7127b475",
     "etag": "\"1b2248ae4be7e96b55734eebe7c5a8dc\"",
     "last_modified": "Sun, 13 Dec 2026 21:06:01 GMT"
@@ -3878,7 +3878,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"4e96f19e40910be9b0e9262b42a1690c\"",
     "last_modified": "Wed, 16 Dec 2026 05:43:42 GMT"
@@ -4804,27 +4804,36 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T05:18:40Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"b6b579f8a1c38ddf6adb3c56571feb89\"",
-    "last_modified": "Tue, 15 Dec 2026 23:48:50 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-16T06:25:10Z"
+    "last_modified": "Tue, 15 Dec 2026 23:48:50 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/f1-news-2026-gianpiero-lambiase-mclaren-start-date-when-red-bull-exit-new-role/": "2026-12-15T23:02:16Z",
-      "https://speedcafe.com/f1-news-2026-fred-vasseur-departure-ferrari-driver-comments-latest-lewis-hamilton-charles-leclerc-tribute/": "2026-12-15T23:50:13Z",
-      "https://speedcafe.com/indycar-news-2026-race-day-broadcast-start-times-stan-sport-how-to-watch-stream-2027-details/": "2026-12-15T23:30:28Z",
       "https://speedcafe.com/supercars-news-2026-nascar-hendrick-motorsport-media-manager-mitch-robinson/": "2026-12-16T01:06:05Z",
       "https://speedcafe.com/f1-news-2026-cadillac-senior-figures-exit-latest-team-changes-marc-hynes-pat-symonds/": "2026-12-16T00:56:54Z",
       "https://speedcafe.com/supercars-news-2027-david-reynolds-dick-johnson-racing-rylan-gray-walkinshaw-twg-team-18/": "2026-12-16T01:26:49Z",
       "https://speedcafe.com/supercars-news-dick-johnson-reaction-david-reynolds-djr-deal-silly-season-shock-comment/": "2026-12-16T03:44:26Z",
       "https://speedcafe.com/f1-news-2026-williams-launch-date-2027-livery-car-reveal-anniversary-when-where/": "2026-12-16T03:21:23Z",
       "https://speedcafe.com/motorsport-news-2027-australian-endurance-championship-calendar-revealed-shift-nation-aasa-details/": "2026-12-16T05:09:34Z",
-      "https://speedcafe.com/supercars-news-2026-craig-lowndes-triple-eight-ford-falcon-for-sale-facebook-marketplace-details-price/": "2026-12-16T06:05:23Z"
+      "https://speedcafe.com/supercars-news-2026-craig-lowndes-triple-eight-ford-falcon-for-sale-facebook-marketplace-details-price/": "2026-12-16T06:05:23Z",
+      "https://speedcafe.com/andra-national-records-fall-in-tailem-bend-portland/": "2026-12-16T07:17:40Z",
+      "https://speedcafe.com/supercars-news-david-reynolds-reaction-shock-dick-johnson-racing-deal-admission-latest-future-brodie-kostecki/": "2026-12-16T06:34:39Z",
+      "https://speedcafe.com/motorsport-news-2027-monochrome-gt4-australia-method-motorsport-ruben-dan-ben-stewart-rookie-signed-details-comments/": "2026-12-16T06:30:37Z"
     },
     "items": [
+      {
+        "title": "Mostert-run GT4 squad signs 16-year-old rising star",
+        "source": "Speedcafe",
+        "time": "2026-12-16T06:30:37Z",
+        "url": "https://speedcafe.com/motorsport-news-2027-monochrome-gt4-australia-method-motorsport-ruben-dan-ben-stewart-rookie-signed-details-comments/",
+        "series": [
+          "gt4"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Williams confirms 2027 F1 season launch date",
         "source": "Speedcafe",
@@ -5611,9 +5620,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"425c34210ee5144b9a1d95c5e868d52c-gzip\"",
+    "etag": "W/\"bb52dd92993012304949a3184a44bc6b-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5752,10 +5761,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 06:25:41 GMT"
+    "last_modified": "Wed, 16 Dec 2026 07:19:38 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5794,10 +5803,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 06:25:13 GMT"
+    "last_modified": "Wed, 16 Dec 2026 07:19:05 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5813,7 +5822,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5832,7 +5841,7 @@
       "https://www.touringcars.net/2026/12/girolami-and-trappa-give-hyundai-race-wins-whilst-pernia-secures-the-title": "2026-12-06T22:37:28Z"
     },
     "items": [],
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -7522,7 +7531,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"78831597455308117ba303897928155d\"",
     "last_modified": "Wed, 16 Dec 2026 04:49:59 GMT"
@@ -7699,7 +7708,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Tue, 15 Dec 2026 20:04:16 GMT"
@@ -8048,9 +8057,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-16T06:25:10Z",
-    "etag": "W/\"1797370774-zstd\"",
-    "last_modified": "Tue, 15 Dec 2026 21:39:34 GMT"
+    "last_ok": "2026-12-16T07:19:02Z",
+    "etag": "W/\"1797404770-zstd\"",
+    "last_modified": "Wed, 16 Dec 2026 07:06:10 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -9728,9 +9737,9 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-16T06:25:10Z",
-    "etag": "W/\"1797355267-zstd\"",
-    "last_modified": "Tue, 15 Dec 2026 17:21:07 GMT"
+    "last_ok": "2026-12-16T07:19:02Z",
+    "etag": "W/\"1797404768-zstd\"",
+    "last_modified": "Wed, 16 Dec 2026 07:06:08 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -10618,17 +10627,39 @@
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1094256/f1-news-today-lewis-hamilton-ferrari-mercedes-fred-vasseur-exit-maranello/": "2026-12-15T06:29:00Z",
-      "https://www.gpfans.com/en/f1-news/1094250/f1-supremo-bernie-ecclestone-warns-lewis-hamilton-ferrari-fred-vasseur-exit/": "2026-12-15T11:27:00Z",
-      "https://www.gpfans.com/en/f1-news/1094270/f1-red-bull-major-upgrade-timeline-wind-tunnel-2027/": "2026-12-15T12:55:00Z",
       "https://www.gpfans.com/en/f1-news/1094275/f1-mclaren-boss-zak-brown-open-letter-papaya-family/": "2026-12-15T14:55:00Z",
       "https://www.gpfans.com/en/f1-news/1094292/red-bull-announce-gianpiero-lambiase-exit-max-verstappen-new-race-engineer-confirmed/": "2026-12-15T16:18:00Z",
       "https://www.gpfans.com/en/f1-news/1094289/lewis-hamilton-statement-fred-vasseur-ferrari-departure/": "2026-12-15T17:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094284/f1-martin-brundle-christian-horner-ferrari-team-principal-whatsapp/": "2026-12-15T18:43:00Z",
       "https://www.gpfans.com/en/f1-news/1094287/f1-ferrari-fred-vasseur-replacements-christian-horner-andrea-stella-lewis-hamilton/": "2026-12-15T19:55:00Z",
       "https://www.gpfans.com/en/f1-news/1094296/fred-vasseur-ferrari-exit-details-emerge-f1-insider-maranello-left-stunned/": "2026-12-15T20:44:00Z",
-      "https://www.gpfans.com/en/f1-news/1094295/f1-star-sergio-perez-max-verstappen-red-bull-title-favourites-2027/": "2026-12-15T21:28:00Z"
+      "https://www.gpfans.com/en/f1-news/1094295/f1-star-sergio-perez-max-verstappen-red-bull-title-favourites-2027/": "2026-12-15T21:28:00Z",
+      "https://www.gpfans.com/en/f1-news/1094285/charles-leclerc-breaks-silence-fred-vasseur-ferrari-f1-exit/": "2026-12-16T07:14:00Z",
+      "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/": "2026-12-16T06:28:00Z"
     },
     "items": [
+      {
+        "title": "Charles Leclerc breaks silence on Fred Vasseur's Ferrari F1 exit",
+        "source": "GPFans",
+        "time": "2026-12-16T07:14:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094285/charles-leclerc-breaks-silence-fred-vasseur-ferrari-f1-exit/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Lewis Hamilton statement issued as Horner Ferrari message revealed - F1 News Today",
+        "source": "GPFans",
+        "time": "2026-12-16T06:28:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F1 star insists Max Verstappen and Red Bull will be the team to beat in 2027",
         "source": "GPFans",
@@ -12919,9 +12950,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-16T06:25:10Z",
-    "etag": "W/\"6b222efa-2008\"",
-    "last_modified": "Wed, 16 Dec 2026 06:26:02 GMT"
+    "last_ok": "2026-12-16T07:19:02Z",
+    "etag": "W/\"6b223b67-205a\"",
+    "last_modified": "Wed, 16 Dec 2026 07:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -12983,7 +13014,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "etag": null,
     "last_modified": "Mon, 14 Dec 2026 10:10:53 GMT"
   },
@@ -13014,9 +13045,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 06:26:04 GMT"
+    "last_modified": "Wed, 16 Dec 2026 07:19:55 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -13089,9 +13120,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 06:26:05 GMT"
+    "last_modified": "Wed, 16 Dec 2026 07:19:56 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -13117,9 +13148,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 06:26:05 GMT"
+    "last_modified": "Wed, 16 Dec 2026 07:19:56 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -13136,9 +13167,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 06:26:06 GMT"
+    "last_modified": "Wed, 16 Dec 2026 07:19:57 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -13200,9 +13231,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 06:26:06 GMT"
+    "last_modified": "Wed, 16 Dec 2026 07:19:57 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -13424,7 +13455,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "etag": "W/\"bd48bc9b8b36c3772ae3293a414077e4\"",
     "last_modified": "Wed, 16 Dec 2026 05:01:53 GMT"
   },
@@ -13701,7 +13732,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "etag": "W/\"bd48bc9b8b36c3772ae3293a414077e4\"",
     "last_modified": "Wed, 16 Dec 2026 05:01:53 GMT"
   },
@@ -13925,11 +13956,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-16T05:18:40Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "etag": "\"b6b579f8a1c38ddf6adb3c56571feb89\"",
-    "last_modified": "Tue, 15 Dec 2026 23:48:50 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-16T06:25:10Z"
+    "last_modified": "Tue, 15 Dec 2026 23:48:50 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -14029,11 +14058,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-16T05:18:40Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "etag": "\"b6b579f8a1c38ddf6adb3c56571feb89\"",
-    "last_modified": "Tue, 15 Dec 2026 23:48:50 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-16T06:25:10Z"
+    "last_modified": "Tue, 15 Dec 2026 23:48:50 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -14050,7 +14077,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-16T06:25:10Z",
+    "last_ok": "2026-12-16T07:19:02Z",
     "etag": null,
     "last_modified": null
   }
