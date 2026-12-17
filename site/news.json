@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T22:18:41Z",
+  "updated": "2026-12-17T23:18:51Z",
   "items": [
     {
       "title": "US-based Aussie returns to IMSA LMP2 field",
@@ -8707,7 +8707,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-verstappen-takes-dramatic-abu-dhabi-victory-after-late-pass-piastri",
+          "time": "2026-12-06T17:35:00Z"
+        }
+      ]
     },
     {
       "title": "WRT, Random Vandals Honored at BMW M Night of Trophies",
@@ -11779,60 +11785,6 @@
           "source": "Dailysportscar",
           "url": "https://www.dailysportscar.com/2026/12/04/rebrand-for-tds-in-lmp2-as-shopify-rebellion-by-tds.html",
           "time": "2026-12-04T07:35:40Z"
-        }
-      ]
-    },
-    {
-      "title": "Leclerc discusses collaborative Ferrari development approach ahead of 2026 F1 Abu Dhabi GP",
-      "source": "Pit Debrief",
-      "time": "2026-12-03T23:00:40Z",
-      "url": "https://www.pitdebrief.com/post/leclerc-discusses-collaborative-ferrari-development-approach-ahead-of-2026-f1-abu-dhabi-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Dunne discusses F2 title battle, growing as a driver, and journey with Rodin ahead of Abu Dhabi showdown",
-      "source": "Pit Debrief",
-      "time": "2026-12-03T22:54:30Z",
-      "url": "https://www.pitdebrief.com/post/dunne-discusses-f2-title-battle-growing-as-a-driver-and-journey-with-rodin-ahead-of-abu-dhabi-showdown/",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Matt Campbell’s first competitive start with Ford confirmed",
-      "source": "Speedcafe",
-      "time": "2026-12-03T22:51:59Z",
-      "url": "https://speedcafe.com/imsa-news-2026-matt-campbell-myers-riley-motorsports-daytona-24-drive-confirmed-details/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Piastri seeks to cap off late-season revival in Abu Dhabi",
-      "source": "Speedcafe",
-      "time": "2026-12-03T22:35:53Z",
-      "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-oscar-piastri-preview-comments-podium-streak-lando-norris/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-verstappen-takes-dramatic-abu-dhabi-victory-after-late-pass-piastri",
-          "time": "2026-12-06T17:35:00Z"
         }
       ]
     }
