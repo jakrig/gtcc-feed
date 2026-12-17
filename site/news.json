@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T21:18:45Z",
+  "updated": "2026-12-17T22:18:41Z",
   "items": [
+    {
+      "title": "US-based Aussie returns to IMSA LMP2 field",
+      "source": "Speedcafe",
+      "time": "2026-12-17T21:52:21Z",
+      "url": "https://speedcafe.com/imsa-news-2027-weathertech-sportscar-championship-australian-josh-burdon-returns-lmp2-jdc-miller-motorsports-details/",
+      "series": [
+        "imsa"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Nakamura adds FRegional Oceania title assault ahead of F3 campaign",
+      "source": "Formula Scout",
+      "time": "2026-12-17T21:23:49Z",
+      "url": "https://formulascout.com/nakamura-adds-fregional-oceania-title-assault-ahead-of-f3-campaign/141949",
+      "series": [
+        "f3"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Ferrari boss confirms deadline to hire Fred Vasseur replacement",
       "source": "GPFans",
@@ -1983,7 +2007,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
+          "time": "2026-12-17T21:45:00Z"
+        }
+      ]
     },
     {
       "title": "McLaren optimistic for 2027 after late season momentum",
@@ -10367,6 +10397,18 @@
       "also": []
     },
     {
+      "title": "Cadillac boss fires back at Wolff over F1 ownership claims",
+      "source": "Speedcafe",
+      "time": "2026-12-04T18:55:20Z",
+      "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-cadillac-mercedes-response-toto-wolff-marcin-budkowski-team-sale-latest/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "McLaren schedule press conference as Zak Brown claims plan 'in place' with Red Bull for Gianpiero Lambiase",
       "source": "GPFans",
       "time": "2026-12-04T18:43:00Z",
@@ -11793,60 +11835,6 @@
           "time": "2026-12-06T17:35:00Z"
         }
       ]
-    },
-    {
-      "title": "Lawson ready to move past Qatar clash with Lindblad",
-      "source": "Speedcafe",
-      "time": "2026-12-03T22:05:03Z",
-      "url": "https://speedcafe.com/f1-news-2026-abi-dhabi-grand-prix-liam-lawson-preview-thoughts-comments-arvid-lindblad-clash-racing-bulls-history/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Magnus Racing confirms Rolex 24 plans",
-      "source": "RACER",
-      "time": "2026-12-03T21:55:07Z",
-      "url": "https://racer.com/2026/12/03/magnus-racing-confirms-rolex-24-plans",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Cadillac boss hits back at Toto Wolff over $3bn team sale criticism",
-      "source": "GPFans",
-      "time": "2026-12-03T21:28:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093720/cadillac-marcin-budkowski-hits-back-toto-wolff-criticism-mark-walter-sale-stake-three-billion/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-cadillac-mercedes-response-toto-wolff-marcin-budkowski-team-sale-latest/",
-          "time": "2026-12-04T18:55:20Z"
-        }
-      ]
-    },
-    {
-      "title": "Tincknell Joins Magnus Aston Martin Lineup for Rolex 24",
-      "source": "Sportscar365",
-      "time": "2026-12-03T21:25:45Z",
-      "url": "https://sportscar365.com/imsa/iwsc/tincknell-joins-magnus-aston-lineup-for-rolex-24/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
