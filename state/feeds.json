@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/imsa/iwsc/vanier-completes-gradients-lineup-for-rolex-24/": "2026-12-16T17:58:42Z",
       "https://sportscar365.com/imsa/iwsc/kraut-burdon-set-for-limited-season-jdc-miller-lmp2-effort/": "2026-12-16T19:49:10Z",
       "https://sportscar365.com/imsa/iwsc/imsa-endurance-hour-podcast-ep-46-gounon-juncadella/": "2026-12-17T05:01:49Z",
       "https://sportscar365.com/sro/igtc/optimum-expands-to-second-mclaren-for-bathurst-12h-return/": "2026-12-17T08:24:15Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/imsa/iwsc/tds-in-talks-with-genesis-for-2028-imsa-gtp-program/": "2026-12-17T13:00:54Z",
       "https://sportscar365.com/imsa/impc/imsa-facing-oversubscribed-grids-for-pilot-challenge/": "2026-12-17T13:32:57Z",
       "https://sportscar365.com/imsa/porsche-carrera-cup-na/llibre-joins-topp-racing-for-full-season-pro-campaign/": "2026-12-17T16:54:41Z",
-      "https://sportscar365.com/imsa/mustang-challenge-na/griffin-flying-lion-confirm-full-time-dhl-effort/": "2026-12-17T18:09:17Z"
+      "https://sportscar365.com/imsa/mustang-challenge-na/griffin-flying-lion-confirm-full-time-dhl-effort/": "2026-12-17T18:09:17Z",
+      "https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst/": "2026-12-17T18:59:02Z"
     },
     "items": [
+      {
+        "title": "Vervisch, Olsen, Mies Reunite in HRT Mustang GT3 for Bathurst",
+        "source": "Sportscar365",
+        "time": "2026-12-17T18:59:02Z",
+        "url": "https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "Llibre Joins Topp Racing for Full-Season Pro Campaign",
         "source": "Sportscar365",
@@ -1185,10 +1196,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"a42855557c2a9a09a4bbf4dcd650990f\"",
-    "last_modified": "Thu, 17 Dec 2026 18:09:17 GMT"
+    "etag": "W/\"9b3fab69ac5c5f8dbd7e516bbf981272\"",
+    "last_modified": "Thu, 17 Dec 2026 18:59:02 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2125,21 +2136,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Verstappen’s passion will bring more eyes to the Rolex 24 – and endurance racing",
-        "source": "RACER",
-        "time": "2026-12-03T18:36:11Z",
-        "url": "https://racer.com/2026/12/03/verstappen-s-passion-will-bring-more-eyes-to-the-rolex-24-and-endurance-racing",
-        "series": [
-          "f1",
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2170,15 +2169,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "046337ec7127b475",
     "etag": "\"1b2248ae4be7e96b55734eebe7c5a8dc\"",
     "last_modified": "Sun, 13 Dec 2026 21:06:01 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/16/f2-champion-alex-dunne-makes-move-to-indycar/": "2026-12-16T15:07:57Z",
-      "https://www.motorsportweek.com/2026/12/16/lewis-hamilton-christian-horner-ferrari-rumour/": "2026-12-16T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/16/cadillac-overhaul-continues-with-two-further-exits-from-f1-team/": "2026-12-16T19:00:00Z",
       "https://www.motorsportweek.com/2026/12/17/james-vowles-hardest-year-f1-2026/": "2026-12-17T09:00:00Z",
       "https://www.motorsportweek.com/2026/12/17/2027-mclaren-formula-1-challenger-sells-for-monumental-sum/": "2026-12-17T10:30:00Z",
@@ -2186,9 +2183,33 @@
       "https://www.motorsportweek.com/2026/12/17/how-christian-horner-could-be-the-saviour-for-ferrari/": "2026-12-17T13:30:00Z",
       "https://www.motorsportweek.com/2026/12/17/breaking-raul-fernandez-replaces-marc-marquez-at-ducati/": "2026-12-17T15:35:45Z",
       "https://www.motorsportweek.com/2026/12/17/williams-f1-reserve-driver-luke-browning/": "2026-12-17T15:30:00Z",
-      "https://www.motorsportweek.com/2026/12/17/fred-vasseur-ferrari-f1-statement/": "2026-12-17T17:00:00Z"
+      "https://www.motorsportweek.com/2026/12/17/fred-vasseur-ferrari-f1-statement/": "2026-12-17T17:00:00Z",
+      "https://www.motorsportweek.com/2026/12/17/george-russell-backed-for-f1-bounce-back/": "2026-12-17T18:59:20Z",
+      "https://www.motorsportweek.com/2026/12/17/ferrari-braced-for-f1-exit/": "2026-12-17T18:30:00Z"
     },
     "items": [
+      {
+        "title": "George Russell given major backing to bounce back from F1 2026 woes",
+        "source": "Motorsport Week",
+        "time": "2026-12-17T18:59:20Z",
+        "url": "https://www.motorsportweek.com/2026/12/17/george-russell-backed-for-f1-bounce-back/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Ferrari braced for further key exit amid Fred Vasseur departure",
+        "source": "Motorsport Week",
+        "time": "2026-12-17T18:30:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/17/ferrari-braced-for-f1-exit/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Fred Vasseur breaks silence on shock Ferrari F1 departure",
         "source": "Motorsport Week",
@@ -3920,10 +3941,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"2ba276cb0920acca656837ad199a4995\"",
-    "last_modified": "Thu, 17 Dec 2026 17:00:00 GMT"
+    "etag": "\"433d33fc9a1be75313388d686d881931\"",
+    "last_modified": "Thu, 17 Dec 2026 19:00:06 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -4887,7 +4908,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"38d94e5abb7bfc1ee221ddd03b20d19d\"",
     "last_modified": "Thu, 17 Dec 2026 16:39:29 GMT"
@@ -4896,16 +4917,27 @@
     "first_seen": {
       "https://speedcafe.com/indycar-news-scott-mclaughlin-daughter-born-birth-child-details-name-images/": "2026-12-17T00:12:16Z",
       "https://speedcafe.com/motorsport-news-2027-world-time-attack-challenge-dates-confirmed-competitor-expressions-of-interest-open-details/": "2026-12-16T23:50:13Z",
-      "https://speedcafe.com/f1-news-2026-ferrari-launch-date-2027-car-when-where-name-title-details/": "2026-12-16T23:49:38Z",
       "https://speedcafe.com/supercars-news-2026-kai-allen-tests-ford-mustang-gt3-impressions-comments-bathurst-12-hour-entry/": "2026-12-17T00:47:53Z",
       "https://speedcafe.com/motorsport-news-2027-hi-tec-oils-super-series-australian-irc-racing-calendar-confirmed-details/": "2026-12-17T02:00:51Z",
       "https://speedcafe.com/f1-news-2026-ferrari-team-principal-search-latest-who-when-christian-horner-fred-vasseur-replacement/": "2026-12-17T03:18:08Z",
       "https://speedcafe.com/supercars-news-2027-rookie-test-aerodynamics-tyres-brake-erebus-team-18-hughes-dalton-jones-barry-ryan/": "2026-12-17T04:10:56Z",
       "https://speedcafe.com/motorsport-news-2027-porsche-carrera-cup-michelin-sprint-challenge-diesel-thomas-tekworkx-double-duties-details/": "2026-12-17T03:58:54Z",
       "https://speedcafe.com/speedway-news-kyle-larson-perth-motorplex-high-limit-international-future-explained-nascar-latest-sprintcars/": "2026-12-17T07:08:51Z",
-      "https://speedcafe.com/supercars-news-2027-garry-rogers-motorsport-australia-superlicence-oli-wickham-dispensation/": "2026-12-17T07:25:53Z"
+      "https://speedcafe.com/supercars-news-2027-garry-rogers-motorsport-australia-superlicence-oli-wickham-dispensation/": "2026-12-17T07:25:53Z",
+      "https://speedcafe.com/bathurst-12-hour-news-gt3-mclaren-optimum-motorsport-announces-two-car-entry-2027-line-up-details/": "2026-12-17T18:55:55Z"
     },
     "items": [
+      {
+        "title": "British McLaren squad expands Bathurst entry",
+        "source": "Speedcafe",
+        "time": "2026-12-17T18:55:55Z",
+        "url": "https://speedcafe.com/bathurst-12-hour-news-gt3-mclaren-optimum-motorsport-announces-two-car-entry-2027-line-up-details/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "Porsche stalwarts re-sign teenage rising star for double duties",
         "source": "Speedcafe",
@@ -5748,9 +5780,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"1fcb2855eb4cd25ae0b4a465ad94e16a-gzip\"",
+    "etag": "W/\"fa62f8868440db04e27fd3d4942ccea4-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5856,10 +5888,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 17 Dec 2026 18:17:01 GMT"
+    "last_modified": "Thu, 17 Dec 2026 19:17:32 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5898,10 +5930,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 17 Dec 2026 18:18:52 GMT"
+    "last_modified": "Thu, 17 Dec 2026 19:18:47 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5917,7 +5949,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5936,23 +5968,23 @@
       "https://www.touringcars.net/2026/12/girolami-and-trappa-give-hyundai-race-wins-whilst-pernia-secures-the-title": "2026-12-06T22:37:28Z"
     },
     "items": [],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
   },
   "pitdebrief": {
     "first_seen": {
-      "https://www.pitdebrief.com/post/brown-and-lord-share-insights-on-future-of-mercedes-engine-deal-with-mclaren-for-2030-f1-season/": "2026-12-16T19:00:00Z",
-      "https://www.pitdebrief.com/post/brundle-identifies-ferraris-biggest-problem-amid-fred-vasseurs-f1-departure/": "2026-12-16T21:00:00Z",
       "https://www.pitdebrief.com/post/nine-races-little-room-for-error-why-consistency-matters-in-e4/": "2026-12-17T06:00:00Z",
       "https://www.pitdebrief.com/post/kokoro-sato-joins-haas-and-art-grand-prix-for-2027-f1-academy-season/": "2026-12-17T15:14:06Z",
       "https://www.pitdebrief.com/post/jin-nakamura-completes-prema-racings-2027-fia-f3-line-up/": "2026-12-17T14:33:37Z",
       "https://www.pitdebrief.com/post/luke-browning-retains-williams-f1-reserve-role-and-confirms-2027-rolex-24-at-daytona-debut/": "2026-12-17T14:30:00Z",
       "https://www.pitdebrief.com/post/optimum-motorsport-confirms-two-car-mclaren-entry-for-2027-bathurst-12-hour/": "2026-12-17T10:00:00Z",
-      "https://www.pitdebrief.com/post/waple-targets-2027-f3-title-challenge-after-record-breaking-rodin-motorsport-campaign/": "2026-12-16T20:35:00Z",
       "https://www.pitdebrief.com/post/2027-f1-reserve-drivers/": "2026-12-17T16:11:35Z",
-      "https://www.pitdebrief.com/post/fat-racing-department-acquires-jhr-developments-for-british-f4-gb4-and-gb3-campaigns/": "2026-12-17T15:00:00Z"
+      "https://www.pitdebrief.com/post/fat-racing-department-acquires-jhr-developments-for-british-f4-gb4-and-gb3-campaigns/": "2026-12-17T15:00:00Z",
+      "https://www.pitdebrief.com/post/jin-nakamura-returns-to-ctfrot-with-m2-competition-for-2027/": "2026-12-17T19:06:05Z",
+      "https://www.pitdebrief.com/post/vicky-farfus-joins-us-racing-for-2027-italian-f4-e4-and-ft4-campaigns/": "2026-12-17T15:00:00Z",
+      "https://www.pitdebrief.com/post/alp-aksoy-joins-tj-speed-for-2027-ctfrot-campaign/": "2026-12-17T04:00:00Z"
     },
     "items": [
       {
@@ -7579,45 +7611,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Verstappen on 2026 F1 Abu Dhabi GP hopes and P3 fight in Constructors’ Championship",
-        "source": "Pit Debrief",
-        "time": "2026-12-03T18:46:21Z",
-        "url": "https://www.pitdebrief.com/post/verstappen-on-2026-f1-abu-dhabi-gp-hopes-and-p3-fight-in-constructors-championship/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "2027 | F3 | Meet the Grid | ART Grand Prix",
-        "source": "Pit Debrief",
-        "time": "2026-12-03T18:28:00Z",
-        "url": "https://www.pitdebrief.com/post/2027-f3-meet-the-grid-art-grand-prix/",
-        "series": [
-          "f3"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Hamilton on the battle for P3 in the F1 Drivers’ Championship and his relationship with Ferrari ahead of 2026 Abu Dhabi GP",
-        "source": "Pit Debrief",
-        "time": "2026-12-03T18:00:24Z",
-        "url": "https://www.pitdebrief.com/post/hamilton-on-the-battle-for-p3-in-the-f1-drivers-championship-and-his-relationship-with-ferrari-ahead-of-2026-abu-dhabi-gp/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"227cf4cfa694f9b8bf261af79d90aaf7\"",
-    "last_modified": "Thu, 17 Dec 2026 16:50:41 GMT"
+    "etag": "\"6555ac756840a4f173d3010bb30e0cdd\"",
+    "last_modified": "Thu, 17 Dec 2026 19:18:39 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -7746,7 +7745,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Thu, 17 Dec 2026 16:13:24 GMT"
@@ -8022,7 +8021,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"fc23c11644ab0439ef18ed576f57ccd8\"",
     "last_modified": "Thu, 17 Dec 2026 15:56:34 GMT"
@@ -8082,9 +8081,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-17T18:18:48Z",
-    "etag": "W/\"1797531128-zstd\"",
-    "last_modified": "Thu, 17 Dec 2026 18:12:08 GMT"
+    "last_ok": "2026-12-17T19:18:43Z",
+    "etag": "W/\"1797533992-zstd\"",
+    "last_modified": "Thu, 17 Dec 2026 18:59:52 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -9706,7 +9705,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "etag": "W/\"1797527167-zstd\"",
     "last_modified": "Thu, 17 Dec 2026 17:06:07 GMT"
   },
@@ -10575,13 +10574,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "etag": "W/\"8976ec81d522182d2c69282c4793b175\"",
     "last_modified": "Thu, 17 Dec 2026 17:11:14 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094332/ferrari-f1-fred-vasseur-replacement-guenther-steiner-david-coulthard/": "2026-12-17T07:15:00Z",
       "https://www.gpfans.com/en/f1-news/1094342/f1-news-today-christian-horner-return-shock-ferrari-boss-elkann-issues-demand/": "2026-12-17T06:30:00Z",
       "https://www.gpfans.com/en/f1-news/1094343/f1-christian-horner-ferrari-issues-max-verstappen-signing/": "2026-12-17T07:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094339/f1-gianpiero-lambiase-max-verstappen-radio-squabble-red-bull/": "2026-12-17T08:43:00Z",
@@ -10590,9 +10588,21 @@
       "https://www.gpfans.com/en/f1-news/1094333/gianpiero-lambiase-red-bull-f1-exit-max-verstappen-admission/": "2026-12-17T12:55:00Z",
       "https://www.gpfans.com/en/f1-news/1094378/fred-vasseur-breaks-silence-ferrari-f1-exit/": "2026-12-17T14:12:00Z",
       "https://www.gpfans.com/en/f1-news/1094340/f1-lewis-hamilton-ally-cadillac-departures-marc-hynes-pat-symonds/": "2026-12-17T16:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1094385/max-verstappen-tears-emotional-gianpiero-lambiase-video/": "2026-12-17T17:45:00Z"
+      "https://www.gpfans.com/en/f1-news/1094385/max-verstappen-tears-emotional-gianpiero-lambiase-video/": "2026-12-17T17:45:00Z",
+      "https://www.gpfans.com/en/f1-news/1094374/f1-tv-rtl-christian-danner-heiko-wasser-kai-ebel-axed-new-team-ralf-schumacher/": "2026-12-17T18:45:00Z"
     },
     "items": [
+      {
+        "title": "F1 TV shock as three legends are axed in stunning move",
+        "source": "GPFans",
+        "time": "2026-12-17T18:45:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094374/f1-tv-rtl-christian-danner-heiko-wasser-kai-ebel-axed-new-team-ralf-schumacher/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Max Verstappen breaks down in tears during TV interview",
         "source": "GPFans",
@@ -12913,23 +12923,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Kimi Antonelli gives 'high chance' of being Max Verstappen team-mate",
-        "source": "GPFans",
-        "time": "2026-12-03T18:44:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093736/f1-kimi-antonelli-max-verstappen-team-mate-nurburgring/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-17T18:18:48Z",
-    "etag": "W/\"6b24275b-1e35\"",
-    "last_modified": "Thu, 17 Dec 2026 18:18:03 GMT"
+    "last_ok": "2026-12-17T19:18:43Z",
+    "etag": "W/\"6b24356b-1e59\"",
+    "last_modified": "Thu, 17 Dec 2026 19:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -12980,7 +12979,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "etag": null,
     "last_modified": "Mon, 14 Dec 2026 10:10:52 GMT"
   },
@@ -13011,9 +13010,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "etag": null,
-    "last_modified": "Thu, 17 Dec 2026 18:19:01 GMT"
+    "last_modified": "Thu, 17 Dec 2026 19:18:55 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -13097,9 +13096,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "etag": null,
-    "last_modified": "Thu, 17 Dec 2026 18:19:01 GMT"
+    "last_modified": "Thu, 17 Dec 2026 19:18:55 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -13125,9 +13124,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "etag": null,
-    "last_modified": "Thu, 17 Dec 2026 18:19:01 GMT"
+    "last_modified": "Thu, 17 Dec 2026 19:18:56 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -13144,24 +13143,35 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "etag": null,
-    "last_modified": "Thu, 17 Dec 2026 18:19:02 GMT"
+    "last_modified": "Thu, 17 Dec 2026 19:18:56 GMT"
   },
   "igtc-official": {
     "first_seen": {
       "https://www.intercontinentalgtchallenge.com/news/1996/best-ever-gt-grid-to-tackle-2027-meguiars-bathurst-12-hour": "2026-11-12T09:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/1995/gmgs-indy-victory-seals-igtc-title-for-porsche-martin-crowned-drivers-champion": "2026-10-11T00:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/1994/indy-8-hour-superpole-result-amended-following-post-session-checks": "2026-10-10T15:00:00Z",
-      "https://www.intercontinentalgtchallenge.com/news/1993/indy-8-hour-foley-beats-gueven-to-pole-by-0.002s": "2026-10-09T22:04:00Z",
       "https://www.intercontinentalgtchallenge.com/news/1997/ford-teams-up-with-supercars-champions-grove-racing-for-bathurst-12-hour-bid": "2026-12-04T09:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/1998/team-brm-joins-bathursts-pro-ranks-with-audi": "2026-12-09T09:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/2001/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards": "2026-12-13T08:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/2002/canadian-squad-13-autosport-confirms-bathurst-12-hour-debut-with-corvette": "2026-12-15T09:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/2003/jmr-unchanged-for-two-car-bathurst-return": "2026-12-16T09:00:00Z",
-      "https://www.intercontinentalgtchallenge.com/news/2004/optimum-returns-to-bathurst-with-two-mclarens": "2026-12-17T08:00:00Z"
+      "https://www.intercontinentalgtchallenge.com/news/2004/optimum-returns-to-bathurst-with-two-mclarens": "2026-12-17T08:00:00Z",
+      "https://www.intercontinentalgtchallenge.com/news/2005/mies-and-hrt-eyeing-bathurst-redemption-with-ford-olsen-and-vervisch": "2026-12-17T19:00:00Z"
     },
     "items": [
+      {
+        "title": "Mies and HRT eyeing Bathurst redemption with Ford, Olsen and Vervisch",
+        "source": "Intercontinental GT Challenge",
+        "time": "2026-12-17T19:00:00Z",
+        "url": "https://www.intercontinentalgtchallenge.com/news/2005/mies-and-hrt-eyeing-bathurst-redemption-with-ford-olsen-and-vervisch",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "Optimum returns to Bathurst with two McLarens",
         "source": "Intercontinental GT Challenge",
@@ -13230,9 +13240,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "etag": null,
-    "last_modified": "Thu, 17 Dec 2026 18:19:02 GMT"
+    "last_modified": "Thu, 17 Dec 2026 19:18:56 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -13465,13 +13475,12 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-17T18:18:48Z",
-    "etag": "W/\"a42855557c2a9a09a4bbf4dcd650990f\"",
-    "last_modified": "Thu, 17 Dec 2026 18:09:17 GMT"
+    "last_ok": "2026-12-17T19:18:43Z",
+    "etag": "W/\"9b3fab69ac5c5f8dbd7e516bbf981272\"",
+    "last_modified": "Thu, 17 Dec 2026 18:59:02 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
-      "https://sportscar365.com/sro/world-challenge-europe/eng-joins-aston-martin-as-factory-driver-for-2027/": "2026-12-14T09:00:52Z",
       "https://sportscar365.com/sro/gt4-america/vpx-plans-expanded-aston-martin-entry-for-2027/": "2026-12-14T16:00:59Z",
       "https://sportscar365.com/sro/world-challenge-europe/salikhov-dienst-inherit-combined-bronze-cup-title/": "2026-12-14T16:54:45Z",
       "https://sportscar365.com/sro/igtc/13-autosport-reveals-livery-for-bathurst-12h-effort/": "2026-12-14T21:00:40Z",
@@ -13480,9 +13489,21 @@
       "https://sportscar365.com/sro/igtc/campbell-barker-complete-triple-eight-grove-bathurst-lineups/": "2026-12-15T22:00:32Z",
       "https://sportscar365.com/sro/world-challenge-america/watch-beyond-the-machine-a-desder-motorsport-film/": "2026-12-16T05:01:53Z",
       "https://sportscar365.com/sro/igtc/jmr-firms-up-two-car-bathurst-12h-corvette-entry/": "2026-12-16T08:00:10Z",
-      "https://sportscar365.com/sro/igtc/optimum-expands-to-second-mclaren-for-bathurst-12h-return/": "2026-12-17T08:24:15Z"
+      "https://sportscar365.com/sro/igtc/optimum-expands-to-second-mclaren-for-bathurst-12h-return/": "2026-12-17T08:24:15Z",
+      "https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst/": "2026-12-17T18:59:02Z"
     },
     "items": [
+      {
+        "title": "Vervisch, Olsen, Mies Reunite in HRT Mustang GT3 for Bathurst",
+        "source": "Sportscar365",
+        "time": "2026-12-17T18:59:02Z",
+        "url": "https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "Optimum Expands to Second McLaren For Bathurst 12H",
         "source": "Sportscar365",
@@ -13740,9 +13761,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-17T18:18:48Z",
-    "etag": "W/\"9ebd617e6d452883a2ba6bf9b73e68b4\"",
-    "last_modified": "Thu, 17 Dec 2026 18:11:41 GMT"
+    "last_ok": "2026-12-17T19:18:43Z",
+    "etag": "W/\"9b3fab69ac5c5f8dbd7e516bbf981272\"",
+    "last_modified": "Thu, 17 Dec 2026 18:59:02 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -13992,7 +14013,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "etag": "\"38d94e5abb7bfc1ee221ddd03b20d19d\"",
     "last_modified": "Thu, 17 Dec 2026 16:39:29 GMT"
   },
@@ -14112,7 +14133,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "etag": "\"38d94e5abb7bfc1ee221ddd03b20d19d\"",
     "last_modified": "Thu, 17 Dec 2026 16:39:29 GMT"
   },
@@ -14131,7 +14152,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-17T18:18:48Z",
+    "last_ok": "2026-12-17T19:18:43Z",
     "etag": null,
     "last_modified": null
   }
