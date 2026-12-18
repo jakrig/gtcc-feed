@@ -1,7 +1,43 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T14:18:54Z",
+  "updated": "2026-12-18T15:19:00Z",
   "items": [
+    {
+      "title": "Verstappen breaks down in tears as Lambiase makes emotional admission - F1 News Today",
+      "source": "GPFans",
+      "time": "2026-12-18T15:18:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "British F1 hope lands dream debut at iconic Daytona 24 Hours race",
+      "source": "GPFans",
+      "time": "2026-12-18T14:27:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094383/luke-browning-williams-f1-2027-role-daytona-24-hours/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Michael Petramalo and MG1 Motorsports Embark on New Chapter with Ferrari in to GT World Challenge America",
+      "source": "GT World Challenge America",
+      "time": "2026-12-18T14:00:00Z",
+      "url": "https://www.gt-world-challenge-america.com/news/1620/michael-petramalo-mg1-motorsports-2027",
+      "series": [
+        "gtwc-america"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Ilott Reveals Earlier Talks with BHA w/ PR1 Led To LMP2 Seat",
       "source": "Sportscar365",
@@ -148,18 +184,6 @@
       "also": []
     },
     {
-      "title": "Verstappen breaks down in tears as Lambiase makes emotional admission - F1 News Today",
-      "source": "GPFans",
-      "time": "2026-12-18T11:04:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "New Genesis Film Reveals Pre-Le Mans Test as “Awful” Moment",
       "source": "Sportscar365",
       "time": "2026-12-18T11:01:36Z",
@@ -250,6 +274,19 @@
       "url": "https://www.dailysportscar.com/2026/12/18/team-wrt-finalises-lmgt3-roster.html",
       "series": [
         "wec"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Emanuele Olivieri joins Audi Driver Development Programme ahead of graduation to F3 in 2027",
+      "source": "Pit Debrief",
+      "time": "2026-12-18T09:00:00Z",
+      "url": "https://www.pitdebrief.com/post/emanuele-olivieri-joins-audi-driver-development-programme-ahead-of-graduation-to-f3-in-2027/",
+      "series": [
+        "f1",
+        "f3"
       ],
       "circuit": null,
       "photo": null,
@@ -653,7 +690,13 @@
       ],
       "circuit": "bathurst",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/",
+          "time": "2026-12-18T14:18:27Z"
+        }
+      ]
     },
     {
       "title": "Wolff confident Russell will rebound in 2027",
@@ -8585,18 +8628,6 @@
       "also": []
     },
     {
-      "title": "Isack Hadjar delivers damning self-critique after Abu Dhabi no-show",
-      "source": "Motorsport Week",
-      "time": "2026-12-06T21:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/06/isack-hadjar-red-bull-f1-abu-dhabi-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "US star stripped of maiden victory in dramatic Abu Dhabi disqualification",
       "source": "GPFans",
       "time": "2026-12-06T20:45:00Z",
@@ -10083,15 +10114,22 @@
         },
         {
           "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/07/mclaren-damns-costly-lando-norris-f1-abu-dhabi-gp-penalty/",
-          "time": "2026-12-07T09:30:00Z"
-        },
-        {
-          "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/12/08/martin-brundle-delivers-verdict-on-lando-norris-controversial-f1-abu-dhabi-gp-penalty/",
           "time": "2026-12-08T10:30:00Z"
         }
       ]
+    },
+    {
+      "title": "Jenson Button suggests Max Verstappen ‘rattled’ by Isack Hadjar pole at Abu Dhabi GP",
+      "source": "Crash.net",
+      "time": "2026-12-05T16:31:55Z",
+      "url": "https://www.crash.net/f1/news/1112093/1/jenson-button-suggests-max-verstappen-rattled-isack-hadjar-pole-abu-dhabi-gp",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
     },
     {
       "title": "Charles Leclerc makes bleak admission ahead of F1 season finale in Abu Dhabi",
@@ -10163,13 +10201,7 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/05/isack-hadjar-reveals-extra-motivation-abu-dhabi-gp-pole/",
-          "time": "2026-12-05T17:19:22Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "Max Verstappen explains Red Bull struggles after qualifying defeat to Isack Hadjar",
@@ -10242,10 +10274,10 @@
       "also": []
     },
     {
-      "title": "Hadjar beats Antonelli in Abu Dhabi for first F1 pole",
-      "source": "RACER",
-      "time": "2026-12-05T15:13:22Z",
-      "url": "https://racer.com/2026/12/05/hadjar-beats-antonelli-in-abu-dhabi-for-first-pole",
+      "title": "Isack Hadjar takes first F1 pole at season-ending Abu Dhabi GP",
+      "source": "Crash.net",
+      "time": "2026-12-05T15:10:02Z",
+      "url": "https://www.crash.net/f1/news/1112080/1/isack-hadjar-takes-first-f1-pole-season-ending-abu-dhabi-gp",
       "series": [
         "f1"
       ],
@@ -10253,14 +10285,44 @@
       "photo": null,
       "also": [
         {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112093/1/jenson-button-suggests-max-verstappen-rattled-isack-hadjar-pole-abu-dhabi-gp",
-          "time": "2026-12-05T16:31:55Z"
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/05/hadjar-beats-antonelli-in-abu-dhabi-for-first-pole",
+          "time": "2026-12-05T15:13:22Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-qualifying-report/",
+          "time": "2026-12-05T15:15:05Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-qualifying-results-pole-position-isack-hadjar-kimi-antonelli-george-russell/",
+          "time": "2026-12-05T15:15:20Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/05/isack-hadjar-romps-to-maiden-pole-position-f1-abu-dhabi-gp/",
+          "time": "2026-12-05T15:30:03Z"
+        },
+        {
+          "source": "FIA",
+          "url": "https://www.fia.com/news/f1-hadjar-takes-maiden-pole-abu-dhabi-ahead-antonelli-and-russell",
+          "time": "2026-12-05T16:20:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/05/isack-hadjar-reveals-extra-motivation-abu-dhabi-gp-pole/",
+          "time": "2026-12-05T17:19:22Z"
         },
         {
           "source": "Pit Debrief",
           "url": "https://www.pitdebrief.com/post/isack-hadjar-analyses-maiden-f1-pole-following-dominant-qualifying-at-2026-abu-dhabi-gp/",
           "time": "2026-12-05T17:52:09Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/06/isack-hadjar-red-bull-f1-abu-dhabi-gp/",
+          "time": "2026-12-06T21:00:00Z"
         }
       ]
     },
@@ -10404,18 +10466,6 @@
       "also": []
     },
     {
-      "title": "Lando Norris tops final F1 2026 practice amid Max Verstappen fury",
-      "source": "Motorsport Week",
-      "time": "2026-12-05T12:00:47Z",
-      "url": "https://www.motorsportweek.com/2026/12/05/lando-norris-fastest-abu-dhabi-gp-fp3/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Kimi Antonelli among F1 drivers to sport one-off helmets for season finale",
       "source": "Motorsport Week",
       "time": "2026-12-05T12:00:00Z",
@@ -10438,11 +10488,6 @@
       "circuit": null,
       "photo": null,
       "also": [
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/12/05/norris-tops-final-practice-session-in-abu-dhabi",
-          "time": "2026-12-05T12:13:32Z"
-        },
         {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
@@ -10469,6 +10514,18 @@
       ]
     },
     {
+      "title": "F1 | 2026 Abu Dhabi GP | FP3 | Norris sets the pace in final practice session of the season",
+      "source": "Pit Debrief",
+      "time": "2026-12-05T11:41:09Z",
+      "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-fp3-report/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "2026 F1 Abu Dhabi GP | FP3 results",
       "source": "Pit Debrief",
       "time": "2026-12-05T11:35:00Z",
@@ -10489,6 +10546,39 @@
           "source": "Feeder Series",
           "url": "https://feederseries.net/2026/12/07/5-things-we-learned-from-the-2026-abu-dhabi-f2-round/",
           "time": "2026-12-07T18:28:44Z"
+        }
+      ]
+    },
+    {
+      "title": "Lando Norris tops final Abu Dhabi practice as McLaren-Red Bull battle hots up",
+      "source": "Crash.net",
+      "time": "2026-12-05T11:33:47Z",
+      "url": "https://www.crash.net/f1/news/1112018/1/lando-norris-tops-final-abu-dhabi-practice-mclaren-red-bull-battle-hots",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-fp3-practice-results-mclaren-lando-norris-george-russll/",
+          "time": "2026-12-05T11:39:58Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/05/lando-norris-fastest-abu-dhabi-gp-fp3/",
+          "time": "2026-12-05T12:00:47Z"
+        },
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/05/norris-tops-final-practice-session-in-abu-dhabi",
+          "time": "2026-12-05T12:13:32Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/07/mclaren-damns-costly-lando-norris-f1-abu-dhabi-gp-penalty/",
+          "time": "2026-12-07T09:30:00Z"
         }
       ]
     },
@@ -10559,18 +10649,6 @@
       "url": "https://www.motorsportweek.com/2026/12/05/red-bull-junior-f2-title-decider/",
       "series": [
         "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "FIA confirm Lance Stroll punishment after bizarre incident at F1 Abu Dhabi GP",
-      "source": "GPFans",
-      "time": "2026-12-05T09:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093797/fia-lance-stroll-punishment-f1-abu-dhabi-grand-prix-2026/",
-      "series": [
-        "f1"
       ],
       "circuit": null,
       "photo": null,
@@ -10737,6 +10815,18 @@
       "source": "Pit Debrief",
       "time": "2026-12-05T00:06:15Z",
       "url": "https://www.pitdebrief.com/post/dunne-pretty-happy-with-p3-in-f2-qualifying-at-the-2026-abu-dhabi-gp-despite-tyre-struggles/",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Slater reflects on maiden F2 pole after 2026 Abu Dhabi Qualifying, adapting to Invicta and 2027 plans",
+      "source": "Pit Debrief",
+      "time": "2026-12-04T23:00:01Z",
+      "url": "https://www.pitdebrief.com/post/slater-f2-2026-abu-dhabi-gp-qualifying/",
       "series": [
         "f2"
       ],
@@ -11122,6 +11212,24 @@
       "also": []
     },
     {
+      "title": "Piastri downplays ‘hairy’ Stroll incident in Abu Dhabi practice",
+      "source": "Speedcafe",
+      "time": "2026-12-04T16:26:51Z",
+      "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-oscar-piastri-mclaren-friday-practice-reaction-comments-what-happened-lance-stroll-incident/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093797/fia-lance-stroll-punishment-f1-abu-dhabi-grand-prix-2026/",
+          "time": "2026-12-05T09:57:00Z"
+        }
+      ]
+    },
+    {
       "title": "Lance Stroll penalised for scary Oscar Piastri incident caused by bizarre gaffe",
       "source": "Crash.net",
       "time": "2026-12-04T16:18:54Z",
@@ -11323,203 +11431,6 @@
           "source": "RACER",
           "url": "https://racer.com/2026/12/04/russell-not-surprised-mercedes-a-long-way-off-the-pace-in-abu-dhabi",
           "time": "2026-12-04T15:39:49Z"
-        }
-      ]
-    },
-    {
-      "title": "Georgia on Our Minds with SRO America’s Road Atlanta Round in 2027",
-      "source": "GT World Challenge America",
-      "time": "2026-12-04T15:15:00Z",
-      "url": "https://www.gt-world-challenge-america.com/news/1614/road-atlanta-tickets-2027",
-      "series": [
-        "gtwc-america"
-      ],
-      "circuit": "road-atlanta",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Stroll reprimanded for impeding Piastri after accidentally triggering pit lane speed limiter | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-12-04T15:14:49Z",
-      "url": "https://www.racefans.net/2026/12/04/stroll-reprimanded-for-impeding-piastri-after-accidentally-triggering-pit-lane-speed-limiter/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 – Norris narrowly beats Verstappen in FP2 as McLaren and Red Bull set the pace in Abu Dhabi",
-      "source": "FIA",
-      "time": "2026-12-04T15:11:00Z",
-      "url": "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lewis Hamilton’s political moves at Ferrari “not the Lewis I knew” says Jenson Button",
-      "source": "Crash.net",
-      "time": "2026-12-04T14:57:29Z",
-      "url": "https://www.crash.net/f1/news/1111947/1/lewis-hamiltons-political-moves-ferrari-not-lewis-i-knew-says-jenson-button",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 team owners buy stake in race cemented in calendar until 2041",
-      "source": "GPFans",
-      "time": "2026-12-04T14:56:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093730/f1-team-owners-otro-capital-miami-grand-prix-stake-bought/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Oscar Piastri explains “hairy” Lance Stroll near-miss in F1 practice",
-      "source": "Crash.net",
-      "time": "2026-12-04T14:48:23Z",
-      "url": "https://www.crash.net/f1/news/1111945/1/oscar-piastri-explains-hairy-lance-stroll-near-miss-f1-practice",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/12/04/piastri-says-near-miss-with-stroll-was-pretty-hairy/",
-          "time": "2026-12-04T15:14:49Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-oscar-piastri-mclaren-friday-practice-reaction-comments-what-happened-lance-stroll-incident/",
-          "time": "2026-12-04T16:26:51Z"
-        }
-      ]
-    },
-    {
-      "title": "Slater takes maiden F2 pole in Abu Dhabi as Dunne outqualifies Tsolov",
-      "source": "Feeder Series",
-      "time": "2026-12-04T14:45:43Z",
-      "url": "https://feederseries.net/2026/12/04/slater-takes-maiden-f2-pole-in-abu-dhabi-as-dunne-outqualifies-tsolov/",
-      "series": [
-        "f2",
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/slater-f2-2026-abu-dhabi-gp-qualifying/",
-          "time": "2026-12-04T23:00:01Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112080/1/isack-hadjar-takes-first-f1-pole-season-ending-abu-dhabi-gp",
-          "time": "2026-12-05T15:10:02Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-qualifying-report/",
-          "time": "2026-12-05T15:15:05Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-qualifying-results-pole-position-isack-hadjar-kimi-antonelli-george-russell/",
-          "time": "2026-12-05T15:15:20Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/05/isack-hadjar-romps-to-maiden-pole-position-f1-abu-dhabi-gp/",
-          "time": "2026-12-05T15:30:03Z"
-        },
-        {
-          "source": "FIA",
-          "url": "https://www.fia.com/news/f1-hadjar-takes-maiden-pole-abu-dhabi-ahead-antonelli-and-russell",
-          "time": "2026-12-05T16:20:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Sinault (Signatech): ELMS Provides “Ideal Framework” For Planned Hypercar Return",
-      "source": "Dailysportscar",
-      "time": "2026-12-04T14:39:50Z",
-      "url": "https://www.dailysportscar.com/2026/12/04/sinault-signatech-elms-provides-ideal-framework-for-planned-hypercar-return.html",
-      "series": [
-        "elms"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Signatech Among Record 48-Strong Entry for 2027",
-      "source": "Sportscar365",
-      "time": "2026-12-04T14:27:51Z",
-      "url": "https://sportscar365.com/lemans/elms/signatech-among-record-48-strong-entry-for-2027/",
-      "series": [
-        "elms"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Norris leads Verstappen in second Abu Dhabi GP practice",
-      "source": "RACER",
-      "time": "2026-12-04T14:25:25Z",
-      "url": "https://racer.com/2026/12/04/norris-leads-verstappen-in-second-abu-dhabi-gp-practice",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-fp2-report/",
-          "time": "2026-12-04T14:45:00Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-fp3-practice-results-mclaren-lando-norris-george-russll/",
-          "time": "2026-12-05T11:39:58Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-fp3-report/",
-          "time": "2026-12-05T11:41:09Z"
-        }
-      ]
-    },
-    {
-      "title": "Lando Norris gives McLaren hope of final flourish with Abu Dhabi FP2 top spot",
-      "source": "Motorsport Week",
-      "time": "2026-12-04T14:22:37Z",
-      "url": "https://www.motorsportweek.com/2026/12/04/lando-norris-quickest-fp2-f1-abu-dhabi-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112018/1/lando-norris-tops-final-abu-dhabi-practice-mclaren-red-bull-battle-hots",
-          "time": "2026-12-05T11:33:47Z"
         }
       ]
     }
