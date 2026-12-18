@@ -1184,10 +1184,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"d58e2a4fc4a7408aadb6b57f379a0f65\"",
-    "last_modified": "Fri, 18 Dec 2026 03:11:07 GMT"
+    "etag": "W/\"488db6bc187ad6c781b6975b85f12055\"",
+    "last_modified": "Fri, 18 Dec 2026 03:52:55 GMT"
   },
   "racer": {
     "first_seen": {
@@ -2126,7 +2126,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -2157,7 +2157,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "046337ec7127b475",
     "etag": "\"1b2248ae4be7e96b55734eebe7c5a8dc\"",
     "last_modified": "Sun, 13 Dec 2026 21:06:01 GMT"
@@ -3929,15 +3929,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"433d33fc9a1be75313388d686d881931\"",
     "last_modified": "Thu, 17 Dec 2026 19:00:06 GMT"
   },
   "dailysportscar": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/16/2026-dsc-awards-amateur-driver-of-the-year.html": "2026-12-16T13:42:39Z",
-      "https://www.dailysportscar.com/2026/12/16/2026-goodbyes-ferraris-499p.html": "2026-12-16T17:08:38Z",
       "https://www.dailysportscar.com/2026/12/16/burdon-kraut-return-to-jdc-miller-for-part-time-lmp2-effort.html": "2026-12-16T18:56:15Z",
       "https://www.dailysportscar.com/2026/12/17/coppa-florio-revived-for-2027-as-12-hour-race.html": "2026-12-17T08:50:15Z",
       "https://www.dailysportscar.com/2026/12/17/mercedes-amg-confirms-2027-factory-roster.html": "2026-12-17T10:05:55Z",
@@ -3947,9 +3945,35 @@
       "https://www.dailysportscar.com/2026/12/17/ford-teams-complete-rolex-24-and-endurance-line-ups.html": "2026-12-17T14:09:42Z",
       "https://www.dailysportscar.com/2026/12/17/heart-of-racing-by-sps-confirms-bathurst-12h-return.html": "2026-12-17T16:26:40Z",
       "https://www.dailysportscar.com/2026/12/17/2026-goodbyes-mike-conway.html": "2026-12-17T16:02:44Z",
-      "https://www.dailysportscar.com/2026/12/17/hrt-ford-confirms-plans-for-bathurst-12-hour-return.html": "2026-12-17T19:32:27Z"
+      "https://www.dailysportscar.com/2026/12/17/hrt-ford-confirms-plans-for-bathurst-12-hour-return.html": "2026-12-17T19:32:27Z",
+      "https://www.dailysportscar.com/2026/12/18/toyota-confirms-2027-gt500-drivers.html": "2026-12-18T03:26:02Z",
+      "https://www.dailysportscar.com/2026/12/18/gazoo-racing-reveals-gt300-teams-and-drivers-for-2027-super-gt-series.html": "2026-12-18T03:15:25Z"
     },
     "items": [
+      {
+        "title": "Toyota Confirms 2027 GT500 Drivers",
+        "source": "Dailysportscar",
+        "time": "2026-12-18T03:26:02Z",
+        "url": "https://www.dailysportscar.com/2026/12/18/toyota-confirms-2027-gt500-drivers.html",
+        "series": [
+          "super-gt",
+          "super-taikyu"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Gazoo Racing Reveals GT300 Teams And Drivers For 2027 SUPER GT Series",
+        "source": "Dailysportscar",
+        "time": "2026-12-18T03:15:25Z",
+        "url": "https://www.dailysportscar.com/2026/12/18/gazoo-racing-reveals-gt300-teams-and-drivers-for-2027-super-gt-series.html",
+        "series": [
+          "super-gt",
+          "super-taikyu"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "HRT Ford Confirms Plans For Bathurst 12 Hour Return",
         "source": "Dailysportscar",
@@ -4907,14 +4931,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"f9b6fda46e80c1bf20c525ea8fc9d449\"",
-    "last_modified": "Thu, 17 Dec 2026 19:32:27 GMT"
+    "etag": "\"1d93ca936e6b052e9582f64851265600\"",
+    "last_modified": "Fri, 18 Dec 2026 04:13:34 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/bathurst-12-hour-news-gt3-mclaren-optimum-motorsport-announces-two-car-entry-2027-line-up-details/": "2026-12-17T18:55:55Z",
       "https://speedcafe.com/motorsport-news-2027-bathurst-12-hour-hrt-chris-mies-kangaroo-incident-return-entry/": "2026-12-17T20:12:15Z",
       "https://speedcafe.com/imsa-news-2027-weathertech-sportscar-championship-australian-josh-burdon-returns-lmp2-jdc-miller-motorsports-details/": "2026-12-17T21:52:21Z",
       "https://speedcafe.com/f1-news-2026-adrian-sutil-court-case-fraud-what-happened-elvis-car-mercedes-supercars-latest-why/": "2026-12-18T00:31:31Z",
@@ -4923,9 +4946,22 @@
       "https://speedcafe.com/motorsport-news-hyundai-project-n-gt-new-entry-level-racer-teaser-details-2027-launch/": "2026-12-18T01:20:14Z",
       "https://speedcafe.com/f1-news-2026-australian-grand-prix-adelaide-melbourne-future-guenther-steiner-comments-moto-gp/": "2026-12-18T01:29:50Z",
       "https://speedcafe.com/speedway-news-2026-sprintcars-high-limit-international-field-set-entry-list-preview-americans-perth-motorplex/": "2026-12-18T03:17:31Z",
-      "https://speedcafe.com/motorsport-news-supercars-racer-jayden-ojedai-promotion-mercedes-amg-performance-driver-factory-ladder-details-comments/": "2026-12-18T02:42:30Z"
+      "https://speedcafe.com/motorsport-news-supercars-racer-jayden-ojedai-promotion-mercedes-amg-performance-driver-factory-ladder-details-comments/": "2026-12-18T02:42:30Z",
+      "https://speedcafe.com/f1-news-2026-jack-doohan-super-gt-toyota-2027-signing-future-haas/": "2026-12-18T04:03:19Z"
     },
     "items": [
+      {
+        "title": "Jack Doohan lands Toyota Super GT deal for 2027",
+        "source": "Speedcafe",
+        "time": "2026-12-18T04:03:19Z",
+        "url": "https://speedcafe.com/f1-news-2026-jack-doohan-super-gt-toyota-2027-signing-future-haas/",
+        "series": [
+          "f1",
+          "super-gt"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "MotoGP tipped as stepping stone to Adelaide F1 return",
         "source": "Speedcafe",
@@ -5757,9 +5793,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"f1850956115014deec1494466e773102-gzip\"",
+    "etag": "W/\"5aa295164927fb521501cf56920d8f43-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5865,10 +5901,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 18 Dec 2026 03:20:15 GMT"
+    "last_modified": "Fri, 18 Dec 2026 04:20:16 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5907,10 +5943,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 18 Dec 2026 03:19:51 GMT"
+    "last_modified": "Fri, 18 Dec 2026 04:20:26 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5926,7 +5962,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"4ffe5b1a173fc2c250f3e570cc39d59d\"",
     "last_modified": "Fri, 04 Dec 2026 12:59:49 GMT"
@@ -5945,7 +5981,7 @@
       "https://www.touringcars.net/2026/12/girolami-and-trappa-give-hyundai-race-wins-whilst-pernia-secures-the-title": "2026-12-06T22:37:28Z"
     },
     "items": [],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -7599,7 +7635,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"8e9fbd29d1f2605e09ec699466d629e5\"",
     "last_modified": "Fri, 18 Dec 2026 01:52:57 GMT"
@@ -7731,7 +7767,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Thu, 17 Dec 2026 16:15:38 GMT"
@@ -8032,7 +8068,9 @@
     "last_ok": "2026-12-18T03:19:47Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"9760d0a96349b202667b7ee97ce662ac\"",
-    "last_modified": "Thu, 17 Dec 2026 22:14:11 GMT"
+    "last_modified": "Thu, 17 Dec 2026 22:14:11 GMT",
+    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "stale_since": "2026-12-18T04:20:22Z"
   },
   "crash-btcc": {
     "first_seen": {
@@ -8089,7 +8127,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "etag": "W/\"1797536500-zstd\"",
     "last_modified": "Thu, 17 Dec 2026 19:41:40 GMT"
   },
@@ -9713,7 +9751,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "etag": "W/\"1797527167-zstd\"",
     "last_modified": "Thu, 17 Dec 2026 17:06:07 GMT"
   },
@@ -10584,7 +10622,9 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-18T03:19:47Z",
     "etag": "W/\"a1d5fb42ac53a6897a47c81e12fa6f76\"",
-    "last_modified": "Thu, 17 Dec 2026 21:27:06 GMT"
+    "last_modified": "Thu, 17 Dec 2026 21:27:06 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-18T04:20:22Z"
   },
   "gpfans": {
     "first_seen": {
@@ -12934,9 +12974,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-18T03:19:47Z",
-    "etag": "W/\"6b24a663-1e24\"",
-    "last_modified": "Fri, 18 Dec 2026 03:20:03 GMT"
+    "last_ok": "2026-12-18T04:20:22Z",
+    "etag": "W/\"6b24b4ae-1e24\"",
+    "last_modified": "Fri, 18 Dec 2026 04:21:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -12987,7 +13027,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "etag": null,
     "last_modified": "Mon, 14 Dec 2026 10:10:53 GMT"
   },
@@ -13018,9 +13058,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "etag": null,
-    "last_modified": "Fri, 18 Dec 2026 03:20:10 GMT"
+    "last_modified": "Fri, 18 Dec 2026 04:21:16 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -13104,9 +13144,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "etag": null,
-    "last_modified": "Fri, 18 Dec 2026 03:20:10 GMT"
+    "last_modified": "Fri, 18 Dec 2026 04:21:17 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -13132,9 +13172,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "etag": null,
-    "last_modified": "Fri, 18 Dec 2026 03:20:11 GMT"
+    "last_modified": "Fri, 18 Dec 2026 04:21:17 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -13151,9 +13191,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "etag": null,
-    "last_modified": "Fri, 18 Dec 2026 03:20:11 GMT"
+    "last_modified": "Fri, 18 Dec 2026 04:21:18 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -13248,9 +13288,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "etag": null,
-    "last_modified": "Fri, 18 Dec 2026 03:20:12 GMT"
+    "last_modified": "Fri, 18 Dec 2026 04:21:18 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -13483,9 +13523,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-18T03:19:47Z",
-    "etag": "W/\"8e9bfe5618ed111df7b00d44453e9a8d\"",
-    "last_modified": "Fri, 18 Dec 2026 03:18:54 GMT"
+    "last_ok": "2026-12-18T04:20:22Z",
+    "etag": "W/\"488db6bc187ad6c781b6975b85f12055\"",
+    "last_modified": "Fri, 18 Dec 2026 03:52:55 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -13769,9 +13809,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-18T03:19:47Z",
-    "etag": "W/\"d58e2a4fc4a7408aadb6b57f379a0f65\"",
-    "last_modified": "Fri, 18 Dec 2026 03:11:07 GMT"
+    "last_ok": "2026-12-18T04:20:22Z",
+    "etag": "W/\"488db6bc187ad6c781b6975b85f12055\"",
+    "last_modified": "Fri, 18 Dec 2026 03:52:55 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -14021,9 +14061,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-18T03:19:47Z",
-    "etag": "\"f9b6fda46e80c1bf20c525ea8fc9d449\"",
-    "last_modified": "Thu, 17 Dec 2026 19:32:27 GMT"
+    "last_ok": "2026-12-18T04:20:22Z",
+    "etag": "\"1d93ca936e6b052e9582f64851265600\"",
+    "last_modified": "Fri, 18 Dec 2026 04:13:34 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -14141,9 +14181,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-18T03:19:47Z",
-    "etag": "\"f9b6fda46e80c1bf20c525ea8fc9d449\"",
-    "last_modified": "Thu, 17 Dec 2026 19:32:27 GMT"
+    "last_ok": "2026-12-18T04:20:22Z",
+    "etag": "\"1d93ca936e6b052e9582f64851265600\"",
+    "last_modified": "Fri, 18 Dec 2026 04:13:34 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -14160,7 +14200,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-18T03:19:47Z",
+    "last_ok": "2026-12-18T04:20:22Z",
     "etag": null,
     "last_modified": null
   }
