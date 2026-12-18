@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T16:18:44Z",
+  "updated": "2026-12-18T17:19:20Z",
   "items": [
+    {
+      "title": "F1 British GP track's historic landmark faces axe in controversial revamp",
+      "source": "GPFans",
+      "time": "2026-12-18T16:28:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094387/f1-brands-hatch-changes-johnny-herbert-bridge-formula-e-changes/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "IndyCar’s Rasmussen joins Dalziel, Milesi and Keating at Era Motorsport for Rolex 24",
       "source": "RACER",
@@ -1319,7 +1331,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns",
+          "time": "2026-12-18T16:50:00Z"
+        }
+      ]
     },
     {
       "title": "Kraut, Burdon Set for Limited Season JDC-Miller LMP2 Effort",
@@ -10760,6 +10778,18 @@
       "also": []
     },
     {
+      "title": "FIA confirm Lance Stroll punishment after bizarre incident at F1 Abu Dhabi GP",
+      "source": "GPFans",
+      "time": "2026-12-05T09:57:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093797/fia-lance-stroll-punishment-f1-abu-dhabi-grand-prix-2026/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "F1 Abu Dhabi Grand Prix weather forecast: Latest from Yas Marina",
       "source": "GPFans",
       "time": "2026-12-05T09:50:00Z",
@@ -11347,84 +11377,6 @@
         "imsa"
       ],
       "circuit": "daytona",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Marcus, Hampus Ericsson in GTD Pro TR3 Lamborghini at Daytona",
-      "source": "Sportscar365",
-      "time": "2026-12-04T17:00:37Z",
-      "url": "https://sportscar365.com/imsa/iwsc/marcus-hampus-ericsson-in-gtd-pro-tr3-lamborghini-at-daytona/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lewis Hamilton reveals why he set up the annual F1 drivers’ dinner",
-      "source": "Crash.net",
-      "time": "2026-12-04T16:53:41Z",
-      "url": "https://www.crash.net/f1/news/1111957/1/lewis-hamilton-reveals-why-he-set-annual-f1-drivers-dinner",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lawson seeks Abu Dhabi turnaround after Racing Bulls’ ‘toughest Friday’",
-      "source": "Speedcafe",
-      "time": "2026-12-04T16:34:43Z",
-      "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-liam-lawson-racing-bulls-friday-practice-reaction-comments-what-happened/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Honda has bad news for Aston Martin for their 2027 F1 engine",
-      "source": "GPFans",
-      "time": "2026-12-04T16:28:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093724/f1-aston-martin-honda-expectations-start-season-updates-power-unit/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Piastri downplays ‘hairy’ Stroll incident in Abu Dhabi practice",
-      "source": "Speedcafe",
-      "time": "2026-12-04T16:26:51Z",
-      "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-oscar-piastri-mclaren-friday-practice-reaction-comments-what-happened-lance-stroll-incident/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093797/fia-lance-stroll-punishment-f1-abu-dhabi-grand-prix-2026/",
-          "time": "2026-12-05T09:57:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Lance Stroll penalised for scary Oscar Piastri incident caused by bizarre gaffe",
-      "source": "Crash.net",
-      "time": "2026-12-04T16:18:54Z",
-      "url": "https://www.crash.net/f1/news/1111954/1/lance-stroll-penalised-scary-oscar-piastri-incident-caused-bizarre-gaffe",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
       "photo": null,
       "also": []
     }
