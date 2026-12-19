@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T13:18:34Z",
+  "updated": "2026-12-19T14:18:47Z",
   "items": [
+    {
+      "title": "2026 DSC Awards: Comeback of the Year",
+      "source": "Dailysportscar",
+      "time": "2026-12-19T14:09:49Z",
+      "url": "https://www.dailysportscar.com/2026/12/19/2026-dsc-awards-comeback-of-the-year.html",
+      "series": [
+        "wec",
+        "imsa",
+        "elms",
+        "super-gt",
+        "super-taikyu"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Ferrari CEO discusses taking Fred Vasseur's F1 job after stunning week",
       "source": "GPFans",
@@ -666,6 +682,18 @@
       "url": "https://feederseries.net/2026/12/18/honda-formula-dream-project-2026-driver-by-driver-review/",
       "series": [
         "f3"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Team WRT confirms new-look #84 BMW line-up for 2027 FIA WEC season",
+      "source": "Pit Debrief",
+      "time": "2026-12-18T12:00:00Z",
+      "url": "https://www.pitdebrief.com/post/team-wrt-confirms-new-look-84-bmw-line-up-for-2027-fia-wec-season/",
+      "series": [
+        "wec"
       ],
       "circuit": null,
       "photo": null,
@@ -6872,6 +6900,18 @@
       "also": []
     },
     {
+      "title": "Max Verstappen reveals ‘perfect send-off’ after emotional F1 Abu Dhabi GP win",
+      "source": "Motorsport Week",
+      "time": "2026-12-09T16:33:15Z",
+      "url": "https://www.motorsportweek.com/2026/12/09/max-verstappen-perfect-f1-abu-dhabi-gp-win/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Popular F1 commentator issues emotional statement after last race with Channel 4 team",
       "source": "GPFans",
       "time": "2026-12-09T16:27:00Z",
@@ -8874,11 +8914,6 @@
       "photo": null,
       "also": [
         {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112255/1/who-driving-f1s-post-season-abu-dhabi-test-and-why-max-verstappen-isnt",
-          "time": "2026-12-08T09:00:00Z"
-        },
-        {
           "source": "Formula Scout",
           "url": "https://formulascout.com/slater-stars-as-four-formula-2-stars-appears-at-formula-1-post-season-test/141742",
           "time": "2026-12-08T17:05:43Z"
@@ -9379,24 +9414,6 @@
       "also": []
     },
     {
-      "title": "Verstappen on “fun” final stint after emotional win at 2026 F1 Abu Dhabi GP",
-      "source": "Pit Debrief",
-      "time": "2026-12-06T17:45:10Z",
-      "url": "https://www.pitdebrief.com/post/verstappen-it-was-a-perfect-send-off-after-emotional-win-at-2026-f1-abu-dhabi-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/09/max-verstappen-perfect-f1-abu-dhabi-gp-win/",
-          "time": "2026-12-09T16:33:15Z"
-        }
-      ]
-    },
-    {
       "title": "F1 stewards drop verdict to decide McLaren-Red Bull P3 battle",
       "source": "Crash.net",
       "time": "2026-12-06T17:36:29Z",
@@ -9517,18 +9534,6 @@
       "also": []
     },
     {
-      "title": "Max Verstappen “wanted to retire car” in Abu Dhabi but “GP kept me going”",
-      "source": "Crash.net",
-      "time": "2026-12-06T16:15:01Z",
-      "url": "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Hadjar “felt I was slowing down the team today” after falling from pole to eighth | Formula 1",
       "source": "RaceFans",
       "time": "2026-12-06T16:14:49Z",
@@ -9539,6 +9544,29 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Family tragedy behind Max Verstappen's tears after emotional Abu Dhabi GP win",
+      "source": "GPFans",
+      "time": "2026-12-06T16:14:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1093879/max-verstappen-f1-abu-dhabi-gp-2026-tearful-family-tragedy-uncle-johan/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/verstappen-it-was-a-perfect-send-off-after-emotional-win-at-2026-f1-abu-dhabi-gp/",
+          "time": "2026-12-06T17:45:10Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/07/max-verstappen-reflects-on-very-tough-week/",
+          "time": "2026-12-07T11:00:00Z"
+        }
+      ]
     },
     {
       "title": "“This is not good” - Charles Leclerc slams Ferrari F1 struggles",
@@ -9677,29 +9705,6 @@
       "also": []
     },
     {
-      "title": "Teary Max Verstappen reveals emotional family promise after Abu Dhabi GP victory",
-      "source": "Crash.net",
-      "time": "2026-12-06T15:14:04Z",
-      "url": "https://www.crash.net/f1/news/1112215/1/teary-max-verstappen-explains-emotional-abu-dhabi-gp-victory",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1093879/max-verstappen-f1-abu-dhabi-gp-2026-tearful-family-tragedy-uncle-johan/",
-          "time": "2026-12-06T16:14:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/07/max-verstappen-reflects-on-very-tough-week/",
-          "time": "2026-12-07T11:00:00Z"
-        }
-      ]
-    },
-    {
       "title": "Lando Norris under investigation as McLaren risk losing third in F1 standings",
       "source": "Crash.net",
       "time": "2026-12-06T14:55:52Z",
@@ -9741,6 +9746,29 @@
       ]
     },
     {
+      "title": "Max Verstappen upsets the odds by winning a thrilling F1 Abu Dhabi GP",
+      "source": "Motorsport Week",
+      "time": "2026-12-06T14:43:17Z",
+      "url": "https://www.motorsportweek.com/2026/12/06/max-verstappen-upsets-the-odds-by-winning-a-thrilling-f1-abu-dhabi-gp/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going",
+          "time": "2026-12-06T16:15:01Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112255/1/who-driving-f1s-post-season-abu-dhabi-test-and-why-max-verstappen-isnt",
+          "time": "2026-12-08T09:00:00Z"
+        }
+      ]
+    },
+    {
       "title": "2026 F1 Abu Dhabi GP | Race results",
       "source": "Pit Debrief",
       "time": "2026-12-06T14:40:32Z",
@@ -9753,10 +9781,10 @@
       "also": []
     },
     {
-      "title": "F1 | 2026 Abu Dhabi GP | Race | Verstappen takes thrilling win from Piastri",
-      "source": "Pit Debrief",
-      "time": "2026-12-06T14:38:31Z",
-      "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-race-verstappen-takes-thrilling-win-from-piastri/",
+      "title": "Verstappen snatches Abu Dhabi victory from Piastri",
+      "source": "RACER",
+      "time": "2026-12-06T14:37:48Z",
+      "url": "https://racer.com/2026/12/06/verstappen-snatches-abu-dhabi-victory-from-piastri",
       "series": [
         "f1"
       ],
@@ -9764,9 +9792,14 @@
       "photo": null,
       "also": [
         {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/06/max-verstappen-upsets-the-odds-by-winning-a-thrilling-f1-abu-dhabi-gp/",
-          "time": "2026-12-06T14:43:17Z"
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/f1-2026-abu-dhabi-gp-race-verstappen-takes-thrilling-win-from-piastri/",
+          "time": "2026-12-06T14:38:31Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112215/1/teary-max-verstappen-explains-emotional-abu-dhabi-gp-victory",
+          "time": "2026-12-06T15:14:04Z"
         },
         {
           "source": "FIA",
@@ -11067,6 +11100,11 @@
           "time": "2026-12-05T19:55:00Z"
         },
         {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/06/f2-2026-abu-dhabi-gp-feature-race-results/",
+          "time": "2026-12-06T10:35:25Z"
+        },
+        {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/results/1112081/1/f1-abu-dhabi-grand-prix-full-starting-grid-after-qualifying",
           "time": "2026-12-06T11:06:00Z"
@@ -11099,67 +11137,16 @@
       ]
     },
     {
-      "title": "Elon Musk blasts 'hypocrite' Lewis Hamilton after trillionaire speech at Abu Dhabi GP",
-      "source": "GPFans",
-      "time": "2026-12-05T13:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093806/elon-musk-lewis-hamilton-speech-hypocrite-claim-f1-abu-dhabi-grand-prix/",
+      "title": "Beganovic wins Yas Marina F2 Sprint as Tsolov closes on Dunne",
+      "source": "RACER",
+      "time": "2026-12-05T14:39:03Z",
+      "url": "https://racer.com/2026/12/05/beganovic-wins-yas-marina-thriller-as-tsolov-closes-in-on-dunne",
       "series": [
-        "f1"
+        "f2"
       ],
-      "circuit": null,
+      "circuit": "yas-marina",
       "photo": null,
       "also": []
-    },
-    {
-      "title": "WATCH: 2016 24 Hours of Le Mans",
-      "source": "Dailysportscar",
-      "time": "2026-12-05T13:33:44Z",
-      "url": "https://www.dailysportscar.com/2026/12/05/watch-2016-24-hours-of-le-mans.html",
-      "series": [
-        "wec"
-      ],
-      "circuit": "le-mans",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F2 | 2026 Abu Dhabi GP | Sprint Race | Beganovic snatches victory as Tsolov closes in on Dunne",
-      "source": "Pit Debrief",
-      "time": "2026-12-05T13:20:14Z",
-      "url": "https://www.pitdebrief.com/post/f2-2026-abu-dhabi-gp-sprint-race-report/",
-      "series": [
-        "f2",
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/05/dino-beganovic-f2-sprint-victory-abu-dhabi/",
-          "time": "2026-12-05T13:49:07Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/05/dino-beganovic-snatches-victory-in-abu-dhabi-at-chaotic-f2-sprint-race/",
-          "time": "2026-12-05T13:49:07Z"
-        },
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/12/05/beganovic-wins-yas-marina-thriller-as-tsolov-closes-in-on-dunne",
-          "time": "2026-12-05T14:39:03Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/06/f2-2026-abu-dhabi-gp-feature-race-results/",
-          "time": "2026-12-06T10:35:25Z"
-        },
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/12/06/verstappen-snatches-abu-dhabi-victory-from-piastri",
-          "time": "2026-12-06T14:37:48Z"
-        }
-      ]
     }
   ],
   "photos": {}
