@@ -1,7 +1,84 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19T17:18:54Z",
+  "updated": "2026-12-19T18:19:23Z",
   "items": [
+    {
+      "title": "Ex-F1 star suggests radical idea for 12th team",
+      "source": "Motorsport Week",
+      "time": "2026-12-19T18:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/19/f1-team-addition-ralf-schumacher/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Hamilton and Leclerc warned to 'stop playing mind games' as Ferrari chief demands 'discipline'",
+      "source": "GPFans",
+      "time": "2026-12-19T17:45:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094458/lewis-hamilton-charles-leclerc-warned-mind-games-ferrari-boss-demands-discipline/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Court date set for Felipe Massa’s legal challenge against Lewis Hamilton’s 2008 F1 title",
+      "source": "Motorsport Week",
+      "time": "2026-12-19T17:39:06Z",
+      "url": "https://www.motorsportweek.com/2026/12/19/felipe-massa-f1-lawsuit-hearing-date-lewis-hamilton/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Random Vandals Pauses Sports Car Efforts for Next Season",
+      "source": "Sportscar365",
+      "time": "2026-12-19T17:38:07Z",
+      "url": "https://sportscar365.com/sro/world-challenge-america/random-vandals-pauses-sports-car-efforts-for-next-season/",
+      "series": [
+        "imsa",
+        "gtwc-america",
+        "gt4",
+        "pilot-challenge"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Wheatley highlights importance of Newey and Cardile partnership at Aston Martin F1",
+      "source": "Pit Debrief",
+      "time": "2026-12-19T17:30:00Z",
+      "url": "https://www.pitdebrief.com/post/wheatley-highlights-importance-of-newey-and-cardile-partnership-at-aston-martin-f1/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Random Vandals Racing Announces 2027 Hiatus",
+      "source": "Dailysportscar",
+      "time": "2026-12-19T16:00:28Z",
+      "url": "https://www.dailysportscar.com/2026/12/19/random-vandals-racing-announces-2027-hiatus.html",
+      "series": [
+        "imsa",
+        "gtwc-america",
+        "gt4"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Baker Racing, Stallion Motorsports Sets Driver Lineups",
       "source": "Sportscar365",
@@ -16,7 +93,7 @@
       "also": []
     },
     {
-      "title": "Alex Dunne issues update on ‘keeping F1 dream alive’ amid IndyCar",
+      "title": "Alex Dunne issues update on ‘keeping F1 dream alive’ amid IndyCar switch",
       "source": "Motorsport Week",
       "time": "2026-12-19T15:30:00Z",
       "url": "https://www.motorsportweek.com/2026/12/19/alex-dunne-f1-dream-update-indycar/",
@@ -9933,6 +10010,16 @@
         },
         {
           "source": "Crash.net",
+          "url": "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake",
+          "time": "2026-12-06T14:39:01Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-max-verstappen-red-bull-win-victory-oscar-piastri-kimi-antonelli/",
+          "time": "2026-12-06T14:50:50Z"
+        },
+        {
+          "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1112215/1/teary-max-verstappen-explains-emotional-abu-dhabi-gp-victory",
           "time": "2026-12-06T15:14:04Z"
         },
@@ -10111,18 +10198,6 @@
           "time": "2026-12-09T09:07:32Z"
         }
       ]
-    },
-    {
-      "title": "Lewis Hamilton shows touch of class with heartwarming reaction to Isack Hadjar's first F1 pole",
-      "source": "GPFans",
-      "time": "2026-12-06T10:58:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093838/lewis-hamilton-f1-class-isack-hadjar-pole-reaction-abu-dhabi-grand-prix/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     },
     {
       "title": "What time is the F1 Abu Dhabi GP? Full schedule and how to watch",
@@ -10645,6 +10720,24 @@
       ]
     },
     {
+      "title": "Lewis Hamilton celebrates Isack Hadjar pole with shocking Helmut Marko jibe",
+      "source": "Motorsport Week",
+      "time": "2026-12-05T22:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/05/lewis-hamilton-isack-hadjar-helmut-marko/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1093838/lewis-hamilton-f1-class-isack-hadjar-pole-reaction-abu-dhabi-grand-prix/",
+          "time": "2026-12-06T10:58:00Z"
+        }
+      ]
+    },
+    {
       "title": "Porsche Penske Driver Pairings Finalized for 2027",
       "source": "Sportscar365",
       "time": "2026-12-05T21:59:24Z",
@@ -10860,126 +10953,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Lewis Hamilton 'pole laps' not enough as F1 star powerless to change Ferrari fortunes",
-      "source": "GPFans",
-      "time": "2026-12-05T17:53:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093837/lewis-hamilton-pole-laps-abu-dhabi-grand-prix-not-good-enough/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Time on the couch tees up Hadjar’s next step",
-      "source": "RACER",
-      "time": "2026-12-05T17:52:40Z",
-      "url": "https://racer.com/2026/12/05/time-on-the-couch-tees-up-hadjar-s-next-step",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Beganovic wins thrilling Abu Dhabi F2 sprint with late double overtake",
-      "source": "Feeder Series",
-      "time": "2026-12-05T17:48:52Z",
-      "url": "https://feederseries.net/2026/12/05/beganovic-wins-thrilling-abu-dhabi-f2-sprint-with-late-double-overtake/",
-      "series": [
-        "f2",
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake",
-          "time": "2026-12-06T14:39:01Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-max-verstappen-red-bull-win-victory-oscar-piastri-kimi-antonelli/",
-          "time": "2026-12-06T14:50:50Z"
-        }
-      ]
-    },
-    {
-      "title": "Antonelli was “distracted” by Russell’s error at turn five on final flying lap | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-12-05T17:46:39Z",
-      "url": "https://www.racefans.net/2026/12/05/antonelli-was-distracted-by-russells-error-at-turn-five-on-final-flying-lap/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Russell pleasantly surprised to be back in the mix in ‘strange’ Abu Dhabi weekend",
-      "source": "RACER",
-      "time": "2026-12-05T17:31:22Z",
-      "url": "https://racer.com/2026/12/05/russell-pleasantly-surprised-to-be-back-in-the-mix-in-strange-abu-dhabi-weekend",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "McLaren’s towing tactics didn’t pay off says Piastri after qualifying disappointment | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-12-05T17:22:01Z",
-      "url": "https://www.racefans.net/2026/12/05/mclarens-towing-tactics-didnt-pay-off-says-piastri-after-qualifying-disappointment/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Isack Hadjar reveals extra motivation behind stunning maiden F1 Abu Dhabi GP pole position",
-      "source": "Motorsport Week",
-      "time": "2026-12-05T17:19:22Z",
-      "url": "https://www.motorsportweek.com/2026/12/05/isack-hadjar-reveals-extra-motivation-abu-dhabi-gp-pole/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/isack-hadjar-analyses-maiden-f1-pole-following-dominant-qualifying-at-2026-abu-dhabi-gp/",
-          "time": "2026-12-05T17:52:09Z"
-        }
-      ]
-    },
-    {
-      "title": "Lewis Hamilton savages Helmut Marko after Isack Hadjar pole: “They got rid of the old guy”",
-      "source": "Crash.net",
-      "time": "2026-12-05T17:19:01Z",
-      "url": "https://www.crash.net/f1/news/1112100/1/lewis-hamilton-savages-helmut-marko-after-isack-hadjar-pole-they-got-rid-old-guy",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/05/lewis-hamilton-isack-hadjar-helmut-marko/",
-          "time": "2026-12-05T22:00:00Z"
-        }
-      ]
     }
   ],
   "photos": {}
