@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/other-series/super-gt/doohan-joins-sard-as-toyota-shuffles-gt500-roster/": "2026-12-18T03:11:07Z",
       "https://sportscar365.com/lemans/wec/gilbert-rueda-complete-wrts-lmgt3-driver-lineup/": "2026-12-18T08:51:07Z",
       "https://sportscar365.com/industry/hyundai-reveals-plans-for-entry-level-customer-gt-car/": "2026-12-18T09:38:56Z",
       "https://sportscar365.com/lemans/wec/new-genesis-film-reveals-pre-le-mans-test-as-awful-moment/": "2026-12-18T11:01:36Z",
@@ -10,9 +9,24 @@
       "https://sportscar365.com/imsa/iwsc/ilott-reveals-earlier-talks-with-bha-w-pr1-led-to-lmp2-seat/": "2026-12-18T13:58:06Z",
       "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/": "2026-12-18T14:18:27Z",
       "https://sportscar365.com/imsa/iwsc/milesi-rasmussen-complete-era-lineup-for-rolex-24/": "2026-12-18T16:00:59Z",
-      "https://sportscar365.com/imsa/vp-racing-sportscar-challenge/forbush-partners-with-r-ace-gp-for-second-lmp3-entry/": "2026-12-18T19:41:19Z"
+      "https://sportscar365.com/imsa/vp-racing-sportscar-challenge/forbush-partners-with-r-ace-gp-for-second-lmp3-entry/": "2026-12-18T19:41:19Z",
+      "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z"
     },
     "items": [
+      {
+        "title": "Watch ‘Gen M Voices: Vincent Vosse’",
+        "source": "Sportscar365",
+        "time": "2026-12-19T05:01:57Z",
+        "url": "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/",
+        "series": [
+          "wec",
+          "imsa",
+          "gtwc-europe",
+          "igtc"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Forbush Partners With R-ace GP for Second LMP3 Entry",
         "source": "Sportscar365",
@@ -1107,10 +1121,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"19a19f3196d40a325449e5bf47287b23\"",
-    "last_modified": "Fri, 18 Dec 2026 19:41:52 GMT"
+    "etag": "W/\"fbf02be73678be18209d3cc7a67043b2\"",
+    "last_modified": "Sat, 19 Dec 2026 05:01:57 GMT"
   },
   "racer": {
     "first_seen": {
@@ -1949,7 +1963,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1968,7 +1982,7 @@
       "https://www.touringcartimes.com/2026/12/18/tcr-south-america-reveals-ten-round-calendar-for-2027/": "2026-12-18T07:27:21Z"
     },
     "items": [],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "046337ec7127b475",
     "etag": "\"de704f2efcf84278b160374b15f2412a\"",
     "last_modified": "Fri, 18 Dec 2026 07:27:21 GMT"
@@ -3729,7 +3743,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"17cda84f48ef0fd08b56563786eb3c7f\"",
     "last_modified": "Fri, 18 Dec 2026 22:40:10 GMT"
@@ -4597,7 +4611,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"a042a86ab78ee60009846013cd17ebf9\"",
     "last_modified": "Fri, 18 Dec 2026 18:33:08 GMT"
@@ -5415,9 +5429,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"91782a36c6398124b64b475184a704b0-gzip\"",
+    "etag": "W/\"25c3b9b740163b957c53629682f532c6-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -5490,10 +5504,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 04:19:37 GMT"
+    "last_modified": "Sat, 19 Dec 2026 05:18:09 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5521,10 +5535,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 04:19:14 GMT"
+    "last_modified": "Sat, 19 Dec 2026 05:18:49 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5540,7 +5554,7 @@
       "https://www.nuerburgring-langstrecken-serie.de/language/en/2026/06/20/photo-finish-first-win-for-the-new-dunlop-porsche/": "2026-06-20T17:32:13Z"
     },
     "items": [],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"d1768e327af13446dd797b865387b208\"",
     "last_modified": "Fri, 18 Dec 2026 10:29:21 GMT"
@@ -5559,7 +5573,7 @@
       "https://www.touringcars.net/2026/12/girolami-and-trappa-give-hyundai-race-wins-whilst-pernia-secures-the-title": "2026-12-06T22:37:28Z"
     },
     "items": [],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -7094,10 +7108,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"005b84a38da856c2ddebfd231eb8dc9f\"",
-    "last_modified": "Sat, 19 Dec 2026 04:15:02 GMT"
+    "etag": "\"12dcda2b3712de0f5aa7d980d57122ea\"",
+    "last_modified": "Sat, 19 Dec 2026 04:24:30 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -7226,7 +7240,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Fri, 18 Dec 2026 12:13:38 GMT"
@@ -7535,7 +7549,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"a43519c0e0fe8974c88aa10dc7fc14ca\"",
     "last_modified": "Fri, 18 Dec 2026 19:40:00 GMT"
@@ -7595,7 +7609,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": "W/\"1797642147-zstd\"",
     "last_modified": "Sat, 19 Dec 2026 01:02:27 GMT"
   },
@@ -9109,7 +9123,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": "W/\"1797642122-zstd\"",
     "last_modified": "Sat, 19 Dec 2026 01:02:02 GMT"
   },
@@ -9945,7 +9959,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": "W/\"cd33c20605f20f9e45c6c5d44bce7f56\"",
     "last_modified": "Fri, 18 Dec 2026 17:19:22 GMT"
   },
@@ -12286,9 +12300,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-19T04:19:10Z",
-    "etag": "W/\"6b2605b6-1e2a\"",
-    "last_modified": "Sat, 19 Dec 2026 04:19:02 GMT"
+    "last_ok": "2026-12-19T05:18:46Z",
+    "etag": "W/\"6b26138b-1e2a\"",
+    "last_modified": "Sat, 19 Dec 2026 05:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -12339,7 +12353,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": null,
     "last_modified": "Mon, 14 Dec 2026 10:10:52 GMT"
   },
@@ -12381,9 +12395,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 04:19:32 GMT"
+    "last_modified": "Sat, 19 Dec 2026 05:18:57 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -12467,9 +12481,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 04:19:32 GMT"
+    "last_modified": "Sat, 19 Dec 2026 05:18:57 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -12495,9 +12509,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 04:19:32 GMT"
+    "last_modified": "Sat, 19 Dec 2026 05:18:57 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -12514,9 +12528,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 04:19:33 GMT"
+    "last_modified": "Sat, 19 Dec 2026 05:18:58 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -12600,13 +12614,12 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 04:19:33 GMT"
+    "last_modified": "Sat, 19 Dec 2026 05:18:58 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
-      "https://sportscar365.com/lemans/wec/corvette-reveals-more-details-about-z06-gt3-r-evo/": "2026-12-08T14:25:34Z",
       "https://sportscar365.com/lemans/wec/fia-wmsc-approves-general-principles-of-2030-rules/": "2026-12-10T12:11:34Z",
       "https://sportscar365.com/lemans/wec/aitken-could-drive-for-action-express-at-24h-le-mans/": "2026-12-10T14:12:08Z",
       "https://sportscar365.com/lemans/wec/wec-champions-crowned-at-fia-awards-in-shanghai/": "2026-12-12T17:23:59Z",
@@ -12615,9 +12628,24 @@
       "https://sportscar365.com/lemans/wec/quinn-absolutely-gutted-by-peugeot-exit-turning-page-in-imsa/": "2026-12-16T13:00:05Z",
       "https://sportscar365.com/lemans/wec/gilbert-rueda-complete-wrts-lmgt3-driver-lineup/": "2026-12-18T08:51:07Z",
       "https://sportscar365.com/lemans/wec/new-genesis-film-reveals-pre-le-mans-test-as-awful-moment/": "2026-12-18T11:01:36Z",
-      "https://sportscar365.com/lemans/wec/watch-hyperspeed-500-days-to-survive-24-hours/": "2026-12-18T11:00:15Z"
+      "https://sportscar365.com/lemans/wec/watch-hyperspeed-500-days-to-survive-24-hours/": "2026-12-18T11:00:15Z",
+      "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z"
     },
     "items": [
+      {
+        "title": "Watch ‘Gen M Voices: Vincent Vosse’",
+        "source": "Sportscar365",
+        "time": "2026-12-19T05:01:57Z",
+        "url": "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/",
+        "series": [
+          "wec",
+          "imsa",
+          "gtwc-europe",
+          "igtc"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "New Genesis Film Reveals Pre-Le Mans Test as “Awful” Moment",
         "source": "Sportscar365",
@@ -12846,13 +12874,12 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-19T04:19:10Z",
-    "etag": "W/\"19a19f3196d40a325449e5bf47287b23\"",
-    "last_modified": "Fri, 18 Dec 2026 19:41:52 GMT"
+    "last_ok": "2026-12-19T05:18:46Z",
+    "etag": "W/\"fbf02be73678be18209d3cc7a67043b2\"",
+    "last_modified": "Sat, 19 Dec 2026 05:01:57 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
-      "https://sportscar365.com/sro/world-challenge-europe/salikhov-dienst-inherit-combined-bronze-cup-title/": "2026-12-14T16:54:45Z",
       "https://sportscar365.com/sro/igtc/13-autosport-reveals-livery-for-bathurst-12h-effort/": "2026-12-14T21:00:40Z",
       "https://sportscar365.com/sro/world-challenge-europe/boutsen-vds-exits-gtwc-europe-after-15-seasons/": "2026-12-15T12:08:41Z",
       "https://sportscar365.com/sro/world-challenge-europe/leinders-optimum-keeping-car-options-open-for-2028/": "2026-12-15T13:30:16Z",
@@ -12861,9 +12888,24 @@
       "https://sportscar365.com/sro/igtc/jmr-firms-up-two-car-bathurst-12h-corvette-entry/": "2026-12-16T08:00:10Z",
       "https://sportscar365.com/sro/igtc/optimum-expands-to-second-mclaren-for-bathurst-12h-return/": "2026-12-17T08:24:15Z",
       "https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst/": "2026-12-17T18:59:02Z",
-      "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/": "2026-12-18T14:18:27Z"
+      "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/": "2026-12-18T14:18:27Z",
+      "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z"
     },
     "items": [
+      {
+        "title": "Watch ‘Gen M Voices: Vincent Vosse’",
+        "source": "Sportscar365",
+        "time": "2026-12-19T05:01:57Z",
+        "url": "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/",
+        "series": [
+          "wec",
+          "imsa",
+          "gtwc-europe",
+          "igtc"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Heart of Racing with SPS Confirms Bathurst 12H Lineup",
         "source": "Sportscar365",
@@ -13132,9 +13174,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-19T04:19:10Z",
-    "etag": "W/\"19a19f3196d40a325449e5bf47287b23\"",
-    "last_modified": "Fri, 18 Dec 2026 19:41:52 GMT"
+    "last_ok": "2026-12-19T05:18:46Z",
+    "etag": "W/\"fbf02be73678be18209d3cc7a67043b2\"",
+    "last_modified": "Sat, 19 Dec 2026 05:01:57 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -13361,7 +13403,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": "\"a042a86ab78ee60009846013cd17ebf9\"",
     "last_modified": "Fri, 18 Dec 2026 18:33:08 GMT"
   },
@@ -13481,7 +13523,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": "\"a042a86ab78ee60009846013cd17ebf9\"",
     "last_modified": "Fri, 18 Dec 2026 18:33:08 GMT"
   },
@@ -13500,7 +13542,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-19T04:19:10Z",
+    "last_ok": "2026-12-19T05:18:46Z",
     "etag": null,
     "last_modified": null
   }
