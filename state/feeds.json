@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/lemans/wec/gilbert-rueda-complete-wrts-lmgt3-driver-lineup/": "2026-12-18T08:51:07Z",
       "https://sportscar365.com/industry/hyundai-reveals-plans-for-entry-level-customer-gt-car/": "2026-12-18T09:38:56Z",
       "https://sportscar365.com/lemans/wec/new-genesis-film-reveals-pre-le-mans-test-as-awful-moment/": "2026-12-18T11:01:36Z",
       "https://sportscar365.com/lemans/wec/watch-hyperspeed-500-days-to-survive-24-hours/": "2026-12-18T11:00:15Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/": "2026-12-18T14:18:27Z",
       "https://sportscar365.com/imsa/iwsc/milesi-rasmussen-complete-era-lineup-for-rolex-24/": "2026-12-18T16:00:59Z",
       "https://sportscar365.com/imsa/vp-racing-sportscar-challenge/forbush-partners-with-r-ace-gp-for-second-lmp3-entry/": "2026-12-18T19:41:19Z",
-      "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z"
+      "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z",
+      "https://sportscar365.com/sro/igtc/kobayashi-rejoins-goodsmile-racing-for-suzuka-1000km/": "2026-12-19T07:48:51Z"
     },
     "items": [
+      {
+        "title": "Kobayashi Rejoins Goodsmile Racing for Suzuka 1000km",
+        "source": "Sportscar365",
+        "time": "2026-12-19T07:48:51Z",
+        "url": "https://sportscar365.com/sro/igtc/kobayashi-rejoins-goodsmile-racing-for-suzuka-1000km/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "suzuka",
+        "photo": null
+      },
       {
         "title": "Watch ‘Gen M Voices: Vincent Vosse’",
         "source": "Sportscar365",
@@ -1121,10 +1132,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"fbf02be73678be18209d3cc7a67043b2\"",
-    "last_modified": "Sat, 19 Dec 2026 05:01:57 GMT"
+    "etag": "W/\"61e9932fb1c400a7422279543044429c\"",
+    "last_modified": "Sat, 19 Dec 2026 07:49:21 GMT"
   },
   "racer": {
     "first_seen": {
@@ -1963,7 +1974,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1982,7 +1993,7 @@
       "https://www.touringcartimes.com/2026/12/18/tcr-south-america-reveals-ten-round-calendar-for-2027/": "2026-12-18T07:27:21Z"
     },
     "items": [],
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "rules": "046337ec7127b475",
     "etag": "\"de704f2efcf84278b160374b15f2412a\"",
     "last_modified": "Fri, 18 Dec 2026 07:27:21 GMT"
@@ -3743,7 +3754,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"17cda84f48ef0fd08b56563786eb3c7f\"",
     "last_modified": "Fri, 18 Dec 2026 22:40:10 GMT"
@@ -4614,7 +4625,9 @@
     "last_ok": "2026-12-19T07:19:03Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"a042a86ab78ee60009846013cd17ebf9\"",
-    "last_modified": "Fri, 18 Dec 2026 18:33:08 GMT"
+    "last_modified": "Fri, 18 Dec 2026 18:33:08 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-19T08:19:27Z"
   },
   "speedcafe": {
     "first_seen": {
@@ -5429,7 +5442,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"25c3b9b740163b957c53629682f532c6-gzip\"",
     "last_modified": null
@@ -5504,10 +5517,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 07:18:33 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:19:45 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5535,10 +5548,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 07:19:07 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:19:30 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5557,7 +5570,9 @@
     "last_ok": "2026-12-19T07:19:03Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"d1768e327af13446dd797b865387b208\"",
-    "last_modified": "Fri, 18 Dec 2026 10:29:21 GMT"
+    "last_modified": "Fri, 18 Dec 2026 10:29:21 GMT",
+    "last_error": "HTTPError: HTTP Error 520: <none>",
+    "stale_since": "2026-12-19T08:19:27Z"
   },
   "touringcars-net": {
     "first_seen": {
@@ -5573,7 +5588,7 @@
       "https://www.touringcars.net/2026/12/girolami-and-trappa-give-hyundai-race-wins-whilst-pernia-secures-the-title": "2026-12-06T22:37:28Z"
     },
     "items": [],
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -7108,7 +7123,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"12dcda2b3712de0f5aa7d980d57122ea\"",
     "last_modified": "Sat, 19 Dec 2026 04:24:30 GMT"
@@ -7240,10 +7255,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Fri, 18 Dec 2026 12:14:24 GMT"
+    "last_modified": "Fri, 18 Dec 2026 12:13:15 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -7552,7 +7567,9 @@
     "last_ok": "2026-12-19T07:19:03Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"a43519c0e0fe8974c88aa10dc7fc14ca\"",
-    "last_modified": "Fri, 18 Dec 2026 19:40:00 GMT"
+    "last_modified": "Fri, 18 Dec 2026 19:40:00 GMT",
+    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "stale_since": "2026-12-19T08:19:27Z"
   },
   "crash-btcc": {
     "first_seen": {
@@ -7609,7 +7626,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "etag": "W/\"1797663289-zstd\"",
     "last_modified": "Sat, 19 Dec 2026 06:54:49 GMT"
   },
@@ -9123,7 +9140,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "etag": "W/\"1797642122-zstd\"",
     "last_modified": "Sat, 19 Dec 2026 01:02:02 GMT"
   },
@@ -9950,22 +9967,46 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-19T07:19:03Z",
     "etag": "W/\"cd33c20605f20f9e45c6c5d44bce7f56\"",
-    "last_modified": "Fri, 18 Dec 2026 17:19:22 GMT"
+    "last_modified": "Fri, 18 Dec 2026 17:19:22 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-19T08:19:27Z"
   },
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1094390/f1-news-today-verstappen-breaks-down-in-tears-lambiase-makes-emotional-admission/": "2026-12-18T06:30:00Z",
-      "https://www.gpfans.com/en/f1-news/1094420/michael-schumacher-nurse-joey-mawson-sexual-assault-guilty-mansion/": "2026-12-18T12:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1094383/luke-browning-williams-f1-2027-role-daytona-24-hours/": "2026-12-18T14:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094387/f1-brands-hatch-changes-johnny-herbert-bridge-formula-e-changes/": "2026-12-18T16:28:00Z",
       "https://www.gpfans.com/en/f1-news/1094436/f1-ferrari-massimo-rivola-team-principal-offer-made-replace-fred-vasseur/": "2026-12-18T17:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094423/fernando-alonso-aston-martin-f1-honda-nightmare-2027/": "2026-12-18T18:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094441/f1-lewis-hamilton-ferrari-matteo-togninalli-wrong-tyres-axed-bahrain-grand-prix-2026/": "2026-12-18T19:51:00Z",
       "https://www.gpfans.com/en/f1-news/1094386/f1-fia-ferrari-chassis-sf27-crash-test-development-verdict/": "2026-12-18T20:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094427/nascar-star-connor-zilisch-max-verstappen-dinner-true-personality/": "2026-12-18T21:28:00Z",
-      "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/": "2026-12-19T06:30:00Z"
+      "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/": "2026-12-19T06:30:00Z",
+      "https://www.gpfans.com/en/f1-news/1094439/f1-honda-aston-martin-2027-engine-honda-yoichiro-fukao-adrian-newey/": "2026-12-19T08:13:00Z",
+      "https://www.gpfans.com/en/f1-news/1094443/f1-christian-horner-ferrari-benedetto-vigna-team-principal-chances-boosted/": "2026-12-19T07:28:00Z"
     },
     "items": [
+      {
+        "title": "Aston Martin and Adrian Newey given Honda F1 engine lifeline: 'Finding good things'",
+        "source": "GPFans",
+        "time": "2026-12-19T08:13:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094439/f1-honda-aston-martin-2027-engine-honda-yoichiro-fukao-adrian-newey/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Christian Horner's chances of joining Ferrari boosted after comments from Maranello chief",
+        "source": "GPFans",
+        "time": "2026-12-19T07:28:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094443/f1-christian-horner-ferrari-benedetto-vigna-team-principal-chances-boosted/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Axed Ferrari chief's Hamilton blunder as Horner backed for top job - F1 News Today",
         "source": "GPFans",
@@ -12275,34 +12316,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lewis Hamilton backed by F1 champion in Ferrari rivalry: 'Charles Leclerc is to blame'",
-        "source": "GPFans",
-        "time": "2026-12-05T08:14:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093773/f1-lewis-hamilton-charles-leclerc-ferrari-rivalry-nico-rosberg-blame-smart-in-car/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Aston Martin announce F1 driver lineup following Esteban Ocon speculation",
-        "source": "GPFans",
-        "time": "2026-12-05T07:29:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093779/aston-martin-announce-f1-driver-lineup-esteban-ocon-speculation/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-19T07:19:03Z",
-    "etag": "W/\"6b262fe7-1e6f\"",
-    "last_modified": "Sat, 19 Dec 2026 07:19:03 GMT"
+    "last_ok": "2026-12-19T08:19:27Z",
+    "etag": "W/\"6b263e32-1e9d\"",
+    "last_modified": "Sat, 19 Dec 2026 08:20:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -12353,9 +12372,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:10:52 GMT"
+    "last_modified": "Mon, 14 Dec 2026 10:10:53 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -12395,9 +12414,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 07:19:20 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:20:25 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -12481,9 +12500,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 07:19:21 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:20:25 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -12509,9 +12528,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 07:19:21 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:20:26 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -12528,9 +12547,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 07:19:22 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:20:26 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -12614,9 +12633,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "etag": null,
-    "last_modified": "Sat, 19 Dec 2026 07:19:22 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:20:26 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -12874,13 +12893,12 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-19T07:19:03Z",
-    "etag": "W/\"fbf02be73678be18209d3cc7a67043b2\"",
-    "last_modified": "Sat, 19 Dec 2026 05:01:57 GMT"
+    "last_ok": "2026-12-19T08:19:27Z",
+    "etag": "W/\"61e9932fb1c400a7422279543044429c\"",
+    "last_modified": "Sat, 19 Dec 2026 07:49:21 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
-      "https://sportscar365.com/sro/igtc/13-autosport-reveals-livery-for-bathurst-12h-effort/": "2026-12-14T21:00:40Z",
       "https://sportscar365.com/sro/world-challenge-europe/boutsen-vds-exits-gtwc-europe-after-15-seasons/": "2026-12-15T12:08:41Z",
       "https://sportscar365.com/sro/world-challenge-europe/leinders-optimum-keeping-car-options-open-for-2028/": "2026-12-15T13:30:16Z",
       "https://sportscar365.com/sro/igtc/campbell-barker-complete-triple-eight-grove-bathurst-lineups/": "2026-12-15T22:00:32Z",
@@ -12889,9 +12907,21 @@
       "https://sportscar365.com/sro/igtc/optimum-expands-to-second-mclaren-for-bathurst-12h-return/": "2026-12-17T08:24:15Z",
       "https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst/": "2026-12-17T18:59:02Z",
       "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/": "2026-12-18T14:18:27Z",
-      "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z"
+      "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z",
+      "https://sportscar365.com/sro/igtc/kobayashi-rejoins-goodsmile-racing-for-suzuka-1000km/": "2026-12-19T07:48:51Z"
     },
     "items": [
+      {
+        "title": "Kobayashi Rejoins Goodsmile Racing for Suzuka 1000km",
+        "source": "Sportscar365",
+        "time": "2026-12-19T07:48:51Z",
+        "url": "https://sportscar365.com/sro/igtc/kobayashi-rejoins-goodsmile-racing-for-suzuka-1000km/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "suzuka",
+        "photo": null
+      },
       {
         "title": "Watch ‘Gen M Voices: Vincent Vosse’",
         "source": "Sportscar365",
@@ -13174,9 +13204,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-19T07:19:03Z",
-    "etag": "W/\"fbf02be73678be18209d3cc7a67043b2\"",
-    "last_modified": "Sat, 19 Dec 2026 05:01:57 GMT"
+    "last_ok": "2026-12-19T08:19:27Z",
+    "etag": "W/\"61e9932fb1c400a7422279543044429c\"",
+    "last_modified": "Sat, 19 Dec 2026 07:49:21 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -13405,7 +13435,9 @@
     "rules": "b0d5d3eafe211014",
     "last_ok": "2026-12-19T07:19:03Z",
     "etag": "\"a042a86ab78ee60009846013cd17ebf9\"",
-    "last_modified": "Fri, 18 Dec 2026 18:33:08 GMT"
+    "last_modified": "Fri, 18 Dec 2026 18:33:08 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-19T08:19:27Z"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -13525,7 +13557,9 @@
     "rules": "55fabf85b73d2f41",
     "last_ok": "2026-12-19T07:19:03Z",
     "etag": "\"a042a86ab78ee60009846013cd17ebf9\"",
-    "last_modified": "Fri, 18 Dec 2026 18:33:08 GMT"
+    "last_modified": "Fri, 18 Dec 2026 18:33:08 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-19T08:19:27Z"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -13542,7 +13576,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-19T07:19:03Z",
+    "last_ok": "2026-12-19T08:19:27Z",
     "etag": null,
     "last_modified": null
   }
