@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T15:20:25Z",
+  "updated": "2026-12-20T16:24:42Z",
   "items": [
+    {
+      "title": "How important are Super Licence points in CTFROT?",
+      "source": "Pit Debrief",
+      "time": "2026-12-20T16:00:00Z",
+      "url": "https://www.pitdebrief.com/post/how-important-are-super-licence-points-in-ctfrot/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Honda reveals aims to catch Red Bull Powertrains in 2027",
+      "source": "Motorsport Week",
+      "time": "2026-12-20T15:30:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/20/honda-reveals-aims-to-catch-red-bull-powertrains-in-2027/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "George Russell targeting ‘reset’ after 2026 F1 title woes",
       "source": "Motorsport Week",
@@ -619,6 +643,11 @@
       "circuit": "suzuka",
       "photo": null,
       "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/kamui-kobayashi-returns-to-goodsmile-racing-for-2027-suzuka-1000km/",
+          "time": "2026-12-19T09:00:00Z"
+        },
         {
           "source": "Dailysportscar",
           "url": "https://www.dailysportscar.com/2026/12/19/goodsmile-racing-announces-2027-super-gt-programme-suzuka-1000km-entry.html",
@@ -5842,18 +5871,6 @@
       "also": []
     },
     {
-      "title": "Damon Hill offers new perspective on Max Verstappen after F1 Abu Dhabi vic tory",
-      "source": "Motorsport Week",
-      "time": "2026-12-11T17:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/11/damon-hill-max-verstappen-f1-abu-dhabi/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "FIA demands Russian motorsport federation close offices in occupied Ukraine",
       "source": "Crash.net",
       "time": "2026-12-11T16:55:00Z",
@@ -7353,18 +7370,6 @@
       "also": []
     },
     {
-      "title": "Max Verstappen reveals ‘perfect send-off’ after emotional F1 Abu Dhabi GP win",
-      "source": "Motorsport Week",
-      "time": "2026-12-09T16:33:15Z",
-      "url": "https://www.motorsportweek.com/2026/12/09/max-verstappen-perfect-f1-abu-dhabi-gp-win/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Popular F1 commentator issues emotional statement after last race with Channel 4 team",
       "source": "GPFans",
       "time": "2026-12-09T16:27:00Z",
@@ -7810,6 +7815,24 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Damon Hill changes stance on Max Verstappen in Abu Dhabi win verdict",
+      "source": "Crash.net",
+      "time": "2026-12-09T09:07:32Z",
+      "url": "https://www.crash.net/f1/news/1112289/1/damon-hill-changes-stance-max-verstappen-abu-dhabi-win-verdict",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/11/damon-hill-max-verstappen-f1-abu-dhabi/",
+          "time": "2026-12-11T17:00:00Z"
+        }
+      ]
     },
     {
       "title": "Ferrari F1 insider praises 'noble' Ollie Bearman contract decision",
@@ -9725,18 +9748,7 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/12/08/mclaren-submits-petition-to-review-norris-penalty-in-abu-dhabi",
-          "time": "2026-12-08T20:20:35Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-mclaren-appeal-lando-norris-abu-dhabi-penalty-reason-why-constructors-championship-latest-update/",
-          "time": "2026-12-08T22:25:48Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "‘Useless shit’: Piastri fumes at McLaren engineer in radio rant",
@@ -9800,6 +9812,18 @@
       "also": []
     },
     {
+      "title": "Dunne inherits Abu Dhabi F2 win after Ugochukwu disqualification",
+      "source": "Formula Scout",
+      "time": "2026-12-06T20:54:46Z",
+      "url": "https://formulascout.com/dunne-inherits-abu-dhabi-win-after-ugochukwu-disqualification/141686",
+      "series": [
+        "f2"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Emson and Lebbon lead International GT Open honours at Madrid gala",
       "source": "Pit Debrief",
       "time": "2026-12-06T20:31:00Z",
@@ -9823,9 +9847,9 @@
       "photo": null,
       "also": [
         {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112287/1/mclaren-lodges-right-review-request-over-costly-lando-norris-abu-dhabi-gp-penalty",
-          "time": "2026-12-08T20:11:15Z"
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/mclaren-request-review-over-norris-2026-f1-abu-dhabi-gp-penalty/",
+          "time": "2026-12-08T20:49:14Z"
         }
       ]
     },
@@ -9932,6 +9956,44 @@
       "also": []
     },
     {
+      "title": "Norris penalty costs McLaren third in 2026 F1 Constructors’ Championship after Abu Dhabi GP",
+      "source": "Pit Debrief",
+      "time": "2026-12-06T18:12:23Z",
+      "url": "https://www.pitdebrief.com/post/norris-penalty-costs-mclaren-third-in-2026-f1-constructors-championship-after-abu-dhabi-gp/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-mclaren-stewards-decision-lando-norris-george-russell-penalty-update-championship/",
+          "time": "2026-12-06T18:21:27Z"
+        },
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/06/norris-penalty-sees-mclaren-lose-third-place-in-constructors-championship-to-red-bull-by-a-point",
+          "time": "2026-12-06T20:15:05Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112287/1/mclaren-lodges-right-review-request-over-costly-lando-norris-abu-dhabi-gp-penalty",
+          "time": "2026-12-08T20:11:15Z"
+        },
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/08/mclaren-submits-petition-to-review-norris-penalty-in-abu-dhabi",
+          "time": "2026-12-08T20:20:35Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-mclaren-appeal-lando-norris-abu-dhabi-penalty-reason-why-constructors-championship-latest-update/",
+          "time": "2026-12-08T22:25:48Z"
+        }
+      ]
+    },
+    {
       "title": "Dunne’s F2 title-clinching day keeps getting better",
       "source": "RACER",
       "time": "2026-12-06T18:05:58Z",
@@ -9978,6 +10040,29 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Verstappen on “fun” final stint after emotional win at 2026 F1 Abu Dhabi GP",
+      "source": "Pit Debrief",
+      "time": "2026-12-06T17:45:10Z",
+      "url": "https://www.pitdebrief.com/post/verstappen-it-was-a-perfect-send-off-after-emotional-win-at-2026-f1-abu-dhabi-gp/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/07/max-verstappen-reflects-on-very-tough-week/",
+          "time": "2026-12-07T11:00:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/09/max-verstappen-perfect-f1-abu-dhabi-gp-win/",
+          "time": "2026-12-09T16:33:15Z"
+        }
+      ]
     },
     {
       "title": "F1 Abu Dhabi Grand Prix: Full race results after Lando Norris penalty",
@@ -10194,187 +10279,6 @@
           "time": "2026-12-07T09:49:00Z"
         }
       ]
-    },
-    {
-      "title": "Max Verstappen “wanted to retire car” in Abu Dhabi but “GP kept me going”",
-      "source": "Crash.net",
-      "time": "2026-12-06T16:15:01Z",
-      "url": "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Hadjar “felt I was slowing down the team today” after falling from pole to eighth | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-12-06T16:14:49Z",
-      "url": "https://www.racefans.net/2026/12/06/hadjar-felt-i-was-slowing-down-the-team-today-after-falling-from-pole-to-eighth/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Family tragedy behind Max Verstappen's tears after emotional Abu Dhabi GP win",
-      "source": "GPFans",
-      "time": "2026-12-06T16:14:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093879/max-verstappen-f1-abu-dhabi-gp-2026-tearful-family-tragedy-uncle-johan/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/verstappen-it-was-a-perfect-send-off-after-emotional-win-at-2026-f1-abu-dhabi-gp/",
-          "time": "2026-12-06T17:45:10Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/07/max-verstappen-reflects-on-very-tough-week/",
-          "time": "2026-12-07T11:00:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112289/1/damon-hill-changes-stance-max-verstappen-abu-dhabi-win-verdict",
-          "time": "2026-12-09T09:07:32Z"
-        }
-      ]
-    },
-    {
-      "title": "Ugochukwu disqualified from 2026 F2 Abu Dhabi GP Feature Race as Dunne inherits victory",
-      "source": "Pit Debrief",
-      "time": "2026-12-06T16:12:22Z",
-      "url": "https://www.pitdebrief.com/post/ugochukwu-disqualified-from-2026-f2-abu-dhabi-gp-feature-race-as-dunne-inherits-victory/",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/06/ugo-ugochukwu-disqualified-from-f2-abu-dhabi-feature-race/",
-          "time": "2026-12-06T16:17:46Z"
-        },
-        {
-          "source": "Formula Scout",
-          "url": "https://formulascout.com/dunne-inherits-abu-dhabi-win-after-ugochukwu-disqualification/141686",
-          "time": "2026-12-06T20:54:46Z"
-        }
-      ]
-    },
-    {
-      "title": "“This is not good” - Charles Leclerc slams Ferrari F1 struggles",
-      "source": "Crash.net",
-      "time": "2026-12-06T16:10:58Z",
-      "url": "https://www.crash.net/f1/news/1112220/1/not-good-charles-leclerc-slams-ferrari-f1-struggles",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lewis Hamilton consoles glum Isack Hadjar after “slowing down the team” in Abu Dhabi",
-      "source": "Crash.net",
-      "time": "2026-12-06T15:50:00Z",
-      "url": "https://www.crash.net/f1/news/1112217/1/lewis-hamilton-consoles-glum-isack-hadjar-after-slowing-down-team-abu-dhabi",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 championship takes huge $11m twist as F1 star put under investigation",
-      "source": "GPFans",
-      "time": "2026-12-06T15:35:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093878/f1-lando-norris-mclaren-fia-abu-dhabi-grand-prix-george-russell-investigation-constructors/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Norris says he did not allow Russell to overtake him after going off-track | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-12-06T15:34:58Z",
-      "url": "https://www.racefans.net/2026/12/06/norris-says-he-did-not-allow-russell-to-overtake-him-after-going-off-track/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "McLaren lose third place in championship after stewards penalise Norris | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-12-06T15:34:58Z",
-      "url": "https://www.racefans.net/2026/12/06/mclaren-lose-third-place-in-championship-after-stewards-penalise-norris/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/12/06/norris-penalty-sees-mclaren-lose-third-place-in-constructors-championship-to-red-bull-by-a-point",
-          "time": "2026-12-06T20:15:05Z"
-        }
-      ]
-    },
-    {
-      "title": "McLaren considering review request as Norris penalty costs team third in championship | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-12-06T15:34:58Z",
-      "url": "https://www.racefans.net/2026/12/06/mclaren-considering-request-for-review-after-norris-penalty-costs-them-third-in-championship/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/norris-penalty-costs-mclaren-third-in-2026-f1-constructors-championship-after-abu-dhabi-gp/",
-          "time": "2026-12-06T18:12:23Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-mclaren-stewards-decision-lando-norris-george-russell-penalty-update-championship/",
-          "time": "2026-12-06T18:21:27Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/mclaren-request-review-over-norris-2026-f1-abu-dhabi-gp-penalty/",
-          "time": "2026-12-08T20:49:14Z"
-        }
-      ]
-    },
-    {
-      "title": "F1 2026 driver head-to-heads: Who won the battle at each team?",
-      "source": "Crash.net",
-      "time": "2026-12-06T15:27:06Z",
-      "url": "https://www.crash.net/f1/feature/1111788/1/f1-2026-driver-head-heads-who-won-battle-each-team",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
