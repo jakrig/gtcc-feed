@@ -1158,7 +1158,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"3595035a21d8608e3cfea43fe1341c2c\"",
     "last_modified": "Sat, 19 Dec 2026 18:28:52 GMT"
@@ -1911,7 +1911,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1930,7 +1930,7 @@
       "https://www.touringcartimes.com/2026/12/18/tcr-south-america-reveals-ten-round-calendar-for-2027/": "2026-12-18T07:27:21Z"
     },
     "items": [],
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "rules": "046337ec7127b475",
     "etag": "\"de704f2efcf84278b160374b15f2412a\"",
     "last_modified": "Fri, 18 Dec 2026 07:27:21 GMT"
@@ -3538,7 +3538,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"8b4ead65a60e745f45fb9665f7fdae33\"",
     "last_modified": "Sat, 19 Dec 2026 19:00:00 GMT"
@@ -4430,7 +4430,9 @@
     "last_ok": "2026-12-20T09:18:39Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"fe3812268c3cf75078950fa1ead2b04c\"",
-    "last_modified": "Sun, 20 Dec 2026 08:20:17 GMT"
+    "last_modified": "Sun, 20 Dec 2026 08:20:17 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-20T10:19:01Z"
   },
   "speedcafe": {
     "first_seen": {
@@ -5201,7 +5203,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"7efe6bac374068c48a69d0e5dcd99be4-gzip\"",
     "last_modified": null
@@ -5243,10 +5245,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sun, 20 Dec 2026 09:16:52 GMT"
+    "last_modified": "Sun, 20 Dec 2026 10:17:56 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -5274,10 +5276,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sun, 20 Dec 2026 09:18:43 GMT"
+    "last_modified": "Sun, 20 Dec 2026 10:19:04 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -5308,7 +5310,9 @@
     "last_ok": "2026-12-20T09:18:39Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
+    "last_error": "HTTPError: HTTP Error 520: <none>",
+    "stale_since": "2026-12-20T10:19:01Z"
   },
   "touringcars-net": {
     "first_seen": {
@@ -5324,14 +5328,13 @@
       "https://www.touringcars.net/2026/12/girolami-and-trappa-give-hyundai-race-wins-whilst-pernia-secures-the-title": "2026-12-06T22:37:28Z"
     },
     "items": [],
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
   },
   "pitdebrief": {
     "first_seen": {
-      "https://www.pitdebrief.com/post/matteo-togninalli-departs-ferrari-following-fred-vasseurs-resignation/": "2026-12-18T13:17:11Z",
       "https://www.pitdebrief.com/post/herta-2026-f2-campaign-was-a-complete-failure-of-a-year-but-no-regrets-over-pursuing-f1-dream/": "2026-12-18T13:25:44Z",
       "https://www.pitdebrief.com/post/mcnish-lifts-the-lid-on-audis-2026-f1-season/": "2026-12-18T19:00:00Z",
       "https://www.pitdebrief.com/post/thierry-vermeulen-announces-departure-from-emil-frey-racing-after-four-season-partnership/": "2026-12-18T20:08:20Z",
@@ -5340,9 +5343,21 @@
       "https://www.pitdebrief.com/post/juncos-leaves-jhr-team-rebranded-to-hollinger-motorsport/": "2026-12-18T21:31:00Z",
       "https://www.pitdebrief.com/post/gmppu-opens-new-headquarters-as-momentum-builds-towards-pu-debut-with-cadillac-f1-in-2030/": "2026-12-19T12:00:00Z",
       "https://www.pitdebrief.com/post/wheatley-highlights-importance-of-newey-and-cardile-partnership-at-aston-martin-f1/": "2026-12-19T17:30:00Z",
-      "https://www.pitdebrief.com/post/hadjar-opens-up-on-tough-times-before-making-it-to-f1/": "2026-12-19T23:45:00Z"
+      "https://www.pitdebrief.com/post/hadjar-opens-up-on-tough-times-before-making-it-to-f1/": "2026-12-19T23:45:00Z",
+      "https://www.pitdebrief.com/post/exclusive-engstler-fulfils-childhood-dream-with-podium-at-the-2026-fia-gt-world-cup-in-macau/": "2026-12-20T10:00:00Z"
     },
     "items": [
+      {
+        "title": "Exclusive: Engstler fulfils childhood dream with podium at the 2026 FIA GT World Cup in Macau",
+        "source": "Pit Debrief",
+        "time": "2026-12-20T10:00:00Z",
+        "url": "https://www.pitdebrief.com/post/exclusive-engstler-fulfils-childhood-dream-with-podium-at-the-2026-fia-gt-world-cup-in-macau/",
+        "series": [
+          "gt-world-cup"
+        ],
+        "circuit": "macau",
+        "photo": null
+      },
       {
         "title": "Hadjar opens up on tough times before making it to F1",
         "source": "Pit Debrief",
@@ -6727,56 +6742,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Beganovic reflects on “all or nothing” move to win F2 Sprint Race at 2026 Abu Dhabi GP",
-        "source": "Pit Debrief",
-        "time": "2026-12-06T06:28:36Z",
-        "url": "https://www.pitdebrief.com/post/beganovic-reflects-on-all-or-nothing-move-to-win-f2-sprint-race-at-2026-abu-dhabi-gp/",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "What does Alex Dunne need to win the 2026 F2 Drivers’ Championship?",
-        "source": "Pit Debrief",
-        "time": "2026-12-06T01:29:14Z",
-        "url": "https://www.pitdebrief.com/post/what-does-alex-dunne-need-to-win-the-2026-f2-drivers-championship/",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "What does Nikola Tsolov need to win the 2026 F2 Drivers’ Championship?",
-        "source": "Pit Debrief",
-        "time": "2026-12-06T01:13:20Z",
-        "url": "https://www.pitdebrief.com/post/what-does-nikola-tsolov-need-to-win-the-2026-f2-drivers-championship/",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "2026 F2 Teams’ Championship: Campos Racing and Rodin Motorsport prepare for Abu Dhabi title showdown",
-        "source": "Pit Debrief",
-        "time": "2026-12-06T01:02:21Z",
-        "url": "https://www.pitdebrief.com/post/2026-f2-teams-championship-campos-racing-and-rodin-motorsport-prepare-for-abu-dhabi-title-showdown/",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"264feb8be94cacc718aa555cd3bf227a\"",
-    "last_modified": "Sat, 19 Dec 2026 23:45:00 GMT"
+    "etag": "\"ddedec8689155672136a869f61d14955\"",
+    "last_modified": "Sun, 20 Dec 2026 10:00:00 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -6918,10 +6889,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sun, 20 Dec 2026 08:51:37 GMT"
+    "last_modified": "Sun, 20 Dec 2026 08:54:25 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -7227,7 +7198,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"a43519c0e0fe8974c88aa10dc7fc14ca\"",
     "last_modified": "Fri, 18 Dec 2026 19:40:00 GMT"
@@ -7287,7 +7258,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "etag": "W/\"1797757575-zstd\"",
     "last_modified": "Sun, 20 Dec 2026 09:06:15 GMT"
   },
@@ -8610,44 +8581,10 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 announces major Abu Dhabi Grand Prix contract extension until 2040",
-        "source": "Crash.net",
-        "time": "2026-12-06T10:17:00Z",
-        "url": "https://www.crash.net/f1/news/1112105/1/f1-announces-major-abu-dhabi-grand-prix-contract-extension-until-2040",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "McLaren join Mercedes in questioning Cadillac F1 ownership amid sale speculation",
-        "source": "Crash.net",
-        "time": "2026-12-06T09:40:00Z",
-        "url": "https://www.crash.net/f1/news/1112103/1/mclaren-join-mercedes-questioning-cadillac-f1-ownership-amid-sale-speculation",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Alpine F1 junior Alex Dunne crowned F2 champion as first corner crash for Nikola Tsolov decides title",
-        "source": "Crash.net",
-        "time": "2026-12-06T09:31:05Z",
-        "url": "https://www.crash.net/f2/news/1112101/1/alpine-f1-junior-alex-dunne-wins-f2-title-first-corner-crash-nikola-tsolov",
-        "series": [
-          "f1",
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "etag": "W/\"1797757564-zstd\"",
     "last_modified": "Sun, 20 Dec 2026 09:06:04 GMT"
   },
@@ -9408,11 +9345,12 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-20T09:18:39Z",
     "etag": "W/\"2e63074ad81a2b0f472e8cc50bf648c7\"",
-    "last_modified": "Sun, 20 Dec 2026 08:15:31 GMT"
+    "last_modified": "Sun, 20 Dec 2026 08:15:31 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-20T10:19:01Z"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094446/f1-news-today-axed-ferrari-chief-lewis-hamilton-bombshell-horner-backed-for-top-job/": "2026-12-19T06:30:00Z",
       "https://www.gpfans.com/en/f1-news/1094452/red-bull-sign-kasper-schormans/": "2026-12-19T16:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094458/lewis-hamilton-charles-leclerc-warned-mind-games-ferrari-boss-demands-discipline/": "2026-12-19T17:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094461/kimi-antonelli-stunned-homecoming-imola-mercedes/": "2026-12-19T18:45:00Z",
@@ -9421,9 +9359,21 @@
       "https://www.gpfans.com/en/f1-news/1094449/racing-talent-16-quits-career-immediately-and-wants-to-become-an-astronaut/": "2026-12-19T21:30:00Z",
       "https://www.gpfans.com/en/f1-news/1094450/max-verstappen-f1-abu-dhabi-gp-2021-lewis-hamilton-overtake/": "2026-12-20T07:14:00Z",
       "https://www.gpfans.com/en/f1-news/1094459/f1-news-today-lewis-hamilton-charles-leclerc-ferrari-warning-horner-hopes-boosted/": "2026-12-20T06:30:00Z",
-      "https://www.gpfans.com/en/f1-news/1094451/why-ferrari-fired-another-senior-f1-figure-matteo-togninalli-where-lewis-hamilton-fits-in/": "2026-12-20T07:58:00Z"
+      "https://www.gpfans.com/en/f1-news/1094451/why-ferrari-fired-another-senior-f1-figure-matteo-togninalli-where-lewis-hamilton-fits-in/": "2026-12-20T07:58:00Z",
+      "https://www.gpfans.com/en/f1-news/1094456/fernando-alonso-surprise-ferrari-f1-outing-barcelona/": "2026-12-20T09:57:00Z"
     },
     "items": [
+      {
+        "title": "Fernando Alonso makes surprise Ferrari F1 return in Barcelona outing",
+        "source": "GPFans",
+        "time": "2026-12-20T09:57:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094456/fernando-alonso-surprise-ferrari-f1-outing-barcelona/",
+        "series": [
+          "f1"
+        ],
+        "circuit": "barcelona",
+        "photo": null
+      },
       {
         "title": "Why Ferrari really fired another senior F1 figure, and where Lewis Hamilton fits in",
         "source": "GPFans",
@@ -11667,23 +11617,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Kimi Antonelli denied F1 title trophy presentation at Abu Dhabi Grand Prix",
-        "source": "GPFans",
-        "time": "2026-12-06T09:57:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093796/kimi-antonelli-f1-title-trophy-presentation-2026/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-20T09:18:39Z",
-    "etag": "W/\"6b279d4b-1ff4\"",
-    "last_modified": "Sun, 20 Dec 2026 09:18:03 GMT"
+    "last_ok": "2026-12-20T10:19:01Z",
+    "etag": "W/\"6b27ab97-1fa9\"",
+    "last_modified": "Sun, 20 Dec 2026 10:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -11734,9 +11673,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:10:52 GMT"
+    "last_modified": "Mon, 14 Dec 2026 10:10:53 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -11776,9 +11715,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "etag": null,
-    "last_modified": "Sun, 20 Dec 2026 09:18:50 GMT"
+    "last_modified": "Sun, 20 Dec 2026 10:19:13 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -11862,9 +11801,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "etag": null,
-    "last_modified": "Sun, 20 Dec 2026 09:18:51 GMT"
+    "last_modified": "Sun, 20 Dec 2026 10:19:13 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -11890,9 +11829,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "etag": null,
-    "last_modified": "Sun, 20 Dec 2026 09:18:51 GMT"
+    "last_modified": "Sun, 20 Dec 2026 10:19:13 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -11909,9 +11848,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "etag": null,
-    "last_modified": "Sun, 20 Dec 2026 09:18:51 GMT"
+    "last_modified": "Sun, 20 Dec 2026 10:19:14 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -11995,9 +11934,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "etag": null,
-    "last_modified": "Sun, 20 Dec 2026 09:18:52 GMT"
+    "last_modified": "Sun, 20 Dec 2026 10:19:14 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -12255,7 +12194,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "etag": "W/\"3595035a21d8608e3cfea43fe1341c2c\"",
     "last_modified": "Sat, 19 Dec 2026 18:28:52 GMT"
   },
@@ -12580,7 +12519,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "etag": "W/\"3595035a21d8608e3cfea43fe1341c2c\"",
     "last_modified": "Sat, 19 Dec 2026 18:28:52 GMT"
   },
@@ -12961,7 +12900,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-20T09:18:39Z",
+    "last_ok": "2026-12-20T10:19:01Z",
     "etag": null,
     "last_modified": null
   }
