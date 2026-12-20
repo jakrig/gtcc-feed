@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20T13:19:16Z",
+  "updated": "2026-12-20T14:21:45Z",
   "items": [
     {
       "title": "George Russell brutally ridiculed over Max Verstappen F1 feud: 'Sits at home crying'",
@@ -489,7 +489,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/20/lando-norris-reflects-on-my-best-year-in-f1-despite-failing-to-retain-title/",
+          "time": "2026-12-20T13:30:00Z"
+        }
+      ]
     },
     {
       "title": "Stenshorne targets title fight after MP Motorsport switch for the 2027 F2 season",
@@ -10474,6 +10480,11 @@
           "time": "2026-12-06T14:40:32Z"
         },
         {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/06/f1-2026-abu-dhabi-grand-prix-race-results/",
+          "time": "2026-12-06T14:40:38Z"
+        },
+        {
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1093870/f1-abu-dhabi-grand-prix-2026-results-times-positions/",
           "time": "2026-12-06T14:41:00Z"
@@ -10517,53 +10528,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Stenshorne completes MP Motorsport’s 2027 Formula 2 line up",
-      "source": "Formula Scout",
-      "time": "2026-12-06T13:24:46Z",
-      "url": "https://formulascout.com/stenshorne-completes-mp-motorsports-2027-formula-2-line-up/141680",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Team Qatar by Iron Lynx to move up to WEC in 2027",
-      "source": "RACER",
-      "time": "2026-12-06T13:21:20Z",
-      "url": "https://racer.com/2026/12/06/team-qatar-by-iron-lynx-to-move-up-to-wec-in-2027",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 Standings changed after Abu Dhabi Grand Prix as McLaren star in crucial DEMOTION",
-      "source": "GPFans",
-      "time": "2026-12-06T13:20:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093830/f1-standings-2026-abu-dhabi-grand-prix-hamilton-vs-leclerc/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "RaceFans",
-          "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-in-pictures/",
-          "time": "2026-12-06T14:19:04Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/06/f1-2026-abu-dhabi-grand-prix-race-results/",
-          "time": "2026-12-06T14:40:38Z"
-        }
-      ]
     }
   ],
   "photos": {}
