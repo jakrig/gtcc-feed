@@ -1069,7 +1069,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"a4881b196692f5b1ed041889051ae90e\"",
     "last_modified": "Mon, 21 Dec 2026 05:05:04 GMT"
@@ -1734,7 +1734,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1753,7 +1753,7 @@
       "https://www.touringcartimes.com/2026/12/18/tcr-south-america-reveals-ten-round-calendar-for-2027/": "2026-12-18T07:27:21Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "rules": "046337ec7127b475",
     "etag": "\"ffc4666c5df094cca017fcb30946c8e9\"",
     "last_modified": "Sun, 20 Dec 2026 21:43:59 GMT"
@@ -3242,7 +3242,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"2d777977be823c00e3d091a5fae9ecf1\"",
     "last_modified": "Mon, 21 Dec 2026 06:14:27 GMT"
@@ -4134,7 +4134,9 @@
     "last_ok": "2026-12-21T06:33:20Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"7254cbdb7f21a5308e3349af9f9b3bf0\"",
-    "last_modified": "Sun, 20 Dec 2026 17:51:12 GMT"
+    "last_modified": "Sun, 20 Dec 2026 17:51:12 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-21T07:22:00Z"
   },
   "speedcafe": {
     "first_seen": {
@@ -4850,9 +4852,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"0d855bc1e01e67f6a70d09fb1e6616c0-gzip\"",
+    "etag": "W/\"e8878aaeb0047d22cf4d8b4350c36fd8-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -4869,10 +4871,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 06:33:11 GMT"
+    "last_modified": "Mon, 21 Dec 2026 07:20:45 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4900,10 +4902,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 06:33:25 GMT"
+    "last_modified": "Mon, 21 Dec 2026 07:22:03 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4934,7 +4936,9 @@
     "last_ok": "2026-12-21T06:33:20Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
+    "last_error": "HTTPError: HTTP Error 520: <none>",
+    "stale_since": "2026-12-21T07:22:00Z"
   },
   "touringcars-net": {
     "first_seen": {
@@ -4950,7 +4954,7 @@
       "https://www.touringcars.net/2026/12/girolami-and-trappa-give-hyundai-race-wins-whilst-pernia-secures-the-title": "2026-12-06T22:37:28Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
@@ -6291,7 +6295,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"0a27bc11141aaa8e4b374fc10034f563\"",
     "last_modified": "Mon, 21 Dec 2026 06:23:52 GMT"
@@ -6439,10 +6443,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 06:32:19 GMT"
+    "last_modified": "Mon, 21 Dec 2026 06:32:26 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -6707,7 +6711,9 @@
     "last_ok": "2026-12-21T06:33:20Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"da5f7f64d28690220bf9c50f467c8dd4\"",
-    "last_modified": "Sun, 20 Dec 2026 13:41:53 GMT"
+    "last_modified": "Sun, 20 Dec 2026 13:41:53 GMT",
+    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "stale_since": "2026-12-21T07:22:00Z"
   },
   "crash-btcc": {
     "first_seen": {
@@ -6764,7 +6770,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "etag": "W/\"1797792428-zstd\"",
     "last_modified": "Sun, 20 Dec 2026 18:47:08 GMT"
   },
@@ -7881,7 +7887,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "etag": "W/\"1797764913-zstd\"",
     "last_modified": "Sun, 20 Dec 2026 11:08:33 GMT"
   },
@@ -8454,12 +8460,13 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-21T06:33:20Z",
     "etag": "W/\"686fc2520f839c01f9c5e7c1d06b7a60\"",
-    "last_modified": "Sun, 20 Dec 2026 16:54:57 GMT"
+    "last_modified": "Sun, 20 Dec 2026 16:54:57 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-21T07:22:00Z"
   },
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1094459/f1-news-today-lewis-hamilton-charles-leclerc-ferrari-warning-horner-hopes-boosted/": "2026-12-20T06:30:00Z",
-      "https://www.gpfans.com/en/f1-news/1094460/george-russell-ridiculed-max-verstappen-f1-feud-nelson-piquet-junior/": "2026-12-20T12:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094462/cadillac-f1-team-confirms-world-class-power-unit-plans-new-state-of-the-art-facility-opens-usa/": "2026-12-20T14:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094463/aston-martin-major-boost-f1-mercedes-setback-aerodynamic-testing-2027/": "2026-12-20T16:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094465/12th-f1-team-ralf-schumacher-proposes-radical-idea-fix-major-dilemma-f2-champions/": "2026-12-20T17:45:00Z",
@@ -8467,9 +8474,21 @@
       "https://www.gpfans.com/en/f1-news/1094466/ferrari-f1-fred-vasseur-resignation-race-against-time-2027-season/": "2026-12-20T19:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094467/f1-named-best-dressed-drivers-2026-lewis-hamilton-max-verstappen-featured/": "2026-12-20T20:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/": "2026-12-20T21:30:00Z",
-      "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/": "2026-12-21T06:30:00Z"
+      "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/": "2026-12-21T06:30:00Z",
+      "https://www.gpfans.com/en/f1-news/1094468/f1-james-vowles-lifts-lid-williams-nightmare-2026-season/": "2026-12-21T07:14:00Z"
     },
     "items": [
+      {
+        "title": "James Vowles lifts the lid on Williams nightmare: 'That's your real bad news story'",
+        "source": "GPFans",
+        "time": "2026-12-21T07:14:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094468/f1-james-vowles-lifts-lid-williams-nightmare-2026-season/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Lewis Hamilton slammed by Clarkson as Ferrari face major rejection - F1 News Today",
         "source": "GPFans",
@@ -10658,23 +10677,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 Abu Dhabi Grand Prix results changed as FIA announce post-race penalties",
-        "source": "GPFans",
-        "time": "2026-12-07T07:15:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093900/f1-abu-dhabi-grand-prix-2026-results-final-classification-all-penalties-applied/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-21T06:33:20Z",
-    "etag": "W/\"6b28c81f-2015\"",
-    "last_modified": "Mon, 21 Dec 2026 06:33:03 GMT"
+    "last_ok": "2026-12-21T07:22:00Z",
+    "etag": "W/\"6b28d3d7-2060\"",
+    "last_modified": "Mon, 21 Dec 2026 07:23:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -10725,9 +10733,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:10:52 GMT"
+    "last_modified": "Mon, 14 Dec 2026 10:10:53 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -10767,9 +10775,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 06:33:36 GMT"
+    "last_modified": "Mon, 21 Dec 2026 07:23:06 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -10853,9 +10861,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 06:33:37 GMT"
+    "last_modified": "Mon, 21 Dec 2026 07:23:07 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -10881,9 +10889,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 06:33:37 GMT"
+    "last_modified": "Mon, 21 Dec 2026 07:23:07 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -10900,9 +10908,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 06:33:37 GMT"
+    "last_modified": "Mon, 21 Dec 2026 07:23:08 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -10986,9 +10994,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 06:33:38 GMT"
+    "last_modified": "Mon, 21 Dec 2026 07:23:08 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -11179,7 +11187,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "etag": "W/\"a4881b196692f5b1ed041889051ae90e\"",
     "last_modified": "Mon, 21 Dec 2026 05:05:04 GMT"
   },
@@ -11437,7 +11445,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "etag": "W/\"a4881b196692f5b1ed041889051ae90e\"",
     "last_modified": "Mon, 21 Dec 2026 05:05:04 GMT"
   },
@@ -11653,7 +11661,9 @@
     "rules": "b0d5d3eafe211014",
     "last_ok": "2026-12-21T06:33:20Z",
     "etag": "\"7254cbdb7f21a5308e3349af9f9b3bf0\"",
-    "last_modified": "Sun, 20 Dec 2026 17:51:12 GMT"
+    "last_modified": "Sun, 20 Dec 2026 17:51:12 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-21T07:22:00Z"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -11797,7 +11807,9 @@
     "rules": "55fabf85b73d2f41",
     "last_ok": "2026-12-21T06:33:20Z",
     "etag": "\"7254cbdb7f21a5308e3349af9f9b3bf0\"",
-    "last_modified": "Sun, 20 Dec 2026 17:51:12 GMT"
+    "last_modified": "Sun, 20 Dec 2026 17:51:12 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-21T07:22:00Z"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -11814,7 +11826,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-21T06:33:20Z",
+    "last_ok": "2026-12-21T07:22:00Z",
     "etag": null,
     "last_modified": null
   }
