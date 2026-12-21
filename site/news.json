@@ -1,7 +1,37 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T08:25:23Z",
+  "updated": "2026-12-21T09:22:57Z",
   "items": [
+    {
+      "title": "Paradine Competition to Make Bathurst 12H Debut",
+      "source": "Sportscar365",
+      "time": "2026-12-21T09:00:02Z",
+      "url": "https://sportscar365.com/sro/igtc/paradine-competition-to-make-bathurst-12h-debut/",
+      "series": [
+        "igtc"
+      ],
+      "circuit": "bathurst",
+      "photo": null,
+      "also": [
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/12/21/paradine-to-make-bathurst-12h-debut.html",
+          "time": "2026-12-21T09:01:13Z"
+        }
+      ]
+    },
+    {
+      "title": "Paradine locks in Mount Panorama debut with BMW",
+      "source": "Intercontinental GT Challenge",
+      "time": "2026-12-21T09:00:00Z",
+      "url": "https://www.intercontinentalgtchallenge.com/news/2006/paradine-locks-in-mount-panorama-debut-with-bmw",
+      "series": [
+        "igtc"
+      ],
+      "circuit": "bathurst",
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Ferrari team principal candidate's Leclerc revelation highlights huge Hamilton challenge",
       "source": "GPFans",
@@ -613,7 +643,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094470/felipe-massa-f1-legal-battle-2008-title-lewis-hamilton-win-uk-supreme-court/",
+          "time": "2026-12-21T08:45:00Z"
+        }
+      ]
     },
     {
       "title": "Random Vandals Pauses Sports Car Efforts for Next Year",
@@ -9989,53 +10025,6 @@
           "time": "2026-12-10T07:55:00Z"
         }
       ]
-    },
-    {
-      "title": "Martins joins Aston Martin WEC Hypercar team for 2027",
-      "source": "RACER",
-      "time": "2026-12-07T09:00:46Z",
-      "url": "https://racer.com/2026/12/06/martins-joins-aston-martin-wec-hypercar-team-for-2027",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/lemans/wec/martins-secures-aston-martin-hypercar-seat-after-alpine-exit/",
-          "time": "2026-12-07T09:00:56Z"
-        },
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/12/07/martins-joins-aston-martin-thor-team-for-2027-wec.html",
-          "time": "2026-12-07T09:01:15Z"
-        }
-      ]
-    },
-    {
-      "title": "Max Verstappen just showed everyone who the clear F1 2027 favourite is",
-      "source": "Crash.net",
-      "time": "2026-12-07T08:56:04Z",
-      "url": "https://www.crash.net/f1/feature/1112231/1/max-verstappen-just-showed-everyone-who-clear-f1-2027-favourite",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Max Verstappen suggests Nurburgring failure was still more enjoyable than any F1 race in 2026",
-      "source": "GPFans",
-      "time": "2026-12-07T08:43:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093814/max-verstappen-suggests-nurburgring-failure-still-more-enjoyable-any-f1-race-2026/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "nurburgring",
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
