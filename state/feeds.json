@@ -1069,7 +1069,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"a4881b196692f5b1ed041889051ae90e\"",
     "last_modified": "Mon, 21 Dec 2026 05:05:04 GMT"
@@ -1734,7 +1734,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1753,14 +1753,13 @@
       "https://www.touringcartimes.com/2026/12/18/tcr-south-america-reveals-ten-round-calendar-for-2027/": "2026-12-18T07:27:21Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "046337ec7127b475",
     "etag": "\"ffc4666c5df094cca017fcb30946c8e9\"",
     "last_modified": "Sun, 20 Dec 2026 21:43:59 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/20/former-f1-team-principal-claims-fred-vasseur-regrets-signing-lewis-hamilton/": "2026-12-20T11:03:37Z",
       "https://www.motorsportweek.com/2026/12/20/former-f1-driver-warns-be-careful-what-you-wish-for-as-ferrari-driver-fallout-continues/": "2026-12-20T12:30:00Z",
       "https://www.motorsportweek.com/2026/12/20/lando-norris-reflects-on-my-best-year-in-f1-despite-failing-to-retain-title/": "2026-12-20T13:30:00Z",
       "https://www.motorsportweek.com/2026/12/20/george-russell-targeting-reset-after-2026-f1-title-woes/": "2026-12-20T14:30:00Z",
@@ -1769,7 +1768,8 @@
       "https://www.motorsportweek.com/2026/12/20/gianpiero-lambiase-max-verstappen-first-impressions/": "2026-12-20T18:00:02Z",
       "https://www.motorsportweek.com/2026/12/20/fred-vasseur-ferrari-f1-unncecessary/": "2026-12-20T17:43:14Z",
       "https://www.motorsportweek.com/2026/12/20/rossi-hits-out-at-agostini-over-marquez-feud-he-should-keep-his-mouth-shut/": "2026-12-20T19:00:00Z",
-      "https://www.motorsportweek.com/2026/12/20/motorsport-weeks-best-of-british-for-2026/": "2026-12-20T18:59:19Z"
+      "https://www.motorsportweek.com/2026/12/20/motorsport-weeks-best-of-british-for-2026/": "2026-12-20T18:59:19Z",
+      "https://www.motorsportweek.com/2026/12/21/rmc-unleashes-radical-new-wrc27-challenger/": "2026-12-21T06:08:29Z"
     },
     "items": [
       {
@@ -3240,34 +3240,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 confirms major Abu Dhabi GP deal with seismic contract extension",
-        "source": "Motorsport Week",
-        "time": "2026-12-07T06:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/07/f1-abu-dhabi-gp-extension/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Isack Hadjar delivers damning self-critique after Abu Dhabi no-show",
-        "source": "Motorsport Week",
-        "time": "2026-12-06T21:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/06/isack-hadjar-red-bull-f1-abu-dhabi-gp/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"eca33d7b49de5f26b67d8b3e85cef3e6\"",
-    "last_modified": "Sun, 20 Dec 2026 19:29:22 GMT"
+    "etag": "\"2d777977be823c00e3d091a5fae9ecf1\"",
+    "last_modified": "Mon, 21 Dec 2026 06:14:27 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -4153,14 +4131,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"7254cbdb7f21a5308e3349af9f9b3bf0\"",
     "last_modified": "Sun, 20 Dec 2026 17:51:12 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/supercars-news-2027-premiair-racing-enduro-cup-bend-bathurst-co-drivers/": "2026-12-20T00:55:16Z",
       "https://speedcafe.com/supercars-news-2026-attendance-tv-ratings-audience-digital-social-media-growth-barclay-nettlefold/": "2026-12-20T19:00:55Z",
       "https://speedcafe.com/bathurst-12-hour-news-2026-the-heart-of-racing-driver-line-up-2027-details/": "2026-12-20T22:38:39Z",
       "https://speedcafe.com/supercars-news-2026-rylan-gray-exclusive-interview-reaction-dick-johnson-racing-decision-axing-replacement-david-reynolds/": "2026-12-21T00:33:01Z",
@@ -4169,7 +4146,8 @@
       "https://speedcafe.com/motorsport-news-2026-formula-regional-oceania-trophy-kasper-schormans-red-bull-junior-entry-2027-details/": "2026-12-21T01:53:45Z",
       "https://speedcafe.com/speedway-news-cam-waters-sprintcar-return-avalon-raceway-results-feature-race-supercars-latest/": "2026-12-21T02:36:49Z",
       "https://speedcafe.com/motorsport-news-2026-des-collier-ta2-new-zealand-championship-entry-confirmed/": "2026-12-21T03:46:48Z",
-      "https://speedcafe.com/supercars-news-2026-motorcraft-mustang-cup-calendar-confirmed-2027-details-events/": "2026-12-21T04:28:32Z"
+      "https://speedcafe.com/supercars-news-2026-motorcraft-mustang-cup-calendar-confirmed-2027-details-events/": "2026-12-21T04:28:32Z",
+      "https://speedcafe.com/supercars-news-2026-garry-rogers-motorsport-wildcard-oli-wickham-superlicence-motorsport-australia-dispensation-poll/": "2026-12-21T06:29:03Z"
     },
     "items": [
       {
@@ -4870,22 +4848,11 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Jack Doohan to make surprise Super Formula testing return",
-        "source": "Speedcafe",
-        "time": "2026-12-07T05:39:11Z",
-        "url": "https://speedcafe.com/f1-news-2026-jack-doohan-super-formula-testing-suzuka-return-details-entry-list/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"7c3edb465058858f202b8161a3d120eb-gzip\"",
+    "etag": "W/\"0d855bc1e01e67f6a70d09fb1e6616c0-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -4902,10 +4869,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 05:21:00 GMT"
+    "last_modified": "Mon, 21 Dec 2026 06:33:11 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4933,10 +4900,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 05:20:43 GMT"
+    "last_modified": "Mon, 21 Dec 2026 06:33:25 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4964,7 +4931,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -4983,15 +4950,13 @@
       "https://www.touringcars.net/2026/12/girolami-and-trappa-give-hyundai-race-wins-whilst-pernia-secures-the-title": "2026-12-06T22:37:28Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"724be64d4d3ec59c6f4300772238cf78-gzip\"",
     "last_modified": "Sun, 06 Dec 2026 22:37:28 GMT"
   },
   "pitdebrief": {
     "first_seen": {
-      "https://www.pitdebrief.com/post/gmppu-opens-new-headquarters-as-momentum-builds-towards-pu-debut-with-cadillac-f1-in-2030/": "2026-12-19T12:00:00Z",
-      "https://www.pitdebrief.com/post/wheatley-highlights-importance-of-newey-and-cardile-partnership-at-aston-martin-f1/": "2026-12-19T17:30:00Z",
       "https://www.pitdebrief.com/post/hadjar-opens-up-on-tough-times-before-making-it-to-f1/": "2026-12-19T23:45:00Z",
       "https://www.pitdebrief.com/post/exclusive-engstler-fulfils-childhood-dream-with-podium-at-the-2026-fia-gt-world-cup-in-macau/": "2026-12-20T10:00:00Z",
       "https://www.pitdebrief.com/post/how-important-are-super-licence-points-in-ctfrot/": "2026-12-20T16:00:00Z",
@@ -4999,9 +4964,22 @@
       "https://www.pitdebrief.com/post/dunne-on-family-sacrifices-f2-journey-and-learning-from-mistakes-to-win-2026-championship/": "2026-12-20T19:00:50Z",
       "https://www.pitdebrief.com/post/mercedes-bradley-lord-reflects-on-2026-f1-regulations-and-future-power-unit-changes/": "2026-12-20T12:00:00Z",
       "https://www.pitdebrief.com/post/mekies-red-bull-taking-maximum-on-car-development-for-risk-for-2027-f1-season/": "2026-12-20T20:00:00Z",
-      "https://www.pitdebrief.com/post/kasper-schormans-joins-kiwi-motorsport-for-2027-ctfrot/": "2026-12-20T16:00:00Z"
+      "https://www.pitdebrief.com/post/kasper-schormans-joins-kiwi-motorsport-for-2027-ctfrot/": "2026-12-20T16:00:00Z",
+      "https://www.pitdebrief.com/post/bouzar-versus-tsuchihashi-versus-ramaekers-what-separated-the-2026-french-f4-title-contenders/": "2026-12-21T06:23:52Z",
+      "https://www.pitdebrief.com/post/why-is-italian-f4-such-an-important-destination-for-international-karting-graduates/": "2026-12-21T05:22:05Z"
     },
     "items": [
+      {
+        "title": "Why is Italian F4 such an important destination for international karting graduates?",
+        "source": "Pit Debrief",
+        "time": "2026-12-21T05:22:05Z",
+        "url": "https://www.pitdebrief.com/post/why-is-italian-f4-such-an-important-destination-for-international-karting-graduates/",
+        "series": [
+          "f3"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Mekies: Red Bull is taking “maximum risk” on car development for 2027 F1 season",
         "source": "Pit Debrief",
@@ -6313,14 +6291,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"142eaba8aec704d7ba1890a741d3bbdf\"",
-    "last_modified": "Mon, 21 Dec 2026 05:15:35 GMT"
+    "etag": "\"0a27bc11141aaa8e4b374fc10034f563\"",
+    "last_modified": "Mon, 21 Dec 2026 06:23:52 GMT"
   },
   "feederseries": {
     "first_seen": {
-      "https://feederseries.net/2026/12/14/feeder-series-weekend-preview-and-schedule-15-19-december-2026/": "2026-12-14T18:55:39Z",
       "https://feederseries.net/2026/12/15/feeder-series-weekend-review-results-and-standings-10-14-december-2026/": "2026-12-15T18:39:35Z",
       "https://feederseries.net/2026/12/16/feeder-series-podcast-inside-2027-winter-testing-ln4-fusion-surprise-moves-more/": "2026-12-16T12:29:03Z",
       "https://feederseries.net/2026/12/16/the-top-10-formula-4-drivers-of-2026/": "2026-12-16T14:13:06Z",
@@ -6329,9 +6306,23 @@
       "https://feederseries.net/2026/12/19/toyota-gazoo-racing-driver-challenge-program-2026-driver-by-driver-review/": "2026-12-19T09:04:25Z",
       "https://feederseries.net/2026/12/19/feeder-series-weekend-review-results-and-standings-15-19-december-2026/": "2026-12-19T22:20:55Z",
       "https://feederseries.net/2026/12/20/aston-martin-driver-academy-2026-driver-by-driver-review/": "2026-12-20T08:16:30Z",
-      "https://feederseries.net/2026/12/20/williams-f1-team-driver-academy-2026-driver-by-driver-review/": "2026-12-20T19:02:14Z"
+      "https://feederseries.net/2026/12/20/williams-f1-team-driver-academy-2026-driver-by-driver-review/": "2026-12-20T19:02:14Z",
+      "https://feederseries.net/2026/12/21/audi-driver-development-programme-2026-driver-by-driver-review/": "2026-12-21T06:32:00Z"
     },
     "items": [
+      {
+        "title": "Audi Driver Development Programme: 2026 driver-by-driver review",
+        "source": "Feeder Series",
+        "time": "2026-12-21T06:32:00Z",
+        "url": "https://feederseries.net/2026/12/21/audi-driver-development-programme-2026-driver-by-driver-review/",
+        "series": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Williams F1 Team Driver Academy: 2026 driver-by-driver review",
         "source": "Feeder Series",
@@ -6448,10 +6439,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 01:22:02 GMT"
+    "last_modified": "Mon, 21 Dec 2026 06:32:19 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -6713,7 +6704,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"da5f7f64d28690220bf9c50f467c8dd4\"",
     "last_modified": "Sun, 20 Dec 2026 13:41:53 GMT"
@@ -6773,7 +6764,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": "W/\"1797792428-zstd\"",
     "last_modified": "Sun, 20 Dec 2026 18:47:08 GMT"
   },
@@ -7890,7 +7881,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": "W/\"1797764913-zstd\"",
     "last_modified": "Sun, 20 Dec 2026 11:08:33 GMT"
   },
@@ -8461,14 +8452,13 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": "W/\"686fc2520f839c01f9c5e7c1d06b7a60\"",
     "last_modified": "Sun, 20 Dec 2026 16:54:57 GMT"
   },
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1094459/f1-news-today-lewis-hamilton-charles-leclerc-ferrari-warning-horner-hopes-boosted/": "2026-12-20T06:30:00Z",
-      "https://www.gpfans.com/en/f1-news/1094457/jeremy-clarkson-rips-f1-star-lewis-hamilton-controversial-comments/": "2026-12-20T11:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094460/george-russell-ridiculed-max-verstappen-f1-feud-nelson-piquet-junior/": "2026-12-20T12:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094462/cadillac-f1-team-confirms-world-class-power-unit-plans-new-state-of-the-art-facility-opens-usa/": "2026-12-20T14:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094463/aston-martin-major-boost-f1-mercedes-setback-aerodynamic-testing-2027/": "2026-12-20T16:45:00Z",
@@ -8476,9 +8466,21 @@
       "https://www.gpfans.com/en/f1-news/1094464/ferrari-f1-team-principal-coletta-rejection/": "2026-12-20T18:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094466/ferrari-f1-fred-vasseur-resignation-race-against-time-2027-season/": "2026-12-20T19:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094467/f1-named-best-dressed-drivers-2026-lewis-hamilton-max-verstappen-featured/": "2026-12-20T20:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/": "2026-12-20T21:30:00Z"
+      "https://www.gpfans.com/en/f1-news/1094471/liam-lawson-kept-f1-seat-racing-bulls-alan-permane-battled-red-bull-karun-chandhok/": "2026-12-20T21:30:00Z",
+      "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/": "2026-12-21T06:30:00Z"
     },
     "items": [
+      {
+        "title": "Lewis Hamilton slammed by Clarkson as Ferrari face major rejection - F1 News Today",
+        "source": "GPFans",
+        "time": "2026-12-21T06:30:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Liam Lawson kept F1 seat after team boss 'battled' with Red Bull, claims insider",
         "source": "GPFans",
@@ -10667,23 +10669,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "McLaren chief Zak Brown hits back as F1 championship standings changed after penalty - F1 News Today",
-        "source": "GPFans",
-        "time": "2026-12-07T06:30:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093902/f1-news-today-mclaren-abu-dhabi-grand-prix-fia-penalty-zak-brown-lando-norris/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-21T05:20:39Z",
-    "etag": "W/\"6b28b703-202e\"",
-    "last_modified": "Mon, 21 Dec 2026 05:20:03 GMT"
+    "last_ok": "2026-12-21T06:33:20Z",
+    "etag": "W/\"6b28c81f-2015\"",
+    "last_modified": "Mon, 21 Dec 2026 06:33:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -10734,9 +10725,9 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 10:10:53 GMT"
+    "last_modified": "Mon, 14 Dec 2026 10:10:52 GMT"
   },
   "gtwc-europe-official": {
     "first_seen": {
@@ -10776,9 +10767,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 05:20:55 GMT"
+    "last_modified": "Mon, 21 Dec 2026 06:33:36 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -10862,9 +10853,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 05:20:56 GMT"
+    "last_modified": "Mon, 21 Dec 2026 06:33:37 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -10890,9 +10881,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 05:20:56 GMT"
+    "last_modified": "Mon, 21 Dec 2026 06:33:37 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -10909,9 +10900,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 05:20:57 GMT"
+    "last_modified": "Mon, 21 Dec 2026 06:33:37 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -10995,9 +10986,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 05:20:57 GMT"
+    "last_modified": "Mon, 21 Dec 2026 06:33:38 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -11188,7 +11179,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": "W/\"a4881b196692f5b1ed041889051ae90e\"",
     "last_modified": "Mon, 21 Dec 2026 05:05:04 GMT"
   },
@@ -11446,7 +11437,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": "W/\"a4881b196692f5b1ed041889051ae90e\"",
     "last_modified": "Mon, 21 Dec 2026 05:05:04 GMT"
   },
@@ -11660,7 +11651,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": "\"7254cbdb7f21a5308e3349af9f9b3bf0\"",
     "last_modified": "Sun, 20 Dec 2026 17:51:12 GMT"
   },
@@ -11804,7 +11795,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": "\"7254cbdb7f21a5308e3349af9f9b3bf0\"",
     "last_modified": "Sun, 20 Dec 2026 17:51:12 GMT"
   },
@@ -11823,7 +11814,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-21T05:20:39Z",
+    "last_ok": "2026-12-21T06:33:20Z",
     "etag": null,
     "last_modified": null
   }
