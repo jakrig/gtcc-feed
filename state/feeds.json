@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/imsa/vp-racing-sportscar-challenge/forbush-partners-with-r-ace-gp-for-second-lmp3-entry/": "2026-12-18T19:41:19Z",
       "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z",
       "https://sportscar365.com/sro/igtc/kobayashi-rejoins-goodsmile-racing-for-suzuka-1000km/": "2026-12-19T07:48:51Z",
       "https://sportscar365.com/imsa/impc/baker-racing-stallion-motorsports-sets-driver-lineups/": "2026-12-19T16:00:17Z",
@@ -10,7 +9,8 @@
       "https://sportscar365.com/lemans/wec/watch-the-entire-season-of-ferraris-the-red-line-documentary/": "2026-12-21T05:01:08Z",
       "https://sportscar365.com/sro/igtc/paradine-competition-to-make-bathurst-12h-debut/": "2026-12-21T09:00:02Z",
       "https://sportscar365.com/lemans/elms/fenestraz-sees-elms-move-as-stepping-stone-to-hypercar/": "2026-12-21T09:45:26Z",
-      "https://sportscar365.com/imsa/iwsc/imsa-set-for-first-ever-rookie-test-at-road-atlanta/": "2026-12-21T13:00:16Z"
+      "https://sportscar365.com/imsa/iwsc/imsa-set-for-first-ever-rookie-test-at-road-atlanta/": "2026-12-21T13:00:16Z",
+      "https://sportscar365.com/review/sportscar365s-moment-of-the-year-2/": "2026-12-21T13:42:18Z"
     },
     "items": [
       {
@@ -48,7 +48,7 @@
         "photo": null
       },
       {
-        "title": "Watch the Entire Season of Ferrari’s ‘The Red Line’ Docuseries",
+        "title": "Watch the Entire Season of Ferrari’s ‘The Red Line’ Series",
         "source": "Sportscar365",
         "time": "2026-12-21T05:01:08Z",
         "url": "https://sportscar365.com/lemans/wec/watch-the-entire-season-of-ferraris-the-red-line-documentary/",
@@ -1079,14 +1079,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"9ecf23e228c29a331bab2dc37fcbb710\"",
-    "last_modified": "Mon, 21 Dec 2026 13:00:16 GMT"
+    "etag": "W/\"6d70df313aa03478e11445e498d8d730\"",
+    "last_modified": "Mon, 21 Dec 2026 13:45:58 GMT"
   },
   "racer": {
     "first_seen": {
-      "https://racer.com/2026/12/18/more-changes-ahead-for-ferrari-as-track-engineering-chief-exits": "2026-12-18T13:26:22Z",
       "https://racer.com/2026/12/18/meyer-shank-racing-enve-expands-into-indy-nxt": "2026-12-18T14:44:56Z",
       "https://racer.com/2026/12/18/indycar-s-rasmussen-joins-dalziel-milesi-and-keating-in-era-motorsport-lmp2-for-rolex-24": "2026-12-18T16:00:17Z",
       "https://racer.com/2026/12/18/gm-opens-defender-f1-power-unit-facility": "2026-12-18T19:36:47Z",
@@ -1095,9 +1094,21 @@
       "https://racer.com/2026/12/19/truspeed-racing-institute-launches-america-s-first-motorsport-mechanic-training-program": "2026-12-19T11:48:59Z",
       "https://racer.com/2026/12/19/from-race-industry-week-nascar-ceo-steve-o-donnell-on-dodge-s-return-more-horsepower-and-what-s-next": "2026-12-19T12:25:04Z",
       "https://racer.com/2026/12/19/formula-e-team-launches-build-race-tycoon-game": "2026-12-19T18:04:48Z",
-      "https://racer.com/2026/12/19/heger-looks-to-keep-his-dakar-party-rolling-toward-a-hat-trick-of-wins-in-ssv": "2026-12-19T18:34:07Z"
+      "https://racer.com/2026/12/19/heger-looks-to-keep-his-dakar-party-rolling-toward-a-hat-trick-of-wins-in-ssv": "2026-12-19T18:34:07Z",
+      "https://racer.com/2026/12/21/changes-at-the-top-and-a-new-focus-on-honda-partnership-for-aston-martin": "2026-12-21T13:48:55Z"
     },
     "items": [
+      {
+        "title": "Changes at the top, and a new focus on Honda partnership for Aston Martin",
+        "source": "RACER",
+        "time": "2026-12-21T13:48:55Z",
+        "url": "https://racer.com/2026/12/21/changes-at-the-top-and-a-new-focus-on-honda-partnership-for-aston-martin",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "GM opens ‘Defender’ F1 power unit facility",
         "source": "RACER",
@@ -1733,7 +1744,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1752,7 +1763,7 @@
       "https://www.touringcartimes.com/2026/12/18/tcr-south-america-reveals-ten-round-calendar-for-2027/": "2026-12-18T07:27:21Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "046337ec7127b475",
     "etag": "\"ffc4666c5df094cca017fcb30946c8e9\"",
     "last_modified": "Sun, 20 Dec 2026 21:43:59 GMT"
@@ -3219,14 +3230,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"8c03d89222f29ade213401a3c8a16b0f\"",
     "last_modified": "Mon, 21 Dec 2026 10:46:26 GMT"
   },
   "dailysportscar": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/18/era-motorsport-reveals-line-up-for-pursuit-of-third-daytona-24h-win.html": "2026-12-18T16:00:01Z",
       "https://www.dailysportscar.com/2026/12/18/hyundai-confirm-plans-for-new-entry-level-gt-racing-offering.html": "2026-12-18T18:33:08Z",
       "https://www.dailysportscar.com/2026/12/19/campbell-excited-by-prospect-of-ford-bathurst-12h-outing.html": "2026-12-19T12:23:52Z",
       "https://www.dailysportscar.com/2026/12/19/sportscar-stars-score-at-brdc-awards.html": "2026-12-19T12:23:31Z",
@@ -3237,9 +3247,24 @@
       "https://www.dailysportscar.com/2026/12/20/2026-pictures-of-the-year-jack-webster.html": "2026-12-20T16:19:36Z",
       "https://www.dailysportscar.com/2026/12/20/2026-goodbyes-the-indianapolis-8-hour.html": "2026-12-20T17:51:12Z",
       "https://www.dailysportscar.com/2026/12/21/paradine-to-make-bathurst-12h-debut.html": "2026-12-21T09:01:13Z",
-      "https://www.dailysportscar.com/2026/12/21/au-explains-fia-wec-exit.html": "2026-12-21T11:38:41Z"
+      "https://www.dailysportscar.com/2026/12/21/au-explains-fia-wec-exit.html": "2026-12-21T11:38:41Z",
+      "https://www.dailysportscar.com/2026/12/21/2026-dsc-awards-prototype-team-of-the-year.html": "2026-12-21T13:34:24Z"
     },
     "items": [
+      {
+        "title": "2026 DSC Awards: Prototype Team Of The Year",
+        "source": "Dailysportscar",
+        "time": "2026-12-21T13:34:24Z",
+        "url": "https://www.dailysportscar.com/2026/12/21/2026-dsc-awards-prototype-team-of-the-year.html",
+        "series": [
+          "wec",
+          "imsa",
+          "elms",
+          "asian-lms"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Au Explains FIA WEC Exit",
         "source": "Dailysportscar",
@@ -4119,10 +4144,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"98643dd96f28488076363f65fcf721a1\"",
-    "last_modified": "Mon, 21 Dec 2026 11:38:42 GMT"
+    "etag": "\"066a238d436dfd5ba666d6699462898b\"",
+    "last_modified": "Mon, 21 Dec 2026 13:34:24 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -4849,7 +4874,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"4ea07abcb9148b48f321f58ea79f5c25-gzip\"",
     "last_modified": null
@@ -4868,10 +4893,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 13:17:39 GMT"
+    "last_modified": "Mon, 21 Dec 2026 14:17:37 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4899,10 +4924,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 13:19:14 GMT"
+    "last_modified": "Mon, 21 Dec 2026 14:19:24 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4930,7 +4955,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -4949,7 +4974,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -6290,7 +6315,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"d441a897c2fa319e4532f112c19b7fcb\"",
     "last_modified": "Mon, 21 Dec 2026 10:00:00 GMT"
@@ -6438,7 +6463,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 06:32:17 GMT"
@@ -6680,7 +6705,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"e33b4d2927d9050e134d8c643cfd9818\"",
     "last_modified": "Mon, 21 Dec 2026 12:49:18 GMT"
@@ -6740,9 +6765,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-21T13:19:11Z",
-    "etag": "W/\"1797856647-zstd\"",
-    "last_modified": "Mon, 21 Dec 2026 12:37:27 GMT"
+    "last_ok": "2026-12-21T14:19:20Z",
+    "etag": "W/\"1797861066-zstd\"",
+    "last_modified": "Mon, 21 Dec 2026 13:51:06 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -6751,7 +6776,6 @@
       "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren": "2026-12-11T16:35:00Z",
       "https://www.crash.net/f1/news/1112362/1/fia-rejects-crucial-mclaren-penalty-appeal-new-evidence-not-significant": "2026-12-12T09:08:20Z",
       "https://www.crash.net/f1/news/1112319/1/lando-norris-looking-forward-ditching-current-f1-engines-i-hate-batteries": "2026-12-13T09:00:00Z",
-      "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal": "2026-12-14T09:34:32Z",
       "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation": "2026-12-14T11:37:33Z",
       "https://www.crash.net/f1/feature/1112377/1/who-will-be-the-next-Ferrari-F1-team-principal-five-options-to-replace-Fred-Vasseur": "2026-12-14T10:52:41Z",
       "https://www.crash.net/f1/news/1112380/1/heres-who-italian-media-think-getting-top-job-ferrari-new-name-emerges": "2026-12-14T12:37:38Z",
@@ -6795,9 +6819,21 @@
       "https://www.crash.net/f1/news/1112404/1/david-coulthard-issues-be-careful-what-you-wish-ferrari-warning": "2026-12-20T11:00:00Z",
       "https://www.crash.net/f1/news/1112444/1/max-verstappens-former-race-engineer-had-given-all-hope-2021-abu-dhabi-gp": "2026-12-21T09:30:00Z",
       "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud": "2026-12-21T10:25:00Z",
-      "https://www.crash.net/f1/news/1112446/1/lewis-hamilton-comes-under-fire-jeremy-clarkson-over-weird-view-world": "2026-12-21T11:25:00Z"
+      "https://www.crash.net/f1/news/1112446/1/lewis-hamilton-comes-under-fire-jeremy-clarkson-over-weird-view-world": "2026-12-21T11:25:00Z",
+      "https://www.crash.net/f1/news/1112449/1/aston-martin-announce-two-major-f1-team-changes-after-disaster-2026-season": "2026-12-21T13:40:00Z"
     },
     "items": [
+      {
+        "title": "Aston Martin announce two major F1 team changes after disaster 2026 season",
+        "source": "Crash.net",
+        "time": "2026-12-21T13:40:00Z",
+        "url": "https://www.crash.net/f1/news/1112449/1/aston-martin-announce-two-major-f1-team-changes-after-disaster-2026-season",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Lewis Hamilton comes under fire from Jeremy Clarkson over ‘weird view of the world’",
         "source": "Crash.net",
@@ -7791,13 +7827,12 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-21T13:19:11Z",
-    "etag": "W/\"1797856565-zstd\"",
-    "last_modified": "Mon, 21 Dec 2026 12:36:05 GMT"
+    "last_ok": "2026-12-21T14:19:20Z",
+    "etag": "W/\"1797861066-zstd\"",
+    "last_modified": "Mon, 21 Dec 2026 13:51:06 GMT"
   },
   "racefans": {
     "first_seen": {
-      "https://www.racefans.net/2026/12/15/bortoleto-narrowly-out-scores-hulkenberg-in-second-season-of-formula-1/": "2026-12-15T11:50:38Z",
       "https://www.racefans.net/2026/12/15/social-media-hamilton-pays-tribute-to-vasseur-after-his-ferrari-exit/": "2026-12-15T14:09:48Z",
       "https://www.racefans.net/2026/12/15/spotlight-lambiase-to-join-mclaren-in-july-reporting-to-stella/": "2026-12-15T16:21:26Z",
       "https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/": "2026-12-15T15:41:54Z",
@@ -7816,9 +7851,21 @@
       "https://www.racefans.net/2026/12/19/perez-and-bottas-left-hoping-2027-will-offer-more-after-unrewarding-first-season-at-cadillac/": "2026-12-19T11:50:29Z",
       "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/": "2026-12-20T08:15:31Z",
       "https://www.racefans.net/2026/12/21/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/": "2026-12-21T07:16:33Z",
-      "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/": "2026-12-21T11:45:52Z"
+      "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/": "2026-12-21T11:45:52Z",
+      "https://www.racefans.net/2026/12/21/cowell-leaves-aston-martin-honda-after-two-years/": "2026-12-21T13:21:55Z"
     },
     "items": [
+      {
+        "title": "Former Mercedes engine chief Cowell leaves Aston Martin after two years | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-21T13:21:55Z",
+        "url": "https://www.racefans.net/2026/12/21/cowell-leaves-aston-martin-honda-after-two-years/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Sainz asserts himself over Albon in otherwise disappointing second year at Williams | 2026 F1 team mates head-to-head",
         "source": "RaceFans",
@@ -7875,7 +7922,7 @@
         "photo": null
       },
       {
-        "title": "Perez and Bottas left hoping 2027 will offer more after unrewarding first season at Cadillac | 2026 F1 team mates head-to-head",
+        "title": "Perez and Bottas left hoping for more after unrewarding first season at Cadillac | 2026 F1 team mates head-to-head",
         "source": "RaceFans",
         "time": "2026-12-19T11:50:29Z",
         "url": "https://www.racefans.net/2026/12/19/perez-and-bottas-left-hoping-2027-will-offer-more-after-unrewarding-first-season-at-cadillac/",
@@ -8351,9 +8398,9 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-21T13:19:11Z",
-    "etag": "W/\"d5ca361f3e491b082726e92be7fd11d3\"",
-    "last_modified": "Mon, 21 Dec 2026 11:45:52 GMT"
+    "last_ok": "2026-12-21T14:19:20Z",
+    "etag": "W/\"76b97e2a47001bcf78bef52018c006c9\"",
+    "last_modified": "Mon, 21 Dec 2026 13:40:24 GMT"
   },
   "gpfans": {
     "first_seen": {
@@ -8370,7 +8417,7 @@
     },
     "items": [
       {
-        "title": "F1 fans furious at Haas after driver left out of season review video: 'Literally insane to Stalin him'",
+        "title": "F1 fans furious with Haas after driver left out of season review video: 'Literally insane to Stalin him'",
         "source": "GPFans",
         "time": "2026-12-21T12:57:00Z",
         "url": "https://www.gpfans.com/en/f1-news/1094503/f1-fans-esteban-ocon-haas-season-review-video-fury/",
@@ -10557,23 +10604,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 star Isack Hadjar's awkward Red Bull celebration moment goes viral",
-        "source": "GPFans",
-        "time": "2026-12-07T13:30:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093926/isack-hadjar-awkward-red-bull-celebration-moment-goes-viral-abu-dhabi-grand-prix/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-21T13:19:11Z",
-    "etag": "W/\"6b292747-1fb7\"",
-    "last_modified": "Mon, 21 Dec 2026 13:19:03 GMT"
+    "last_ok": "2026-12-21T14:19:20Z",
+    "etag": "W/\"6b293557-1fb9\"",
+    "last_modified": "Mon, 21 Dec 2026 14:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -10624,7 +10660,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -10666,9 +10702,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 13:19:23 GMT"
+    "last_modified": "Mon, 21 Dec 2026 14:19:32 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -10752,9 +10788,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 13:19:24 GMT"
+    "last_modified": "Mon, 21 Dec 2026 14:19:33 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -10780,9 +10816,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 13:19:24 GMT"
+    "last_modified": "Mon, 21 Dec 2026 14:19:33 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -10799,9 +10835,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 13:19:24 GMT"
+    "last_modified": "Mon, 21 Dec 2026 14:19:33 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -10896,9 +10932,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 13:19:25 GMT"
+    "last_modified": "Mon, 21 Dec 2026 14:19:34 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -10915,7 +10951,7 @@
     },
     "items": [
       {
-        "title": "Watch the Entire Season of Ferrari’s ‘The Red Line’ Docuseries",
+        "title": "Watch the Entire Season of Ferrari’s ‘The Red Line’ Series",
         "source": "Sportscar365",
         "time": "2026-12-21T05:01:08Z",
         "url": "https://sportscar365.com/lemans/wec/watch-the-entire-season-of-ferraris-the-red-line-documentary/",
@@ -11078,9 +11114,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-21T13:19:11Z",
-    "etag": "W/\"9ecf23e228c29a331bab2dc37fcbb710\"",
-    "last_modified": "Mon, 21 Dec 2026 13:00:16 GMT"
+    "last_ok": "2026-12-21T14:19:20Z",
+    "etag": "W/\"6d70df313aa03478e11445e498d8d730\"",
+    "last_modified": "Mon, 21 Dec 2026 13:45:58 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -11334,13 +11370,12 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-21T13:19:11Z",
-    "etag": "W/\"9ecf23e228c29a331bab2dc37fcbb710\"",
-    "last_modified": "Mon, 21 Dec 2026 13:00:16 GMT"
+    "last_ok": "2026-12-21T14:19:20Z",
+    "etag": "W/\"6d70df313aa03478e11445e498d8d730\"",
+    "last_modified": "Mon, 21 Dec 2026 13:45:58 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/10/fia-approves-2030-hypercar-concept-at-wmsc-meeting.html": "2026-12-10T11:35:37Z",
       "https://www.dailysportscar.com/2026/12/12/world-champions-crowned-at-fia-gala.html": "2026-12-12T18:04:43Z",
       "https://www.dailysportscar.com/2026/12/15/with-a-corvette-factory-deal-signed-jonny-edgar-is-ready-to-step-up.html": "2026-12-15T10:37:44Z",
       "https://www.dailysportscar.com/2026/12/15/viessmann-sports-group-named-strategic-shareholder-of-united-autosports.html": "2026-12-15T13:14:37Z",
@@ -11351,9 +11386,24 @@
       "https://www.dailysportscar.com/2026/12/18/team-wrt-finalises-lmgt3-roster.html": "2026-12-18T09:21:57Z",
       "https://www.dailysportscar.com/2026/12/19/sportscar-stars-score-at-brdc-awards.html": "2026-12-19T12:23:31Z",
       "https://www.dailysportscar.com/2026/12/19/2026-dsc-awards-comeback-of-the-year.html": "2026-12-19T14:09:49Z",
-      "https://www.dailysportscar.com/2026/12/21/au-explains-fia-wec-exit.html": "2026-12-21T11:38:41Z"
+      "https://www.dailysportscar.com/2026/12/21/au-explains-fia-wec-exit.html": "2026-12-21T11:38:41Z",
+      "https://www.dailysportscar.com/2026/12/21/2026-dsc-awards-prototype-team-of-the-year.html": "2026-12-21T13:34:24Z"
     },
     "items": [
+      {
+        "title": "2026 DSC Awards: Prototype Team Of The Year",
+        "source": "Dailysportscar",
+        "time": "2026-12-21T13:34:24Z",
+        "url": "https://www.dailysportscar.com/2026/12/21/2026-dsc-awards-prototype-team-of-the-year.html",
+        "series": [
+          "wec",
+          "imsa",
+          "elms",
+          "asian-lms"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Au Explains FIA WEC Exit",
         "source": "Dailysportscar",
@@ -11548,9 +11598,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-21T13:19:11Z",
-    "etag": "\"98643dd96f28488076363f65fcf721a1\"",
-    "last_modified": "Mon, 21 Dec 2026 11:38:42 GMT"
+    "last_ok": "2026-12-21T14:19:20Z",
+    "etag": "\"066a238d436dfd5ba666d6699462898b\"",
+    "last_modified": "Mon, 21 Dec 2026 13:34:24 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -11692,9 +11742,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-21T13:19:11Z",
-    "etag": "\"98643dd96f28488076363f65fcf721a1\"",
-    "last_modified": "Mon, 21 Dec 2026 11:38:42 GMT"
+    "last_ok": "2026-12-21T14:19:20Z",
+    "etag": "\"066a238d436dfd5ba666d6699462898b\"",
+    "last_modified": "Mon, 21 Dec 2026 13:34:24 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -11711,7 +11761,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-21T13:19:11Z",
+    "last_ok": "2026-12-21T14:19:20Z",
     "etag": null,
     "last_modified": null
   }
