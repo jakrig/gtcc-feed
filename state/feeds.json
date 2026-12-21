@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/sro/world-challenge-america/random-vandals-pauses-sports-car-efforts-for-next-season/": "2026-12-19T17:38:07Z",
       "https://sportscar365.com/other-series/mustang-single-make/mustang-cup-australia/2027-calendar-finalized-with-symmons-plains-opener/": "2026-12-21T05:02:52Z",
       "https://sportscar365.com/lemans/wec/watch-the-entire-season-of-ferraris-the-red-line-documentary/": "2026-12-21T05:01:08Z",
       "https://sportscar365.com/sro/igtc/paradine-competition-to-make-bathurst-12h-debut/": "2026-12-21T09:00:02Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/review/sportscar365s-moment-of-the-year-2/": "2026-12-21T13:42:18Z",
       "https://sportscar365.com/sro/igtc/ao-to-partner-with-absolute-craft-bamboo-for-two-car-bathurst-entry/": "2026-12-21T15:05:41Z",
       "https://sportscar365.com/imsa/porsche-carrera-cup-na/dyszelski-to-make-carrera-cup-debut-with-topp/": "2026-12-21T16:24:17Z",
-      "https://sportscar365.com/lemans/wec/au-out-of-wec-after-losing-garage-59-seat/": "2026-12-21T16:22:56Z"
+      "https://sportscar365.com/lemans/wec/au-out-of-wec-after-losing-garage-59-seat/": "2026-12-21T16:22:56Z",
+      "https://sportscar365.com/sro/igtc/record-breaking-40-car-gt3-entry-confirmed-for-bathurst/": "2026-12-21T19:00:09Z"
     },
     "items": [
+      {
+        "title": "Record 40-Car GT3 Entry Confirmed for Bathurst 12H",
+        "source": "Sportscar365",
+        "time": "2026-12-21T19:00:09Z",
+        "url": "https://sportscar365.com/sro/igtc/record-breaking-40-car-gt3-entry-confirmed-for-bathurst/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "Dyszelski to Make Carrera Cup Debut With Topp",
         "source": "Sportscar365",
@@ -1055,34 +1066,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Tandy Lands Manthey Porsche GTD Pro Drive for Enduros",
-        "source": "Sportscar365",
-        "time": "2026-12-07T18:03:45Z",
-        "url": "https://sportscar365.com/imsa/iwsc/tandy-lands-manthey-porsche-gtd-pro-drive-for-enduros/",
-        "series": [
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Thompson, McLaughlin Round Out HMI’s BMW GTD Lineup",
-        "source": "Sportscar365",
-        "time": "2026-12-07T18:00:49Z",
-        "url": "https://sportscar365.com/imsa/iwsc/thompson-mclaughlin-complete-hanleys-bmw-gtd-lineup/",
-        "series": [
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"b121f382a5139ba1c6cb16d92552a27b\"",
-    "last_modified": "Mon, 21 Dec 2026 16:30:32 GMT"
+    "etag": "W/\"69a0c6be17a4346c267286d4e9430f5b\"",
+    "last_modified": "Mon, 21 Dec 2026 19:05:49 GMT"
   },
   "racer": {
     "first_seen": {
@@ -1643,20 +1632,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Manthey announces two-car IMSA program for 2027",
-        "source": "RACER",
-        "time": "2026-12-07T18:38:05Z",
-        "url": "https://racer.com/2026/12/07/manthey-announces-two-car-imsa-program-for-2027",
-        "series": [
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1675,14 +1653,13 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/20/rossi-hits-out-at-agostini-over-marquez-feud-he-should-keep-his-mouth-shut/": "2026-12-20T19:00:00Z",
       "https://www.motorsportweek.com/2026/12/21/rmc-unleashes-radical-new-wrc27-challenger/": "2026-12-21T06:08:29Z",
       "https://www.motorsportweek.com/2026/12/21/max-verstappen-daytona-honour/": "2026-12-21T10:46:24Z",
       "https://www.motorsportweek.com/2026/12/21/aston-martin-new-face-f1/": "2026-12-21T15:00:00Z",
@@ -1691,9 +1668,21 @@
       "https://www.motorsportweek.com/2026/12/21/rinus-veekay-secures-spot-on-2027-indycar-grid/": "2026-12-21T15:31:34Z",
       "https://www.motorsportweek.com/2026/12/21/max-verstappen-lambiase-f1-abu-dhabi/": "2026-12-21T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/21/david-tremayne-f1-interview-part-1/": "2026-12-21T18:00:00Z",
-      "https://www.motorsportweek.com/2026/12/21/lewis-hamilton-nico-rosberg-f1-resurgence/": "2026-12-21T17:30:00Z"
+      "https://www.motorsportweek.com/2026/12/21/lewis-hamilton-nico-rosberg-f1-resurgence/": "2026-12-21T17:30:00Z",
+      "https://www.motorsportweek.com/2026/12/21/lando-norris-f1-mclaren-pride/": "2026-12-21T18:30:00Z"
     },
     "items": [
+      {
+        "title": "Lando Norris details pride in vital F1 battle amid ‘McLaren adaptation’",
+        "source": "Motorsport Week",
+        "time": "2026-12-21T18:30:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/21/lando-norris-f1-mclaren-pride/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Paddock ‘agony aunt’ to F1 veteran: An interview with David Tremayne",
         "source": "Motorsport Week",
@@ -3118,39 +3107,16 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lewis Hamilton pinpoints key Charles Leclerc positive in flat Ferrari F1 finale",
-        "source": "Motorsport Week",
-        "time": "2026-12-07T19:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/07/lewis-hamilton-charles-leclerc-ferrari-abu-dhabi-f1-gp/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Fernando Alonso makes ‘borderline unsafe’ 2026 Aston Martin F1 declaration",
-        "source": "Motorsport Week",
-        "time": "2026-12-07T18:30:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/07/fernando-alonso-makes-borderline-unsafe-2026-aston-martin-f1-declaration/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"ef464828900c04f851e7e36252086a9e\"",
-    "last_modified": "Mon, 21 Dec 2026 18:00:00 GMT"
+    "etag": "\"c3846cc92c09fea9b5d834710bb195ee\"",
+    "last_modified": "Mon, 21 Dec 2026 18:30:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
       "https://www.dailysportscar.com/2026/12/19/campbell-excited-by-prospect-of-ford-bathurst-12h-outing.html": "2026-12-19T12:23:52Z",
-      "https://www.dailysportscar.com/2026/12/19/sportscar-stars-score-at-brdc-awards.html": "2026-12-19T12:23:31Z",
       "https://www.dailysportscar.com/2026/12/19/2026-dsc-awards-comeback-of-the-year.html": "2026-12-19T14:09:49Z",
       "https://www.dailysportscar.com/2026/12/19/watch-listen-imsa-endurance-hour-with-gounon-juncadella.html": "2026-12-19T16:59:16Z",
       "https://www.dailysportscar.com/2026/12/19/random-vandals-racing-announces-2027-hiatus.html": "2026-12-19T16:00:28Z",
@@ -3160,9 +3126,21 @@
       "https://www.dailysportscar.com/2026/12/21/au-explains-fia-wec-exit.html": "2026-12-21T11:38:41Z",
       "https://www.dailysportscar.com/2026/12/21/2026-dsc-awards-prototype-team-of-the-year.html": "2026-12-21T13:34:24Z",
       "https://www.dailysportscar.com/2026/12/21/ao-racing-announces-two-car-two-manufacturer-bathurst-12h-debut.html": "2026-12-21T15:30:20Z",
-      "https://www.dailysportscar.com/2026/12/21/2026-goodbyes-paul-miller-racing-dxdt-racing.html": "2026-12-21T17:02:04Z"
+      "https://www.dailysportscar.com/2026/12/21/2026-goodbyes-paul-miller-racing-dxdt-racing.html": "2026-12-21T17:02:04Z",
+      "https://www.dailysportscar.com/2026/12/21/40-car-entry-for-gt3-only-bathurst-12-hour.html": "2026-12-21T19:01:43Z"
     },
     "items": [
+      {
+        "title": "40-Car Entry For GT3-Only Bathurst 12 Hour",
+        "source": "Dailysportscar",
+        "time": "2026-12-21T19:01:43Z",
+        "url": "https://www.dailysportscar.com/2026/12/21/40-car-entry-for-gt3-only-bathurst-12-hour.html",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "2026 Goodbyes… Paul Miller & DXDT Racing",
         "source": "Dailysportscar",
@@ -4022,40 +4000,15 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Manthey Announces 2027 IMSA Endurance Cup Activities",
-        "source": "Dailysportscar",
-        "time": "2026-12-07T18:12:28Z",
-        "url": "https://www.dailysportscar.com/2026/12/07/manthey-announces-2027-imsa-endurance-cup-activities.html",
-        "series": [
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "HMI Adds Thompson For GTD Enduros, McLaughlin For Rolex 24",
-        "source": "Dailysportscar",
-        "time": "2026-12-07T18:00:03Z",
-        "url": "https://www.dailysportscar.com/2026/12/07/hmi-adds-thompson-for-gtd-enduros-mclaughlin-for-rolex-24.html",
-        "series": [
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-21T17:18:48Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"9db77a2a21066bcf095e13885f5bdc6c\"",
-    "last_modified": "Mon, 21 Dec 2026 17:03:19 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-21T18:20:45Z"
+    "etag": "\"8082cc8469b8bc1a868d7407566bc121\"",
+    "last_modified": "Mon, 21 Dec 2026 19:01:43 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/bathurst-12-hour-news-2026-the-heart-of-racing-driver-line-up-2027-details/": "2026-12-20T22:38:39Z",
       "https://speedcafe.com/supercars-news-2026-rylan-gray-exclusive-interview-reaction-dick-johnson-racing-decision-axing-replacement-david-reynolds/": "2026-12-21T00:33:01Z",
       "https://speedcafe.com/supercars-news-2026-toyota-australia-gazoo-racing-gr-cup-contract-extension-details-support-category/": "2026-12-20T23:49:38Z",
       "https://speedcafe.com/motorsport-news-bathurst-mount-panorama-track-works-barrier-crash-airborne-stephen-grove-ben-fry/": "2026-12-21T02:12:07Z",
@@ -4064,9 +4017,21 @@
       "https://speedcafe.com/motorsport-news-2026-des-collier-ta2-new-zealand-championship-entry-confirmed/": "2026-12-21T03:46:48Z",
       "https://speedcafe.com/supercars-news-2026-motorcraft-mustang-cup-calendar-confirmed-2027-details-events/": "2026-12-21T04:28:32Z",
       "https://speedcafe.com/supercars-news-2026-garry-rogers-motorsport-wildcard-oli-wickham-superlicence-motorsport-australia-dispensation-poll/": "2026-12-21T06:29:03Z",
-      "https://speedcafe.com/motorsport-news-bathurst-12-hour-bmw-paradine-competition-darren-leung/": "2026-12-21T09:47:47Z"
+      "https://speedcafe.com/motorsport-news-bathurst-12-hour-bmw-paradine-competition-darren-leung/": "2026-12-21T09:47:47Z",
+      "https://speedcafe.com/bathurst-12-hour-news-2027-entry-list-record-field-gt3-teams-confirmed/": "2026-12-21T19:00:54Z"
     },
     "items": [
+      {
+        "title": "Record-breaking Bathurst 12 Hour entry list released",
+        "source": "Speedcafe",
+        "time": "2026-12-21T19:00:54Z",
+        "url": "https://speedcafe.com/bathurst-12-hour-news-2027-entry-list-record-field-gt3-teams-confirmed/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "British BMW squad joins Bathurst 12 Hour field",
         "source": "Speedcafe",
@@ -4765,22 +4730,11 @@
         ],
         "circuit": "daytona",
         "photo": null
-      },
-      {
-        "title": "PODCAST: Pre-season predictions put to the test!",
-        "source": "Speedcafe",
-        "time": "2026-12-07T19:00:05Z",
-        "url": "https://speedcafe.com/motorsport-podcast-2026-abu-dhabi-grand-prix-review-f1-news-supercars-latest-full-credit-to-the-noise/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"4ea07abcb9148b48f321f58ea79f5c25-gzip\"",
+    "etag": "W/\"2de50339bf31f1b1a5b0f30e77840d6d-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -4797,10 +4751,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 18:21:05 GMT"
+    "last_modified": "Mon, 21 Dec 2026 19:19:14 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4828,10 +4782,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 18:20:48 GMT"
+    "last_modified": "Mon, 21 Dec 2026 19:18:53 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4859,12 +4813,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T17:18:48Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
-    "last_error": "HTTPError: HTTP Error 520: <none>",
-    "stale_since": "2026-12-21T18:20:45Z"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
   },
   "touringcars-net": {
     "first_seen": {
@@ -4880,7 +4832,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -6221,7 +6173,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"9bc4695a8f9d3816a8c725449bab6ce1\"",
     "last_modified": "Mon, 21 Dec 2026 18:05:27 GMT"
@@ -6370,7 +6322,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 18:11:56 GMT"
@@ -6612,12 +6564,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-21T17:18:48Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"e33b4d2927d9050e134d8c643cfd9818\"",
-    "last_modified": "Mon, 21 Dec 2026 12:49:18 GMT",
-    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "stale_since": "2026-12-21T18:20:45Z"
+    "last_modified": "Mon, 21 Dec 2026 12:49:18 GMT"
   },
   "crash-btcc": {
     "first_seen": {
@@ -6674,9 +6624,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-21T18:20:45Z",
-    "etag": "W/\"1797870102-zstd\"",
-    "last_modified": "Mon, 21 Dec 2026 16:21:42 GMT"
+    "last_ok": "2026-12-21T19:18:48Z",
+    "etag": "W/\"1797880636-zstd\"",
+    "last_modified": "Mon, 21 Dec 2026 19:17:16 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -7747,9 +7697,9 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-21T18:20:45Z",
-    "etag": "W/\"1797870064-zstd\"",
-    "last_modified": "Mon, 21 Dec 2026 16:21:04 GMT"
+    "last_ok": "2026-12-21T19:18:48Z",
+    "etag": "W/\"1797878501-zstd\"",
+    "last_modified": "Mon, 21 Dec 2026 18:41:41 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -8293,41 +8243,16 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "“Stay ahead”: McLaren’s instruction to Norris which led to costly post-race penalty | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-12-07T16:19:02Z",
-        "url": "https://www.racefans.net/2026/12/07/stay-ahead-mclarens-instruction-to-norris-which-led-to-costly-post-race-penalty/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "“Stop telling me useless s*** and put me in front”: Piastri urged McLaren to swap places | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-12-07T14:23:00Z",
-        "url": "https://www.racefans.net/2026/12/07/stop-telling-me-useless-s-and-put-me-in-front-piastri-urged-mclaren-to-swap-places/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-21T17:18:48Z",
-    "etag": null,
-    "last_modified": null,
-    "last_error": "ParseError: mismatched tag: line 93, column 2",
-    "stale_since": "2026-12-21T18:20:45Z"
+    "last_ok": "2026-12-21T19:18:48Z",
+    "etag": "W/\"76b97e2a47001bcf78bef52018c006c9\"",
+    "last_modified": "Mon, 21 Dec 2026 13:40:24 GMT"
   },
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1094472/f1-news-today-lewis-hamilton-blasted-by-clarkson-ferrari-face-major-rejection/": "2026-12-21T06:30:00Z",
-      "https://www.gpfans.com/en/f1-news/1094468/f1-james-vowles-lifts-lid-williams-nightmare-2026-season/": "2026-12-21T07:14:00Z",
       "https://www.gpfans.com/en/f1-news/1094469/massimo-rivola-charles-leclerc-revelation-highlights-huge-lewis-hamilton-challenge/": "2026-12-21T07:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094470/felipe-massa-f1-legal-battle-2008-title-lewis-hamilton-win-uk-supreme-court/": "2026-12-21T08:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094473/f1-honda-aston-martin-2027-upgrades-orihara/": "2026-12-21T09:57:00Z",
@@ -8335,9 +8260,21 @@
       "https://www.gpfans.com/en/f1-news/1094503/f1-fans-esteban-ocon-haas-season-review-video-fury/": "2026-12-21T12:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094515/f1-kimi-antonelli-giogia-meloni-meeting-pope-leo-fan-controversy-toto-wolff/": "2026-12-21T14:28:00Z",
       "https://www.gpfans.com/en/f1-news/1094511/aston-martin-f1-david-george-honda-andy-cowell-exit/": "2026-12-21T16:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1094492/f1-ferrari-christian-horner-team-principal-big-problem-lewis-hamilton/": "2026-12-21T17:45:00Z"
+      "https://www.gpfans.com/en/f1-news/1094492/f1-ferrari-christian-horner-team-principal-big-problem-lewis-hamilton/": "2026-12-21T17:45:00Z",
+      "https://www.gpfans.com/en/f1-news/1094512/f1-byd-red-bull-racing-bulls-williams-2030-new-rules-engine-deal/": "2026-12-21T18:45:00Z"
     },
     "items": [
+      {
+        "title": "BYD 'aims to buy an F1 team' as Red Bull-owned outfit targeted",
+        "source": "GPFans",
+        "time": "2026-12-21T18:45:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094512/f1-byd-red-bull-racing-bulls-williams-2030-new-rules-engine-deal/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Ferrari have a Christian Horner issue and there is nothing he can do about it",
         "source": "GPFans",
@@ -10515,23 +10452,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 championship standings could change again as McLaren issue statement",
-        "source": "GPFans",
-        "time": "2026-12-07T18:45:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093916/f1-championship-standings-constructors-mclaren-abu-dhabi-right-to-review/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-21T18:20:45Z",
-    "etag": "W/\"6b296e0f-1f48\"",
-    "last_modified": "Mon, 21 Dec 2026 18:21:03 GMT"
+    "last_ok": "2026-12-21T19:18:48Z",
+    "etag": "W/\"6b297ba7-1ebf\"",
+    "last_modified": "Mon, 21 Dec 2026 19:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -10582,7 +10508,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -10624,9 +10550,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 18:21:46 GMT"
+    "last_modified": "Mon, 21 Dec 2026 19:19:08 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -10710,9 +10636,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 18:21:46 GMT"
+    "last_modified": "Mon, 21 Dec 2026 19:19:09 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -10738,9 +10664,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 18:21:47 GMT"
+    "last_modified": "Mon, 21 Dec 2026 19:19:09 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -10757,14 +10683,13 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 18:21:47 GMT"
+    "last_modified": "Mon, 21 Dec 2026 19:19:10 GMT"
   },
   "igtc-official": {
     "first_seen": {
       "https://www.intercontinentalgtchallenge.com/news/1996/best-ever-gt-grid-to-tackle-2027-meguiars-bathurst-12-hour": "2026-11-12T09:00:00Z",
-      "https://www.intercontinentalgtchallenge.com/news/1995/gmgs-indy-victory-seals-igtc-title-for-porsche-martin-crowned-drivers-champion": "2026-10-11T00:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/1997/ford-teams-up-with-supercars-champions-grove-racing-for-bathurst-12-hour-bid": "2026-12-04T09:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/1998/team-brm-joins-bathursts-pro-ranks-with-audi": "2026-12-09T09:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/2001/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards": "2026-12-13T08:00:00Z",
@@ -10772,9 +10697,21 @@
       "https://www.intercontinentalgtchallenge.com/news/2003/jmr-unchanged-for-two-car-bathurst-return": "2026-12-16T09:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/2004/optimum-returns-to-bathurst-with-two-mclarens": "2026-12-17T08:00:00Z",
       "https://www.intercontinentalgtchallenge.com/news/2005/mies-and-hrt-eyeing-bathurst-redemption-with-ford-olsen-and-vervisch": "2026-12-17T19:00:00Z",
-      "https://www.intercontinentalgtchallenge.com/news/2006/paradine-locks-in-mount-panorama-debut-with-bmw": "2026-12-21T09:00:00Z"
+      "https://www.intercontinentalgtchallenge.com/news/2006/paradine-locks-in-mount-panorama-debut-with-bmw": "2026-12-21T09:00:00Z",
+      "https://www.intercontinentalgtchallenge.com/news/2007/meguiars-bathurst-12-hour-reveals-record-provisional-entry": "2026-12-21T19:00:00Z"
     },
     "items": [
+      {
+        "title": "Meguiar’s Bathurst 12 Hour reveals record provisional entry",
+        "source": "Intercontinental GT Challenge",
+        "time": "2026-12-21T19:00:00Z",
+        "url": "https://www.intercontinentalgtchallenge.com/news/2007/meguiars-bathurst-12-hour-reveals-record-provisional-entry",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "Paradine locks in Mount Panorama debut with BMW",
         "source": "Intercontinental GT Challenge",
@@ -10854,9 +10791,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "etag": null,
-    "last_modified": "Mon, 21 Dec 2026 18:21:47 GMT"
+    "last_modified": "Mon, 21 Dec 2026 19:19:10 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -11047,13 +10984,12 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-21T18:20:45Z",
-    "etag": "W/\"b121f382a5139ba1c6cb16d92552a27b\"",
-    "last_modified": "Mon, 21 Dec 2026 16:30:32 GMT"
+    "last_ok": "2026-12-21T19:18:48Z",
+    "etag": "W/\"69a0c6be17a4346c267286d4e9430f5b\"",
+    "last_modified": "Mon, 21 Dec 2026 19:05:49 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
-      "https://sportscar365.com/sro/world-challenge-america/watch-beyond-the-machine-a-desder-motorsport-film/": "2026-12-16T05:01:53Z",
       "https://sportscar365.com/sro/igtc/jmr-firms-up-two-car-bathurst-12h-corvette-entry/": "2026-12-16T08:00:10Z",
       "https://sportscar365.com/sro/igtc/optimum-expands-to-second-mclaren-for-bathurst-12h-return/": "2026-12-17T08:24:15Z",
       "https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst/": "2026-12-17T18:59:02Z",
@@ -11062,9 +10998,21 @@
       "https://sportscar365.com/sro/igtc/kobayashi-rejoins-goodsmile-racing-for-suzuka-1000km/": "2026-12-19T07:48:51Z",
       "https://sportscar365.com/sro/world-challenge-america/random-vandals-pauses-sports-car-efforts-for-next-season/": "2026-12-19T17:38:07Z",
       "https://sportscar365.com/sro/igtc/paradine-competition-to-make-bathurst-12h-debut/": "2026-12-21T09:00:02Z",
-      "https://sportscar365.com/sro/igtc/ao-to-partner-with-absolute-craft-bamboo-for-two-car-bathurst-entry/": "2026-12-21T15:05:41Z"
+      "https://sportscar365.com/sro/igtc/ao-to-partner-with-absolute-craft-bamboo-for-two-car-bathurst-entry/": "2026-12-21T15:05:41Z",
+      "https://sportscar365.com/sro/igtc/record-breaking-40-car-gt3-entry-confirmed-for-bathurst/": "2026-12-21T19:00:09Z"
     },
     "items": [
+      {
+        "title": "Record 40-Car GT3 Entry Confirmed for Bathurst 12H",
+        "source": "Sportscar365",
+        "time": "2026-12-21T19:00:09Z",
+        "url": "https://sportscar365.com/sro/igtc/record-breaking-40-car-gt3-entry-confirmed-for-bathurst/",
+        "series": [
+          "igtc"
+        ],
+        "circuit": "bathurst",
+        "photo": null
+      },
       {
         "title": "AO Teams Up With Absolute, Craft-Bamboo for Bathurst 12H",
         "source": "Sportscar365",
@@ -11314,9 +11262,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-21T18:20:45Z",
-    "etag": "W/\"b121f382a5139ba1c6cb16d92552a27b\"",
-    "last_modified": "Mon, 21 Dec 2026 16:30:32 GMT"
+    "last_ok": "2026-12-21T19:18:48Z",
+    "etag": "W/\"69a0c6be17a4346c267286d4e9430f5b\"",
+    "last_modified": "Mon, 21 Dec 2026 19:05:49 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -11542,11 +11490,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-21T17:18:48Z",
-    "etag": "\"9db77a2a21066bcf095e13885f5bdc6c\"",
-    "last_modified": "Mon, 21 Dec 2026 17:03:19 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-21T18:20:45Z"
+    "last_ok": "2026-12-21T19:18:48Z",
+    "etag": "\"8082cc8469b8bc1a868d7407566bc121\"",
+    "last_modified": "Mon, 21 Dec 2026 19:01:43 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -11700,11 +11646,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-21T17:18:48Z",
-    "etag": "\"9db77a2a21066bcf095e13885f5bdc6c\"",
-    "last_modified": "Mon, 21 Dec 2026 17:03:19 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-21T18:20:45Z"
+    "last_ok": "2026-12-21T19:18:48Z",
+    "etag": "\"8082cc8469b8bc1a868d7407566bc121\"",
+    "last_modified": "Mon, 21 Dec 2026 19:01:43 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -11721,7 +11665,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-21T18:20:45Z",
+    "last_ok": "2026-12-21T19:18:48Z",
     "etag": null,
     "last_modified": null
   }
