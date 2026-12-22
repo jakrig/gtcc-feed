@@ -1079,7 +1079,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"d988ad918732ec5d0770e8e2607a47a8\"",
     "last_modified": "Tue, 22 Dec 2026 05:04:55 GMT"
@@ -1634,7 +1634,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1653,7 +1653,7 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
@@ -1662,16 +1662,27 @@
     "first_seen": {
       "https://www.motorsportweek.com/2026/12/21/hadjar-verstappen-red-bull-f1/": "2026-12-21T16:00:00Z",
       "https://www.motorsportweek.com/2026/12/21/toto-wolff-kimi-antonelli-generational-judgement-f1/": "2026-12-21T15:37:01Z",
-      "https://www.motorsportweek.com/2026/12/21/rinus-veekay-secures-spot-on-2027-indycar-grid/": "2026-12-21T15:31:34Z",
       "https://www.motorsportweek.com/2026/12/21/max-verstappen-lambiase-f1-abu-dhabi/": "2026-12-21T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/21/david-tremayne-f1-interview-part-1/": "2026-12-21T18:00:00Z",
       "https://www.motorsportweek.com/2026/12/21/lewis-hamilton-nico-rosberg-f1-resurgence/": "2026-12-21T17:30:00Z",
       "https://www.motorsportweek.com/2026/12/21/lando-norris-f1-mclaren-pride/": "2026-12-21T18:30:00Z",
       "https://www.motorsportweek.com/2026/12/22/motogp-unveils-new-2027-timetable-to-avoid-f1-clashes/": "2026-12-22T07:00:00Z",
       "https://www.motorsportweek.com/2026/12/22/jeremy-clarkson-criticises-lewis-hamilton-for-weird-view-of-the-world/": "2026-12-22T09:30:00Z",
-      "https://www.motorsportweek.com/2026/12/22/liam-lawson-sets-sight-on-future-daytona-24-hours-entry/": "2026-12-22T10:30:00Z"
+      "https://www.motorsportweek.com/2026/12/22/liam-lawson-sets-sight-on-future-daytona-24-hours-entry/": "2026-12-22T10:30:00Z",
+      "https://www.motorsportweek.com/2026/12/22/aston-martin-fernando-alonso-dakar-car/": "2026-12-22T12:00:00Z"
     },
     "items": [
+      {
+        "title": "Aston Martin unveils challenger for Fernando Alonso Dakar attempt",
+        "source": "Motorsport Week",
+        "time": "2026-12-22T12:00:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/22/aston-martin-fernando-alonso-dakar-car/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Liam Lawson sets sight on future Daytona 24 Hours entry",
         "source": "Motorsport Week",
@@ -3107,23 +3118,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lewis Hamilton believes Ferrari will make improvements over the F1 off-season",
-        "source": "Motorsport Week",
-        "time": "2026-12-08T11:30:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/08/lewis-hamilton-believes-ferrari-will-make-improvements-over-the-f1-off-season/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"ea595d996387a59c280be2c6b5e288fa\"",
-    "last_modified": "Tue, 22 Dec 2026 10:30:00 GMT"
+    "etag": "\"5721502650d4feb4c3301946b98a4727\"",
+    "last_modified": "Tue, 22 Dec 2026 12:00:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -4002,7 +4002,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"7683132b3f8f9a66b99d3c74706909f5\"",
     "last_modified": "Tue, 22 Dec 2026 09:31:55 GMT"
@@ -4710,7 +4710,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"5eeaf1d1449a47c45a4a3cc417867205-gzip\"",
     "last_modified": null
@@ -4729,10 +4729,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 11:17:55 GMT"
+    "last_modified": "Tue, 22 Dec 2026 12:21:01 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4760,10 +4760,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 11:18:46 GMT"
+    "last_modified": "Tue, 22 Dec 2026 12:23:35 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4791,7 +4791,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -4810,7 +4810,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -6162,7 +6162,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"a3d0d2e9c6d05f1309d4340d45ccf9c9\"",
     "last_modified": "Tue, 22 Dec 2026 06:00:00 GMT"
@@ -6312,10 +6312,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 10:28:22 GMT"
+    "last_modified": "Tue, 22 Dec 2026 10:27:25 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -6554,7 +6554,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"e33b4d2927d9050e134d8c643cfd9818\"",
     "last_modified": "Mon, 21 Dec 2026 12:49:18 GMT"
@@ -6614,9 +6614,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-22T11:18:41Z",
-    "etag": "W/\"1797937347-zstd\"",
-    "last_modified": "Tue, 22 Dec 2026 11:02:27 GMT"
+    "last_ok": "2026-12-22T12:23:31Z",
+    "etag": "W/\"1797941327-zstd\"",
+    "last_modified": "Tue, 22 Dec 2026 12:08:47 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -7673,23 +7673,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 champion Mika Häkkinen’s daughter to race with McLaren",
-        "source": "Crash.net",
-        "time": "2026-12-08T11:30:00Z",
-        "url": "https://www.crash.net/f1/news/1112266/1/f1-champion-mika-hakkinens-daughter-race-mclaren",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-22T11:18:41Z",
-    "etag": "W/\"1797937323-zstd\"",
-    "last_modified": "Tue, 22 Dec 2026 11:02:03 GMT"
+    "last_ok": "2026-12-22T12:23:31Z",
+    "etag": "W/\"1797941164-zstd\"",
+    "last_modified": "Tue, 22 Dec 2026 12:06:04 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -8247,13 +8236,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": "W/\"9c1131c40f6d35489b0ff5e3f307a56f\"",
     "last_modified": "Tue, 22 Dec 2026 07:15:42 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094492/f1-ferrari-christian-horner-team-principal-big-problem-lewis-hamilton/": "2026-12-21T17:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094512/f1-byd-red-bull-racing-bulls-williams-2030-new-rules-engine-deal/": "2026-12-21T18:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094513/ayao-komatsu-haas-f1-ferrari-team-principal-link/": "2026-12-21T19:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094517/f1-commentator-brutal-attack-rtl-exit-heiko-wasser/": "2026-12-21T20:45:00Z",
@@ -8262,9 +8250,21 @@
       "https://www.gpfans.com/en/f1-news/1094522/f1-news-today-horner-return-threat-new-name-in-ferrari-link/": "2026-12-22T06:30:00Z",
       "https://www.gpfans.com/en/f1-news/1094502/christian-horner-f1-return-threat-ferrari-elkann-rivola-talks/": "2026-12-22T07:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094518/f1-lewis-hamilton-elon-musk-joe-rogan-billionaire-world-hunger-comments/": "2026-12-22T08:43:00Z",
-      "https://www.gpfans.com/en/f1-news/1094521/f1-max-verstappen-gianpiero-lambiase-red-bull-mclaren-exit-decision-why/": "2026-12-22T09:56:00Z"
+      "https://www.gpfans.com/en/f1-news/1094521/f1-max-verstappen-gianpiero-lambiase-red-bull-mclaren-exit-decision-why/": "2026-12-22T09:56:00Z",
+      "https://www.gpfans.com/en/f1-news/1094540/f1-ferrari-team-principal-replacement-fia-rule-when-decision-made/": "2026-12-22T11:28:00Z"
     },
     "items": [
+      {
+        "title": "Ferrari timeline for Fred Vasseur replacement decision outlined as FIA rule delays process",
+        "source": "GPFans",
+        "time": "2026-12-22T11:28:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094540/f1-ferrari-team-principal-replacement-fia-rule-when-decision-made/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Christian Horner return threat as shock new name linked with Ferrari - F1 News Today",
         "source": "GPFans",
@@ -10442,23 +10442,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Helmut Marko makes huge F1 prediction about Toto Wolff's nine-year-old son",
-        "source": "GPFans",
-        "time": "2026-12-08T11:27:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1093942/helmut-marko-toto-wolff-son-jack-prediction-f1/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-22T11:18:41Z",
-    "etag": "W/\"6b2a5c6b-1dfc\"",
-    "last_modified": "Tue, 22 Dec 2026 11:18:03 GMT"
+    "last_ok": "2026-12-22T12:23:31Z",
+    "etag": "W/\"6b2a6ba7-1e0d\"",
+    "last_modified": "Tue, 22 Dec 2026 12:23:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -10509,7 +10498,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -10551,9 +10540,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 11:18:56 GMT"
+    "last_modified": "Tue, 22 Dec 2026 12:23:50 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -10637,9 +10626,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 11:18:57 GMT"
+    "last_modified": "Tue, 22 Dec 2026 12:23:51 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -10665,9 +10654,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 11:18:57 GMT"
+    "last_modified": "Tue, 22 Dec 2026 12:23:51 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -10684,9 +10673,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 11:18:58 GMT"
+    "last_modified": "Tue, 22 Dec 2026 12:23:51 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -10792,9 +10781,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 11:18:58 GMT"
+    "last_modified": "Tue, 22 Dec 2026 12:23:52 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -10985,7 +10974,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": "W/\"d988ad918732ec5d0770e8e2607a47a8\"",
     "last_modified": "Tue, 22 Dec 2026 05:04:55 GMT"
   },
@@ -11263,7 +11252,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": "W/\"d988ad918732ec5d0770e8e2607a47a8\"",
     "last_modified": "Tue, 22 Dec 2026 05:04:55 GMT"
   },
@@ -11469,7 +11458,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": "\"7683132b3f8f9a66b99d3c74706909f5\"",
     "last_modified": "Tue, 22 Dec 2026 09:31:55 GMT"
   },
@@ -11625,7 +11614,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": "\"7683132b3f8f9a66b99d3c74706909f5\"",
     "last_modified": "Tue, 22 Dec 2026 09:31:55 GMT"
   },
@@ -11644,7 +11633,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-22T11:18:41Z",
+    "last_ok": "2026-12-22T12:23:31Z",
     "etag": null,
     "last_modified": null
   }
