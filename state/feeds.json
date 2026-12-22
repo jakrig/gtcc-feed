@@ -1068,7 +1068,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"69a0c6be17a4346c267286d4e9430f5b\"",
     "last_modified": "Mon, 21 Dec 2026 19:05:49 GMT"
@@ -1634,7 +1634,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1653,7 +1653,7 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
@@ -3109,7 +3109,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"c3846cc92c09fea9b5d834710bb195ee\"",
     "last_modified": "Mon, 21 Dec 2026 18:30:00 GMT"
@@ -4005,11 +4005,12 @@
     "last_ok": "2026-12-22T00:34:48Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"8082cc8469b8bc1a868d7407566bc121\"",
-    "last_modified": "Mon, 21 Dec 2026 19:01:43 GMT"
+    "last_modified": "Mon, 21 Dec 2026 19:01:43 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-22T01:19:53Z"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/motorsport-news-bathurst-mount-panorama-track-works-barrier-crash-airborne-stephen-grove-ben-fry/": "2026-12-21T02:12:07Z",
       "https://speedcafe.com/speedway-news-cam-waters-sprintcar-return-avalon-raceway-results-feature-race-supercars-latest/": "2026-12-21T02:36:49Z",
       "https://speedcafe.com/motorsport-news-2026-des-collier-ta2-new-zealand-championship-entry-confirmed/": "2026-12-21T03:46:48Z",
       "https://speedcafe.com/supercars-news-2026-motorcraft-mustang-cup-calendar-confirmed-2027-details-events/": "2026-12-21T04:28:32Z",
@@ -4018,7 +4019,8 @@
       "https://speedcafe.com/bathurst-12-hour-news-2027-entry-list-record-field-gt3-teams-confirmed/": "2026-12-21T19:00:54Z",
       "https://speedcafe.com/f1-news-2026-aston-martin-andy-cowell-exit-departure-david-george-signing-honda-job-comments-reaction/": "2026-12-21T20:17:34Z",
       "https://speedcafe.com/motogp-news-2026-sic58-squadra-corse-sold-australasian-motorsports-team-amt-details-comments-marco-simoncelli/": "2026-12-22T00:21:21Z",
-      "https://speedcafe.com/supercars-news-erebus-motorsport-enduro-cup-co-drivers-2027-superlicence-dispensation-barry-ryan-interview-comments/": "2026-12-21T23:58:12Z"
+      "https://speedcafe.com/supercars-news-erebus-motorsport-enduro-cup-co-drivers-2027-superlicence-dispensation-barry-ryan-interview-comments/": "2026-12-21T23:58:12Z",
+      "https://speedcafe.com/motorsport-news-adelaide-rally-supercars-motogp-date-anniversary-announcement/": "2026-12-22T01:15:30Z"
     },
     "items": [
       {
@@ -4721,9 +4723,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"44072d07a15024ded0cb7b79e050da39-gzip\"",
+    "etag": "W/\"bf2612afc9e299131f318b97360e4491-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -4740,10 +4742,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 00:33:31 GMT"
+    "last_modified": "Tue, 22 Dec 2026 01:20:46 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4771,10 +4773,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 00:34:52 GMT"
+    "last_modified": "Tue, 22 Dec 2026 01:19:55 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4802,7 +4804,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -4821,7 +4823,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -6206,7 +6208,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"15dfe4e9e167a2b0b090c2939aba4136\"",
     "last_modified": "Mon, 21 Dec 2026 23:00:00 GMT"
@@ -6344,7 +6346,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 22:39:43 GMT"
@@ -6589,7 +6591,9 @@
     "last_ok": "2026-12-22T00:34:48Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"e33b4d2927d9050e134d8c643cfd9818\"",
-    "last_modified": "Mon, 21 Dec 2026 12:49:18 GMT"
+    "last_modified": "Mon, 21 Dec 2026 12:49:18 GMT",
+    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "stale_since": "2026-12-22T01:19:53Z"
   },
   "crash-btcc": {
     "first_seen": {
@@ -6646,7 +6650,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "etag": "W/\"1797896968-zstd\"",
     "last_modified": "Mon, 21 Dec 2026 23:49:28 GMT"
   },
@@ -7719,7 +7723,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "etag": "W/\"1797878501-zstd\"",
     "last_modified": "Mon, 21 Dec 2026 18:41:41 GMT"
   },
@@ -8269,8 +8273,10 @@
     ],
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-22T00:34:48Z",
-    "etag": "W/\"4feb2b0757e50e48ef3e9f96c02add1c\"",
-    "last_modified": "Mon, 21 Dec 2026 21:09:16 GMT"
+    "etag": null,
+    "last_modified": null,
+    "last_error": "ParseError: mismatched tag: line 93, column 2",
+    "stale_since": "2026-12-22T01:19:53Z"
   },
   "gpfans": {
     "first_seen": {
@@ -10477,9 +10483,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-22T00:34:48Z",
-    "etag": "W/\"6b29c5b7-1d9d\"",
-    "last_modified": "Tue, 22 Dec 2026 00:35:03 GMT"
+    "last_ok": "2026-12-22T01:19:53Z",
+    "etag": "W/\"6b29d044-1d9d\"",
+    "last_modified": "Tue, 22 Dec 2026 01:20:04 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -10530,7 +10536,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -10572,9 +10578,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 00:35:12 GMT"
+    "last_modified": "Tue, 22 Dec 2026 01:20:51 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -10658,9 +10664,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 00:35:12 GMT"
+    "last_modified": "Tue, 22 Dec 2026 01:20:51 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -10686,9 +10692,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 00:35:13 GMT"
+    "last_modified": "Tue, 22 Dec 2026 01:20:51 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -10705,9 +10711,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 00:35:13 GMT"
+    "last_modified": "Tue, 22 Dec 2026 01:20:51 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -10813,9 +10819,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "etag": null,
-    "last_modified": "Tue, 22 Dec 2026 00:35:13 GMT"
+    "last_modified": "Tue, 22 Dec 2026 01:20:52 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -11006,7 +11012,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "etag": "W/\"69a0c6be17a4346c267286d4e9430f5b\"",
     "last_modified": "Mon, 21 Dec 2026 19:05:49 GMT"
   },
@@ -11284,7 +11290,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "etag": "W/\"69a0c6be17a4346c267286d4e9430f5b\"",
     "last_modified": "Mon, 21 Dec 2026 19:05:49 GMT"
   },
@@ -11514,7 +11520,9 @@
     "rules": "b0d5d3eafe211014",
     "last_ok": "2026-12-22T00:34:48Z",
     "etag": "\"8082cc8469b8bc1a868d7407566bc121\"",
-    "last_modified": "Mon, 21 Dec 2026 19:01:43 GMT"
+    "last_modified": "Mon, 21 Dec 2026 19:01:43 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-22T01:19:53Z"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -11670,7 +11678,9 @@
     "rules": "55fabf85b73d2f41",
     "last_ok": "2026-12-22T00:34:48Z",
     "etag": "\"8082cc8469b8bc1a868d7407566bc121\"",
-    "last_modified": "Mon, 21 Dec 2026 19:01:43 GMT"
+    "last_modified": "Mon, 21 Dec 2026 19:01:43 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-22T01:19:53Z"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -11687,7 +11697,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-22T00:34:48Z",
+    "last_ok": "2026-12-22T01:19:53Z",
     "etag": null,
     "last_modified": null
   }
