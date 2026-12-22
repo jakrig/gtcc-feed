@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22T09:20:37Z",
+  "updated": "2026-12-22T10:19:03Z",
   "items": [
+    {
+      "title": "'It was me or Max': Lambiase reveals extraordinary Red Bull departure decision",
+      "source": "GPFans",
+      "time": "2026-12-22T09:56:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094521/f1-max-verstappen-gianpiero-lambiase-red-bull-mclaren-exit-decision-why/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Proton ELMS Effort “Worthwhile” For Ford Racing",
+      "source": "Dailysportscar",
+      "time": "2026-12-22T09:26:31Z",
+      "url": "https://www.dailysportscar.com/2026/12/22/proton-elms-effort-worthwhile-for-ford-racing.html",
+      "series": [
+        "elms"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Kimi Antonelli relishing much-needed F1 break after ‘intense’’ season",
       "source": "Crash.net",
@@ -605,7 +629,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/22/jeremy-clarkson-criticises-lewis-hamilton-for-weird-view-of-the-world/",
+          "time": "2026-12-22T09:30:00Z"
+        }
+      ]
     },
     {
       "title": "Max Verstappen set to receive special honour during maiden Daytona 24 bow",
@@ -1192,7 +1222,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026",
+          "time": "2026-12-22T10:00:00Z"
+        }
+      ]
     },
     {
       "title": "Why Ferrari really fired another senior F1 figure, and where Lewis Hamilton fits in",
@@ -9596,6 +9632,29 @@
       "also": []
     },
     {
+      "title": "2027 FIA WEC Entry List: What’s New?",
+      "source": "Dailysportscar",
+      "time": "2026-12-08T13:11:22Z",
+      "url": "https://www.dailysportscar.com/2026/12/08/2027-fia-wec-entry-list-whats-new.html",
+      "series": [
+        "wec"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/08/ford-mclaren-headline-final-2027-wec-entry-list",
+          "time": "2026-12-08T13:30:26Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/ford-and-mclaren-headline-35-car-2027-fia-wec-entry-list/",
+          "time": "2026-12-08T15:36:18Z"
+        }
+      ]
+    },
+    {
       "title": "Tresor Attempto Considering DTM Return For 2027",
       "source": "Dailysportscar",
       "time": "2026-12-08T13:03:34Z",
@@ -9775,144 +9834,6 @@
           "time": "2026-12-08T20:11:15Z"
         }
       ]
-    },
-    {
-      "title": "WEC Announces 35-Strong Entry List for 2027",
-      "source": "Sportscar365",
-      "time": "2026-12-08T10:18:21Z",
-      "url": "https://sportscar365.com/lemans/wec/series-reveals-35-strong-entry-list-for-2027/",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/12/08/2027-fia-wec-entry-list-whats-new.html",
-          "time": "2026-12-08T13:11:22Z"
-        },
-        {
-          "source": "RACER",
-          "url": "https://racer.com/2026/12/08/ford-mclaren-headline-final-2027-wec-entry-list",
-          "time": "2026-12-08T13:30:26Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/ford-and-mclaren-headline-35-car-2027-fia-wec-entry-list/",
-          "time": "2026-12-08T15:36:18Z"
-        }
-      ]
-    },
-    {
-      "title": "Lewis Hamilton and Charles Leclerc praised for ‘playing nice’ after recent Ferrari clashes",
-      "source": "Crash.net",
-      "time": "2026-12-08T10:10:00Z",
-      "url": "https://www.crash.net/f1/news/1112260/1/lewis-hamilton-and-charles-leclerc-praised-playing-nice-after-recent-ferrari",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "New Look 35-Car Field For 2027 FIA World Endurance Championship",
-      "source": "Dailysportscar",
-      "time": "2026-12-08T10:03:52Z",
-      "url": "https://www.dailysportscar.com/2026/12/08/new-look-35-car-field-for-2027-fia-world-endurance-championship.html",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Why I Race: Felipe Nasr",
-      "source": "RACER",
-      "time": "2026-12-08T10:00:00Z",
-      "url": "https://racer.com/2026/12/07/why-i-race-felipe-nasr",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 legend reveals theory on how Ferrari can fix Hamilton-Leclerc relationship",
-      "source": "GPFans",
-      "time": "2026-12-08T09:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1093919/f1-legend-david-coulthard-theory-ferrari-fix-lewis-hamilton-charles-leclerc-relationship/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Formula 2’s newest driver is older than most Formula 1 racers | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-12-08T09:49:32Z",
-      "url": "https://www.racefans.net/2026/12/08/formula-2s-newest-driver-is-older-than-most-formula-1-racers/",
-      "series": [
-        "f1",
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "McLaren reshapes Driver Development Programme ahead of 2027 with focus on future F1 talent",
-      "source": "Pit Debrief",
-      "time": "2026-12-08T09:49:00Z",
-      "url": "https://www.pitdebrief.com/post/mclaren-reshapes-driver-development-programme-ahead-of-2027-with-focus-on-future-f1-talent/",
-      "series": [
-        "f1",
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Liam Lawson makes ‘stupid’ admission following F1 Abu Dhabi GP penalty",
-      "source": "Motorsport Week",
-      "time": "2026-12-08T09:45:26Z",
-      "url": "https://www.motorsportweek.com/2026/12/08/liam-lawson-makes-stupid-admission-following-f1-abu-dhabi-gp-penalty/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "McLaren Reveals Driver Pairings for MCL-HY’s Debut Season",
-      "source": "Sportscar365",
-      "time": "2026-12-08T09:32:33Z",
-      "url": "https://sportscar365.com/lemans/wec/mclaren-reveals-driver-pairings-for-mcl-hys-debut/",
-      "series": [
-        "wec"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Toyota-backed Tsuboi leaves Super Formula to join Prema in F2",
-      "source": "Formula Scout",
-      "time": "2026-12-08T09:32:26Z",
-      "url": "https://formulascout.com/toyota-backed-tsuboi-leaves-super-formula-to-join-prema-in-formula-2/141251",
-      "series": [
-        "f2"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
     }
   ],
   "photos": {}
