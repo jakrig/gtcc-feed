@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T05:18:55Z",
+  "updated": "2026-12-23T06:27:02Z",
   "items": [
     {
       "title": "Watch the Season Recap of Carrera Cup North America",
@@ -9467,6 +9467,18 @@
       ]
     },
     {
+      "title": "Team BRM joins Bathurst's Pro ranks with Audi",
+      "source": "Intercontinental GT Challenge",
+      "time": "2026-12-09T09:00:00Z",
+      "url": "https://www.intercontinentalgtchallenge.com/news/1998/team-brm-joins-bathursts-pro-ranks-with-audi",
+      "series": [
+        "igtc"
+      ],
+      "circuit": "bathurst",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Ferrari F1 insider praises 'noble' Ollie Bearman contract decision",
       "source": "GPFans",
       "time": "2026-12-09T08:45:00Z",
@@ -9525,36 +9537,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Top Audi team announces two-car Bathurst 12 Hour tilt",
-      "source": "Speedcafe",
-      "time": "2026-12-09T06:08:39Z",
-      "url": "https://speedcafe.com/bathurst-12-hour-news-2026-team-brm-audi-entry-details-confirmed-driver-line-up-2027/",
-      "series": [
-        "igtc"
-      ],
-      "circuit": "bathurst",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Team BRM Adds Second Audi to Bathurst 12H Assault",
-      "source": "Sportscar365",
-      "time": "2026-12-09T06:07:32Z",
-      "url": "https://sportscar365.com/sro/igtc/team-brm-adds-second-audi-to-bathurst-12h-assault/",
-      "series": [
-        "igtc"
-      ],
-      "circuit": "bathurst",
-      "photo": null,
-      "also": [
-        {
-          "source": "Intercontinental GT Challenge",
-          "url": "https://www.intercontinentalgtchallenge.com/news/1998/team-brm-joins-bathursts-pro-ranks-with-audi",
-          "time": "2026-12-09T09:00:00Z"
-        }
-      ]
     }
   ],
   "photos": {}
