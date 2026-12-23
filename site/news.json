@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T19:18:42Z",
+  "updated": "2026-12-23T20:18:56Z",
   "items": [
+    {
+      "title": "Sebastian Vettel's new teammate confirmed as F1 champion set for racing return",
+      "source": "GPFans",
+      "time": "2026-12-23T19:56:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094593/f1-sebastian-vettel-teammate-race-of-champions-confirmed-maro-engel/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "United Autosports Confirms Pin For Rolex 24",
       "source": "Dailysportscar",
@@ -12,7 +24,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "RACER",
+          "url": "https://racer.com/2026/12/23/united-autosports-confirms-pin-for-rolex-24",
+          "time": "2026-12-23T19:38:56Z"
+        }
+      ]
     },
     {
       "title": "Christian Horner re-enters fray for Ferrari F1 hot seat – reports",
@@ -7681,13 +7699,7 @@
       ],
       "circuit": "daytona",
       "photo": null,
-      "also": [
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/12/12/daytona-sanctioned-test-friday-notebook.html",
-          "time": "2026-12-12T11:56:01Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "IMSA Investigating Implementing Driver Compensation Weight",
@@ -7700,6 +7712,24 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Nato’s Thursday Time Tops IMSA-Sanctioned Daytona Test",
+      "source": "Sportscar365",
+      "time": "2026-12-11T22:19:53Z",
+      "url": "https://sportscar365.com/imsa/iwsc/natos-thursday-time-stays-fastest-as-daytona-test-concludes/",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": [
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/12/12/daytona-sanctioned-test-friday-notebook.html",
+          "time": "2026-12-12T11:56:01Z"
+        }
+      ]
     },
     {
       "title": "BMW, Porsche Penske top final IMSA test sessions at Daytona",
@@ -9325,48 +9355,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Check Out First Photos as Teams Unload for IMSA Sanctioned Test",
-      "source": "Sportscar365",
-      "time": "2026-12-09T20:00:01Z",
-      "url": "https://sportscar365.com/photography/check-out-first-photos-as-teams-unload-for-daytona-test/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lewis Hamilton responds to Elon Musk criticism - 'I'm going to keep speaking up'",
-      "source": "GPFans",
-      "time": "2026-12-09T19:55:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094021/f1-lewis-hamilton-elon-musk-criticism-instagram-response/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "What’s new and improved at IMSA’s Daytona test",
-      "source": "RACER",
-      "time": "2026-12-09T19:33:58Z",
-      "url": "https://racer.com/2026/12/09/what-s-new-and-improved-at-imsa-s-daytona-test",
-      "series": [
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": [
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/imsa/iwsc/natos-thursday-time-stays-fastest-as-daytona-test-concludes/",
-          "time": "2026-12-11T22:19:53Z"
-        }
-      ]
     }
   ],
   "photos": {}

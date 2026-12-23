@@ -1012,15 +1012,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"009b9864e5ed5313fdcdeef28da34325\"",
     "last_modified": "Wed, 23 Dec 2026 17:24:06 GMT"
   },
   "racer": {
     "first_seen": {
-      "https://racer.com/2026/12/21/why-i-race-tony-stewart": "2026-12-22T10:00:00Z",
-      "https://racer.com/2026/12/22/new-ferrari-team-principal-will-retain-autonomy---vigna": "2026-12-22T13:21:43Z",
       "https://racer.com/2026/12/21/siegel-completes-hollinger-indycar-line-up-for-2027": "2026-12-22T15:00:01Z",
       "https://racer.com/2026/12/22/hartog-lands-rolex-24-ride-at-kellymoss": "2026-12-22T16:00:00Z",
       "https://racer.com/2026/12/22/indycar-field-set-as-silly-season-ends-before-christmas": "2026-12-22T20:33:17Z",
@@ -1028,9 +1026,22 @@
       "https://racer.com/2026/12/22/hocevar-set-for-something-new-with-race-of-champions": "2026-12-22T23:06:10Z",
       "https://racer.com/2026/12/23/formula-e-to-utilize-nascar-layout-at-cota": "2026-12-23T13:53:58Z",
       "https://racer.com/2026/12/23/stephane-ratel-s-grand-tour": "2026-12-23T14:42:10Z",
-      "https://racer.com/2026/12/23/formula-e-ceo-jeff-dodds-on-the-800hp-gen4-new-race-formats": "2026-12-23T17:23:41Z"
+      "https://racer.com/2026/12/23/formula-e-ceo-jeff-dodds-on-the-800hp-gen4-new-race-formats": "2026-12-23T17:23:41Z",
+      "https://racer.com/2026/12/23/united-autosports-confirms-pin-for-rolex-24": "2026-12-23T19:38:56Z",
+      "https://racer.com/2026/12/23/truck-convert-zala-eager-to-put-on-another-dakar-show": "2026-12-23T18:45:58Z"
     },
     "items": [
+      {
+        "title": "United Autosports confirms Pin for Rolex 24",
+        "source": "RACER",
+        "time": "2026-12-23T19:38:56Z",
+        "url": "https://racer.com/2026/12/23/united-autosports-confirms-pin-for-rolex-24",
+        "series": [
+          "imsa"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "The RACER Mailbag, December 23",
         "source": "RACER",
@@ -1475,20 +1486,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "What’s new and improved at IMSA’s Daytona test",
-        "source": "RACER",
-        "time": "2026-12-09T19:33:58Z",
-        "url": "https://racer.com/2026/12/09/what-s-new-and-improved-at-imsa-s-daytona-test",
-        "series": [
-          "imsa"
-        ],
-        "circuit": "daytona",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1507,7 +1507,7 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
@@ -2962,7 +2962,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"607ca3e0b7a3b796fdf242076eb3f403\"",
     "last_modified": "Wed, 23 Dec 2026 19:00:00 GMT"
@@ -3757,7 +3757,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"41187ebbc885d339611311489d6a4711\"",
     "last_modified": "Wed, 23 Dec 2026 19:10:33 GMT"
@@ -4399,7 +4399,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"85ead186e1beec07648d4c12f7c8826e-gzip\"",
     "last_modified": null
@@ -4418,10 +4418,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 19:18:50 GMT"
+    "last_modified": "Wed, 23 Dec 2026 20:18:40 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4449,10 +4449,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 19:18:47 GMT"
+    "last_modified": "Wed, 23 Dec 2026 20:19:00 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4480,7 +4480,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -4499,7 +4499,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -5717,7 +5717,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"f2dae8b4f67da2b03ea6050aaf309e2c\"",
     "last_modified": "Wed, 23 Dec 2026 17:30:00 GMT"
@@ -5893,10 +5893,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 10:46:16 GMT"
+    "last_modified": "Wed, 23 Dec 2026 10:47:03 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -6090,7 +6090,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"40ec0c823ee3d276f81554b4cacb6553\"",
     "last_modified": "Tue, 22 Dec 2026 16:45:09 GMT"
@@ -6150,7 +6150,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": "W/\"1798049090-zstd\"",
     "last_modified": "Wed, 23 Dec 2026 18:04:50 GMT"
   },
@@ -7135,7 +7135,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": "W/\"1798049082-zstd\"",
     "last_modified": "Wed, 23 Dec 2026 18:04:42 GMT"
   },
@@ -7606,13 +7606,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": "W/\"622e5d2e36a0578471c7a2fad89fb78f\"",
     "last_modified": "Wed, 23 Dec 2026 10:42:55 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094550/ferrari-f1-hamilton-vs-leclerc-eddie-irvine-analysis/": "2026-12-23T07:14:00Z",
       "https://www.gpfans.com/en/f1-news/1094547/christian-horner-f1-williams-link-james-vowles-ultimatum/": "2026-12-23T07:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094553/mclaren-f1-financial-blow-risk-t-mobile-cadillac-switch/": "2026-12-23T08:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094560/sky-f1-matteo-bobbi-kimi-antonelli-team/": "2026-12-23T09:57:00Z",
@@ -7621,9 +7620,21 @@
       "https://www.gpfans.com/en/f1-news/1094606/f1-franco-colapinto-lionel-messi-carlos-tevez-tribute-football-argentina/": "2026-12-23T14:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094599/f1-ferrari-interim-boss-benedetto-vigna-matteo-togninalli/": "2026-12-23T16:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094596/f1-aston-martin-david-george-signing-project-newey-honda/": "2026-12-23T17:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1094590/ferrari-f1-legend-jody-scheckter-charles-leclerc-out-lewis-hamilton-clashes/": "2026-12-23T18:45:00Z"
+      "https://www.gpfans.com/en/f1-news/1094590/ferrari-f1-legend-jody-scheckter-charles-leclerc-out-lewis-hamilton-clashes/": "2026-12-23T18:45:00Z",
+      "https://www.gpfans.com/en/f1-news/1094593/f1-sebastian-vettel-teammate-race-of-champions-confirmed-maro-engel/": "2026-12-23T19:56:00Z"
     },
     "items": [
+      {
+        "title": "Sebastian Vettel's new teammate confirmed as F1 champion set for racing return",
+        "source": "GPFans",
+        "time": "2026-12-23T19:56:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094593/f1-sebastian-vettel-teammate-race-of-champions-confirmed-maro-engel/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Ferrari legend wants Leclerc OUT after Hamilton clashes",
         "source": "GPFans",
@@ -9790,23 +9801,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lewis Hamilton responds to Elon Musk criticism - 'I'm going to keep speaking up'",
-        "source": "GPFans",
-        "time": "2026-12-09T19:55:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094021/f1-lewis-hamilton-elon-musk-criticism-instagram-response/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-23T19:18:42Z",
-    "etag": "W/\"6b2c1e6b-1e6a\"",
-    "last_modified": "Wed, 23 Dec 2026 19:18:03 GMT"
+    "last_ok": "2026-12-23T20:18:56Z",
+    "etag": "W/\"6b2c2cb7-1e63\"",
+    "last_modified": "Wed, 23 Dec 2026 20:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -9857,7 +9857,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -9899,9 +9899,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 19:18:57 GMT"
+    "last_modified": "Wed, 23 Dec 2026 20:19:14 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -9996,9 +9996,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 19:18:57 GMT"
+    "last_modified": "Wed, 23 Dec 2026 20:19:14 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -10024,9 +10024,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 19:18:58 GMT"
+    "last_modified": "Wed, 23 Dec 2026 20:19:15 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -10043,9 +10043,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 19:18:58 GMT"
+    "last_modified": "Wed, 23 Dec 2026 20:19:15 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -10140,9 +10140,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 19:18:58 GMT"
+    "last_modified": "Wed, 23 Dec 2026 20:19:15 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -10322,7 +10322,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": "W/\"009b9864e5ed5313fdcdeef28da34325\"",
     "last_modified": "Wed, 23 Dec 2026 17:24:06 GMT"
   },
@@ -10586,7 +10586,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": "W/\"009b9864e5ed5313fdcdeef28da34325\"",
     "last_modified": "Wed, 23 Dec 2026 17:24:06 GMT"
   },
@@ -10795,7 +10795,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": "\"41187ebbc885d339611311489d6a4711\"",
     "last_modified": "Wed, 23 Dec 2026 19:10:33 GMT"
   },
@@ -10953,7 +10953,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": "\"41187ebbc885d339611311489d6a4711\"",
     "last_modified": "Wed, 23 Dec 2026 19:10:33 GMT"
   },
@@ -10972,7 +10972,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-23T19:18:42Z",
+    "last_ok": "2026-12-23T20:18:56Z",
     "etag": null,
     "last_modified": null
   }
