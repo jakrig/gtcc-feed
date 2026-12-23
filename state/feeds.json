@@ -1067,7 +1067,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"9affda4ff02a19b3886912c8d5637cb0\"",
     "last_modified": "Wed, 23 Dec 2026 09:00:16 GMT"
@@ -1576,7 +1576,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1595,14 +1595,13 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/22/ferrari-ceo-vasseur-resignation-reaction/": "2026-12-22T13:00:00Z",
       "https://www.motorsportweek.com/2026/12/22/cadillac-former-f1-engine-base-reports/": "2026-12-22T14:00:00Z",
       "https://www.motorsportweek.com/2026/12/22/hollinger-motorsport-completes-indycar-line-up-with-nolan-siegel/": "2026-12-22T15:13:05Z",
       "https://www.motorsportweek.com/2026/12/22/lewis-hamilton-ferrari-2027-f1-target/": "2026-12-22T16:06:47Z",
@@ -1611,9 +1610,21 @@
       "https://www.motorsportweek.com/2026/12/22/gianpiero-lambiase-reveals-how-max-verstappen-partnership-almost-didnt-happen/": "2026-12-22T18:00:00Z",
       "https://www.motorsportweek.com/2026/12/22/motorsport-week-team-f1-driver-and-moments-2026/": "2026-12-22T19:00:00Z",
       "https://www.motorsportweek.com/2026/12/23/kimi-antonelli-enjoys-private-audience-with-pope-leo-xiv/": "2026-12-23T07:00:00Z",
-      "https://www.motorsportweek.com/2026/12/23/tense-mark-webber-and-helmut-marko-f1-exchange-revealed-in-christian-horner-memoir/": "2026-12-23T09:00:00Z"
+      "https://www.motorsportweek.com/2026/12/23/tense-mark-webber-and-helmut-marko-f1-exchange-revealed-in-christian-horner-memoir/": "2026-12-23T09:00:00Z",
+      "https://www.motorsportweek.com/2026/12/23/fernando-alonso-includes-himself-in-current-f1-grid-top-four-driver-reveal/": "2026-12-23T10:30:00Z"
     },
     "items": [
+      {
+        "title": "Fernando Alonso includes himself in current F1 grid top four driver reveal",
+        "source": "Motorsport Week",
+        "time": "2026-12-23T10:30:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/23/fernando-alonso-includes-himself-in-current-f1-grid-top-four-driver-reveal/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Tense Mark Webber and Helmut Marko F1 exchange revealed in Christian Horner memoir",
         "source": "Motorsport Week",
@@ -3060,23 +3071,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "McLaren makes decision after costly Lando Norris Abu Dhabi F1 penalty",
-        "source": "Motorsport Week",
-        "time": "2026-12-09T10:57:57Z",
-        "url": "https://www.motorsportweek.com/2026/12/09/mclaren-decision-abu-dhabi-penalty/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"40ae7b74e066c05d3f6a62f21ab0cfb9\"",
-    "last_modified": "Wed, 23 Dec 2026 09:00:00 GMT"
+    "etag": "\"141abce7dd350ad91960ca85e08e3557\"",
+    "last_modified": "Wed, 23 Dec 2026 11:09:25 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -3920,7 +3920,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"882b972c3ca010e893b174d89fe0ddeb\"",
     "last_modified": "Wed, 23 Dec 2026 09:49:26 GMT"
@@ -4562,7 +4562,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"4b236b9ae6743c8d83f75ac7a09be7a5-gzip\"",
     "last_modified": null
@@ -4581,10 +4581,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 10:18:15 GMT"
+    "last_modified": "Wed, 23 Dec 2026 11:18:09 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4612,10 +4612,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 10:20:12 GMT"
+    "last_modified": "Wed, 23 Dec 2026 11:19:08 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4643,7 +4643,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -4662,7 +4662,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -5958,14 +5958,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"752f713ad1cd83313d424aadd6ddbb80\"",
     "last_modified": "Tue, 22 Dec 2026 21:10:40 GMT"
   },
   "feederseries": {
     "first_seen": {
-      "https://feederseries.net/2026/12/18/honda-formula-dream-project-2026-driver-by-driver-review/": "2026-12-18T12:13:00Z",
       "https://feederseries.net/2026/12/19/toyota-gazoo-racing-driver-challenge-program-2026-driver-by-driver-review/": "2026-12-19T09:04:25Z",
       "https://feederseries.net/2026/12/19/feeder-series-weekend-review-results-and-standings-15-19-december-2026/": "2026-12-19T22:20:55Z",
       "https://feederseries.net/2026/12/20/aston-martin-driver-academy-2026-driver-by-driver-review/": "2026-12-20T08:16:30Z",
@@ -5974,9 +5973,23 @@
       "https://feederseries.net/2026/12/21/alpine-academy-2026-driver-by-driver-review/": "2026-12-21T18:10:27Z",
       "https://feederseries.net/2026/12/22/mclaren-driver-development-programme-2026-driver-by-driver-review/": "2026-12-22T10:27:00Z",
       "https://feederseries.net/2026/12/22/feeder-series-podcast-2026-f2-season-review-feat-chris-mccarthy-who-delivered-and-impressed-in-2026/": "2026-12-22T13:15:00Z",
-      "https://feederseries.net/2026/12/22/red-bull-junior-team-2026-driver-by-driver-review/": "2026-12-22T18:24:46Z"
+      "https://feederseries.net/2026/12/22/red-bull-junior-team-2026-driver-by-driver-review/": "2026-12-22T18:24:46Z",
+      "https://feederseries.net/2026/12/23/scuderia-ferrari-driver-academy-2026-driver-by-driver-review/": "2026-12-23T10:46:00Z"
     },
     "items": [
+      {
+        "title": "Scuderia Ferrari Driver Academy: 2026 driver-by-driver review",
+        "source": "Feeder Series",
+        "time": "2026-12-23T10:46:00Z",
+        "url": "https://feederseries.net/2026/12/23/scuderia-ferrari-driver-academy-2026-driver-by-driver-review/",
+        "series": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Red Bull Junior Team: 2026 driver-by-driver review",
         "source": "Feeder Series",
@@ -6121,10 +6134,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 00:39:01 GMT"
+    "last_modified": "Wed, 23 Dec 2026 10:47:03 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -6318,7 +6331,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"40ec0c823ee3d276f81554b4cacb6553\"",
     "last_modified": "Tue, 22 Dec 2026 16:45:09 GMT"
@@ -6378,16 +6391,15 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-23T10:20:07Z",
-    "etag": "W/\"1798020154-zstd\"",
-    "last_modified": "Wed, 23 Dec 2026 10:02:34 GMT"
+    "last_ok": "2026-12-23T11:19:04Z",
+    "etag": "W/\"1798024383-zstd\"",
+    "last_modified": "Wed, 23 Dec 2026 11:13:03 GMT"
   },
   "crash-f1": {
     "first_seen": {
       "https://www.crash.net/f1/news/1112359/1/fia-demands-russian-motorsport-federation-close-offices-occupied-ukraine": "2026-12-11T16:55:00Z",
       "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren": "2026-12-11T16:35:00Z",
       "https://www.crash.net/f1/news/1112319/1/lando-norris-looking-forward-ditching-current-f1-engines-i-hate-batteries": "2026-12-13T09:00:00Z",
-      "https://www.crash.net/f1/news/1112390/1/martin-brundle-delivers-verdict-fred-vasseurs-shock-ferrari-exit": "2026-12-15T09:18:01Z",
       "https://www.crash.net/f1/news/1112392/1/martin-brundle-ignored-christian-horner-after-text-suggesting-ferrari-move": "2026-12-15T10:05:29Z",
       "https://www.crash.net/f1/news/1112395/1/revealed-factors-behind-fred-vasseurs-decision-quit-ferrari": "2026-12-15T11:15:58Z",
       "https://www.crash.net/f1/news/1112397/1/ferrari-urged-involve-lewis-hamilton-fred-vasseur-successor-decision": "2026-12-15T11:55:58Z",
@@ -6433,9 +6445,21 @@
       "https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026": "2026-12-22T10:00:00Z",
       "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut": "2026-12-22T11:00:00Z",
       "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself": "2026-12-23T09:00:00Z",
-      "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner": "2026-12-23T10:00:00Z"
+      "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner": "2026-12-23T10:00:00Z",
+      "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027": "2026-12-23T11:00:00Z"
     },
     "items": [
+      {
+        "title": "Alex Albon admits Williams have ‘big mountain to climb’ to catch F1 midfield rivals in 2027",
+        "source": "Crash.net",
+        "time": "2026-12-23T11:00:00Z",
+        "url": "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "George Russell urged to leave Mercedes and join rival F1 team by Guenther Steiner",
         "source": "Crash.net",
@@ -7363,13 +7387,12 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-23T10:20:07Z",
-    "etag": "W/\"1798020122-zstd\"",
-    "last_modified": "Wed, 23 Dec 2026 10:02:02 GMT"
+    "last_ok": "2026-12-23T11:19:04Z",
+    "etag": "W/\"1798023723-zstd\"",
+    "last_modified": "Wed, 23 Dec 2026 11:02:03 GMT"
   },
   "racefans": {
     "first_seen": {
-      "https://www.racefans.net/2026/12/15/spotlight-lambiase-to-join-mclaren-in-july-reporting-to-stella/": "2026-12-15T16:21:26Z",
       "https://www.racefans.net/2026/12/16/piastri-takes-a-step-backwards-as-norris-is-mclarens-only-race-winner-in-2026/": "2026-12-16T07:15:43Z",
       "https://www.racefans.net/2026/12/16/spotlight-fia-president-ben-sulayem-wants-f1s-12-team-to-come-from-china/": "2026-12-16T09:04:32Z",
       "https://www.racefans.net/2026/12/16/domenicali-claims-he-is-protecting-the-sport-in-letter-to-formula-1-fans/": "2026-12-16T09:28:08Z",
@@ -7388,9 +7411,21 @@
       "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/": "2026-12-21T11:45:52Z",
       "https://www.racefans.net/2026/12/21/cowell-leaves-aston-martin-honda-after-two-years/": "2026-12-21T13:21:55Z",
       "https://www.racefans.net/2026/12/22/low-ratings-keep-all-2026-f1-races-out-of-racefans-readers-top-100/": "2026-12-22T07:15:42Z",
-      "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/": "2026-12-22T15:15:05Z"
+      "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/": "2026-12-22T15:15:05Z",
+      "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/": "2026-12-23T07:15:27Z"
     },
     "items": [
+      {
+        "title": "The Formula 1 cars of 2026 ranked from slowest to fastest | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-23T07:15:27Z",
+        "url": "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Low ratings keep all 2026 F1 races out of RaceFans readers’ Top 100 | Formula 1",
         "source": "RaceFans",
@@ -7820,23 +7855,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Did Verstappen try to “benefit Antonelli” when he fought the Mercedes drivers? | Formula 1",
-        "source": "RaceFans",
-        "time": "2026-12-09T10:25:06Z",
-        "url": "https://www.racefans.net/2026/12/09/did-verstappen-try-to-benefit-antonelli-when-he-fought-the-mercedes-drivers/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-23T10:20:07Z",
-    "etag": "W/\"f34c474eff5ca6827e7e13f411f1685d\"",
-    "last_modified": "Wed, 23 Dec 2026 07:15:27 GMT"
+    "last_ok": "2026-12-23T11:19:04Z",
+    "etag": "W/\"622e5d2e36a0578471c7a2fad89fb78f\"",
+    "last_modified": "Wed, 23 Dec 2026 10:42:55 GMT"
   },
   "gpfans": {
     "first_seen": {
@@ -10043,9 +10067,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-23T10:20:07Z",
-    "etag": "W/\"6b2ba053-1e05\"",
-    "last_modified": "Wed, 23 Dec 2026 10:20:03 GMT"
+    "last_ok": "2026-12-23T11:19:04Z",
+    "etag": "W/\"6b2bae27-1e05\"",
+    "last_modified": "Wed, 23 Dec 2026 11:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -10096,7 +10120,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -10138,9 +10162,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 10:20:23 GMT"
+    "last_modified": "Wed, 23 Dec 2026 11:19:16 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -10235,9 +10259,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 10:20:23 GMT"
+    "last_modified": "Wed, 23 Dec 2026 11:19:17 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -10263,9 +10287,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 10:20:24 GMT"
+    "last_modified": "Wed, 23 Dec 2026 11:19:17 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -10282,9 +10306,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 10:20:24 GMT"
+    "last_modified": "Wed, 23 Dec 2026 11:19:17 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -10379,9 +10403,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 10:20:25 GMT"
+    "last_modified": "Wed, 23 Dec 2026 11:19:18 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -10561,7 +10585,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "etag": "W/\"9affda4ff02a19b3886912c8d5637cb0\"",
     "last_modified": "Wed, 23 Dec 2026 09:00:16 GMT"
   },
@@ -10825,7 +10849,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "etag": "W/\"9affda4ff02a19b3886912c8d5637cb0\"",
     "last_modified": "Wed, 23 Dec 2026 09:00:16 GMT"
   },
@@ -11020,7 +11044,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "etag": "\"882b972c3ca010e893b174d89fe0ddeb\"",
     "last_modified": "Wed, 23 Dec 2026 09:49:26 GMT"
   },
@@ -11164,7 +11188,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "etag": "\"882b972c3ca010e893b174d89fe0ddeb\"",
     "last_modified": "Wed, 23 Dec 2026 09:49:26 GMT"
   },
@@ -11183,7 +11207,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-23T10:20:07Z",
+    "last_ok": "2026-12-23T11:19:04Z",
     "etag": null,
     "last_modified": null
   }
