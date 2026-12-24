@@ -932,7 +932,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"ab9beb4883562992c554b06c8a645b19\"",
     "last_modified": "Thu, 24 Dec 2026 19:42:35 GMT"
@@ -1353,7 +1353,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1372,7 +1372,7 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
@@ -2828,7 +2828,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"762c9f577455fc1973da5b278f1301c6\"",
     "last_modified": "Thu, 24 Dec 2026 19:00:00 GMT"
@@ -3619,7 +3619,9 @@
     "last_ok": "2026-12-24T20:18:58Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"028422a420758d9bf8ae90d135cfd6e6\"",
-    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT"
+    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-24T21:18:48Z"
   },
   "speedcafe": {
     "first_seen": {
@@ -4191,7 +4193,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"bc1888e28dd4c190dbedabc99f2d5f0d-gzip\"",
     "last_modified": null
@@ -4210,10 +4212,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 20:19:23 GMT"
+    "last_modified": "Thu, 24 Dec 2026 21:19:03 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4241,10 +4243,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 20:19:02 GMT"
+    "last_modified": "Thu, 24 Dec 2026 21:18:51 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4275,7 +4277,9 @@
     "last_ok": "2026-12-24T20:18:58Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
+    "last_error": "HTTPError: HTTP Error 520: <none>",
+    "stale_since": "2026-12-24T21:18:48Z"
   },
   "touringcars-net": {
     "first_seen": {
@@ -4291,7 +4295,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -5478,7 +5482,9 @@
     "last_ok": "2026-12-24T20:18:58Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"46f1aeb0f77f60049c247efc1bb1a9d6\"",
-    "last_modified": "Thu, 24 Dec 2026 16:00:00 GMT"
+    "last_modified": "Thu, 24 Dec 2026 16:00:00 GMT",
+    "last_error": "TimeoutError: The read operation timed out",
+    "stale_since": "2026-12-24T21:18:48Z"
   },
   "feederseries": {
     "first_seen": {
@@ -5674,10 +5680,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 17:09:03 GMT"
+    "last_modified": "Thu, 24 Dec 2026 17:10:19 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -5841,7 +5847,9 @@
     "last_ok": "2026-12-24T20:18:58Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7372f69216ecd6cf5e961f894886f7b2\"",
-    "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT"
+    "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT",
+    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "stale_since": "2026-12-24T21:18:48Z"
   },
   "crash-btcc": {
     "first_seen": {
@@ -5898,7 +5906,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "etag": "W/\"1798137623-zstd\"",
     "last_modified": "Thu, 24 Dec 2026 18:40:23 GMT"
   },
@@ -6795,7 +6803,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "etag": "W/\"1798127126-zstd\"",
     "last_modified": "Thu, 24 Dec 2026 15:45:26 GMT"
   },
@@ -7246,7 +7254,9 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-24T20:18:58Z",
     "etag": "W/\"6f7f9652e0885afed862a5fe6ba61fa6\"",
-    "last_modified": "Thu, 24 Dec 2026 07:15:21 GMT"
+    "last_modified": "Thu, 24 Dec 2026 07:15:21 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-24T21:18:48Z"
   },
   "gpfans": {
     "first_seen": {
@@ -9351,23 +9361,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "McLaren have just sold their 2027 F1 car for $9m and it's not even been unveiled yet",
-        "source": "GPFans",
-        "time": "2026-12-10T20:44:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094097/f1-mclaren-mcl41-sold-9m-2027-season-lando-norris-oscar-piastri/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-24T20:18:58Z",
-    "etag": "W/\"6b2d7e37-1f6e\"",
-    "last_modified": "Thu, 24 Dec 2026 20:19:03 GMT"
+    "last_ok": "2026-12-24T21:18:48Z",
+    "etag": "W/\"6b2d8c47-1f6e\"",
+    "last_modified": "Thu, 24 Dec 2026 21:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -9418,7 +9417,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -9460,9 +9459,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 20:19:18 GMT"
+    "last_modified": "Thu, 24 Dec 2026 21:19:57 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -9546,9 +9545,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 20:19:18 GMT"
+    "last_modified": "Thu, 24 Dec 2026 21:19:57 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -9574,9 +9573,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 20:19:18 GMT"
+    "last_modified": "Thu, 24 Dec 2026 21:19:58 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -9593,9 +9592,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 20:19:19 GMT"
+    "last_modified": "Thu, 24 Dec 2026 21:19:58 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -9690,9 +9689,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 20:19:19 GMT"
+    "last_modified": "Thu, 24 Dec 2026 21:19:59 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -9860,7 +9859,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "etag": "W/\"ab9beb4883562992c554b06c8a645b19\"",
     "last_modified": "Thu, 24 Dec 2026 19:42:35 GMT"
   },
@@ -10113,7 +10112,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "etag": "W/\"ab9beb4883562992c554b06c8a645b19\"",
     "last_modified": "Thu, 24 Dec 2026 19:42:35 GMT"
   },
@@ -10339,7 +10338,9 @@
     "rules": "b0d5d3eafe211014",
     "last_ok": "2026-12-24T20:18:58Z",
     "etag": "\"028422a420758d9bf8ae90d135cfd6e6\"",
-    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT"
+    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-24T21:18:48Z"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -10512,7 +10513,9 @@
     "rules": "55fabf85b73d2f41",
     "last_ok": "2026-12-24T20:18:58Z",
     "etag": "\"028422a420758d9bf8ae90d135cfd6e6\"",
-    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT"
+    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-24T21:18:48Z"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -10529,7 +10532,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-24T20:18:58Z",
+    "last_ok": "2026-12-24T21:18:48Z",
     "etag": null,
     "last_modified": null
   }
