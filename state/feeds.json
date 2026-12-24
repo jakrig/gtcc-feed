@@ -967,14 +967,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"e619f952ca2ad2a021bb3491ed69151e\"",
     "last_modified": "Thu, 24 Dec 2026 13:41:10 GMT"
   },
   "racer": {
     "first_seen": {
-      "https://racer.com/2026/12/22/the-racer-mailbag-23-december": "2026-12-23T10:00:00Z",
       "https://racer.com/2026/12/23/formula-e-to-utilize-nascar-layout-at-cota": "2026-12-23T13:53:58Z",
       "https://racer.com/2026/12/23/stephane-ratel-s-grand-tour": "2026-12-23T14:42:10Z",
       "https://racer.com/2026/12/23/formula-e-ceo-jeff-dodds-on-the-800hp-gen4-new-race-formats": "2026-12-23T17:23:41Z",
@@ -983,7 +982,8 @@
       "https://racer.com/2026/12/23/best-worst-jimmie-johnson": "2026-12-24T10:00:00Z",
       "https://racer.com/2026/12/23/aston-martin-puts-its-dreadnought-game-face-on-for-dakar": "2026-12-24T12:44:37Z",
       "https://racer.com/2026/12/23/andretti-global-mulls-new-strategist-for-kirkwood-after-herta-s-exit": "2026-12-24T13:21:48Z",
-      "https://racer.com/2026/12/23/imsa-s-doonan-sees-all-elements-in-place-for-a-rolex-24-for-the-ages": "2026-12-24T14:10:14Z"
+      "https://racer.com/2026/12/23/imsa-s-doonan-sees-all-elements-in-place-for-a-rolex-24-for-the-ages": "2026-12-24T14:10:14Z",
+      "https://racer.com/2026/12/24/doug-boles-on-indycar-s-2028-car-indy-500-speed-record-and-more": "2026-12-24T10:50:24Z"
     },
     "items": [
       {
@@ -1397,20 +1397,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Is Wheatley the missing piece Aston Martin needs?",
-        "source": "RACER",
-        "time": "2026-12-10T17:05:27Z",
-        "url": "https://racer.com/2026/12/10/is-wheatley-the-missing-piece-aston-martin-needs-",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1429,7 +1418,7 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
@@ -1437,7 +1426,6 @@
   "motorsportweek": {
     "first_seen": {
       "https://www.motorsportweek.com/2026/12/23/david-tremayne-f1-interview/": "2026-12-23T17:00:00Z",
-      "https://www.motorsportweek.com/2026/12/23/valtteri-bottas-cadillac-f1-2027/": "2026-12-23T16:30:00Z",
       "https://www.motorsportweek.com/2026/12/23/alex-albon-delivers-depressing-williams-2027-verdict-we-have-a-mountain-to-climb/": "2026-12-23T17:30:00Z",
       "https://www.motorsportweek.com/2026/12/23/christian-horner-ferrari-f1-job-report/": "2026-12-23T19:00:00Z",
       "https://www.motorsportweek.com/2026/12/24/jack-doohan-super-gt/": "2026-12-24T09:30:00Z",
@@ -1445,9 +1433,22 @@
       "https://www.motorsportweek.com/2026/12/24/lando-norris-reveals-source-of-inspiration-for-ln4-fusion/": "2026-12-24T12:00:00Z",
       "https://www.motorsportweek.com/2026/12/24/sergio-perez-max-verstappen-le-mans/": "2026-12-24T11:30:00Z",
       "https://www.motorsportweek.com/2026/12/24/max-verstappen-race-engineer-lambiase/": "2026-12-24T13:30:00Z",
-      "https://www.motorsportweek.com/2026/12/24/christian-horner-warned-ferrari-team-principal-role-has-price-to-pay/": "2026-12-24T14:30:00Z"
+      "https://www.motorsportweek.com/2026/12/24/christian-horner-warned-ferrari-team-principal-role-has-price-to-pay/": "2026-12-24T14:30:00Z",
+      "https://www.motorsportweek.com/2026/12/24/max-verstappen-f3-driver-jody-scheckter/": "2026-12-24T17:00:02Z"
     },
     "items": [
+      {
+        "title": "Max Verstappen handed brutal ‘F3 driver’ verdict by legendary F1 champion",
+        "source": "Motorsport Week",
+        "time": "2026-12-24T17:00:02Z",
+        "url": "https://www.motorsportweek.com/2026/12/24/max-verstappen-f3-driver-jody-scheckter/",
+        "series": [
+          "f1",
+          "f3"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Christian Horner warned Ferrari Team Principal role has ‘price to pay’",
         "source": "Motorsport Week",
@@ -2871,34 +2872,12 @@
         ],
         "circuit": "daytona",
         "photo": null
-      },
-      {
-        "title": "Aston Martin lands major F1 coup with new leadership addition",
-        "source": "Motorsport Week",
-        "time": "2026-12-10T16:32:44Z",
-        "url": "https://www.motorsportweek.com/2026/12/10/aston-martin-f1-leadership-announcement/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Why Gianpiero Lambiase apologised to Max Verstappen before last F1 race together",
-        "source": "Motorsport Week",
-        "time": "2026-12-10T15:49:37Z",
-        "url": "https://www.motorsportweek.com/2026/12/10/gianpiero-lambiase-max-verstappen-apology-f1/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"9066f9bb86c4f3019107a1090ec39617\"",
-    "last_modified": "Thu, 24 Dec 2026 14:30:00 GMT"
+    "etag": "\"e497fe6fcf04ed6ae0c37c3897f298d7\"",
+    "last_modified": "Thu, 24 Dec 2026 17:00:44 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -3686,7 +3665,9 @@
     "last_ok": "2026-12-24T16:19:19Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"028422a420758d9bf8ae90d135cfd6e6\"",
-    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT"
+    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-24T17:18:54Z"
   },
   "speedcafe": {
     "first_seen": {
@@ -4258,7 +4239,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"c4dc4eab2962d58988f200079938addd-gzip\"",
     "last_modified": null
@@ -4277,10 +4258,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 16:19:42 GMT"
+    "last_modified": "Thu, 24 Dec 2026 17:20:07 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4308,10 +4289,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 16:19:23 GMT"
+    "last_modified": "Thu, 24 Dec 2026 17:18:57 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4342,7 +4323,9 @@
     "last_ok": "2026-12-24T16:19:19Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
+    "last_error": "HTTPError: HTTP Error 520: <none>",
+    "stale_since": "2026-12-24T17:18:54Z"
   },
   "touringcars-net": {
     "first_seen": {
@@ -4358,7 +4341,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -5545,7 +5528,9 @@
     "last_ok": "2026-12-24T16:19:19Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"46f1aeb0f77f60049c247efc1bb1a9d6\"",
-    "last_modified": "Thu, 24 Dec 2026 16:00:00 GMT"
+    "last_modified": "Thu, 24 Dec 2026 16:00:00 GMT",
+    "last_error": "TimeoutError: The read operation timed out",
+    "stale_since": "2026-12-24T17:18:54Z"
   },
   "feederseries": {
     "first_seen": {
@@ -5741,10 +5726,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 11:24:35 GMT"
+    "last_modified": "Thu, 24 Dec 2026 17:10:19 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -5908,7 +5893,9 @@
     "last_ok": "2026-12-24T16:19:19Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7372f69216ecd6cf5e961f894886f7b2\"",
-    "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT"
+    "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT",
+    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "stale_since": "2026-12-24T17:18:54Z"
   },
   "crash-btcc": {
     "first_seen": {
@@ -5965,9 +5952,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-24T16:19:19Z",
-    "etag": "W/\"1798127171-zstd\"",
-    "last_modified": "Thu, 24 Dec 2026 15:46:11 GMT"
+    "last_ok": "2026-12-24T17:18:54Z",
+    "etag": "W/\"1798130843-zstd\"",
+    "last_modified": "Thu, 24 Dec 2026 16:47:23 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -6859,21 +6846,10 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Jonathan Wheatley joins Aston Martin as team principal for F1 2027",
-        "source": "Crash.net",
-        "time": "2026-12-10T16:31:25Z",
-        "url": "https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "etag": "W/\"1798127126-zstd\"",
     "last_modified": "Thu, 24 Dec 2026 15:45:26 GMT"
   },
@@ -7324,7 +7300,9 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-24T16:19:19Z",
     "etag": "W/\"6f7f9652e0885afed862a5fe6ba61fa6\"",
-    "last_modified": "Thu, 24 Dec 2026 07:15:21 GMT"
+    "last_modified": "Thu, 24 Dec 2026 07:15:21 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-24T17:18:54Z"
   },
   "gpfans": {
     "first_seen": {
@@ -9451,34 +9429,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Adrian Newey replaced as Aston Martin team principal as blockbuster new signing confirmed",
-        "source": "GPFans",
-        "time": "2026-12-10T17:00:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094099/adrian-newey-replaced-aston-martin-f1-team-principal-jonathan-wheatley-confirmed/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Max Verstappen's big F1 wish comes closer as FIA removes major obstacle",
-        "source": "GPFans",
-        "time": "2026-12-10T16:28:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094083/f1-fia-v8-engines-max-verstappen-red-bull-2030/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-24T16:19:19Z",
-    "etag": "W/\"6b2d45f7-1f61\"",
-    "last_modified": "Thu, 24 Dec 2026 16:19:03 GMT"
+    "last_ok": "2026-12-24T17:18:54Z",
+    "etag": "W/\"6b2d5407-1f61\"",
+    "last_modified": "Thu, 24 Dec 2026 17:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -9529,7 +9485,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -9571,9 +9527,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 16:19:37 GMT"
+    "last_modified": "Thu, 24 Dec 2026 17:20:03 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -9657,9 +9613,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 16:19:37 GMT"
+    "last_modified": "Thu, 24 Dec 2026 17:20:04 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -9685,9 +9641,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 16:19:38 GMT"
+    "last_modified": "Thu, 24 Dec 2026 17:20:04 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -9704,9 +9660,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 16:19:38 GMT"
+    "last_modified": "Thu, 24 Dec 2026 17:20:05 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -9801,9 +9757,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 16:19:39 GMT"
+    "last_modified": "Thu, 24 Dec 2026 17:20:05 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -9971,7 +9927,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "etag": "W/\"e619f952ca2ad2a021bb3491ed69151e\"",
     "last_modified": "Thu, 24 Dec 2026 13:41:10 GMT"
   },
@@ -10224,7 +10180,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "etag": "W/\"e619f952ca2ad2a021bb3491ed69151e\"",
     "last_modified": "Thu, 24 Dec 2026 13:41:10 GMT"
   },
@@ -10450,7 +10406,9 @@
     "rules": "b0d5d3eafe211014",
     "last_ok": "2026-12-24T16:19:19Z",
     "etag": "\"028422a420758d9bf8ae90d135cfd6e6\"",
-    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT"
+    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-24T17:18:54Z"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -10623,7 +10581,9 @@
     "rules": "55fabf85b73d2f41",
     "last_ok": "2026-12-24T16:19:19Z",
     "etag": "\"028422a420758d9bf8ae90d135cfd6e6\"",
-    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT"
+    "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-24T17:18:54Z"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -10640,7 +10600,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-24T16:19:19Z",
+    "last_ok": "2026-12-24T17:18:54Z",
     "etag": null,
     "last_modified": null
   }
