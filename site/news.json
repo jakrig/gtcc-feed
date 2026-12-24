@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T23:18:56Z",
+  "updated": "2026-12-24T00:35:33Z",
   "items": [
     {
       "title": "2026's hottest Christmas present - a full-size F1 car!",
@@ -5908,6 +5908,18 @@
       "also": []
     },
     {
+      "title": "F1 star Liam Lawson makes stunning claim on Red Bull contract saga: 'Waiting for me to fail'",
+      "source": "GPFans",
+      "time": "2026-12-14T21:28:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094254/f1-liam-lawson-stunning-claim-red-bull-contract-drama-racing-bulls-2026/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Canadian Corvette squad reveals bold Bathurst 12 Hour scheme",
       "source": "Speedcafe",
       "time": "2026-12-14T21:00:29Z",
@@ -6977,24 +6989,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Liam Lawson questioned whether “they were waiting for me to fail” amid F1 contract delay",
-      "source": "Crash.net",
-      "time": "2026-12-13T12:00:00Z",
-      "url": "https://www.crash.net/f1/news/1112320/1/liam-lawson-questioned-whether-they-were-waiting-me-fail-amid-f1-contract-delay",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1094254/f1-liam-lawson-stunning-claim-red-bull-contract-drama-racing-bulls-2026/",
-          "time": "2026-12-14T21:28:00Z"
-        }
-      ]
     },
     {
       "title": "Max Verstappen and Kelly Piquet celebrate birthday with a very special F1 guest",
@@ -8829,6 +8823,24 @@
       "also": []
     },
     {
+      "title": "Liam Lawson issues assessment of F1 critics: ‘They were waiting for me to fail’",
+      "source": "Motorsport Week",
+      "time": "2026-12-10T13:29:30Z",
+      "url": "https://www.motorsportweek.com/2026/12/10/liam-lawson-f1-critics-comments/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112320/1/liam-lawson-questioned-whether-they-were-waiting-me-fail-amid-f1-contract-delay",
+          "time": "2026-12-13T12:00:00Z"
+        }
+      ]
+    },
+    {
       "title": "The tech behind Cadillac's title-winning LMDh program",
       "source": "RACER",
       "time": "2026-12-10T13:00:00Z",
@@ -8850,7 +8862,13 @@
       ],
       "circuit": "daytona",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/10/red-bull-reveal-striking-max-verstappen-daytona-livery/",
+          "time": "2026-12-10T18:02:24Z"
+        }
+      ]
     },
     {
       "title": "Leclerc explains why Ferrari ordered a swap at the 2026 F1 Abu Dhabi GP",
@@ -9204,55 +9222,6 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1094174/f1-mclaren-fia-statement-lando-norris-penalty-abu-dhabi-grand-prix/",
           "time": "2026-12-12T12:30:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Verstappen adopts Red Bull can-inspired colours for Daytona",
-      "source": "Speedcafe",
-      "time": "2026-12-10T00:25:31Z",
-      "url": "https://speedcafe.com/f1-news-2026-max-verstappen-daytona-24-hours-livery-red-bull-can-photos-images/",
-      "series": [
-        "f1",
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/10/red-bull-reveal-striking-max-verstappen-daytona-livery/",
-          "time": "2026-12-10T18:02:24Z"
-        }
-      ]
-    },
-    {
-      "title": "BTCC racer out to impress in Toyota Supercars test",
-      "source": "Speedcafe",
-      "time": "2026-12-09T23:54:11Z",
-      "url": "https://speedcafe.com/supercars-news-2026-british-touring-car-championship-btcc-ricky-collard-walkinshaw-twg-racing-toyota-test/",
-      "series": [
-        "btcc"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "‘Waiting for me to fail’: Lawson opens up on F1 contract saga",
-      "source": "Speedcafe",
-      "time": "2026-12-09T23:41:52Z",
-      "url": "https://speedcafe.com/f1-news-2026-liam-lawson-comments-contract-saga-situation-delay-racing-bulls-2027-red-bull-career/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/10/liam-lawson-f1-critics-comments/",
-          "time": "2026-12-10T13:29:30Z"
         }
       ]
     }
