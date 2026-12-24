@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24T17:18:54Z",
+  "updated": "2026-12-24T18:20:16Z",
   "items": [
     {
       "title": "Max Verstappen handed brutal ‘F3 driver’ verdict by legendary F1 champion",
@@ -1118,7 +1118,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094612/fernando-alonso-dakar-rally-bold-target/",
+          "time": "2026-12-24T17:57:00Z"
+        }
+      ]
     },
     {
       "title": "Ferrari timeline for Fred Vasseur replacement decision outlined as FIA rule delays process",
@@ -8077,7 +8083,13 @@
       ],
       "circuit": "daytona",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Dailysportscar",
+          "url": "https://www.dailysportscar.com/2026/12/11/porsche-penske-bookends-imsa-sanctioned-test-with-1-2-in-final-session.html",
+          "time": "2026-12-11T22:47:16Z"
+        }
+      ]
     },
     {
       "title": "Liam Lawson admits taking Lewis Hamilton advice: 'Fly off at the end of the straight'",
@@ -8917,72 +8929,6 @@
         "f1"
       ],
       "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Red Bull reveal striking Max Verstappen Daytona livery",
-      "source": "Motorsport Week",
-      "time": "2026-12-10T18:02:24Z",
-      "url": "https://www.motorsportweek.com/2026/12/10/red-bull-reveal-striking-max-verstappen-daytona-livery/",
-      "series": [
-        "f1"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Andlauer Leads Porsche Penske 1-2 in First Session at Daytona",
-      "source": "Sportscar365",
-      "time": "2026-12-10T17:59:43Z",
-      "url": "https://sportscar365.com/imsa/iwsc/andlauer-leads-penske-porsche-1-2-in-first-session-at-daytona/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": [
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/12/11/porsche-penske-bookends-imsa-sanctioned-test-with-1-2-in-final-session.html",
-          "time": "2026-12-11T22:47:16Z"
-        }
-      ]
-    },
-    {
-      "title": "Penske Porsches Lead Opening Test Session At Daytona",
-      "source": "Dailysportscar",
-      "time": "2026-12-10T17:58:28Z",
-      "url": "https://www.dailysportscar.com/2026/12/10/penske-porsches-lead-opening-test-session-at-daytona.html",
-      "series": [
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1’s return to V8s in 2030, NASCAR and IndyCar global expansion officially ratified",
-      "source": "RACER",
-      "time": "2026-12-10T17:32:00Z",
-      "url": "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Ugochukwu & Taponen top timings at F2 post-season test at Yas Marina circuit",
-      "source": "Pit Debrief",
-      "time": "2026-12-10T17:31:54Z",
-      "url": "https://www.pitdebrief.com/post/f2-postseason-testing-at-yas-marina-circuit/",
-      "series": [
-        "f2"
-      ],
-      "circuit": "yas-marina",
       "photo": null,
       "also": []
     }
