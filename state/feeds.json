@@ -990,7 +990,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"9b7f43de3f3d5031b5b9779bb5c5edcd\"",
     "last_modified": "Thu, 24 Dec 2026 05:01:33 GMT"
@@ -1444,7 +1444,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1463,7 +1463,7 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
@@ -2907,7 +2907,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"e28482e0f97b82b9b0f4dc3e59b7cb24\"",
     "last_modified": "Wed, 23 Dec 2026 21:54:56 GMT"
@@ -3694,7 +3694,9 @@
     "last_ok": "2026-12-24T08:22:50Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"dbccb20fd3454bd0c6c72cb4824fba25\"",
-    "last_modified": "Thu, 24 Dec 2026 07:40:48 GMT"
+    "last_modified": "Thu, 24 Dec 2026 07:40:48 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-24T09:19:21Z"
   },
   "speedcafe": {
     "first_seen": {
@@ -4266,7 +4268,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"c4dc4eab2962d58988f200079938addd-gzip\"",
     "last_modified": null
@@ -4285,10 +4287,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 08:21:00 GMT"
+    "last_modified": "Thu, 24 Dec 2026 09:17:16 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4316,10 +4318,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 08:22:55 GMT"
+    "last_modified": "Thu, 24 Dec 2026 09:19:23 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4350,7 +4352,9 @@
     "last_ok": "2026-12-24T08:22:50Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
+    "last_error": "HTTPError: HTTP Error 520: <none>",
+    "stale_since": "2026-12-24T09:19:21Z"
   },
   "touringcars-net": {
     "first_seen": {
@@ -4366,7 +4370,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -5595,7 +5599,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"a04d39afddfd0053ac24ddf15a49e7b1\"",
     "last_modified": "Thu, 24 Dec 2026 06:00:00 GMT"
@@ -5782,10 +5786,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 20:38:13 GMT"
+    "last_modified": "Wed, 23 Dec 2026 20:39:29 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -5982,7 +5986,9 @@
     "last_ok": "2026-12-24T08:22:50Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"40ec0c823ee3d276f81554b4cacb6553\"",
-    "last_modified": "Tue, 22 Dec 2026 16:45:09 GMT"
+    "last_modified": "Tue, 22 Dec 2026 16:45:09 GMT",
+    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "stale_since": "2026-12-24T09:19:21Z"
   },
   "crash-btcc": {
     "first_seen": {
@@ -6039,16 +6045,15 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-24T08:22:50Z",
-    "etag": "W/\"1798099716-zstd\"",
-    "last_modified": "Thu, 24 Dec 2026 08:08:36 GMT"
+    "last_ok": "2026-12-24T09:19:21Z",
+    "etag": "W/\"1798103222-zstd\"",
+    "last_modified": "Thu, 24 Dec 2026 09:07:02 GMT"
   },
   "crash-f1": {
     "first_seen": {
       "https://www.crash.net/f1/news/1112359/1/fia-demands-russian-motorsport-federation-close-offices-occupied-ukraine": "2026-12-11T16:55:00Z",
       "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren": "2026-12-11T16:35:00Z",
       "https://www.crash.net/f1/news/1112319/1/lando-norris-looking-forward-ditching-current-f1-engines-i-hate-batteries": "2026-12-13T09:00:00Z",
-      "https://www.crash.net/f1/news/1112392/1/martin-brundle-ignored-christian-horner-after-text-suggesting-ferrari-move": "2026-12-15T10:05:29Z",
       "https://www.crash.net/f1/news/1112395/1/revealed-factors-behind-fred-vasseurs-decision-quit-ferrari": "2026-12-15T11:15:58Z",
       "https://www.crash.net/f1/news/1112397/1/ferrari-urged-involve-lewis-hamilton-fred-vasseur-successor-decision": "2026-12-15T11:55:58Z",
       "https://www.crash.net/f1/news/1112399/1/mclarens-zak-brown-sends-message-fred-vasseur-after-ferrari-exit": "2026-12-15T12:59:28Z",
@@ -6094,9 +6099,21 @@
       "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut": "2026-12-22T11:00:00Z",
       "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself": "2026-12-23T09:00:00Z",
       "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner": "2026-12-23T10:00:00Z",
-      "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027": "2026-12-23T11:00:00Z"
+      "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027": "2026-12-23T11:00:00Z",
+      "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1": "2026-12-24T09:00:00Z"
     },
     "items": [
+      {
+        "title": "How Lewis Hamilton has inspired Lando Norris to prepare for life after F1",
+        "source": "Crash.net",
+        "time": "2026-12-24T09:00:00Z",
+        "url": "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Alex Albon admits Williams have ‘big mountain to climb’ to catch F1 midfield rivals in 2027",
         "source": "Crash.net",
@@ -7010,23 +7027,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1’s highest-paid drivers in 2026 revealed: Where Max Verstappen, Lewis Hamilton and Kimi Antonelli rank?",
-        "source": "Crash.net",
-        "time": "2026-12-10T09:01:55Z",
-        "url": "https://www.crash.net/f1/news/1112304/1/f1s-highest-paid-drivers-2026-revealed-where-max-verstappen-lewis-hamilton-and",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-24T08:22:50Z",
-    "etag": "W/\"1798099563-zstd\"",
-    "last_modified": "Thu, 24 Dec 2026 08:06:03 GMT"
+    "last_ok": "2026-12-24T09:19:21Z",
+    "etag": "W/\"1798103163-zstd\"",
+    "last_modified": "Thu, 24 Dec 2026 09:06:03 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -7474,8 +7480,10 @@
     ],
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-24T08:22:50Z",
-    "etag": "W/\"6f7f9652e0885afed862a5fe6ba61fa6\"",
-    "last_modified": "Thu, 24 Dec 2026 07:15:21 GMT"
+    "etag": null,
+    "last_modified": null,
+    "last_error": "ParseError: mismatched tag: line 93, column 2",
+    "stale_since": "2026-12-24T09:19:21Z"
   },
   "gpfans": {
     "first_seen": {
@@ -9635,23 +9643,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 champion offers passionate defence of Lewis Hamilton after Elon Musk fallout",
-        "source": "GPFans",
-        "time": "2026-12-10T08:44:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094032/f1-champion-damon-hill-defends-lewis-hamilton-elon-musk-argument/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-24T08:22:50Z",
-    "etag": "W/\"6b2cd667-1eb6\"",
-    "last_modified": "Thu, 24 Dec 2026 08:23:03 GMT"
+    "last_ok": "2026-12-24T09:19:21Z",
+    "etag": "W/\"6b2ce3c3-1eb6\"",
+    "last_modified": "Thu, 24 Dec 2026 09:20:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -9702,7 +9699,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -9744,9 +9741,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 08:23:08 GMT"
+    "last_modified": "Thu, 24 Dec 2026 09:20:09 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -9841,9 +9838,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 08:23:09 GMT"
+    "last_modified": "Thu, 24 Dec 2026 09:20:10 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -9869,9 +9866,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 08:23:09 GMT"
+    "last_modified": "Thu, 24 Dec 2026 09:20:10 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -9888,9 +9885,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 08:23:10 GMT"
+    "last_modified": "Thu, 24 Dec 2026 09:20:10 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -9985,9 +9982,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 08:23:10 GMT"
+    "last_modified": "Thu, 24 Dec 2026 09:20:11 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -10178,7 +10175,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "etag": "W/\"9b7f43de3f3d5031b5b9779bb5c5edcd\"",
     "last_modified": "Thu, 24 Dec 2026 05:01:33 GMT"
   },
@@ -10442,7 +10439,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "etag": "W/\"9b7f43de3f3d5031b5b9779bb5c5edcd\"",
     "last_modified": "Thu, 24 Dec 2026 05:01:33 GMT"
   },
@@ -10653,7 +10650,9 @@
     "rules": "b0d5d3eafe211014",
     "last_ok": "2026-12-24T08:22:50Z",
     "etag": "\"dbccb20fd3454bd0c6c72cb4824fba25\"",
-    "last_modified": "Thu, 24 Dec 2026 07:40:48 GMT"
+    "last_modified": "Thu, 24 Dec 2026 07:40:48 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-24T09:19:21Z"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -10811,7 +10810,9 @@
     "rules": "55fabf85b73d2f41",
     "last_ok": "2026-12-24T08:22:50Z",
     "etag": "\"dbccb20fd3454bd0c6c72cb4824fba25\"",
-    "last_modified": "Thu, 24 Dec 2026 07:40:48 GMT"
+    "last_modified": "Thu, 24 Dec 2026 07:40:48 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-24T09:19:21Z"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -10828,7 +10829,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-24T08:22:50Z",
+    "last_ok": "2026-12-24T09:19:21Z",
     "etag": null,
     "last_modified": null
   }
