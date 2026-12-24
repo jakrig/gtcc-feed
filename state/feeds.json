@@ -967,7 +967,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"e619f952ca2ad2a021bb3491ed69151e\"",
     "last_modified": "Thu, 24 Dec 2026 13:41:10 GMT"
@@ -1421,7 +1421,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1440,14 +1440,13 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/23/lewis-hamilton-ferrari-f1-engine-admission/": "2026-12-23T15:30:00Z",
       "https://www.motorsportweek.com/2026/12/23/david-tremayne-f1-interview/": "2026-12-23T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/23/valtteri-bottas-cadillac-f1-2027/": "2026-12-23T16:30:00Z",
       "https://www.motorsportweek.com/2026/12/23/alex-albon-delivers-depressing-williams-2027-verdict-we-have-a-mountain-to-climb/": "2026-12-23T17:30:00Z",
@@ -1456,9 +1455,21 @@
       "https://www.motorsportweek.com/2026/12/24/why-george-russell-needs-to-change-team-after-kimi-antonelli-title-loss/": "2026-12-24T10:30:00Z",
       "https://www.motorsportweek.com/2026/12/24/lando-norris-reveals-source-of-inspiration-for-ln4-fusion/": "2026-12-24T12:00:00Z",
       "https://www.motorsportweek.com/2026/12/24/sergio-perez-max-verstappen-le-mans/": "2026-12-24T11:30:00Z",
-      "https://www.motorsportweek.com/2026/12/24/max-verstappen-race-engineer-lambiase/": "2026-12-24T13:30:00Z"
+      "https://www.motorsportweek.com/2026/12/24/max-verstappen-race-engineer-lambiase/": "2026-12-24T13:30:00Z",
+      "https://www.motorsportweek.com/2026/12/24/christian-horner-warned-ferrari-team-principal-role-has-price-to-pay/": "2026-12-24T14:30:00Z"
     },
     "items": [
+      {
+        "title": "Christian Horner warned Ferrari Team Principal role has ‘price to pay’",
+        "source": "Motorsport Week",
+        "time": "2026-12-24T14:30:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/24/christian-horner-warned-ferrari-team-principal-role-has-price-to-pay/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Max Verstappen urges his new race engineer to ‘do it your way’ instead of chasing Gianpiero Lambiase’s F1 legacy",
         "source": "Motorsport Week",
@@ -2893,23 +2904,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Fred Vasseur makes key Ferrari mistake admission with 2026 F1 car",
-        "source": "Motorsport Week",
-        "time": "2026-12-10T14:30:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/10/fred-vasseur-ferrari-f1-mistake/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"3bd6f5efd8f7d80cf78f269e2d91bfcb\"",
-    "last_modified": "Thu, 24 Dec 2026 13:30:00 GMT"
+    "etag": "\"9066f9bb86c4f3019107a1090ec39617\"",
+    "last_modified": "Thu, 24 Dec 2026 14:30:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -3694,7 +3694,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"028422a420758d9bf8ae90d135cfd6e6\"",
     "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT"
@@ -4269,7 +4269,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"c4dc4eab2962d58988f200079938addd-gzip\"",
     "last_modified": null
@@ -4288,10 +4288,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 14:16:55 GMT"
+    "last_modified": "Thu, 24 Dec 2026 15:16:28 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -4319,10 +4319,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 14:18:58 GMT"
+    "last_modified": "Thu, 24 Dec 2026 15:19:02 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -4350,7 +4350,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -4369,7 +4369,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -5575,7 +5575,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"c71f51c0ee2adec12eb465bf2a8eda2b\"",
     "last_modified": "Thu, 24 Dec 2026 13:00:00 GMT"
@@ -5774,7 +5774,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Thu, 24 Dec 2026 11:24:35 GMT"
@@ -5938,7 +5938,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7372f69216ecd6cf5e961f894886f7b2\"",
     "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT"
@@ -5998,9 +5998,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-24T14:18:53Z",
-    "etag": "W/\"1798121267-zstd\"",
-    "last_modified": "Thu, 24 Dec 2026 14:07:47 GMT"
+    "last_ok": "2026-12-24T15:18:59Z",
+    "etag": "W/\"1798125306-zstd\"",
+    "last_modified": "Thu, 24 Dec 2026 15:15:06 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -6903,23 +6903,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Will Buxton compares Lando Norris penalty incident to Lewis Hamilton-Max Verstappen controversy",
-        "source": "Crash.net",
-        "time": "2026-12-10T15:00:00Z",
-        "url": "https://www.crash.net/f1/news/1112313/1/will-buxton-compares-lando-norris-penalty-incident-lewis-hamilton-max-verstappen",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-24T14:18:53Z",
-    "etag": "W/\"1798121233-zstd\"",
-    "last_modified": "Thu, 24 Dec 2026 14:07:13 GMT"
+    "last_ok": "2026-12-24T15:18:59Z",
+    "etag": "W/\"1798123199-zstd\"",
+    "last_modified": "Thu, 24 Dec 2026 14:39:59 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -7366,7 +7355,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": "W/\"6f7f9652e0885afed862a5fe6ba61fa6\"",
     "last_modified": "Thu, 24 Dec 2026 07:15:21 GMT"
   },
@@ -9517,23 +9506,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Start Your Engines! The LEGO Formula 1 Sets Every Fan Will Love",
-        "source": "GPFans",
-        "time": "2026-12-10T15:00:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094091/f1-lego-launches-2027-collection-with-pre-orders-open-for-top-teams/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-24T14:18:53Z",
-    "etag": "W/\"6b2d29d7-1f47\"",
-    "last_modified": "Thu, 24 Dec 2026 14:19:03 GMT"
+    "last_ok": "2026-12-24T15:18:59Z",
+    "etag": "W/\"6b2d37e6-1f47\"",
+    "last_modified": "Thu, 24 Dec 2026 15:19:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -9584,7 +9562,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -9626,9 +9604,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 14:19:08 GMT"
+    "last_modified": "Thu, 24 Dec 2026 15:19:12 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -9712,9 +9690,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 14:19:08 GMT"
+    "last_modified": "Thu, 24 Dec 2026 15:19:12 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -9740,9 +9718,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 14:19:08 GMT"
+    "last_modified": "Thu, 24 Dec 2026 15:19:13 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -9759,9 +9737,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 14:19:09 GMT"
+    "last_modified": "Thu, 24 Dec 2026 15:19:13 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -9856,9 +9834,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": null,
-    "last_modified": "Thu, 24 Dec 2026 14:19:09 GMT"
+    "last_modified": "Thu, 24 Dec 2026 15:19:13 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -10026,7 +10004,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": "W/\"e619f952ca2ad2a021bb3491ed69151e\"",
     "last_modified": "Thu, 24 Dec 2026 13:41:10 GMT"
   },
@@ -10279,7 +10257,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": "W/\"e619f952ca2ad2a021bb3491ed69151e\"",
     "last_modified": "Thu, 24 Dec 2026 13:41:10 GMT"
   },
@@ -10503,7 +10481,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": "\"028422a420758d9bf8ae90d135cfd6e6\"",
     "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT"
   },
@@ -10676,7 +10654,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": "\"028422a420758d9bf8ae90d135cfd6e6\"",
     "last_modified": "Thu, 24 Dec 2026 12:23:31 GMT"
   },
@@ -10695,7 +10673,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-24T14:18:53Z",
+    "last_ok": "2026-12-24T15:18:59Z",
     "etag": null,
     "last_modified": null
   }
