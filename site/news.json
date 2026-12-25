@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25T22:18:41Z",
+  "updated": "2026-12-25T23:18:53Z",
   "items": [
     {
       "title": "F1 media legend details the dangers of influencers and AI",
@@ -7128,18 +7128,6 @@
       "also": []
     },
     {
-      "title": "Watch Sights & Sounds from IMSA-Sanctioned Daytona Test",
-      "source": "Sportscar365",
-      "time": "2026-12-14T05:01:24Z",
-      "url": "https://sportscar365.com/videos/watch-the-sights-sounds-from-imsa-sanctioned-daytona-test/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Sergio Perez sets timeline for Formula 1 retirement",
       "source": "Speedcafe",
       "time": "2026-12-14T01:02:33Z",
@@ -7995,6 +7983,24 @@
       "also": []
     },
     {
+      "title": "Daytona Sanctioned Test, Friday Notebook",
+      "source": "Dailysportscar",
+      "time": "2026-12-12T11:56:01Z",
+      "url": "https://www.dailysportscar.com/2026/12/12/daytona-sanctioned-test-friday-notebook.html",
+      "series": [
+        "imsa"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/videos/watch-the-sights-sounds-from-imsa-sanctioned-daytona-test/",
+          "time": "2026-12-14T05:01:24Z"
+        }
+      ]
+    },
+    {
       "title": "McLaren wants “two fundamental questions” answered after penalty review denied",
       "source": "Crash.net",
       "time": "2026-12-12T11:18:42Z",
@@ -8287,66 +8293,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Daytona Friday Notebook",
-      "source": "Sportscar365",
-      "time": "2026-12-11T22:38:40Z",
-      "url": "https://sportscar365.com/imsa/iwsc/daytona-friday-notebook-26/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "IMSA Investigating Implementing Driver Compensation Weight",
-      "source": "Sportscar365",
-      "time": "2026-12-11T22:24:54Z",
-      "url": "https://sportscar365.com/imsa/iwsc/imsa-investigating-implementing-driver-compensation-weight/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Nato’s Thursday Time Tops IMSA-Sanctioned Daytona Test",
-      "source": "Sportscar365",
-      "time": "2026-12-11T22:19:53Z",
-      "url": "https://sportscar365.com/imsa/iwsc/natos-thursday-time-stays-fastest-as-daytona-test-concludes/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": [
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/12/12/daytona-sanctioned-test-friday-notebook.html",
-          "time": "2026-12-12T11:56:01Z"
-        }
-      ]
-    },
-    {
-      "title": "BMW, Porsche Penske top final IMSA test sessions at Daytona",
-      "source": "RACER",
-      "time": "2026-12-11T22:18:54Z",
-      "url": "https://racer.com/2026/12/11/bmw-porsche-penske-top-final-imsa-test-sessions-at-daytona",
-      "series": [
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": [
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/12/11/porsche-penske-bookends-imsa-sanctioned-test-with-1-2-in-final-session.html",
-          "time": "2026-12-11T22:47:16Z"
-        }
-      ]
     }
   ],
   "photos": {}
