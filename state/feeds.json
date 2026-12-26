@@ -833,7 +833,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
@@ -1176,7 +1176,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1195,7 +1195,7 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
@@ -2542,14 +2542,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"b3b36c7f12b06bdb8f6f95822ff5d8b6\"",
     "last_modified": "Sat, 26 Dec 2026 19:00:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/23/2026-pictures-of-the-year-paul-foster.html": "2026-12-23T09:49:26Z",
       "https://www.dailysportscar.com/2026/12/23/dfyne-racing-team-aiming-to-win-wherever-we-race-after-promising-debut.html": "2026-12-23T12:31:29Z",
       "https://www.dailysportscar.com/2026/12/23/new-customers-confirmed-for-porsche-911-gt4-r.html": "2026-12-23T14:22:13Z",
       "https://www.dailysportscar.com/2026/12/23/2026-dsc-awards-surprise-of-the-year.html": "2026-12-23T16:57:06Z",
@@ -2560,7 +2559,8 @@
       "https://www.dailysportscar.com/2026/12/26/2026-goodbyes-andrew-howard.html": "2026-12-26T10:06:51Z",
       "https://www.dailysportscar.com/2026/12/26/dsc-awards-2026-gt-driver-of-the-year.html": "2026-12-26T09:51:09Z",
       "https://www.dailysportscar.com/2026/12/26/2026-pictures-of-the-year-frozenspeed.html": "2026-12-26T09:46:18Z",
-      "https://www.dailysportscar.com/2026/12/26/watch-2026-european-le-mans-series-full-race-replays.html": "2026-12-26T06:47:00Z"
+      "https://www.dailysportscar.com/2026/12/26/watch-2026-european-le-mans-series-full-race-replays.html": "2026-12-26T06:47:00Z",
+      "https://www.dailysportscar.com/2026/12/26/great-wall-reveal-june-july-reveal-for-new-gt3-car.html": "2026-12-26T21:59:25Z"
     },
     "items": [
       {
@@ -3256,34 +3256,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "World Champions Crowned At FIA Gala",
-        "source": "Dailysportscar",
-        "time": "2026-12-12T18:04:43Z",
-        "url": "https://www.dailysportscar.com/2026/12/12/world-champions-crowned-at-fia-gala.html",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Daytona Sanctioned Test, Friday Notebook",
-        "source": "Dailysportscar",
-        "time": "2026-12-12T11:56:01Z",
-        "url": "https://www.dailysportscar.com/2026/12/12/daytona-sanctioned-test-friday-notebook.html",
-        "series": [
-          "imsa"
-        ],
-        "circuit": "daytona",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"e95ff9fc6426ca8024b17241a6132198\"",
-    "last_modified": "Sat, 26 Dec 2026 10:06:51 GMT"
+    "etag": "\"2f245ea7bf0910135506949fb097ea85\"",
+    "last_modified": "Sat, 26 Dec 2026 21:59:25 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -3753,21 +3731,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Aussie GT racer hails unexpected Spa 24 Hour chance",
-        "source": "Speedcafe",
-        "time": "2026-12-12T21:55:50Z",
-        "url": "https://speedcafe.com/motorsport-news-gt-world-challenge-australia-oscar-targett-sro-academy-24-hours-of-spa-drive-comments-reaction-details/",
-        "series": [
-          "gtwc-europe",
-          "gtwc-australia"
-        ],
-        "circuit": "spa",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"533ccd05ea158380230b8fec6cec300f-gzip\"",
     "last_modified": null
@@ -3786,10 +3752,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 26 Dec 2026 21:19:01 GMT"
+    "last_modified": "Sat, 26 Dec 2026 22:18:36 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3817,10 +3783,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 26 Dec 2026 21:18:46 GMT"
+    "last_modified": "Sat, 26 Dec 2026 22:18:55 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3848,7 +3814,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -3867,7 +3833,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4937,7 +4903,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"a1895298f4c25047e3ec21c9d31d6ee9\"",
     "last_modified": "Sat, 26 Dec 2026 21:10:37 GMT"
@@ -5136,10 +5102,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sat, 26 Dec 2026 18:31:07 GMT"
+    "last_modified": "Sat, 26 Dec 2026 18:31:15 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -5300,7 +5266,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7372f69216ecd6cf5e961f894886f7b2\"",
     "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT"
@@ -5360,9 +5326,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-26T21:18:42Z",
-    "etag": "W/\"1798312439-zstd\"",
-    "last_modified": "Sat, 26 Dec 2026 19:13:59 GMT"
+    "last_ok": "2026-12-26T22:18:50Z",
+    "etag": "W/\"1798321877-zstd\"",
+    "last_modified": "Sat, 26 Dec 2026 21:51:17 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -6114,7 +6080,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "etag": "W/\"1798285142-zstd\"",
     "last_modified": "Sat, 26 Dec 2026 11:39:02 GMT"
   },
@@ -6485,7 +6451,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "etag": "W/\"b30c3f0a69f51feff5ccc151fa2a4bbc\"",
     "last_modified": "Sat, 26 Dec 2026 08:15:20 GMT"
   },
@@ -8386,9 +8352,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-26T21:18:42Z",
-    "etag": "W/\"6b302f0b-1fee\"",
-    "last_modified": "Sat, 26 Dec 2026 21:18:03 GMT"
+    "last_ok": "2026-12-26T22:18:50Z",
+    "etag": "W/\"6b303d57-1fee\"",
+    "last_modified": "Sat, 26 Dec 2026 22:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -8439,7 +8405,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -8481,9 +8447,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "etag": null,
-    "last_modified": "Sat, 26 Dec 2026 21:18:56 GMT"
+    "last_modified": "Sat, 26 Dec 2026 22:19:04 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -8567,9 +8533,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "etag": null,
-    "last_modified": "Sat, 26 Dec 2026 21:18:56 GMT"
+    "last_modified": "Sat, 26 Dec 2026 22:19:05 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -8595,9 +8561,9 @@
       }
     ],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "etag": null,
-    "last_modified": "Sat, 26 Dec 2026 21:18:56 GMT"
+    "last_modified": "Sat, 26 Dec 2026 22:19:06 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -8614,9 +8580,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "etag": null,
-    "last_modified": "Sat, 26 Dec 2026 21:18:57 GMT"
+    "last_modified": "Sat, 26 Dec 2026 22:19:06 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -8711,9 +8677,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "etag": null,
-    "last_modified": "Sat, 26 Dec 2026 21:18:57 GMT"
+    "last_modified": "Sat, 26 Dec 2026 22:19:07 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -8881,7 +8847,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
   },
@@ -9134,7 +9100,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
   },
@@ -9360,23 +9326,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "World Champions Crowned At FIA Gala",
-        "source": "Dailysportscar",
-        "time": "2026-12-12T18:04:43Z",
-        "url": "https://www.dailysportscar.com/2026/12/12/world-champions-crowned-at-fia-gala.html",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-26T21:18:42Z",
-    "etag": "\"e95ff9fc6426ca8024b17241a6132198\"",
-    "last_modified": "Sat, 26 Dec 2026 10:06:51 GMT"
+    "last_ok": "2026-12-26T22:18:50Z",
+    "etag": "\"2f245ea7bf0910135506949fb097ea85\"",
+    "last_modified": "Sat, 26 Dec 2026 21:59:25 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -9563,9 +9518,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-26T21:18:42Z",
-    "etag": "\"e95ff9fc6426ca8024b17241a6132198\"",
-    "last_modified": "Sat, 26 Dec 2026 10:06:51 GMT"
+    "last_ok": "2026-12-26T22:18:50Z",
+    "etag": "\"2f245ea7bf0910135506949fb097ea85\"",
+    "last_modified": "Sat, 26 Dec 2026 21:59:25 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -9582,7 +9537,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-26T21:18:42Z",
+    "last_ok": "2026-12-26T22:18:50Z",
     "etag": null,
     "last_modified": null
   }
