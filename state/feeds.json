@@ -833,7 +833,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
@@ -1176,7 +1176,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1195,7 +1195,7 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
@@ -2565,7 +2565,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"31431c9513dd117d9ad8b71bab3794de\"",
     "last_modified": "Sun, 27 Dec 2026 15:30:00 GMT"
@@ -3281,12 +3281,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T18:19:25Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
-    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-27T19:19:07Z"
+    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -3758,7 +3756,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"199e35ca789db248e5e739050de03ebe-gzip\"",
     "last_modified": null
@@ -3777,10 +3775,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 19:18:41 GMT"
+    "last_modified": "Sun, 27 Dec 2026 20:18:45 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3796,10 +3794,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 19:19:10 GMT"
+    "last_modified": "Sun, 27 Dec 2026 20:18:36 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3827,12 +3825,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T16:19:03Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
-    "last_error": "HTTPError: HTTP Error 520: <none>",
-    "stale_since": "2026-12-27T17:18:57Z"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
   },
   "touringcars-net": {
     "first_seen": {
@@ -3848,25 +3844,36 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
   },
   "pitdebrief": {
     "first_seen": {
-      "https://www.pitdebrief.com/post/gasly-evaluates-alpines-f1-2026-progress-and-mercedes-pu-partnership/": "2026-12-23T15:30:00Z",
       "https://www.pitdebrief.com/post/colapinto-looks-back-on-first-full-f1-season-having-learned-a-lot-in-2026/": "2026-12-23T17:30:00Z",
-      "https://www.pitdebrief.com/post/jenzer-motorsport-confirms-five-driver-line-up-for-2027-formula-winter-series/": "2026-12-23T17:00:00Z",
       "https://www.pitdebrief.com/post/spanish-f4-confirms-final-2026-standings-after-drivex-disqualifications/": "2026-12-23T23:35:00Z",
       "https://www.pitdebrief.com/post/kaczynski-and-tye-disqualified-from-entire-spanish-f4-barcelona-weekend/": "2026-12-23T21:00:00Z",
       "https://www.pitdebrief.com/post/earlier-starts-longer-gaps-the-competitive-implications-of-the-2027-e4-calendar/": "2026-12-24T06:00:00Z",
       "https://www.pitdebrief.com/post/2026-f3-season-review-tuukka-taponen/": "2026-12-24T13:00:00Z",
       "https://www.pitdebrief.com/post/from-oceania-to-the-middle-east-how-winter-racing-prepares-the-next-generation/": "2026-12-24T16:00:00Z",
       "https://www.pitdebrief.com/post/which-f3-teams-made-the-biggest-progress-during-2026/": "2026-12-26T21:10:37Z",
-      "https://www.pitdebrief.com/post/2026-f3-season-review-freddie-slater/": "2026-12-27T13:00:00Z"
+      "https://www.pitdebrief.com/post/2026-f3-season-review-freddie-slater/": "2026-12-27T13:00:00Z",
+      "https://www.pitdebrief.com/post/wehrlein-assesses-porches-early-gen4-progress-and-third-title-ambitions/": "2026-12-27T19:45:16Z",
+      "https://www.pitdebrief.com/post/piastri-reflects-on-challenging-2026-f1-season-and-adaptation-struggles-ahead-of-2027-is-this-conversation-helpful-so-far/": "2026-12-27T14:30:00Z"
     },
     "items": [
+      {
+        "title": "Piastri reflects on challenging season and 2026 F1 adaptation struggles",
+        "source": "Pit Debrief",
+        "time": "2026-12-27T14:30:00Z",
+        "url": "https://www.pitdebrief.com/post/piastri-reflects-on-challenging-2026-f1-season-and-adaptation-struggles-ahead-of-2027-is-this-conversation-helpful-so-far/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026 F3 | Season Review | Freddie Slater",
         "source": "Pit Debrief",
@@ -4895,23 +4902,12 @@
         ],
         "circuit": "indianapolis",
         "photo": null
-      },
-      {
-        "title": "Lambiase reflects on “fantastic” end to Verstappen partnership at the 2026 F1 Abu Dhabi GP",
-        "source": "Pit Debrief",
-        "time": "2026-12-13T19:30:00Z",
-        "url": "https://www.pitdebrief.com/post/lambiase-reflects-on-fantastic-end-to-verstappen-partnership-at-2026-f1-abu-dhabi-gp/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"8d452c7a21605fbabedd183b21e494ad\"",
-    "last_modified": "Sun, 27 Dec 2026 13:00:00 GMT"
+    "etag": "\"5a2f37e1806c4a872bfe9d34f99cba1e\"",
+    "last_modified": "Sun, 27 Dec 2026 19:45:19 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -5107,10 +5103,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 19:08:03 GMT"
+    "last_modified": "Sun, 27 Dec 2026 19:08:08 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -5271,12 +5267,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T18:19:25Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7372f69216ecd6cf5e961f894886f7b2\"",
-    "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT",
-    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "stale_since": "2026-12-27T19:19:07Z"
+    "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT"
   },
   "crash-btcc": {
     "first_seen": {
@@ -5333,7 +5327,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": "W/\"1798391151-zstd\"",
     "last_modified": "Sun, 27 Dec 2026 17:05:51 GMT"
   },
@@ -6076,7 +6070,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": "W/\"1798390977-zstd\"",
     "last_modified": "Sun, 27 Dec 2026 17:02:57 GMT"
   },
@@ -6436,15 +6430,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-27T16:19:03Z",
-    "etag": null,
-    "last_modified": null,
-    "last_error": "ParseError: mismatched tag: line 93, column 2",
-    "stale_since": "2026-12-27T17:18:57Z"
+    "last_ok": "2026-12-27T20:18:32Z",
+    "etag": "W/\"8f1c4caf42040036a35a253a6743fa21\"",
+    "last_modified": "Sun, 27 Dec 2026 07:15:26 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094523/f1-medical-car-crash-monaco-grand-prix-2001-fia-sid-watkins-broken-ribs/": "2026-12-26T15:59:00Z",
       "https://www.gpfans.com/en/f1-news/1094552/michael-schumacher-agreed-drive-mclaren-ron-dennis/": "2026-12-26T17:55:00Z",
       "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/": "2026-12-27T07:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094584/fia-confirm-name-change-alpine-gucci-title-sponsorship/": "2026-12-27T09:57:00Z",
@@ -6453,9 +6444,21 @@
       "https://www.gpfans.com/en/f1-news/1094634/f1-mercedes-star-frederik-vesti-car-difficult-updates-championship/": "2026-12-27T14:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094635/f1-mclaren-mcl41-wheel-base-weight-mercedes-change-plans/": "2026-12-27T16:28:00Z",
       "https://www.gpfans.com/en/f1-news/1094640/f1-max-verstappen-george-russell-swipe-kimi-antonelli-title-fight/": "2026-12-27T17:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/": "2026-12-27T18:44:00Z"
+      "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/": "2026-12-27T18:44:00Z",
+      "https://www.gpfans.com/en/f1-news/1094643/f1-lewis-hamilton-v8-return-noise-engines-max-verstappen/": "2026-12-27T19:55:00Z"
     },
     "items": [
+      {
+        "title": "Lewis Hamilton reveals crucial factor needed for V8 engines when they return to F1",
+        "source": "GPFans",
+        "time": "2026-12-27T19:55:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094643/f1-lewis-hamilton-v8-return-noise-engines-max-verstappen/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Adrian Newey's Aston Martin 2027 chassis 'could be the best on the F1 grid'",
         "source": "GPFans",
@@ -8281,23 +8284,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Aston Martin F1 team acts after 'staff quit over deal with Israeli military drone maker'",
-        "source": "GPFans",
-        "time": "2026-12-13T19:58:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094188/f1-aston-martin-staff-quit-israeli-drone-manufacturer-concerns/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-27T19:19:07Z",
-    "etag": "W/\"6b3164a7-1e89\"",
-    "last_modified": "Sun, 27 Dec 2026 19:19:03 GMT"
+    "last_ok": "2026-12-27T20:18:32Z",
+    "etag": "W/\"6b31727b-1dfb\"",
+    "last_modified": "Sun, 27 Dec 2026 20:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -8348,7 +8340,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -8379,9 +8371,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 19:19:57 GMT"
+    "last_modified": "Sun, 27 Dec 2026 20:18:47 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -8454,9 +8446,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 19:19:57 GMT"
+    "last_modified": "Sun, 27 Dec 2026 20:18:48 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -8470,9 +8462,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 19:19:57 GMT"
+    "last_modified": "Sun, 27 Dec 2026 20:18:48 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -8489,9 +8481,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 19:19:57 GMT"
+    "last_modified": "Sun, 27 Dec 2026 20:18:49 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -8575,9 +8567,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 19:19:58 GMT"
+    "last_modified": "Sun, 27 Dec 2026 20:18:49 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -8745,7 +8737,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
   },
@@ -8998,7 +8990,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
   },
@@ -9249,11 +9241,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-27T18:19:25Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
-    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-27T19:19:07Z"
+    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -9451,11 +9441,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-27T18:19:25Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
-    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-27T19:19:07Z"
+    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -9472,7 +9460,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-27T19:19:07Z",
+    "last_ok": "2026-12-27T20:18:32Z",
     "etag": null,
     "last_modified": null
   }
