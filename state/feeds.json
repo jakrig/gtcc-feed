@@ -833,7 +833,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
@@ -1176,7 +1176,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1195,7 +1195,7 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
@@ -2565,7 +2565,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"31431c9513dd117d9ad8b71bab3794de\"",
     "last_modified": "Sun, 27 Dec 2026 15:30:00 GMT"
@@ -3284,11 +3284,12 @@
     "last_ok": "2026-12-27T20:18:32Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
-    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-27T21:18:55Z"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/summer-grill-2026-f1-news-oscar-piastri-interview-reaction-tough-season-analysis-mclaren-details/": "2026-12-24T19:05:13Z",
       "https://speedcafe.com/f1-news-2026-oscar-piastri-season-review-exclusive-interview-comments-highlights-summer-grill/": "2026-12-25T01:00:53Z",
       "https://speedcafe.com/summer-grill-2026-nascar-news-shane-van-gisbergen-interview-season-review-trackhouse-racing-future-contract/": "2026-12-25T18:55:07Z",
       "https://speedcafe.com/nascar-news-2026-cup-series-shane-van-gisbergen-advice-supercars-drivers-broc-feeney-matt-payne/": "2026-12-26T03:00:32Z",
@@ -3297,7 +3298,8 @@
       "https://speedcafe.com/motorsport-news-2026-vale-neil-allport-death-cause-cancer-new-zealand-rally-tributes-comments-reaction/": "2026-12-26T23:45:48Z",
       "https://speedcafe.com/supercars-news-2027-thomas-randle-tickford-racing-new-ford-mustang-castrol-matt-roberts/": "2026-12-27T01:30:06Z",
       "https://speedcafe.com/motorsport-news-2026-speedcafe-driver-of-the-year-50-41/": "2026-12-27T05:00:04Z",
-      "https://speedcafe.com/supercars-news-rick-kelly-interview-ktm-summer-grill-retirement-explanation-comeback-reaction/": "2026-12-27T19:02:42Z"
+      "https://speedcafe.com/supercars-news-rick-kelly-interview-ktm-summer-grill-retirement-explanation-comeback-reaction/": "2026-12-27T19:02:42Z",
+      "https://speedcafe.com/motogp-news-2026-diogo-moreira-drink-driving-incident-car-crash-comments-details-statement-honda-reaction/": "2026-12-27T20:51:11Z"
     },
     "items": [
       {
@@ -3756,9 +3758,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"199e35ca789db248e5e739050de03ebe-gzip\"",
+    "etag": "W/\"648040240b1906d3efcd05c925ebed97-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -3775,10 +3777,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 20:18:45 GMT"
+    "last_modified": "Sun, 27 Dec 2026 21:18:37 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3794,10 +3796,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 20:18:36 GMT"
+    "last_modified": "Sun, 27 Dec 2026 21:18:58 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3828,7 +3830,9 @@
     "last_ok": "2026-12-27T20:18:32Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
+    "last_error": "HTTPError: HTTP Error 520: <none>",
+    "stale_since": "2026-12-27T21:18:55Z"
   },
   "touringcars-net": {
     "first_seen": {
@@ -3844,7 +3848,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4904,7 +4908,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"5a2f37e1806c4a872bfe9d34f99cba1e\"",
     "last_modified": "Sun, 27 Dec 2026 19:45:19 GMT"
@@ -5103,7 +5107,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Sun, 27 Dec 2026 19:08:08 GMT"
@@ -5270,7 +5274,9 @@
     "last_ok": "2026-12-27T20:18:32Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7372f69216ecd6cf5e961f894886f7b2\"",
-    "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT"
+    "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT",
+    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "stale_since": "2026-12-27T21:18:55Z"
   },
   "crash-btcc": {
     "first_seen": {
@@ -5327,7 +5333,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "etag": "W/\"1798391151-zstd\"",
     "last_modified": "Sun, 27 Dec 2026 17:05:51 GMT"
   },
@@ -6045,32 +6051,10 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations",
-        "source": "Crash.net",
-        "time": "2026-12-13T20:59:13Z",
-        "url": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations",
-        "source": "Crash.net",
-        "time": "2026-12-13T20:59:13Z",
-        "url": "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "etag": "W/\"1798390977-zstd\"",
     "last_modified": "Sun, 27 Dec 2026 17:02:57 GMT"
   },
@@ -6432,11 +6416,12 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-27T20:18:32Z",
     "etag": "W/\"8f1c4caf42040036a35a253a6743fa21\"",
-    "last_modified": "Sun, 27 Dec 2026 07:15:26 GMT"
+    "last_modified": "Sun, 27 Dec 2026 07:15:26 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-27T21:18:55Z"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094552/michael-schumacher-agreed-drive-mclaren-ron-dennis/": "2026-12-26T17:55:00Z",
       "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/": "2026-12-27T07:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094584/fia-confirm-name-change-alpine-gucci-title-sponsorship/": "2026-12-27T09:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094633/f1-ferrari-team-principal-new-jerome-dambrosio-lewis-hamilton-boss/": "2026-12-27T11:28:00Z",
@@ -6445,9 +6430,21 @@
       "https://www.gpfans.com/en/f1-news/1094635/f1-mclaren-mcl41-wheel-base-weight-mercedes-change-plans/": "2026-12-27T16:28:00Z",
       "https://www.gpfans.com/en/f1-news/1094640/f1-max-verstappen-george-russell-swipe-kimi-antonelli-title-fight/": "2026-12-27T17:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/": "2026-12-27T18:44:00Z",
-      "https://www.gpfans.com/en/f1-news/1094643/f1-lewis-hamilton-v8-return-noise-engines-max-verstappen/": "2026-12-27T19:55:00Z"
+      "https://www.gpfans.com/en/f1-news/1094643/f1-lewis-hamilton-v8-return-noise-engines-max-verstappen/": "2026-12-27T19:55:00Z",
+      "https://www.gpfans.com/en/f1-news/1094638/f1-mercedes-fred-vesti-reserve-promotion-drive-dna-championship/": "2026-12-27T20:44:00Z"
     },
     "items": [
+      {
+        "title": "Championship-winning driver 'believes' F1 drive is in his future",
+        "source": "GPFans",
+        "time": "2026-12-27T20:44:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094638/f1-mercedes-fred-vesti-reserve-promotion-drive-dna-championship/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Lewis Hamilton reveals crucial factor needed for V8 engines when they return to F1",
         "source": "GPFans",
@@ -8273,23 +8270,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Unexpected F1 duo receive awards at glitzy FIA ceremony",
-        "source": "GPFans",
-        "time": "2026-12-13T20:58:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094191/f1-duo-fia-awards-winners-yuki-tsunoda-mohammed-ben-sulayem/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-27T20:18:32Z",
-    "etag": "W/\"6b31727b-1dfb\"",
-    "last_modified": "Sun, 27 Dec 2026 20:18:03 GMT"
+    "last_ok": "2026-12-27T21:18:55Z",
+    "etag": "W/\"6b3180c7-1dbb\"",
+    "last_modified": "Sun, 27 Dec 2026 21:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -8340,7 +8326,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -8371,9 +8357,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 20:18:47 GMT"
+    "last_modified": "Sun, 27 Dec 2026 21:19:47 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -8446,9 +8432,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 20:18:48 GMT"
+    "last_modified": "Sun, 27 Dec 2026 21:19:47 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -8462,9 +8448,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 20:18:48 GMT"
+    "last_modified": "Sun, 27 Dec 2026 21:19:48 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -8481,9 +8467,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 20:18:49 GMT"
+    "last_modified": "Sun, 27 Dec 2026 21:19:48 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -8567,9 +8553,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 20:18:49 GMT"
+    "last_modified": "Sun, 27 Dec 2026 21:19:49 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -8737,7 +8723,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
   },
@@ -8990,7 +8976,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
   },
@@ -9243,7 +9229,9 @@
     "rules": "b0d5d3eafe211014",
     "last_ok": "2026-12-27T20:18:32Z",
     "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
-    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-27T21:18:55Z"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -9443,7 +9431,9 @@
     "rules": "55fabf85b73d2f41",
     "last_ok": "2026-12-27T20:18:32Z",
     "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
-    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT",
+    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
+    "stale_since": "2026-12-27T21:18:55Z"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -9460,7 +9450,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-27T20:18:32Z",
+    "last_ok": "2026-12-27T21:18:55Z",
     "etag": null,
     "last_modified": null
   }
