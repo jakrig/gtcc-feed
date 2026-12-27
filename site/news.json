@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27T18:19:25Z",
+  "updated": "2026-12-27T19:19:07Z",
   "items": [
     {
       "title": "Max Verstappen takes huge swipe at George Russell with Mercedes quip",
@@ -393,7 +393,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/",
+          "time": "2026-12-27T18:44:00Z"
+        }
+      ]
     },
     {
       "title": "Christian Horner thought Daniel Ricciardo was 'taking the p**s' when he left Red Bull for Renault",
@@ -563,11 +569,18 @@
       "time": "2026-12-25T09:00:00Z",
       "url": "https://www.crash.net/f1/feature/1112342/1/top-10-f1-drivers-2026-who-outshone-kimi-antonelli-early-favourite-falls-short",
       "series": [
-        "f1"
+        "f1",
+        "f3"
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Feeder Series",
+          "url": "https://feederseries.net/2026/12/27/the-top-10-formula-3-drivers-of-2026/",
+          "time": "2026-12-27T19:03:58Z"
+        }
+      ]
     },
     {
       "title": "Christian Horner's Mum sold Christmas crackers to Harrods and it inspired his F1 success",
@@ -5550,18 +5563,6 @@
       "also": []
     },
     {
-      "title": "The top 10 Formula 4 drivers of 2026",
-      "source": "Feeder Series",
-      "time": "2026-12-16T14:13:06Z",
-      "url": "https://feederseries.net/2026/12/16/the-top-10-formula-4-drivers-of-2026/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Insights from the 2026 SRO America Season",
       "source": "GT World Challenge America",
       "time": "2026-12-16T14:00:00Z",
@@ -6519,6 +6520,24 @@
       "also": []
     },
     {
+      "title": "Motorsport Week’s Top 10 F1 Drivers of 2026",
+      "source": "Motorsport Week",
+      "time": "2026-12-15T12:05:01Z",
+      "url": "https://www.motorsportweek.com/2026/12/15/top-10-f1-drivers-2026/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Feeder Series",
+          "url": "https://feederseries.net/2026/12/16/the-top-10-formula-4-drivers-of-2026/",
+          "time": "2026-12-16T14:13:06Z"
+        }
+      ]
+    },
+    {
       "title": "Bortoleto claims narrow win over Hulkenberg in second season of Formula 1 | 2026 F1 team mates head-to-head",
       "source": "RaceFans",
       "time": "2026-12-15T11:50:38Z",
@@ -7222,6 +7241,18 @@
       ]
     },
     {
+      "title": "Controversial F1 sponsor issues statement after Aston Martin axe",
+      "source": "GPFans",
+      "time": "2026-12-14T13:04:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094236/controversial-f1-sponsor-ondas-official-statement-aston-martin-axe/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Tom Fleming wins 2026 FIA Action of the Year award for WEC Imola overtake",
       "source": "Pit Debrief",
       "time": "2026-12-14T13:00:00Z",
@@ -7653,7 +7684,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/f1-news-2026-aston-martin-sponsor-ondas-split-reason-staff-boycott-israel-drones-controversy/",
+          "time": "2026-12-13T23:01:36Z"
+        }
+      ]
     },
     {
       "title": "Unexpected F1 duo receive awards at glitzy FIA ceremony",
@@ -7690,83 +7727,6 @@
       "source": "Pit Debrief",
       "time": "2026-12-13T19:30:00Z",
       "url": "https://www.pitdebrief.com/post/lambiase-reflects-on-fantastic-end-to-verstappen-partnership-at-2026-f1-abu-dhabi-gp/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "The top 10 women in junior single-seaters in 2026",
-      "source": "Feeder Series",
-      "time": "2026-12-13T19:09:15Z",
-      "url": "https://feederseries.net/2026/12/13/the-top-10-women-in-junior-single-seaters-in-2026/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/15/top-10-f1-drivers-2026/",
-          "time": "2026-12-15T12:05:01Z"
-        }
-      ]
-    },
-    {
-      "title": "BREAKING: Aston Martin ends relationship with controversial sponsor after alleged staff walk-out",
-      "source": "Motorsport Week",
-      "time": "2026-12-13T19:03:32Z",
-      "url": "https://www.motorsportweek.com/2026/12/13/aston-martin-ends-relationship-with-controversial-sponsor/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/f1-news-2026-aston-martin-sponsor-ondas-split-reason-staff-boycott-israel-drones-controversy/",
-          "time": "2026-12-13T23:01:36Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1094236/controversial-f1-sponsor-ondas-official-statement-aston-martin-axe/",
-          "time": "2026-12-14T13:04:00Z"
-        }
-      ]
-    },
-    {
-      "title": "James Coker – the accidental star of motorsport",
-      "source": "Motorsport Week",
-      "time": "2026-12-13T19:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/13/james-coker-interview/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Max Verstappen Mercedes transfer revelation teased by Dutch F1 insider",
-      "source": "GPFans",
-      "time": "2026-12-13T18:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094187/max-verstappen-mercedes-f1-transfer-revelation-jack-plooij/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lando Norris excited for better racing with future F1 regulations",
-      "source": "Motorsport Week",
-      "time": "2026-12-13T18:30:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/13/lando-norris-f1-regulations/",
       "series": [
         "f1"
       ],
