@@ -833,7 +833,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
@@ -1176,7 +1176,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1195,7 +1195,7 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
@@ -2542,7 +2542,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"b3b36c7f12b06bdb8f6f95822ff5d8b6\"",
     "last_modified": "Sat, 26 Dec 2026 19:00:00 GMT"
@@ -3258,10 +3258,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"786b465b512551acbb51a43281fb924d\"",
-    "last_modified": "Sat, 26 Dec 2026 22:48:28 GMT"
+    "etag": "\"8f76c71ec67d7b8c99804441cebc92de\"",
+    "last_modified": "Sun, 27 Dec 2026 07:53:04 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -3733,7 +3733,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"6844efca5bb0132fd86e81c3f91a4d3d-gzip\"",
     "last_modified": null
@@ -3752,10 +3752,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 07:18:22 GMT"
+    "last_modified": "Sun, 27 Dec 2026 08:20:59 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3770,23 +3770,11 @@
       "https://www.britishgt.com/news/1297/gt4-contender-collins-selected-for-bmw-m-racing-academy": "2026-12-04T12:00:00Z",
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
-    "items": [
-      {
-        "title": "Barnicoat wins Allan Simonsen Award as SRO’s global stars gather in New York",
-        "source": "British GT",
-        "time": "2026-12-13T08:00:00Z",
-        "url": "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york",
-        "series": [
-          "british-gt"
-        ],
-        "circuit": null,
-        "photo": null
-      }
-    ],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "items": [],
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 07:19:13 GMT"
+    "last_modified": "Sun, 27 Dec 2026 08:20:43 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3814,12 +3802,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T06:24:23Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
-    "last_error": "HTTPError: HTTP Error 520: <none>",
-    "stale_since": "2026-12-27T07:19:09Z"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
   },
   "touringcars-net": {
     "first_seen": {
@@ -3835,7 +3821,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4905,7 +4891,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"a1895298f4c25047e3ec21c9d31d6ee9\"",
     "last_modified": "Sat, 26 Dec 2026 21:10:37 GMT"
@@ -5104,10 +5090,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sat, 26 Dec 2026 18:31:15 GMT"
+    "last_modified": "Sat, 26 Dec 2026 18:31:03 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -5268,7 +5254,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7372f69216ecd6cf5e961f894886f7b2\"",
     "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT"
@@ -5328,9 +5314,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-27T07:19:09Z",
-    "etag": "W/\"1798333038-zstd\"",
-    "last_modified": "Sun, 27 Dec 2026 00:57:18 GMT"
+    "last_ok": "2026-12-27T08:20:39Z",
+    "etag": "W/\"1798358913-zstd\"",
+    "last_modified": "Sun, 27 Dec 2026 08:08:33 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -6082,13 +6068,12 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-27T07:19:09Z",
-    "etag": "W/\"1798285142-zstd\"",
-    "last_modified": "Sat, 26 Dec 2026 11:39:02 GMT"
+    "last_ok": "2026-12-27T08:20:39Z",
+    "etag": "W/\"1798358764-zstd\"",
+    "last_modified": "Sun, 27 Dec 2026 08:06:04 GMT"
   },
   "racefans": {
     "first_seen": {
-      "https://www.racefans.net/2026/12/16/spotlight-formula-2-champion-dunne-gets-full-time-indycar-drive-with-coyne/": "2026-12-16T15:22:03Z",
       "https://www.racefans.net/2026/12/17/on-this-day-0/": "2026-12-17T00:01:00Z",
       "https://www.racefans.net/2026/12/17/how-impressive-was-hadjars-first-season-alongside-verstappen/": "2026-12-17T07:15:00Z",
       "https://www.racefans.net/2026/12/17/colapinto-makes-amends-for-point-less-2025-with-strong-first-full-season-for-alpine/": "2026-12-17T11:58:47Z",
@@ -6107,9 +6092,21 @@
       "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/": "2026-12-23T07:15:27Z",
       "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more/": "2026-12-24T07:15:21Z",
       "https://www.racefans.net/2026/12/25/antonelli-voted-2026-formula-1-driver-of-the-year-by-racefans-readers/": "2026-12-25T09:00:33Z",
-      "https://www.racefans.net/2026/12/26/ferraris-next-team-principal-christian-horners-autobiography-drive-reviewed/": "2026-12-26T08:15:20Z"
+      "https://www.racefans.net/2026/12/26/ferraris-next-team-principal-christian-horners-autobiography-drive-reviewed/": "2026-12-26T08:15:20Z",
+      "https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/": "2026-12-27T07:15:26Z"
     },
     "items": [
+      {
+        "title": "Which three drivers surprised our readers by beating their team mates in 2026? | Formula 1",
+        "source": "RaceFans",
+        "time": "2026-12-27T07:15:26Z",
+        "url": "https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Ferrari’s next team principal? Christian Horner’s autobiography “Drive” reviewed | Review",
         "source": "RaceFans",
@@ -6428,40 +6425,15 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Poll: Vote for your 2027 RaceFans Formula 1 Driver of the Year | Debates and Polls",
-        "source": "RaceFans",
-        "time": "2026-12-13T08:15:49Z",
-        "url": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2027-racefans-formula-1-driver-of-the-year/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Poll: Vote for your 2026 RaceFans Formula 1 Driver of the Year | Debates and Polls",
-        "source": "RaceFans",
-        "time": "2026-12-13T08:15:49Z",
-        "url": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2026-racefans-formula-1-driver-of-the-year/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-27T06:24:23Z",
-    "etag": "W/\"b30c3f0a69f51feff5ccc151fa2a4bbc\"",
-    "last_modified": "Sat, 26 Dec 2026 08:15:20 GMT",
-    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-    "stale_since": "2026-12-27T07:19:09Z"
+    "last_ok": "2026-12-27T08:20:39Z",
+    "etag": "W/\"8f1c4caf42040036a35a253a6743fa21\"",
+    "last_modified": "Sun, 27 Dec 2026 07:15:26 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094509/michael-schumacher-lewis-hamilton-karting-2001-kerpen/": "2026-12-25T12:00:00Z",
       "https://www.gpfans.com/en/f1-news/1094567/f1-films-movies-documentary-series-must-watch/": "2026-12-25T13:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094519/f1-nico-rosberg-lewis-hamilton-title-fight-2016-only-eat-frosties/": "2026-12-25T15:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094524/f1-star-lewis-hamilton-legal-battle-hamilton-swatch-group-lost/": "2026-12-25T17:57:00Z",
@@ -6470,9 +6442,21 @@
       "https://www.gpfans.com/en/f1-news/1094543/mclaren-chief-ron-dennis-bank-loan-funded-mclaren-f1-takeover/": "2026-12-26T11:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094556/f1-2027-big-changes-regulations-calendar-personnel/": "2026-12-26T13:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094523/f1-medical-car-crash-monaco-grand-prix-2001-fia-sid-watkins-broken-ribs/": "2026-12-26T15:59:00Z",
-      "https://www.gpfans.com/en/f1-news/1094552/michael-schumacher-agreed-drive-mclaren-ron-dennis/": "2026-12-26T17:55:00Z"
+      "https://www.gpfans.com/en/f1-news/1094552/michael-schumacher-agreed-drive-mclaren-ron-dennis/": "2026-12-26T17:55:00Z",
+      "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/": "2026-12-27T07:57:00Z"
     },
     "items": [
+      {
+        "title": "Christian Horner to Ferrari: The FIA power play behind huge F1 move",
+        "source": "GPFans",
+        "time": "2026-12-27T07:57:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094607/christian-horner-to-ferrari-fia-power-play-politics/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Michael Schumacher 'agreed' to drive for McLaren - Why blockbuster F1 transfer never happened",
         "source": "GPFans",
@@ -8331,23 +8315,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "George Russell facing Mercedes exit as F1 insider claims no way back",
-        "source": "GPFans",
-        "time": "2026-12-13T07:57:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094183/f1-george-russell-mercedes-replaced-toto-wolff-guenther-steiner/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-27T07:19:09Z",
-    "etag": "W/\"6b30bbe7-1fee\"",
-    "last_modified": "Sun, 27 Dec 2026 07:19:03 GMT"
+    "last_ok": "2026-12-27T08:20:39Z",
+    "etag": "W/\"6b30ca32-201c\"",
+    "last_modified": "Sun, 27 Dec 2026 08:20:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -8398,7 +8371,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -8429,9 +8402,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 07:19:30 GMT"
+    "last_modified": "Sun, 27 Dec 2026 08:20:54 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -8515,9 +8488,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 07:19:30 GMT"
+    "last_modified": "Sun, 27 Dec 2026 08:20:54 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -8529,23 +8502,11 @@
       "https://www.gt-world-challenge-asia.com/news/1043/gt-world-challenge-global-porsche-crowns-title-success-with-victory-in-adelaide": "2026-11-30T08:00:00Z",
       "https://www.gt-world-challenge-asia.com/news/1045/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards": "2026-12-13T08:00:00Z"
     },
-    "items": [
-      {
-        "title": "Global stars of GT racing descend on NYC for spectacular SRO Motorsports Group Awards",
-        "source": "GT World Challenge Asia",
-        "time": "2026-12-13T08:00:00Z",
-        "url": "https://www.gt-world-challenge-asia.com/news/1045/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards",
-        "series": [
-          "gtwc-asia"
-        ],
-        "circuit": null,
-        "photo": null
-      }
-    ],
+    "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 07:19:31 GMT"
+    "last_modified": "Sun, 27 Dec 2026 08:20:55 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -8562,9 +8523,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 07:19:31 GMT"
+    "last_modified": "Sun, 27 Dec 2026 08:20:55 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -8645,23 +8606,12 @@
         ],
         "circuit": "bathurst",
         "photo": null
-      },
-      {
-        "title": "Global stars of GT racing descend on NYC for spectacular SRO Motorsports Group Awards",
-        "source": "Intercontinental GT Challenge",
-        "time": "2026-12-13T08:00:00Z",
-        "url": "https://www.intercontinentalgtchallenge.com/news/2001/global-stars-of-gt-racing-descend-on-nyc-for-spectacular-sro-motorsports-group-awards",
-        "series": [
-          "igtc"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 07:19:32 GMT"
+    "last_modified": "Sun, 27 Dec 2026 08:20:55 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -8829,7 +8779,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
   },
@@ -9082,7 +9032,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
   },
@@ -9311,9 +9261,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-27T07:19:09Z",
-    "etag": "\"786b465b512551acbb51a43281fb924d\"",
-    "last_modified": "Sat, 26 Dec 2026 22:48:28 GMT"
+    "last_ok": "2026-12-27T08:20:39Z",
+    "etag": "\"8f76c71ec67d7b8c99804441cebc92de\"",
+    "last_modified": "Sun, 27 Dec 2026 07:53:04 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -9500,9 +9450,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-27T07:19:09Z",
-    "etag": "\"786b465b512551acbb51a43281fb924d\"",
-    "last_modified": "Sat, 26 Dec 2026 22:48:28 GMT"
+    "last_ok": "2026-12-27T08:20:39Z",
+    "etag": "\"8f76c71ec67d7b8c99804441cebc92de\"",
+    "last_modified": "Sun, 27 Dec 2026 07:53:04 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -9519,7 +9469,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-27T07:19:09Z",
+    "last_ok": "2026-12-27T08:20:39Z",
     "etag": null,
     "last_modified": null
   }
