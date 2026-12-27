@@ -833,7 +833,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
@@ -1176,7 +1176,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1195,14 +1195,13 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/26/motorsport-weeks-sportscar-2026-quiz/": "2026-12-26T15:00:00Z",
       "https://www.motorsportweek.com/2026/12/26/motorsport-weeks-indycar-2026-quiz/": "2026-12-26T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/26/oscar-piastri-mclaren-reality-check/": "2026-12-26T18:00:00Z",
       "https://www.motorsportweek.com/2026/12/26/how-mercedes-beat-the-december-blues-by-signing-michael-schumacher/": "2026-12-26T17:30:00Z",
@@ -1211,9 +1210,21 @@
       "https://www.motorsportweek.com/2026/12/27/motorsport-weeks-wrc-driver-and-moment-of-2026/": "2026-12-27T12:00:00Z",
       "https://www.motorsportweek.com/2026/12/27/toto-wolff-raises-concerns-over-worrying-mercedes-trait-that-could-hinder-2027-challenge/": "2026-12-27T11:30:00Z",
       "https://www.motorsportweek.com/2026/12/27/christian-horner-daniel-ricciardo-red-bull-f1-exit/": "2026-12-27T13:00:00Z",
-      "https://www.motorsportweek.com/2026/12/27/motorsport-weeks-sportscar-driver-and-moment-of-2026/": "2026-12-27T14:00:00Z"
+      "https://www.motorsportweek.com/2026/12/27/motorsport-weeks-sportscar-driver-and-moment-of-2026/": "2026-12-27T14:00:00Z",
+      "https://www.motorsportweek.com/2026/12/27/red-bull-confirms-serious-problem-ahead-of-2027/": "2026-12-27T15:30:00Z"
     },
     "items": [
+      {
+        "title": "Red Bull confirms ‘serious’ problem ahead of 2027",
+        "source": "Motorsport Week",
+        "time": "2026-12-27T15:30:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/27/red-bull-confirms-serious-problem-ahead-of-2027/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Motorsport Week’s sportscar driver and moment of 2026",
         "source": "Motorsport Week",
@@ -2552,30 +2563,15 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "The best [worst] travel stories from Motorsport Week in 2026",
-        "source": "Motorsport Week",
-        "time": "2026-12-13T15:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/13/the-best-worst-travel-stories-from-motorsport-week-in-2026/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"fdbb614d85f8ea4d55f21fe90cf1bb9e\"",
-    "last_modified": "Sun, 27 Dec 2026 14:00:00 GMT"
+    "etag": "\"31431c9513dd117d9ad8b71bab3794de\"",
+    "last_modified": "Sun, 27 Dec 2026 15:30:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/23/new-customers-confirmed-for-porsche-911-gt4-r.html": "2026-12-23T14:22:13Z",
-      "https://www.dailysportscar.com/2026/12/23/2026-dsc-awards-surprise-of-the-year.html": "2026-12-23T16:57:06Z",
-      "https://www.dailysportscar.com/2026/12/23/united-autosports-confirms-pin-for-rolex-24.html": "2026-12-23T19:10:33Z",
-      "https://www.dailysportscar.com/2026/12/24/dscs-2026-gt-team-of-the-year.html": "2026-12-24T09:07:14Z",
       "https://www.dailysportscar.com/2026/12/24/2026-goodbyes-peugeots-9x8.html": "2026-12-24T12:20:23Z",
       "https://www.dailysportscar.com/2026/12/25/526519.html": "2026-12-25T11:39:25Z",
       "https://www.dailysportscar.com/2026/12/26/2026-goodbyes-andrew-howard.html": "2026-12-26T10:06:51Z",
@@ -2583,9 +2579,24 @@
       "https://www.dailysportscar.com/2026/12/26/2026-pictures-of-the-year-frozenspeed.html": "2026-12-26T09:46:18Z",
       "https://www.dailysportscar.com/2026/12/26/watch-2026-european-le-mans-series-full-race-replays.html": "2026-12-26T06:47:00Z",
       "https://www.dailysportscar.com/2026/12/26/great-wall-reveal-june-july-reveal-for-new-gt3-car.html": "2026-12-26T21:59:25Z",
-      "https://www.dailysportscar.com/2026/12/26/2026-goodbyes-lexus-rc-f-gt3.html": "2026-12-26T16:37:10Z"
+      "https://www.dailysportscar.com/2026/12/26/2026-goodbyes-lexus-rc-f-gt3.html": "2026-12-26T16:37:10Z",
+      "https://www.dailysportscar.com/2026/12/27/dscs-2026-disappointment-of-the-year.html": "2026-12-27T15:29:43Z",
+      "https://www.dailysportscar.com/2026/12/27/2026-pictures-of-the-year-andrew-scott.html": "2026-12-27T15:00:28Z",
+      "https://www.dailysportscar.com/2026/12/27/watch-20-years-of-gt3.html": "2026-12-26T23:46:49Z",
+      "https://www.dailysportscar.com/2026/12/24/fleming-wins-fia-action-of-the-year.html": "2026-12-24T15:45:44Z"
     },
     "items": [
+      {
+        "title": "WATCH: 20 Years Of GT3",
+        "source": "Dailysportscar",
+        "time": "2026-12-26T23:46:49Z",
+        "url": "https://www.dailysportscar.com/2026/12/27/watch-20-years-of-gt3.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026 Goodbyes… Andrew Howard",
         "source": "Dailysportscar",
@@ -2620,6 +2631,17 @@
         "url": "https://www.dailysportscar.com/2026/12/26/watch-2026-european-le-mans-series-full-race-replays.html",
         "series": [
           "elms"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Fleming Wins FIA Action Of The Year",
+        "source": "Dailysportscar",
+        "time": "2026-12-24T15:45:44Z",
+        "url": "https://www.dailysportscar.com/2026/12/24/fleming-wins-fia-action-of-the-year.html",
+        "series": [
+          "wec"
         ],
         "circuit": null,
         "photo": null
@@ -3259,10 +3281,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"c43583750a44ecf2832075e371c578ca\"",
-    "last_modified": "Sun, 27 Dec 2026 10:30:46 GMT"
+    "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
+    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -3734,7 +3756,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"42b5798608264287d8831516786b66f4-gzip\"",
     "last_modified": null
@@ -3753,10 +3775,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 15:17:53 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:18:26 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3772,10 +3794,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 15:18:41 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:19:07 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3803,7 +3825,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -3822,7 +3844,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4882,7 +4904,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"8d452c7a21605fbabedd183b21e494ad\"",
     "last_modified": "Sun, 27 Dec 2026 13:00:00 GMT"
@@ -5081,10 +5103,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sat, 26 Dec 2026 18:31:07 GMT"
+    "last_modified": "Sat, 26 Dec 2026 18:31:03 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -5245,7 +5267,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7372f69216ecd6cf5e961f894886f7b2\"",
     "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT"
@@ -5305,7 +5327,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": "W/\"1798382638-zstd\"",
     "last_modified": "Sun, 27 Dec 2026 14:43:58 GMT"
   },
@@ -6048,7 +6070,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": "W/\"1798382504-zstd\"",
     "last_modified": "Sun, 27 Dec 2026 14:41:44 GMT"
   },
@@ -6408,7 +6430,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": "W/\"8f1c4caf42040036a35a253a6743fa21\"",
     "last_modified": "Sun, 27 Dec 2026 07:15:26 GMT"
   },
@@ -8262,23 +8284,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Horner slammed for 'unpleasant outburst' as Hamilton demands investigation - F1 News Today",
-        "source": "GPFans",
-        "time": "2026-12-13T15:30:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094182/f1-news-today-christian-horner-blasted-for-unpleasant-outburst-lewis-hamilton-demands-investigation/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-27T15:18:36Z",
-    "etag": "W/\"6b312c2b-1ea3\"",
-    "last_modified": "Sun, 27 Dec 2026 15:18:03 GMT"
+    "last_ok": "2026-12-27T16:19:03Z",
+    "etag": "W/\"6b313a77-1ea3\"",
+    "last_modified": "Sun, 27 Dec 2026 16:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -8329,7 +8340,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -8360,9 +8371,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 15:18:53 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:19:15 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -8435,9 +8446,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 15:18:53 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:19:15 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -8451,9 +8462,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 15:18:54 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:19:15 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -8470,9 +8481,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 15:18:54 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:19:16 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -8556,9 +8567,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 15:18:55 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:19:16 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -8726,7 +8737,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
   },
@@ -8979,14 +8990,12 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
     "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/17/dscs-2026-rising-star-of-the-year-2.html": "2026-12-17T13:03:33Z",
-      "https://www.dailysportscar.com/2026/12/17/2026-goodbyes-mike-conway.html": "2026-12-17T16:02:44Z",
       "https://www.dailysportscar.com/2026/12/18/team-wrt-finalises-lmgt3-roster.html": "2026-12-18T09:21:57Z",
       "https://www.dailysportscar.com/2026/12/19/sportscar-stars-score-at-brdc-awards.html": "2026-12-19T12:23:31Z",
       "https://www.dailysportscar.com/2026/12/19/2026-dsc-awards-comeback-of-the-year.html": "2026-12-19T14:09:49Z",
@@ -8996,9 +9005,22 @@
       "https://www.dailysportscar.com/2026/12/23/2026-dsc-awards-surprise-of-the-year.html": "2026-12-23T16:57:06Z",
       "https://www.dailysportscar.com/2026/12/24/dscs-2026-gt-team-of-the-year.html": "2026-12-24T09:07:14Z",
       "https://www.dailysportscar.com/2026/12/24/2026-goodbyes-peugeots-9x8.html": "2026-12-24T12:20:23Z",
-      "https://www.dailysportscar.com/2026/12/26/dsc-awards-2026-gt-driver-of-the-year.html": "2026-12-26T09:51:09Z"
+      "https://www.dailysportscar.com/2026/12/26/dsc-awards-2026-gt-driver-of-the-year.html": "2026-12-26T09:51:09Z",
+      "https://www.dailysportscar.com/2026/12/27/watch-20-years-of-gt3.html": "2026-12-26T23:46:49Z",
+      "https://www.dailysportscar.com/2026/12/24/fleming-wins-fia-action-of-the-year.html": "2026-12-24T15:45:44Z"
     },
     "items": [
+      {
+        "title": "WATCH: 20 Years Of GT3",
+        "source": "Dailysportscar",
+        "time": "2026-12-26T23:46:49Z",
+        "url": "https://www.dailysportscar.com/2026/12/27/watch-20-years-of-gt3.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "DSC Awards 2026: GT Driver Of The Year",
         "source": "Dailysportscar",
@@ -9011,6 +9033,17 @@
           "dtm",
           "super-gt",
           "super-taikyu"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "Fleming Wins FIA Action Of The Year",
+        "source": "Dailysportscar",
+        "time": "2026-12-24T15:45:44Z",
+        "url": "https://www.dailysportscar.com/2026/12/24/fleming-wins-fia-action-of-the-year.html",
+        "series": [
+          "wec"
         ],
         "circuit": null,
         "photo": null
@@ -9208,13 +9241,12 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-27T15:18:36Z",
-    "etag": "\"c43583750a44ecf2832075e371c578ca\"",
-    "last_modified": "Sun, 27 Dec 2026 10:30:46 GMT"
+    "last_ok": "2026-12-27T16:19:03Z",
+    "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
+    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/14/dienst-salikhov-crowned-gtwc-europe-bronze-cup-champions.html": "2026-12-14T15:32:34Z",
       "https://www.dailysportscar.com/2026/12/15/boutsen-vds-exits-gtwc-europe.html": "2026-12-15T11:25:17Z",
       "https://www.dailysportscar.com/2026/12/15/ogaard-joins-selected-car-racing-for-spa-24h.html": "2026-12-15T08:24:57Z",
       "https://www.dailysportscar.com/2026/12/16/2026-dsc-awards-amateur-driver-of-the-year.html": "2026-12-16T13:42:39Z",
@@ -9225,9 +9257,21 @@
       "https://www.dailysportscar.com/2026/12/21/2026-goodbyes-paul-miller-racing-dxdt-racing.html": "2026-12-21T17:02:04Z",
       "https://www.dailysportscar.com/2026/12/23/2026-dsc-awards-surprise-of-the-year.html": "2026-12-23T16:57:06Z",
       "https://www.dailysportscar.com/2026/12/24/dscs-2026-gt-team-of-the-year.html": "2026-12-24T09:07:14Z",
-      "https://www.dailysportscar.com/2026/12/26/dsc-awards-2026-gt-driver-of-the-year.html": "2026-12-26T09:51:09Z"
+      "https://www.dailysportscar.com/2026/12/26/dsc-awards-2026-gt-driver-of-the-year.html": "2026-12-26T09:51:09Z",
+      "https://www.dailysportscar.com/2026/12/27/watch-20-years-of-gt3.html": "2026-12-26T23:46:49Z"
     },
     "items": [
+      {
+        "title": "WATCH: 20 Years Of GT3",
+        "source": "Dailysportscar",
+        "time": "2026-12-26T23:46:49Z",
+        "url": "https://www.dailysportscar.com/2026/12/27/watch-20-years-of-gt3.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "DSC Awards 2026: GT Driver Of The Year",
         "source": "Dailysportscar",
@@ -9397,9 +9441,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-27T15:18:36Z",
-    "etag": "\"c43583750a44ecf2832075e371c578ca\"",
-    "last_modified": "Sun, 27 Dec 2026 10:30:46 GMT"
+    "last_ok": "2026-12-27T16:19:03Z",
+    "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
+    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -9416,7 +9460,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-27T15:18:36Z",
+    "last_ok": "2026-12-27T16:19:03Z",
     "etag": null,
     "last_modified": null
   }
