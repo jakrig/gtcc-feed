@@ -1,7 +1,43 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28T17:18:45Z",
+  "updated": "2026-12-28T18:21:11Z",
   "items": [
+    {
+      "title": "Ferrari legend makes conditional Christian Horner offer",
+      "source": "Motorsport Week",
+      "time": "2026-12-28T18:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/28/christian-horner-ferrari-f1-condition/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Ferrari CEO urging president against Christian Horner as new F1 team boss in favour of alternate plan",
+      "source": "GPFans",
+      "time": "2026-12-28T17:45:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094678/f1-ferrari-christian-horner-team-principal-benedetto-vigna-alternate-plan-jerome-dambrosio/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "JTR Confirms Three-Car Porsche Carrera Cup Lineup",
+      "source": "Sportscar365",
+      "time": "2026-12-28T17:27:46Z",
+      "url": "https://sportscar365.com/imsa/porsche-carrera-cup-na/jtr-confirms-three-car-porsche-carrera-cup-lineup/",
+      "series": [
+        "carrera-cup"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Ex-F1 Champion makes “scary” Max Verstappen prediction",
       "source": "Motorsport Week",
@@ -4391,6 +4427,24 @@
       "also": []
     },
     {
+      "title": "Ferrari urged to listen to Lewis Hamilton when choosing Fred Vasseur’s successor",
+      "source": "Crash.net",
+      "time": "2026-12-18T12:25:00Z",
+      "url": "https://www.crash.net/f1/news/1112435/1/ferrari-urged-listen-lewis-hamilton-when-choosing-fred-vasseurs-successor",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/18/lewis-hamilton-ferrari-f1-future/",
+          "time": "2026-12-18T17:19:07Z"
+        }
+      ]
+    },
+    {
       "title": "Honda Formula Dream Project: 2026 driver-by-driver review",
       "source": "Feeder Series",
       "time": "2026-12-18T12:13:00Z",
@@ -4509,6 +4563,18 @@
       "source": "GPFans",
       "time": "2026-12-18T09:54:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1094415/f1-ferrari-statement-matteo-togninalli-exit-confirmed/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Ferrari loses long-serving senior figure following Fred Vasseur's departure",
+      "source": "Crash.net",
+      "time": "2026-12-18T09:25:00Z",
+      "url": "https://www.crash.net/f1/news/1112432/1/ferrari-lose-long-serving-senior-figure-just-days-after-fred-vasseurs-departure",
       "series": [
         "f1"
       ],
@@ -5645,7 +5711,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/matteo-togninalli-departs-ferrari-following-fred-vasseurs-resignation/",
+          "time": "2026-12-18T13:17:11Z"
+        }
+      ]
     },
     {
       "title": "How Ferrari’s CEO aims to craft a winning culture in his F1 team’s post-Vasseur era",
@@ -6483,18 +6555,6 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lewis Hamilton issues statement on Fred Vasseur following Ferrari departure",
-      "source": "GPFans",
-      "time": "2026-12-15T17:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094289/lewis-hamilton-statement-fred-vasseur-ferrari-departure/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
       "also": [
         {
           "source": "Pit Debrief",
@@ -6510,26 +6570,6 @@
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1112428/1/ferrari-ceo-opens-circumstances-surrounding-fred-vasseurs-departure",
           "time": "2026-12-17T14:00:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112432/1/ferrari-lose-long-serving-senior-figure-just-days-after-fred-vasseurs-departure",
-          "time": "2026-12-18T09:25:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112435/1/ferrari-urged-listen-lewis-hamilton-when-choosing-fred-vasseurs-successor",
-          "time": "2026-12-18T12:25:00Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/matteo-togninalli-departs-ferrari-following-fred-vasseurs-resignation/",
-          "time": "2026-12-18T13:17:11Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/18/lewis-hamilton-ferrari-f1-future/",
-          "time": "2026-12-18T17:19:07Z"
         }
       ]
     },
@@ -6568,6 +6608,29 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Charles Leclerc releases statement after Fred Vasseur leaves Ferrari",
+      "source": "Crash.net",
+      "time": "2026-12-15T16:57:18Z",
+      "url": "https://www.crash.net/f1/news/1112407/1/charles-leclerc-releases-statement-after-fred-vasseur-leaves-ferrari",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094289/lewis-hamilton-statement-fred-vasseur-ferrari-departure/",
+          "time": "2026-12-15T17:45:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/16/charles-leclerc-fred-vasseur-statement/",
+          "time": "2026-12-16T11:00:00Z"
+        }
+      ]
     },
     {
       "title": "Gurney Among Latest Batch of Sebring “Class of 75” Inductees",
@@ -6956,7 +7019,23 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112397/1/ferrari-urged-involve-lewis-hamilton-fred-vasseur-successor-decision",
+          "time": "2026-12-15T11:55:58Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/fred-vasseur-ferrari-exit-hamilton-leclerc/",
+          "time": "2026-12-16T00:22:36Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112411/1/lewis-hamilton-and-charles-leclerc-chaos-led-fred-vasseurs-ferrari-exit-claims",
+          "time": "2026-12-16T11:30:00Z"
+        }
+      ]
     },
     {
       "title": "Boutsen VDS Exits GTWC Europe",
@@ -7182,6 +7261,11 @@
           "time": "2026-12-15T09:18:01Z"
         },
         {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112400/1/lewis-hamilton-breaks-silence-fred-vasseurs-ferrari-resignation",
+          "time": "2026-12-15T13:55:13Z"
+        },
+        {
           "source": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/12/17/fred-vasseur-ferrari-f1-statement/",
           "time": "2026-12-17T17:00:00Z"
@@ -7234,7 +7318,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/15/first-lewis-hamilton-reaction-after-fred-vasseur-ferrari-exit/",
+          "time": "2026-12-15T14:41:36Z"
+        }
+      ]
     },
     {
       "title": "How Alex Dunne turned a 61-point deficit into 2026 F2 Drivers’ Championship glory",
@@ -7401,66 +7491,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "The best-sounding cars of F1’s recent history",
-      "source": "Motorsport Week",
-      "time": "2026-12-14T18:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/14/best-sounding-f1-cars-in-recent-history/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lewis Hamilton and Charles Leclerc summoned to Maranello after Fred Vasseur Ferrari's exit",
-      "source": "GPFans",
-      "time": "2026-12-14T17:44:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094255/f1-lewis-hamilton-charles-leclerc-ferrari-maranello-fred-vasseur-statement-staff/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112397/1/ferrari-urged-involve-lewis-hamilton-fred-vasseur-successor-decision",
-          "time": "2026-12-15T11:55:58Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112400/1/lewis-hamilton-breaks-silence-fred-vasseurs-ferrari-resignation",
-          "time": "2026-12-15T13:55:13Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/15/first-lewis-hamilton-reaction-after-fred-vasseur-ferrari-exit/",
-          "time": "2026-12-15T14:41:36Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112407/1/charles-leclerc-releases-statement-after-fred-vasseur-leaves-ferrari",
-          "time": "2026-12-15T16:57:18Z"
-        },
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/fred-vasseur-ferrari-exit-hamilton-leclerc/",
-          "time": "2026-12-16T00:22:36Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/16/charles-leclerc-fred-vasseur-statement/",
-          "time": "2026-12-16T11:00:00Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112411/1/lewis-hamilton-and-charles-leclerc-chaos-led-fred-vasseurs-ferrari-exit-claims",
-          "time": "2026-12-16T11:30:00Z"
-        }
-      ]
     }
   ],
   "photos": {}
