@@ -807,7 +807,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"b39662d273d835cbfcdaffd9077af7f9\"",
     "last_modified": "Mon, 28 Dec 2026 09:00:27 GMT"
@@ -1128,7 +1128,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1147,7 +1147,7 @@
       "https://www.touringcartimes.com/2026/12/28/touringcartimes-top-30-drivers-of-2026-30-21/": "2026-12-28T09:34:32Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "046337ec7127b475",
     "etag": "\"3497383ee9a8cdc237c9d0c9e84199db\"",
     "last_modified": "Mon, 28 Dec 2026 09:36:48 GMT"
@@ -2418,14 +2418,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"5c85ef948bf76aca1b2729d1c4f42318\"",
     "last_modified": "Mon, 28 Dec 2026 10:30:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/24/2026-goodbyes-peugeots-9x8.html": "2026-12-24T12:20:23Z",
       "https://www.dailysportscar.com/2026/12/25/526519.html": "2026-12-25T11:39:25Z",
       "https://www.dailysportscar.com/2026/12/26/2026-goodbyes-andrew-howard.html": "2026-12-26T10:06:51Z",
       "https://www.dailysportscar.com/2026/12/26/dsc-awards-2026-gt-driver-of-the-year.html": "2026-12-26T09:51:09Z",
@@ -2435,10 +2434,22 @@
       "https://www.dailysportscar.com/2026/12/26/2026-goodbyes-lexus-rc-f-gt3.html": "2026-12-26T16:37:10Z",
       "https://www.dailysportscar.com/2026/12/27/dscs-2026-disappointment-of-the-year.html": "2026-12-27T15:29:43Z",
       "https://www.dailysportscar.com/2026/12/27/watch-20-years-of-gt3.html": "2026-12-26T23:46:49Z",
-      "https://www.dailysportscar.com/2026/12/24/fleming-wins-fia-action-of-the-year.html": "2026-12-24T15:45:44Z",
-      "https://www.dailysportscar.com/2026/12/27/2026-pictures-of-the-year-andrew-scott-2.html": "2026-12-27T15:00:28Z"
+      "https://www.dailysportscar.com/2026/12/27/2026-pictures-of-the-year-andrew-scott-2.html": "2026-12-27T15:00:28Z",
+      "https://www.dailysportscar.com/2026/12/28/dsc-2026-christmas-quiz-day-1-aco-racing.html": "2026-12-28T09:36:40Z",
+      "https://www.dailysportscar.com/2026/12/28/watch-2026-fia-wec-full-race-replays.html": "2026-12-28T09:35:47Z"
     },
     "items": [
+      {
+        "title": "WATCH: 2026 FIA WEC Full Race Replays",
+        "source": "Dailysportscar",
+        "time": "2026-12-28T09:35:47Z",
+        "url": "https://www.dailysportscar.com/2026/12/28/watch-2026-fia-wec-full-race-replays.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "WATCH: 20 Years Of GT3",
         "source": "Dailysportscar",
@@ -3120,26 +3131,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Eng Joins Aston Martin Racing",
-        "source": "Dailysportscar",
-        "time": "2026-12-14T09:28:43Z",
-        "url": "https://www.dailysportscar.com/2026/12/14/eng-joins-aston-martin-racing.html",
-        "series": [
-          "gtwc-europe",
-          "nls"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-28T09:23:02Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"61702ecc9b59b1e779627c2ecaab2faf\"",
-    "last_modified": "Mon, 28 Dec 2026 07:48:48 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-28T10:19:15Z"
+    "etag": "\"5f620067118647af8ad432c39bd9c062\"",
+    "last_modified": "Mon, 28 Dec 2026 10:49:10 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -3554,7 +3551,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"fc1d9cd90bf8399ad56ca1e538ff47e9-gzip\"",
     "last_modified": null
@@ -3573,10 +3570,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 11:19:40 GMT"
+    "last_modified": "Mon, 28 Dec 2026 12:22:47 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3592,10 +3589,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 11:19:19 GMT"
+    "last_modified": "Mon, 28 Dec 2026 12:25:08 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3644,7 +3641,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4681,7 +4678,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"debfa9ade8aba5e8863685e176f19849\"",
     "last_modified": "Mon, 28 Dec 2026 10:00:00 GMT"
@@ -4867,7 +4864,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Sun, 27 Dec 2026 19:08:08 GMT"
@@ -5031,12 +5028,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T09:23:02Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7372f69216ecd6cf5e961f894886f7b2\"",
-    "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT",
-    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-    "stale_since": "2026-12-28T10:19:15Z"
+    "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT"
   },
   "crash-btcc": {
     "first_seen": {
@@ -5093,7 +5088,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "etag": "W/\"1798456019-zstd\"",
     "last_modified": "Mon, 28 Dec 2026 11:06:59 GMT"
   },
@@ -5789,21 +5784,10 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ryanair brutally roasts Ferrari after Fred Vasseur’s resignation",
-        "source": "Crash.net",
-        "time": "2026-12-14T11:37:33Z",
-        "url": "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "etag": "W/\"1798455965-zstd\"",
     "last_modified": "Mon, 28 Dec 2026 11:06:05 GMT"
   },
@@ -6171,7 +6155,6 @@
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094640/f1-max-verstappen-george-russell-swipe-kimi-antonelli-title-fight/": "2026-12-27T17:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/": "2026-12-27T18:44:00Z",
       "https://www.gpfans.com/en/f1-news/1094643/f1-lewis-hamilton-v8-return-noise-engines-max-verstappen/": "2026-12-27T19:55:00Z",
       "https://www.gpfans.com/en/f1-news/1094638/f1-mercedes-fred-vesti-reserve-promotion-drive-dna-championship/": "2026-12-27T20:44:00Z",
@@ -6180,9 +6163,21 @@
       "https://www.gpfans.com/en/f1-news/1094646/f1-ferrari-fred-vasseur-weakness-2026-team-principal-exit/": "2026-12-28T07:15:00Z",
       "https://www.gpfans.com/en/f1-news/1094637/f1-max-verstappen-ferrari-chaotic-situation-2026-daytona/": "2026-12-28T07:56:00Z",
       "https://www.gpfans.com/en/f1-news/1094645/new-f1-movie-release-date-announced-president-stefano-domenicali/": "2026-12-28T08:43:00Z",
-      "https://www.gpfans.com/en/f1-news/1094641/f1-max-verstappen-red-bull-mercedes-susie-wolff-2012-dtm-pink/": "2026-12-28T09:58:00Z"
+      "https://www.gpfans.com/en/f1-news/1094641/f1-max-verstappen-red-bull-mercedes-susie-wolff-2012-dtm-pink/": "2026-12-28T09:58:00Z",
+      "https://www.gpfans.com/en/f1-news/1094665/f1-aston-martin-insider-adrian-newey-impact-first-season-disaster/": "2026-12-28T11:29:00Z"
     },
     "items": [
+      {
+        "title": "Aston Martin F1 insider hails incredible Adrian Newey impact",
+        "source": "GPFans",
+        "time": "2026-12-28T11:29:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094665/f1-aston-martin-insider-adrian-newey-impact-first-season-disaster/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Max Verstappen takes fresh jab at George Russell, new Lewis Hamilton boss search takes twist - F1 News Today",
         "source": "GPFans",
@@ -8019,23 +8014,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 TV shock as major broadcasters walk away from the sport",
-        "source": "GPFans",
-        "time": "2026-12-14T11:57:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094194/f1-tv-sky-sport-germany-rtl-broadcasters-bidding-exit/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-28T11:19:16Z",
-    "etag": "W/\"6b3245e3-1d79\"",
-    "last_modified": "Mon, 28 Dec 2026 11:20:03 GMT"
+    "last_ok": "2026-12-28T12:25:03Z",
+    "etag": "W/\"6b32551f-1d90\"",
+    "last_modified": "Mon, 28 Dec 2026 12:25:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -8086,7 +8070,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -8117,9 +8101,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 11:20:10 GMT"
+    "last_modified": "Mon, 28 Dec 2026 12:25:18 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -8192,9 +8176,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 11:20:10 GMT"
+    "last_modified": "Mon, 28 Dec 2026 12:25:18 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -8208,9 +8192,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 11:20:11 GMT"
+    "last_modified": "Mon, 28 Dec 2026 12:25:19 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -8227,9 +8211,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 11:20:11 GMT"
+    "last_modified": "Mon, 28 Dec 2026 12:25:19 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -8313,9 +8297,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 11:20:12 GMT"
+    "last_modified": "Mon, 28 Dec 2026 12:25:20 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -8496,7 +8480,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "etag": "W/\"b39662d273d835cbfcdaffd9077af7f9\"",
     "last_modified": "Mon, 28 Dec 2026 09:00:27 GMT"
   },
@@ -8734,13 +8718,12 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "etag": "W/\"b39662d273d835cbfcdaffd9077af7f9\"",
     "last_modified": "Mon, 28 Dec 2026 09:00:27 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/18/team-wrt-finalises-lmgt3-roster.html": "2026-12-18T09:21:57Z",
       "https://www.dailysportscar.com/2026/12/19/sportscar-stars-score-at-brdc-awards.html": "2026-12-19T12:23:31Z",
       "https://www.dailysportscar.com/2026/12/19/2026-dsc-awards-comeback-of-the-year.html": "2026-12-19T14:09:49Z",
       "https://www.dailysportscar.com/2026/12/21/au-explains-fia-wec-exit.html": "2026-12-21T11:38:41Z",
@@ -8751,9 +8734,21 @@
       "https://www.dailysportscar.com/2026/12/24/2026-goodbyes-peugeots-9x8.html": "2026-12-24T12:20:23Z",
       "https://www.dailysportscar.com/2026/12/26/dsc-awards-2026-gt-driver-of-the-year.html": "2026-12-26T09:51:09Z",
       "https://www.dailysportscar.com/2026/12/27/watch-20-years-of-gt3.html": "2026-12-26T23:46:49Z",
-      "https://www.dailysportscar.com/2026/12/24/fleming-wins-fia-action-of-the-year.html": "2026-12-24T15:45:44Z"
+      "https://www.dailysportscar.com/2026/12/24/fleming-wins-fia-action-of-the-year.html": "2026-12-24T15:45:44Z",
+      "https://www.dailysportscar.com/2026/12/28/watch-2026-fia-wec-full-race-replays.html": "2026-12-28T09:35:47Z"
     },
     "items": [
+      {
+        "title": "WATCH: 2026 FIA WEC Full Race Replays",
+        "source": "Dailysportscar",
+        "time": "2026-12-28T09:35:47Z",
+        "url": "https://www.dailysportscar.com/2026/12/28/watch-2026-fia-wec-full-race-replays.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "WATCH: 20 Years Of GT3",
         "source": "Dailysportscar",
@@ -8985,11 +8980,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-28T09:23:02Z",
-    "etag": "\"61702ecc9b59b1e779627c2ecaab2faf\"",
-    "last_modified": "Mon, 28 Dec 2026 07:48:48 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-28T10:19:15Z"
+    "last_ok": "2026-12-28T12:25:03Z",
+    "etag": "\"5f620067118647af8ad432c39bd9c062\"",
+    "last_modified": "Mon, 28 Dec 2026 10:49:10 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -9172,26 +9165,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Eng Joins Aston Martin Racing",
-        "source": "Dailysportscar",
-        "time": "2026-12-14T09:28:43Z",
-        "url": "https://www.dailysportscar.com/2026/12/14/eng-joins-aston-martin-racing.html",
-        "series": [
-          "gtwc-europe",
-          "nls"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-28T09:23:02Z",
-    "etag": "\"61702ecc9b59b1e779627c2ecaab2faf\"",
-    "last_modified": "Mon, 28 Dec 2026 07:48:48 GMT",
-    "last_error": "HTTPError: HTTP Error 401: Unauthorized",
-    "stale_since": "2026-12-28T10:19:15Z"
+    "last_ok": "2026-12-28T12:25:03Z",
+    "etag": "\"5f620067118647af8ad432c39bd9c062\"",
+    "last_modified": "Mon, 28 Dec 2026 10:49:10 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -9208,7 +9187,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-28T11:19:16Z",
+    "last_ok": "2026-12-28T12:25:03Z",
     "etag": null,
     "last_modified": null
   }

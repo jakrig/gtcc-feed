@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28T11:19:16Z",
+  "updated": "2026-12-28T12:25:03Z",
   "items": [
     {
       "title": "Oscar Piastri casts doubt over improving his form after winless 2026",
@@ -69,6 +69,18 @@
       "url": "https://www.gpfans.com/en/f1-news/1094641/f1-max-verstappen-red-bull-mercedes-susie-wolff-2012-dtm-pink/",
       "series": [
         "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "WATCH: 2026 FIA WEC Full Race Replays",
+      "source": "Dailysportscar",
+      "time": "2026-12-28T09:35:47Z",
+      "url": "https://www.dailysportscar.com/2026/12/28/watch-2026-fia-wec-full-race-replays.html",
+      "series": [
+        "wec"
       ],
       "circuit": null,
       "photo": null,
@@ -592,6 +604,11 @@
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1094639/f1-adrian-newey-aston-martin-2027-chassis-amr27-best-grid/",
           "time": "2026-12-27T18:44:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094665/f1-aston-martin-insider-adrian-newey-impact-first-season-disaster/",
+          "time": "2026-12-28T11:29:00Z"
         }
       ]
     },
@@ -5702,7 +5719,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094332/ferrari-f1-fred-vasseur-replacement-guenther-steiner-david-coulthard/",
+          "time": "2026-12-17T07:15:00Z"
+        }
+      ]
     },
     {
       "title": "Take the SRO America Fan Survey for a Chance to Win a VIP Experience",
@@ -6306,6 +6329,11 @@
       "photo": null,
       "also": [
         {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/brundle-identifies-ferraris-biggest-problem-amid-fred-vasseurs-f1-departure/",
+          "time": "2026-12-16T21:00:00Z"
+        },
+        {
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1112426/1/fred-vasseur-breaks-silence-following-ferrari-f1-departure",
           "time": "2026-12-17T12:30:00Z"
@@ -6683,6 +6711,11 @@
       "photo": null,
       "also": [
         {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/17/ferrari-braced-for-f1-exit/",
+          "time": "2026-12-17T18:30:00Z"
+        },
+        {
           "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
           "time": "2026-12-17T21:45:00Z"
@@ -6758,11 +6791,6 @@
           "source": "Crash.net",
           "url": "https://www.crash.net/f1/news/1112397/1/ferrari-urged-involve-lewis-hamilton-fred-vasseur-successor-decision",
           "time": "2026-12-15T11:55:58Z"
-        },
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112400/1/lewis-hamilton-breaks-silence-fred-vasseurs-ferrari-resignation",
-          "time": "2026-12-15T13:55:13Z"
         },
         {
           "source": "Crash.net",
@@ -6873,39 +6901,6 @@
       ]
     },
     {
-      "title": "Martin Brundle delivers verdict on Fred Vasseur’s shock Ferrari exit",
-      "source": "Crash.net",
-      "time": "2026-12-15T09:18:01Z",
-      "url": "https://www.crash.net/f1/news/1112390/1/martin-brundle-delivers-verdict-fred-vasseurs-shock-ferrari-exit",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/brundle-identifies-ferraris-biggest-problem-amid-fred-vasseurs-f1-departure/",
-          "time": "2026-12-16T21:00:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1094332/ferrari-f1-fred-vasseur-replacement-guenther-steiner-david-coulthard/",
-          "time": "2026-12-17T07:15:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/17/fred-vasseur-ferrari-f1-statement/",
-          "time": "2026-12-17T17:00:00Z"
-        },
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/17/ferrari-braced-for-f1-exit/",
-          "time": "2026-12-17T18:30:00Z"
-        }
-      ]
-    },
-    {
       "title": "Viessmann Acquires Minority Stake in United Autosports",
       "source": "Sportscar365",
       "time": "2026-12-15T09:00:22Z",
@@ -7010,6 +7005,34 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Ferrari name Fred Vasseur replacement after shock resignation",
+      "source": "GPFans",
+      "time": "2026-12-15T07:15:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094231/f1-ferrari-fred-vasseur-team-principal-replacement-benedetto-vigna/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112390/1/martin-brundle-delivers-verdict-fred-vasseurs-shock-ferrari-exit",
+          "time": "2026-12-15T09:18:01Z"
+        },
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112400/1/lewis-hamilton-breaks-silence-fred-vasseurs-ferrari-resignation",
+          "time": "2026-12-15T13:55:13Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/17/fred-vasseur-ferrari-f1-statement/",
+          "time": "2026-12-17T17:00:00Z"
+        }
+      ]
     },
     {
       "title": "GT4 Australia champion bolsters new Silver-Am pairing",
@@ -7385,6 +7408,11 @@
         },
         {
           "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094283/f1-legend-martin-brundle-questions-fred-vasseur-ferrari-resignation/",
+          "time": "2026-12-16T18:43:00Z"
+        },
+        {
+          "source": "GPFans",
           "url": "https://www.gpfans.com/en/f1-news/1094378/fred-vasseur-breaks-silence-ferrari-f1-exit/",
           "time": "2026-12-17T14:12:00Z"
         }
@@ -7524,89 +7552,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Doonan: IMSA Still “Closely Involved” in 2030 Regs Process",
-      "source": "Sportscar365",
-      "time": "2026-12-14T12:00:34Z",
-      "url": "https://sportscar365.com/imsa/iwsc/doonan-imsa-still-closely-involved-in-2030-regs-process/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Lance Stroll confirms stance on Esteban Ocon potentially joining Aston Martin",
-      "source": "Motorsport Week",
-      "time": "2026-12-14T12:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/14/lance-stroll-confirms-stance-on-esteban-ocon-potentially-joining-aston-martin/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Triarsi Commits to Endurance Cup; Factory Lineup in GTD Pro",
-      "source": "Sportscar365",
-      "time": "2026-12-14T11:59:42Z",
-      "url": "https://sportscar365.com/imsa/iwsc/triarsi-commits-to-full-endurance-cup-with-ferrari/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 TV shock as major broadcasters walk away from the sport",
-      "source": "GPFans",
-      "time": "2026-12-14T11:57:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094194/f1-tv-sky-sport-germany-rtl-broadcasters-bidding-exit/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Data: How often does Ferrari change team principals compared to its rivals? | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-12-14T11:50:46Z",
-      "url": "https://www.racefans.net/2026/12/14/data-how-often-does-ferrari-change-team-principals-compared-to-its-rivals/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Ryanair brutally roasts Ferrari after Fred Vasseur’s resignation",
-      "source": "Crash.net",
-      "time": "2026-12-14T11:37:33Z",
-      "url": "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1094231/f1-ferrari-fred-vasseur-team-principal-replacement-benedetto-vigna/",
-          "time": "2026-12-15T07:15:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1094283/f1-legend-martin-brundle-questions-fred-vasseur-ferrari-resignation/",
-          "time": "2026-12-16T18:43:00Z"
-        }
-      ]
     }
   ],
   "photos": {}
