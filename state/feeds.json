@@ -807,7 +807,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"b39662d273d835cbfcdaffd9077af7f9\"",
     "last_modified": "Mon, 28 Dec 2026 09:00:27 GMT"
@@ -1128,7 +1128,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1147,14 +1147,13 @@
       "https://www.touringcartimes.com/2026/12/28/touringcartimes-top-30-drivers-of-2026-30-21/": "2026-12-28T09:34:32Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "rules": "046337ec7127b475",
     "etag": "\"3497383ee9a8cdc237c9d0c9e84199db\"",
     "last_modified": "Mon, 28 Dec 2026 09:36:48 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/26/motorsport-weeks-indycar-2026-quiz/": "2026-12-26T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/26/oscar-piastri-mclaren-reality-check/": "2026-12-26T18:00:00Z",
       "https://www.motorsportweek.com/2026/12/26/how-mercedes-beat-the-december-blues-by-signing-michael-schumacher/": "2026-12-26T17:30:00Z",
       "https://www.motorsportweek.com/2026/12/26/freddie-hunt-le-mans/": "2026-12-26T19:00:00Z",
@@ -1163,9 +1162,21 @@
       "https://www.motorsportweek.com/2026/12/27/toto-wolff-raises-concerns-over-worrying-mercedes-trait-that-could-hinder-2027-challenge/": "2026-12-27T11:30:00Z",
       "https://www.motorsportweek.com/2026/12/27/christian-horner-daniel-ricciardo-red-bull-f1-exit/": "2026-12-27T13:00:00Z",
       "https://www.motorsportweek.com/2026/12/27/motorsport-weeks-sportscar-driver-and-moment-of-2026/": "2026-12-27T14:00:00Z",
-      "https://www.motorsportweek.com/2026/12/27/red-bull-confirms-serious-problem-ahead-of-2027/": "2026-12-27T15:30:00Z"
+      "https://www.motorsportweek.com/2026/12/27/red-bull-confirms-serious-problem-ahead-of-2027/": "2026-12-27T15:30:00Z",
+      "https://www.motorsportweek.com/2026/12/28/oscar-piastri-casts-doubt-over-improving-his-form-after-winless-2026/": "2026-12-28T10:30:00Z"
     },
     "items": [
+      {
+        "title": "Oscar Piastri casts doubt over improving his form after winless 2026",
+        "source": "Motorsport Week",
+        "time": "2026-12-28T10:30:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/28/oscar-piastri-casts-doubt-over-improving-his-form-after-winless-2026/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Red Bull confirms ‘serious’ problem ahead of 2027",
         "source": "Motorsport Week",
@@ -2405,122 +2416,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Fernando Alonso reveals Adrian Newey car performance sixth sense",
-        "source": "Motorsport Week",
-        "time": "2026-12-14T10:30:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/14/fernando-alonso-reveals-adrian-newey-car-performance-sixth-sense/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "BREAKING: Fred Vasseur quits as Ferrari Team Principal",
-        "source": "Motorsport Week",
-        "time": "2026-12-14T09:19:13Z",
-        "url": "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Charles Leclerc raises concerns over expanding F1 calendar",
-        "source": "Motorsport Week",
-        "time": "2026-12-14T09:08:35Z",
-        "url": "https://www.motorsportweek.com/2026/12/14/charles-leclerc-raises-concerns-over-expanding-f1-calendar/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "BREAKING: Aston Martin ends relationship with controversial sponsor after alleged staff walk-out",
-        "source": "Motorsport Week",
-        "time": "2026-12-13T19:03:32Z",
-        "url": "https://www.motorsportweek.com/2026/12/13/aston-martin-ends-relationship-with-controversial-sponsor/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "James Coker – the accidental star of motorsport",
-        "source": "Motorsport Week",
-        "time": "2026-12-13T19:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/13/james-coker-interview/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Lando Norris excited for better racing with future F1 regulations",
-        "source": "Motorsport Week",
-        "time": "2026-12-13T18:30:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/13/lando-norris-f1-regulations/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Did you ever hear the tragedy of George Russell in F1 2026?",
-        "source": "Motorsport Week",
-        "time": "2026-12-13T18:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/13/did-you-ever-hear-the-tragedy-of-george-russell-in-f1-2026/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Oscar Piastri handed crucial F1 career advice: ‘Start to look around’",
-        "source": "Motorsport Week",
-        "time": "2026-12-13T17:32:06Z",
-        "url": "https://www.motorsportweek.com/2026/12/13/oscar-piastri-handed-crucial-f1-career-advice-start-to-look-around/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Max Verstappen gets beaten in ‘greatest driver’ debate",
-        "source": "Motorsport Week",
-        "time": "2026-12-13T17:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/13/max-verstappen-beaten-in-greatest-driver-debate/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Carlos Sainz defends James Vowles despite torrid 2026 F1 season for Williams",
-        "source": "Motorsport Week",
-        "time": "2026-12-13T16:32:32Z",
-        "url": "https://www.motorsportweek.com/2026/12/13/carlos-sainz-james-vowles-williams/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"31431c9513dd117d9ad8b71bab3794de\"",
-    "last_modified": "Sun, 27 Dec 2026 15:30:00 GMT"
+    "etag": "\"5c85ef948bf76aca1b2729d1c4f42318\"",
+    "last_modified": "Mon, 28 Dec 2026 10:30:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -3653,7 +3554,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"fc1d9cd90bf8399ad56ca1e538ff47e9-gzip\"",
     "last_modified": null
@@ -3672,10 +3573,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 10:19:46 GMT"
+    "last_modified": "Mon, 28 Dec 2026 11:19:40 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3691,10 +3592,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 10:19:18 GMT"
+    "last_modified": "Mon, 28 Dec 2026 11:19:19 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3743,7 +3644,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4780,7 +4681,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"debfa9ade8aba5e8863685e176f19849\"",
     "last_modified": "Mon, 28 Dec 2026 10:00:00 GMT"
@@ -4966,10 +4867,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 19:08:03 GMT"
+    "last_modified": "Sun, 27 Dec 2026 19:08:08 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -5192,9 +5093,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-28T10:19:15Z",
-    "etag": "W/\"1798452155-zstd\"",
-    "last_modified": "Mon, 28 Dec 2026 10:02:35 GMT"
+    "last_ok": "2026-12-28T11:19:16Z",
+    "etag": "W/\"1798456019-zstd\"",
+    "last_modified": "Mon, 28 Dec 2026 11:06:59 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -5899,34 +5800,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Who will be the next Ferrari F1 team principal? Five options to replace Fred Vasseur",
-        "source": "Crash.net",
-        "time": "2026-12-14T10:52:41Z",
-        "url": "https://www.crash.net/f1/feature/1112377/1/who-will-be-the-next-Ferrari-F1-team-principal-five-options-to-replace-Fred-Vasseur",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Who will be the next Ferrari F1 team principal? Four options to replace Fred Vasseur",
-        "source": "Crash.net",
-        "time": "2026-12-14T10:52:41Z",
-        "url": "https://www.crash.net/f1/feature/1112377/1/who-will-be-next-ferrari-f1-team-principal-four-options-replace-fred-vasseur",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-28T10:19:15Z",
-    "etag": "W/\"1798452122-zstd\"",
-    "last_modified": "Mon, 28 Dec 2026 10:02:02 GMT"
+    "last_ok": "2026-12-28T11:19:16Z",
+    "etag": "W/\"1798455965-zstd\"",
+    "last_modified": "Mon, 28 Dec 2026 11:06:05 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -6287,7 +6166,7 @@
     "last_ok": "2026-12-28T09:23:02Z",
     "etag": null,
     "last_modified": null,
-    "last_error": "ParseError: mismatched tag: line 93, column 2",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
     "stale_since": "2026-12-28T10:19:15Z"
   },
   "gpfans": {
@@ -8151,23 +8030,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "FIA president makes major F1 announcement as Chinese team talks emerge",
-        "source": "GPFans",
-        "time": "2026-12-14T10:27:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094192/f1-fia-president-chinese-team-12th-claim-byd-growth/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-28T10:19:15Z",
-    "etag": "W/\"6b3237d3-1d79\"",
-    "last_modified": "Mon, 28 Dec 2026 10:20:03 GMT"
+    "last_ok": "2026-12-28T11:19:16Z",
+    "etag": "W/\"6b3245e3-1d79\"",
+    "last_modified": "Mon, 28 Dec 2026 11:20:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -8218,7 +8086,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -8249,9 +8117,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 10:20:09 GMT"
+    "last_modified": "Mon, 28 Dec 2026 11:20:10 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -8324,9 +8192,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 10:20:09 GMT"
+    "last_modified": "Mon, 28 Dec 2026 11:20:10 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -8340,9 +8208,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 10:20:09 GMT"
+    "last_modified": "Mon, 28 Dec 2026 11:20:11 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -8359,9 +8227,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 10:20:10 GMT"
+    "last_modified": "Mon, 28 Dec 2026 11:20:11 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -8445,9 +8313,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 10:20:10 GMT"
+    "last_modified": "Mon, 28 Dec 2026 11:20:12 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -8628,7 +8496,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "etag": "W/\"b39662d273d835cbfcdaffd9077af7f9\"",
     "last_modified": "Mon, 28 Dec 2026 09:00:27 GMT"
   },
@@ -8866,7 +8734,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "etag": "W/\"b39662d273d835cbfcdaffd9077af7f9\"",
     "last_modified": "Mon, 28 Dec 2026 09:00:27 GMT"
   },
@@ -9340,7 +9208,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-28T10:19:15Z",
+    "last_ok": "2026-12-28T11:19:16Z",
     "etag": null,
     "last_modified": null
   }
