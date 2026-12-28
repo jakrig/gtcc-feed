@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/videos/watch-the-season-recap-of-carrera-cup-north-america/": "2026-12-23T05:01:10Z",
       "https://sportscar365.com/sro/igtc/team-nz-confirms-bathurst-12h-drivers/": "2026-12-23T08:14:21Z",
       "https://sportscar365.com/lemans/wec/asp-targets-prototype-future-in-lmp2-hypercar/": "2026-12-23T09:00:16Z",
       "https://sportscar365.com/review/sportscar365s-story-of-the-year-6/": "2026-12-23T13:40:53Z",
@@ -10,9 +9,23 @@
       "https://sportscar365.com/imsa/iwsc/thomas-didnt-think-hed-be-back-in-imsa-again/": "2026-12-24T13:40:43Z",
       "https://sportscar365.com/imsa/iwsc/doonan-imsa-embracing-rocket-booster-verstappen-for-rolex-24/": "2026-12-24T13:30:51Z",
       "https://sportscar365.com/review/sportscar365s-race-of-the-year-6/": "2026-12-25T13:00:40Z",
-      "https://sportscar365.com/videos/imsa-endurance-hour-podcast-ep-47-zilisch-taylor-hyett/": "2026-12-26T05:01:52Z"
+      "https://sportscar365.com/videos/imsa-endurance-hour-podcast-ep-47-zilisch-taylor-hyett/": "2026-12-26T05:01:52Z",
+      "https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story/": "2026-12-28T05:01:26Z"
     },
     "items": [
+      {
+        "title": "Watch ‘ICONS: The Johor Racing Story’",
+        "source": "Sportscar365",
+        "time": "2026-12-28T05:01:26Z",
+        "url": "https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story/",
+        "series": [
+          "wec",
+          "gtwc-europe",
+          "igtc"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "IMSA Endurance Hour Podcast: Ep. 47: Zilisch, Taylor, Hyett",
         "source": "Sportscar365",
@@ -793,50 +806,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Watch Sights & Sounds from IMSA-Sanctioned Daytona Test",
-        "source": "Sportscar365",
-        "time": "2026-12-14T05:01:24Z",
-        "url": "https://sportscar365.com/videos/watch-the-sights-sounds-from-imsa-sanctioned-daytona-test/",
-        "series": [
-          "imsa"
-        ],
-        "circuit": "daytona",
-        "photo": null
-      },
-      {
-        "title": "Champions Crowned at SRO Awards in New York City",
-        "source": "Sportscar365",
-        "time": "2026-12-13T17:21:37Z",
-        "url": "https://sportscar365.com/sro/world-challenge-europe/champions-crowned-at-sro-awards-in-new-york-city/",
-        "series": [
-          "gtwc-europe",
-          "gtwc-america",
-          "gtwc-asia",
-          "gtwc-australia",
-          "igtc",
-          "gt4"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "WEC Champions Crowned at FIA Awards in Shanghai",
-        "source": "Sportscar365",
-        "time": "2026-12-12T17:23:59Z",
-        "url": "https://sportscar365.com/lemans/wec/wec-champions-crowned-at-fia-awards-in-shanghai/",
-        "series": [
-          "wec"
-        ],
-        "circuit": "shanghai",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
-    "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
+    "etag": "W/\"662be99fba2c90cb19710c976dfb9aa8\"",
+    "last_modified": "Mon, 28 Dec 2026 05:01:26 GMT"
   },
   "racer": {
     "first_seen": {
@@ -1176,7 +1151,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1195,7 +1170,7 @@
       "https://www.touringcartimes.com/2026/12/21/teamwork-motorsport-to-join-tcr-europe-with-new-lynk-co-in-2027/": "2026-12-21T16:49:31Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "046337ec7127b475",
     "etag": "\"df8cf00001e578f29e8b821ed84bd74b\"",
     "last_modified": "Mon, 21 Dec 2026 16:49:31 GMT"
@@ -2565,7 +2540,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"31431c9513dd117d9ad8b71bab3794de\"",
     "last_modified": "Sun, 27 Dec 2026 15:30:00 GMT"
@@ -3284,11 +3259,12 @@
     "last_ok": "2026-12-28T04:22:56Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
-    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
+    "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT",
+    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "stale_since": "2026-12-28T05:21:04Z"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/summer-grill-2026-nascar-news-shane-van-gisbergen-interview-season-review-trackhouse-racing-future-contract/": "2026-12-25T18:55:07Z",
       "https://speedcafe.com/nascar-news-2026-cup-series-shane-van-gisbergen-advice-supercars-drivers-broc-feeney-matt-payne/": "2026-12-26T03:00:32Z",
       "https://speedcafe.com/sprintcar-news-james-mcfadden-wins-boxing-day-thriller-perth-motorplex-results-buddy-kofoid-usa-vs-wa-speedweek/": "2026-12-26T14:28:54Z",
       "https://speedcafe.com/supercars-news-broadcast-changes-tv-commentary-neil-crompton-graphics-challenges-bathurst-1000-call-reaction/": "2026-12-26T19:02:41Z",
@@ -3297,7 +3273,8 @@
       "https://speedcafe.com/motorsport-news-2026-speedcafe-driver-of-the-year-50-41/": "2026-12-27T05:00:04Z",
       "https://speedcafe.com/supercars-news-rick-kelly-interview-ktm-summer-grill-retirement-explanation-comeback-reaction/": "2026-12-27T19:02:42Z",
       "https://speedcafe.com/motogp-news-2026-diogo-moreira-drink-driving-incident-car-crash-comments-details-statement-honda-reaction/": "2026-12-27T20:51:11Z",
-      "https://speedcafe.com/supercars-news-whats-new-for-tv-broadcast-in-2027-changes-reaction-commentary-graphics-explained/": "2026-12-28T01:39:54Z"
+      "https://speedcafe.com/supercars-news-whats-new-for-tv-broadcast-in-2027-changes-reaction-commentary-graphics-explained/": "2026-12-28T01:39:54Z",
+      "https://speedcafe.com/motorsport-news-2026-speedcafe-driver-of-the-year-40-31/": "2026-12-28T05:00:08Z"
     },
     "items": [
       {
@@ -3721,9 +3698,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"db227b8c99b16f2e2053cc55ec96d25c-gzip\"",
+    "etag": "W/\"a69b431a1dfe88ab4cef96910ce8cea1-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -3740,10 +3717,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 04:22:27 GMT"
+    "last_modified": "Mon, 28 Dec 2026 05:21:10 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3759,10 +3736,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 04:23:00 GMT"
+    "last_modified": "Mon, 28 Dec 2026 05:21:07 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3790,7 +3767,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -3809,7 +3786,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4869,7 +4846,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"5a2f37e1806c4a872bfe9d34f99cba1e\"",
     "last_modified": "Sun, 27 Dec 2026 19:45:19 GMT"
@@ -5068,10 +5045,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 19:07:40 GMT"
+    "last_modified": "Sun, 27 Dec 2026 19:08:08 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -5232,7 +5209,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7372f69216ecd6cf5e961f894886f7b2\"",
     "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT"
@@ -5292,7 +5269,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": "W/\"1798391151-zstd\"",
     "last_modified": "Sun, 27 Dec 2026 17:05:51 GMT"
   },
@@ -6013,7 +5990,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": "W/\"1798390977-zstd\"",
     "last_modified": "Sun, 27 Dec 2026 17:02:57 GMT"
   },
@@ -6373,7 +6350,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": "W/\"8f1c4caf42040036a35a253a6743fa21\"",
     "last_modified": "Sun, 27 Dec 2026 07:15:26 GMT"
   },
@@ -8241,9 +8218,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-28T04:22:56Z",
-    "etag": "W/\"6b31e427-1d89\"",
-    "last_modified": "Mon, 28 Dec 2026 04:23:03 GMT"
+    "last_ok": "2026-12-28T05:21:04Z",
+    "etag": "W/\"6b31f1bf-1d89\"",
+    "last_modified": "Mon, 28 Dec 2026 05:21:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -8294,7 +8271,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -8325,9 +8302,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 04:23:09 GMT"
+    "last_modified": "Mon, 28 Dec 2026 05:21:18 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -8400,9 +8377,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 04:23:10 GMT"
+    "last_modified": "Mon, 28 Dec 2026 05:21:19 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -8416,9 +8393,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 04:23:10 GMT"
+    "last_modified": "Mon, 28 Dec 2026 05:21:19 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -8435,9 +8412,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 04:23:11 GMT"
+    "last_modified": "Mon, 28 Dec 2026 05:21:20 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -8521,13 +8498,12 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 04:23:11 GMT"
+    "last_modified": "Mon, 28 Dec 2026 05:21:20 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
-      "https://sportscar365.com/lemans/wec/quinn-absolutely-gutted-by-peugeot-exit-turning-page-in-imsa/": "2026-12-16T13:00:05Z",
       "https://sportscar365.com/lemans/wec/gilbert-rueda-complete-wrts-lmgt3-driver-lineup/": "2026-12-18T08:51:07Z",
       "https://sportscar365.com/lemans/wec/new-genesis-film-reveals-pre-le-mans-test-as-awful-moment/": "2026-12-18T11:01:36Z",
       "https://sportscar365.com/lemans/wec/watch-hyperspeed-500-days-to-survive-24-hours/": "2026-12-18T11:00:15Z",
@@ -8536,9 +8512,23 @@
       "https://sportscar365.com/lemans/wec/au-out-of-wec-after-losing-garage-59-seat/": "2026-12-21T16:22:56Z",
       "https://sportscar365.com/lemans/wec/aitken-dual-season-program-paid-off-for-cadillac/": "2026-12-22T13:25:36Z",
       "https://sportscar365.com/lemans/wec/asp-targets-prototype-future-in-lmp2-hypercar/": "2026-12-23T09:00:16Z",
-      "https://sportscar365.com/lemans/wec/watch-build-to-win-s1-e8-year-one-with-genesis/": "2026-12-24T05:01:33Z"
+      "https://sportscar365.com/lemans/wec/watch-build-to-win-s1-e8-year-one-with-genesis/": "2026-12-24T05:01:33Z",
+      "https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story/": "2026-12-28T05:01:26Z"
     },
     "items": [
+      {
+        "title": "Watch ‘ICONS: The Johor Racing Story’",
+        "source": "Sportscar365",
+        "time": "2026-12-28T05:01:26Z",
+        "url": "https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story/",
+        "series": [
+          "wec",
+          "gtwc-europe",
+          "igtc"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Watch ‘Build to Win’ S1 E8: Year One With Genesis",
         "source": "Sportscar365",
@@ -8677,27 +8667,15 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "WEC Champions Crowned at FIA Awards in Shanghai",
-        "source": "Sportscar365",
-        "time": "2026-12-12T17:23:59Z",
-        "url": "https://sportscar365.com/lemans/wec/wec-champions-crowned-at-fia-awards-in-shanghai/",
-        "series": [
-          "wec"
-        ],
-        "circuit": "shanghai",
-        "photo": null
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-28T04:22:56Z",
-    "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
-    "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
+    "last_ok": "2026-12-28T05:21:04Z",
+    "etag": "W/\"662be99fba2c90cb19710c976dfb9aa8\"",
+    "last_modified": "Mon, 28 Dec 2026 05:01:26 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
-      "https://sportscar365.com/sro/igtc/optimum-expands-to-second-mclaren-for-bathurst-12h-return/": "2026-12-17T08:24:15Z",
       "https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst/": "2026-12-17T18:59:02Z",
       "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/": "2026-12-18T14:18:27Z",
       "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z",
@@ -8706,9 +8684,23 @@
       "https://sportscar365.com/sro/igtc/paradine-competition-to-make-bathurst-12h-debut/": "2026-12-21T09:00:02Z",
       "https://sportscar365.com/sro/igtc/ao-to-partner-with-absolute-craft-bamboo-for-two-car-bathurst-entry/": "2026-12-21T15:05:41Z",
       "https://sportscar365.com/sro/igtc/record-breaking-40-car-gt3-entry-confirmed-for-bathurst/": "2026-12-21T19:00:09Z",
-      "https://sportscar365.com/sro/igtc/team-nz-confirms-bathurst-12h-drivers/": "2026-12-23T08:14:21Z"
+      "https://sportscar365.com/sro/igtc/team-nz-confirms-bathurst-12h-drivers/": "2026-12-23T08:14:21Z",
+      "https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story/": "2026-12-28T05:01:26Z"
     },
     "items": [
+      {
+        "title": "Watch ‘ICONS: The Johor Racing Story’",
+        "source": "Sportscar365",
+        "time": "2026-12-28T05:01:26Z",
+        "url": "https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story/",
+        "series": [
+          "wec",
+          "gtwc-europe",
+          "igtc"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Team NZ Confirms Bathurst 12H Driver Lineup",
         "source": "Sportscar365",
@@ -8925,28 +8917,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Champions Crowned at SRO Awards in New York City",
-        "source": "Sportscar365",
-        "time": "2026-12-13T17:21:37Z",
-        "url": "https://sportscar365.com/sro/world-challenge-europe/champions-crowned-at-sro-awards-in-new-york-city/",
-        "series": [
-          "gtwc-europe",
-          "gtwc-america",
-          "gtwc-asia",
-          "gtwc-australia",
-          "igtc",
-          "gt4"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-28T04:22:56Z",
-    "etag": "W/\"25457f4518fd9b0b3b8fe6f297f613d9\"",
-    "last_modified": "Sat, 26 Dec 2026 13:54:49 GMT"
+    "last_ok": "2026-12-28T05:21:04Z",
+    "etag": "W/\"662be99fba2c90cb19710c976dfb9aa8\"",
+    "last_modified": "Mon, 28 Dec 2026 05:01:26 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -9195,7 +9171,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
     "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
   },
@@ -9395,7 +9371,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": "\"226176c72af1f4a21a7050f93687b11f\"",
     "last_modified": "Sun, 27 Dec 2026 16:00:40 GMT"
   },
@@ -9414,7 +9390,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-28T04:22:56Z",
+    "last_ok": "2026-12-28T05:21:04Z",
     "etag": null,
     "last_modified": null
   }
