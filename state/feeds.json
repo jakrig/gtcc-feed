@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/imsa/iwsc/thomas-didnt-think-hed-be-back-in-imsa-again/": "2026-12-24T13:40:43Z",
       "https://sportscar365.com/review/sportscar365s-race-of-the-year-6/": "2026-12-25T13:00:40Z",
       "https://sportscar365.com/videos/imsa-endurance-hour-podcast-ep-47-zilisch-taylor-hyett/": "2026-12-26T05:01:52Z",
       "https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story/": "2026-12-28T05:01:26Z",
@@ -10,9 +9,21 @@
       "https://sportscar365.com/industry/truspeed-launches-motorsport-mechanic-training-program/": "2026-12-28T13:00:33Z",
       "https://sportscar365.com/lemans/elms/rockenfeller-elms-program-elevated-ford-hypercar-effort-to-new-level/": "2026-12-28T15:00:32Z",
       "https://sportscar365.com/imsa/porsche-carrera-cup-na/jtr-confirms-three-car-porsche-carrera-cup-lineup/": "2026-12-28T17:27:46Z",
-      "https://sportscar365.com/imsa/impc/mmr-signs-macfarlane-to-multi-year-deal/": "2026-12-28T20:17:19Z"
+      "https://sportscar365.com/imsa/impc/mmr-signs-macfarlane-to-multi-year-deal/": "2026-12-28T20:17:19Z",
+      "https://sportscar365.com/lemans/wec/watch-the-measure-what-it-takes-to-compete-at-le-mans/": "2026-12-29T05:01:11Z"
     },
     "items": [
+      {
+        "title": "Watch ‘The Measure, What it Takes to Compete at Le Mans’",
+        "source": "Sportscar365",
+        "time": "2026-12-29T05:01:11Z",
+        "url": "https://sportscar365.com/lemans/wec/watch-the-measure-what-it-takes-to-compete-at-le-mans/",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "McCumbee McAleer Signs MacFarlane to Multi-Year Deal",
         "source": "Sportscar365",
@@ -741,10 +752,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"85a3a9c5035e92f8ea65d7f13a25988d\"",
-    "last_modified": "Mon, 28 Dec 2026 23:17:40 GMT"
+    "etag": "W/\"ddaa4091845b149b891e08b3f385f1e5\"",
+    "last_modified": "Tue, 29 Dec 2026 05:01:11 GMT"
   },
   "racer": {
     "first_seen": {
@@ -1084,7 +1095,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1103,7 +1114,7 @@
       "https://www.touringcartimes.com/2026/12/28/touringcartimes-top-30-drivers-of-2026-30-21/": "2026-12-28T09:34:32Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "046337ec7127b475",
     "etag": "\"3497383ee9a8cdc237c9d0c9e84199db\"",
     "last_modified": "Mon, 28 Dec 2026 09:36:48 GMT"
@@ -2374,7 +2385,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"79449df8c404756e784cbeeee01b5e47\"",
     "last_modified": "Mon, 28 Dec 2026 19:00:00 GMT"
@@ -3087,14 +3098,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"8718f86e4a6af69952a987c65c9125d3\"",
     "last_modified": "Mon, 28 Dec 2026 16:07:46 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/supercars-news-2027-thomas-randle-tickford-racing-new-ford-mustang-castrol-matt-roberts/": "2026-12-27T01:30:06Z",
       "https://speedcafe.com/motorsport-news-2026-speedcafe-driver-of-the-year-50-41/": "2026-12-27T05:00:04Z",
       "https://speedcafe.com/supercars-news-rick-kelly-interview-ktm-summer-grill-retirement-explanation-comeback-reaction/": "2026-12-27T19:02:42Z",
       "https://speedcafe.com/motogp-news-2026-diogo-moreira-drink-driving-incident-car-crash-comments-details-statement-honda-reaction/": "2026-12-27T20:51:11Z",
@@ -3103,7 +3113,8 @@
       "https://speedcafe.com/speedway-news-michelin-poll-high-limit-international-preview-2026-perth-motorplex/": "2026-12-28T07:57:05Z",
       "https://speedcafe.com/speedway-news-high-limit-international-night-one-results-report-james-mcfadden-wins-dayne-kingshott-perth-motorplex/": "2026-12-28T14:52:05Z",
       "https://speedcafe.com/supercars-news-ktm-summer-grill-harri-jones-interview-team-18-david-reynolds-replacement-reaction/": "2026-12-28T19:02:41Z",
-      "https://speedcafe.com/supercars-news-scott-mclaughlin-reaction-newcastle-500-2017-pit-lane-speeding-simona-de-silvestro-crash-craig-lowndes/": "2026-12-29T02:07:15Z"
+      "https://speedcafe.com/supercars-news-scott-mclaughlin-reaction-newcastle-500-2017-pit-lane-speeding-simona-de-silvestro-crash-craig-lowndes/": "2026-12-29T02:07:15Z",
+      "https://speedcafe.com/speedcafe-driver-of-the-year-30-21/": "2026-12-29T05:00:29Z"
     },
     "items": [
       {
@@ -3461,9 +3472,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"2a99257e831042b3807ada3606aa4c8a-gzip\"",
+    "etag": "W/\"5d1edbb2a44d3d35a772be3cdf4d3871-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -3480,10 +3491,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 04:28:15 GMT"
+    "last_modified": "Tue, 29 Dec 2026 05:25:32 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3499,10 +3510,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 04:30:08 GMT"
+    "last_modified": "Tue, 29 Dec 2026 05:27:47 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3530,7 +3541,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -3549,7 +3560,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4551,7 +4562,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"102aef6fe7ae3a55749a4db17072a65a\"",
     "last_modified": "Mon, 28 Dec 2026 20:52:27 GMT"
@@ -4748,7 +4759,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Mon, 28 Dec 2026 15:31:37 GMT"
@@ -4912,7 +4923,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"7372f69216ecd6cf5e961f894886f7b2\"",
     "last_modified": "Thu, 24 Dec 2026 13:26:55 GMT"
@@ -4972,7 +4983,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": "W/\"1798517599-zstd\"",
     "last_modified": "Tue, 29 Dec 2026 04:13:19 GMT"
   },
@@ -5638,7 +5649,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": "W/\"1798495563-zstd\"",
     "last_modified": "Mon, 28 Dec 2026 22:06:03 GMT"
   },
@@ -5976,7 +5987,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": "W/\"0cd6c88e465d2437fda106f991e20c9e\"",
     "last_modified": "Mon, 28 Dec 2026 07:15:25 GMT"
   },
@@ -7833,9 +7844,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-29T04:30:05Z",
-    "etag": "W/\"6b33374a-1f50\"",
-    "last_modified": "Tue, 29 Dec 2026 04:30:02 GMT"
+    "last_ok": "2026-12-29T05:27:43Z",
+    "etag": "W/\"6b3344a7-1f50\"",
+    "last_modified": "Tue, 29 Dec 2026 05:27:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -7886,7 +7897,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -7917,9 +7928,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 04:30:16 GMT"
+    "last_modified": "Tue, 29 Dec 2026 05:27:55 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -8003,9 +8014,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 04:30:17 GMT"
+    "last_modified": "Tue, 29 Dec 2026 05:27:56 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -8019,9 +8030,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 04:30:17 GMT"
+    "last_modified": "Tue, 29 Dec 2026 05:27:56 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -8038,9 +8049,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 04:30:17 GMT"
+    "last_modified": "Tue, 29 Dec 2026 05:27:56 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -8124,14 +8135,13 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 04:30:18 GMT"
+    "last_modified": "Tue, 29 Dec 2026 05:27:57 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
       "https://sportscar365.com/lemans/wec/new-genesis-film-reveals-pre-le-mans-test-as-awful-moment/": "2026-12-18T11:01:36Z",
-      "https://sportscar365.com/lemans/wec/watch-hyperspeed-500-days-to-survive-24-hours/": "2026-12-18T11:00:15Z",
       "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z",
       "https://sportscar365.com/lemans/wec/watch-the-entire-season-of-ferraris-the-red-line-documentary/": "2026-12-21T05:01:08Z",
       "https://sportscar365.com/lemans/wec/au-out-of-wec-after-losing-garage-59-seat/": "2026-12-21T16:22:56Z",
@@ -8139,9 +8149,21 @@
       "https://sportscar365.com/lemans/wec/asp-targets-prototype-future-in-lmp2-hypercar/": "2026-12-23T09:00:16Z",
       "https://sportscar365.com/lemans/wec/watch-build-to-win-s1-e8-year-one-with-genesis/": "2026-12-24T05:01:33Z",
       "https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story/": "2026-12-28T05:01:26Z",
-      "https://sportscar365.com/lemans/wec/pier-guidi-aero-biggest-difference-with-ferrari-499-p2/": "2026-12-28T09:00:27Z"
+      "https://sportscar365.com/lemans/wec/pier-guidi-aero-biggest-difference-with-ferrari-499-p2/": "2026-12-28T09:00:27Z",
+      "https://sportscar365.com/lemans/wec/watch-the-measure-what-it-takes-to-compete-at-le-mans/": "2026-12-29T05:01:11Z"
     },
     "items": [
+      {
+        "title": "Watch ‘The Measure, What it Takes to Compete at Le Mans’",
+        "source": "Sportscar365",
+        "time": "2026-12-29T05:01:11Z",
+        "url": "https://sportscar365.com/lemans/wec/watch-the-measure-what-it-takes-to-compete-at-le-mans/",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Pier Guidi: Aero “Biggest Difference” With Ferrari 499 P2",
         "source": "Sportscar365",
@@ -8307,9 +8329,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-29T04:30:05Z",
-    "etag": "W/\"85a3a9c5035e92f8ea65d7f13a25988d\"",
-    "last_modified": "Mon, 28 Dec 2026 23:17:40 GMT"
+    "last_ok": "2026-12-29T05:27:43Z",
+    "etag": "W/\"ddaa4091845b149b891e08b3f385f1e5\"",
+    "last_modified": "Tue, 29 Dec 2026 05:01:11 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -8524,9 +8546,9 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-29T04:30:05Z",
-    "etag": "W/\"85a3a9c5035e92f8ea65d7f13a25988d\"",
-    "last_modified": "Mon, 28 Dec 2026 23:17:40 GMT"
+    "last_ok": "2026-12-29T05:27:43Z",
+    "etag": "W/\"ddaa4091845b149b891e08b3f385f1e5\"",
+    "last_modified": "Tue, 29 Dec 2026 05:01:11 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -8797,7 +8819,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": "\"8718f86e4a6af69952a987c65c9125d3\"",
     "last_modified": "Mon, 28 Dec 2026 16:07:46 GMT"
   },
@@ -8974,7 +8996,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": "\"8718f86e4a6af69952a987c65c9125d3\"",
     "last_modified": "Mon, 28 Dec 2026 16:07:46 GMT"
   },
@@ -8993,7 +9015,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-29T04:30:05Z",
+    "last_ok": "2026-12-29T05:27:43Z",
     "etag": null,
     "last_modified": null
   }
