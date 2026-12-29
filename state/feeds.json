@@ -695,7 +695,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"a0065f36880999ba15e7931a5423cf0d\"",
     "last_modified": "Tue, 29 Dec 2026 19:00:12 GMT"
@@ -1027,7 +1027,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1046,14 +1046,13 @@
       "https://www.touringcartimes.com/2026/12/28/touringcartimes-top-30-drivers-of-2026-30-21/": "2026-12-28T09:34:32Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "046337ec7127b475",
     "etag": "\"3497383ee9a8cdc237c9d0c9e84199db\"",
     "last_modified": "Mon, 28 Dec 2026 09:36:48 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/28/christian-horner-ferrari-f1-condition/": "2026-12-28T18:00:00Z",
       "https://www.motorsportweek.com/2026/12/28/freddie-hunt-interview-part-two/": "2026-12-28T19:00:00Z",
       "https://www.motorsportweek.com/2026/12/29/red-bull-f1-major-announcement/": "2026-12-29T10:06:27Z",
       "https://www.motorsportweek.com/2026/12/29/max-verstappen-makes-bold-2027-f1-title-claim/": "2026-12-29T11:30:00Z",
@@ -1062,9 +1061,21 @@
       "https://www.motorsportweek.com/2026/12/29/christian-horner-ferrari-f1-rival/": "2026-12-29T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/29/how-mercedes-beat-the-december-blues-by-signing-michael-schumacher/": "2026-12-29T16:30:00Z",
       "https://www.motorsportweek.com/2026/12/29/f1-influencers-crap-engine-regulations/": "2026-12-29T17:30:00Z",
-      "https://www.motorsportweek.com/2026/12/29/motorsport-weeks-2026-formula-e-quiz/": "2026-12-29T18:30:00Z"
+      "https://www.motorsportweek.com/2026/12/29/motorsport-weeks-2026-formula-e-quiz/": "2026-12-29T18:30:00Z",
+      "https://www.motorsportweek.com/2026/12/29/michael-schumachers-10-greatest-f1-performances/": "2026-12-29T19:00:00Z"
     },
     "items": [
+      {
+        "title": "Michael Schumacher’s 10 greatest F1 performances",
+        "source": "Motorsport Week",
+        "time": "2026-12-29T19:00:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/29/michael-schumachers-10-greatest-f1-performances/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Ex-F1 driver weighs in on rising popularity and ‘crap’ engine regulations",
         "source": "Motorsport Week",
@@ -2284,10 +2295,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"763c38d91a3ea82b1a1441e733ab2127\"",
-    "last_modified": "Tue, 29 Dec 2026 18:30:00 GMT"
+    "etag": "\"ac16d4f64e471969ed2877d347ec7fdc\"",
+    "last_modified": "Tue, 29 Dec 2026 22:33:04 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -2963,7 +2974,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"5bf1cb83ac912f14540e2c7b822cb14f\"",
     "last_modified": "Tue, 29 Dec 2026 16:18:51 GMT"
@@ -2975,11 +2986,11 @@
       "https://speedcafe.com/speedway-news-high-limit-international-night-one-results-report-james-mcfadden-wins-dayne-kingshott-perth-motorplex/": "2026-12-28T14:52:05Z",
       "https://speedcafe.com/supercars-news-ktm-summer-grill-harri-jones-interview-team-18-david-reynolds-replacement-reaction/": "2026-12-28T19:02:41Z",
       "https://speedcafe.com/supercars-news-scott-mclaughlin-reaction-newcastle-500-2017-pit-lane-speeding-simona-de-silvestro-crash-craig-lowndes/": "2026-12-29T02:07:15Z",
-      "https://speedcafe.com/speedcafe-driver-of-the-year-30-21/": "2026-12-29T05:00:29Z",
       "https://speedcafe.com/reed-sisters-flying-the-family-flag-at-south-coast-660/": "2026-12-29T06:52:14Z",
       "https://speedcafe.com/supercars-news-2027-finals-series-format-rules-points-winner-championship/": "2026-12-29T07:51:22Z",
       "https://speedcafe.com/speedway-news-2026-high-limit-international-night-two-report-results-macedo-wins-mcfadden-day-crash-reaction/": "2026-12-29T14:09:06Z",
-      "https://speedcafe.com/supercars-news-mark-rushbrook-ford-global-new-job-reaction-triple-eight-parity-f1-wec-wrc-bathurst-12-hour/": "2026-12-29T19:02:42Z"
+      "https://speedcafe.com/supercars-news-mark-rushbrook-ford-global-new-job-reaction-triple-eight-parity-f1-wec-wrc-bathurst-12-hour/": "2026-12-29T19:02:42Z",
+      "https://speedcafe.com/motorsport-news-2026-speedcafe-driver-of-the-year-30-21/": "2026-12-29T05:00:29Z"
     },
     "items": [
       {
@@ -3313,22 +3324,11 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "McLaren confirms Lambiase start date",
-        "source": "Speedcafe",
-        "time": "2026-12-15T23:02:16Z",
-        "url": "https://speedcafe.com/f1-news-2026-gianpiero-lambiase-mclaren-start-date-when-red-bull-exit-new-role/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"e52c024b68d3bdd93a213d24e0354cf7-gzip\"",
+    "etag": "W/\"4553e3df3b1a3c0e51013644cc8a3ff1-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -3345,10 +3345,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 22:18:52 GMT"
+    "last_modified": "Tue, 29 Dec 2026 23:16:17 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3364,10 +3364,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 22:18:37 GMT"
+    "last_modified": "Tue, 29 Dec 2026 23:18:46 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3395,7 +3395,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -3414,7 +3414,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4303,7 +4303,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"b6a652ad1041c1c88cadf6d272f6bcde\"",
     "last_modified": "Tue, 29 Dec 2026 21:06:16 GMT"
@@ -4500,10 +4500,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 21:27:52 GMT"
+    "last_modified": "Tue, 29 Dec 2026 21:26:37 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -4619,7 +4619,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"b03c711f7005c129b23f798de6f69817\"",
     "last_modified": "Tue, 29 Dec 2026 08:51:17 GMT"
@@ -4679,9 +4679,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-29T22:18:33Z",
-    "etag": "W/\"1798573654-zstd\"",
-    "last_modified": "Tue, 29 Dec 2026 19:47:34 GMT"
+    "last_ok": "2026-12-29T23:18:42Z",
+    "etag": "W/\"1798583106-zstd\"",
+    "last_modified": "Tue, 29 Dec 2026 22:25:06 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -5279,7 +5279,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": "W/\"1798567822-zstd\"",
     "last_modified": "Tue, 29 Dec 2026 18:10:22 GMT"
   },
@@ -5592,23 +5592,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Social Media: Williams to hold “season launch” before F1’s official event | Brief",
-        "source": "RaceFans",
-        "time": "2026-12-15T15:41:54Z",
-        "url": "https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-29T22:18:33Z",
-    "etag": "W/\"f7f98be5c2de75e2e269d0e0afb4b6d8\"",
-    "last_modified": "Tue, 29 Dec 2026 09:55:55 GMT"
+    "last_ok": "2026-12-29T23:18:42Z",
+    "etag": "W/\"043695a8877d15546976a8f9dd3fd879\"",
+    "last_modified": "Tue, 29 Dec 2026 22:21:15 GMT"
   },
   "gpfans": {
     "first_seen": {
@@ -7463,9 +7452,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-29T22:18:33Z",
-    "etag": "W/\"6b34319b-1ee3\"",
-    "last_modified": "Tue, 29 Dec 2026 22:18:03 GMT"
+    "last_ok": "2026-12-29T23:18:42Z",
+    "etag": "W/\"6b343fab-1ee3\"",
+    "last_modified": "Tue, 29 Dec 2026 23:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -7516,7 +7505,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -7547,9 +7536,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 22:18:47 GMT"
+    "last_modified": "Tue, 29 Dec 2026 23:18:56 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -7622,9 +7611,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 22:18:48 GMT"
+    "last_modified": "Tue, 29 Dec 2026 23:18:56 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -7638,9 +7627,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 22:18:48 GMT"
+    "last_modified": "Tue, 29 Dec 2026 23:18:57 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -7657,9 +7646,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 22:18:49 GMT"
+    "last_modified": "Tue, 29 Dec 2026 23:18:57 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -7732,9 +7721,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 22:18:49 GMT"
+    "last_modified": "Tue, 29 Dec 2026 23:18:58 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -7915,7 +7904,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": "W/\"a0065f36880999ba15e7931a5423cf0d\"",
     "last_modified": "Tue, 29 Dec 2026 19:00:12 GMT"
   },
@@ -8110,7 +8099,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": "W/\"a0065f36880999ba15e7931a5423cf0d\"",
     "last_modified": "Tue, 29 Dec 2026 19:00:12 GMT"
   },
@@ -8383,7 +8372,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": "\"5bf1cb83ac912f14540e2c7b822cb14f\"",
     "last_modified": "Tue, 29 Dec 2026 16:18:51 GMT"
   },
@@ -8538,7 +8527,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": "\"5bf1cb83ac912f14540e2c7b822cb14f\"",
     "last_modified": "Tue, 29 Dec 2026 16:18:51 GMT"
   },
@@ -8557,7 +8546,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-29T22:18:33Z",
+    "last_ok": "2026-12-29T23:18:42Z",
     "etag": null,
     "last_modified": null
   }
