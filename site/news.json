@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29T21:18:38Z",
+  "updated": "2026-12-29T22:18:33Z",
   "items": [
+    {
+      "title": "Max Verstappen effect sparks historic surge in iconic Daytona race",
+      "source": "GPFans",
+      "time": "2026-12-29T21:27:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094732/max-verstappen-f1-effect-daytona-24-hours-historic-interest/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
     {
       "title": "F1 could face major 2027 calendar change before season has even started",
       "source": "GPFans",
@@ -5407,18 +5419,6 @@
       "also": []
     },
     {
-      "title": "Kangaroo clash victim HRT returning to Bathurst 12 Hour",
-      "source": "Speedcafe",
-      "time": "2026-12-17T20:12:15Z",
-      "url": "https://speedcafe.com/motorsport-news-2027-bathurst-12-hour-hrt-chris-mies-kangaroo-incident-return-entry/",
-      "series": [
-        "igtc"
-      ],
-      "circuit": "bathurst",
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Xie returns for third Formula 3 season in 2027 with French outfit DAMS",
       "source": "Formula Scout",
       "time": "2026-12-17T20:02:40Z",
@@ -5441,6 +5441,24 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "HRT Ford Confirms Plans For Bathurst 12 Hour Return",
+      "source": "Dailysportscar",
+      "time": "2026-12-17T19:32:27Z",
+      "url": "https://www.dailysportscar.com/2026/12/17/hrt-ford-confirms-plans-for-bathurst-12-hour-return.html",
+      "series": [
+        "igtc"
+      ],
+      "circuit": "bathurst",
+      "photo": null,
+      "also": [
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/motorsport-news-2027-bathurst-12-hour-hrt-chris-mies-kangaroo-incident-return-entry/",
+          "time": "2026-12-17T20:12:15Z"
+        }
+      ]
     },
     {
       "title": "Lawson joins Race of Champions line-up",
@@ -7103,72 +7121,19 @@
       ],
       "circuit": "bathurst",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/hrt-confirms-third-factory-backed-ford-mustang-for-2027-bathurst-12-hour/",
+          "time": "2026-12-17T19:00:00Z"
+        }
+      ]
     },
     {
       "title": "McLaren confirms Lambiase start date",
       "source": "Speedcafe",
       "time": "2026-12-15T23:02:16Z",
       "url": "https://speedcafe.com/f1-news-2026-gianpiero-lambiase-mclaren-start-date-when-red-bull-exit-new-role/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Campbell, Barker in Triple Eight, Grove Bathurst 12H Lineups",
-      "source": "Sportscar365",
-      "time": "2026-12-15T22:00:32Z",
-      "url": "https://sportscar365.com/sro/igtc/campbell-barker-complete-triple-eight-grove-bathurst-lineups/",
-      "series": [
-        "igtc"
-      ],
-      "circuit": "bathurst",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Ford announces factory drivers for Bathurst 12 Hour",
-      "source": "Speedcafe",
-      "time": "2026-12-15T22:00:05Z",
-      "url": "https://speedcafe.com/bathurst-12-hour-news-2026-ford-mustang-matt-campbell-ben-barker-triple-eight-grove-racing-2027-entry-details/",
-      "series": [
-        "igtc"
-      ],
-      "circuit": "bathurst",
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/hrt-confirms-third-factory-backed-ford-mustang-for-2027-bathurst-12-hour/",
-          "time": "2026-12-17T19:00:00Z"
-        },
-        {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/12/17/hrt-ford-confirms-plans-for-bathurst-12-hour-return.html",
-          "time": "2026-12-17T19:32:27Z"
-        }
-      ]
-    },
-    {
-      "title": "F1 Driver Safety: Why Bracing Against Impact Matters in High-Speed Crashes",
-      "source": "Pit Debrief",
-      "time": "2026-12-15T21:58:43Z",
-      "url": "https://www.pitdebrief.com/post/f1-driver-safety-why-bracing-against-impact-matters-in-high-speed-crashes-in-formula-1/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 star insists Max Verstappen and Red Bull will be the team to beat in 2027",
-      "source": "GPFans",
-      "time": "2026-12-15T21:28:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094295/f1-star-sergio-perez-max-verstappen-red-bull-title-favourites-2027/",
       "series": [
         "f1"
       ],
