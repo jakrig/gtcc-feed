@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story/": "2026-12-28T05:01:26Z",
       "https://sportscar365.com/lemans/wec/pier-guidi-aero-biggest-difference-with-ferrari-499-p2/": "2026-12-28T09:00:27Z",
       "https://sportscar365.com/review/sportscar365s-team-of-the-year-7/": "2026-12-28T13:00:36Z",
       "https://sportscar365.com/industry/truspeed-launches-motorsport-mechanic-training-program/": "2026-12-28T13:00:33Z",
@@ -10,7 +9,8 @@
       "https://sportscar365.com/imsa/impc/mmr-signs-macfarlane-to-multi-year-deal/": "2026-12-28T20:17:19Z",
       "https://sportscar365.com/lemans/wec/watch-the-measure-what-it-takes-to-compete-at-le-mans/": "2026-12-29T05:01:11Z",
       "https://sportscar365.com/imsa/iwsc/jaminet-rejoins-porsche-penske-for-gtp-enduros/": "2026-12-29T12:00:46Z",
-      "https://sportscar365.com/imsa/iwsc/power-lands-last-minute-rolex-24-drive-with-13-autosport/": "2026-12-29T13:00:58Z"
+      "https://sportscar365.com/imsa/iwsc/power-lands-last-minute-rolex-24-drive-with-13-autosport/": "2026-12-29T13:00:58Z",
+      "https://sportscar365.com/imsa/mustang-challenge-na/wheelhouse-confirms-singler-mckeever-farley-for-2027-lineup/": "2026-12-29T18:41:57Z"
     },
     "items": [
       {
@@ -693,56 +693,12 @@
         ],
         "circuit": "bathurst",
         "photo": null
-      },
-      {
-        "title": "Kleck Returns to Topp Racing for Full-Time Campaign",
-        "source": "Sportscar365",
-        "time": "2026-12-15T17:11:57Z",
-        "url": "https://sportscar365.com/imsa/porsche-carrera-cup-na/kleck-returns-to-topp-racing-for-full-time-campaign/",
-        "series": [
-          "carrera-cup"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Gurney Among Latest Batch of Sebring “Class of 75” Inductees",
-        "source": "Sportscar365",
-        "time": "2026-12-15T16:42:01Z",
-        "url": "https://sportscar365.com/imsa/gurney-among-latest-batch-of-sebring-class-of-75/",
-        "series": [
-          "imsa"
-        ],
-        "circuit": "sebring",
-        "photo": null
-      },
-      {
-        "title": "INSIGHT: Why Genesis Felt ‘Satisfied’ & ‘Frustrated’ in Year 1",
-        "source": "Sportscar365",
-        "time": "2026-12-15T13:53:06Z",
-        "url": "https://sportscar365.substack.com/p/insight-why-genesis-feels-satisfied",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Leinders: Optimum Keeping GT3 Car Options Open for 2028",
-        "source": "Sportscar365",
-        "time": "2026-12-15T13:30:16Z",
-        "url": "https://sportscar365.com/sro/world-challenge-europe/leinders-optimum-keeping-car-options-open-for-2028/",
-        "series": [
-          "gtwc-europe"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"cbd1f8b62a5f7887c7603b5053851dc4\"",
-    "last_modified": "Tue, 29 Dec 2026 13:00:58 GMT"
+    "etag": "W/\"a0065f36880999ba15e7931a5423cf0d\"",
+    "last_modified": "Tue, 29 Dec 2026 19:00:12 GMT"
   },
   "racer": {
     "first_seen": {
@@ -1069,20 +1025,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "McLaren sets start date for Lambiase",
-        "source": "RACER",
-        "time": "2026-12-15T18:29:03Z",
-        "url": "https://racer.com/2026/12/15/mclaren-sets-start-date-for-lambiase",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1101,14 +1046,13 @@
       "https://www.touringcartimes.com/2026/12/28/touringcartimes-top-30-drivers-of-2026-30-21/": "2026-12-28T09:34:32Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "046337ec7127b475",
     "etag": "\"3497383ee9a8cdc237c9d0c9e84199db\"",
     "last_modified": "Mon, 28 Dec 2026 09:36:48 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/28/max-verstappen-f1-2027-title/": "2026-12-28T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/28/christian-horner-ferrari-f1-condition/": "2026-12-28T18:00:00Z",
       "https://www.motorsportweek.com/2026/12/28/freddie-hunt-interview-part-two/": "2026-12-28T19:00:00Z",
       "https://www.motorsportweek.com/2026/12/29/red-bull-f1-major-announcement/": "2026-12-29T10:06:27Z",
@@ -1117,7 +1061,8 @@
       "https://www.motorsportweek.com/2026/12/29/alpine-mclaren-target-f1-2027/": "2026-12-29T16:00:00Z",
       "https://www.motorsportweek.com/2026/12/29/christian-horner-ferrari-f1-rival/": "2026-12-29T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/29/how-mercedes-beat-the-december-blues-by-signing-michael-schumacher/": "2026-12-29T16:30:00Z",
-      "https://www.motorsportweek.com/2026/12/29/f1-influencers-crap-engine-regulations/": "2026-12-29T17:30:00Z"
+      "https://www.motorsportweek.com/2026/12/29/f1-influencers-crap-engine-regulations/": "2026-12-29T17:30:00Z",
+      "https://www.motorsportweek.com/2026/12/29/motorsport-weeks-2026-formula-e-quiz/": "2026-12-29T18:30:00Z"
     },
     "items": [
       {
@@ -2337,34 +2282,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Bernie Ecclestone makes bold Ferrari F1 claim amid Fred Vasseur departure",
-        "source": "Motorsport Week",
-        "time": "2026-12-15T19:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/15/lewis-hamilton-charles-leclerc-vasseur-ferrari-f1-exit/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Red Bull unveils new ‘racing structure’ after Gianpiero Lambiase exit",
-        "source": "Motorsport Week",
-        "time": "2026-12-15T18:30:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/15/red-bull-new-racing-structure/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"d5aa15079646e87286624e66487869ba\"",
-    "last_modified": "Tue, 29 Dec 2026 17:30:00 GMT"
+    "etag": "\"763c38d91a3ea82b1a1441e733ab2127\"",
+    "last_modified": "Tue, 29 Dec 2026 18:30:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -3040,14 +2963,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"5bf1cb83ac912f14540e2c7b822cb14f\"",
     "last_modified": "Tue, 29 Dec 2026 16:18:51 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/supercars-news-whats-new-for-tv-broadcast-in-2027-changes-reaction-commentary-graphics-explained/": "2026-12-28T01:39:54Z",
       "https://speedcafe.com/motorsport-news-2026-speedcafe-driver-of-the-year-40-31/": "2026-12-28T05:00:08Z",
       "https://speedcafe.com/speedway-news-michelin-poll-high-limit-international-preview-2026-perth-motorplex/": "2026-12-28T07:57:05Z",
       "https://speedcafe.com/speedway-news-high-limit-international-night-one-results-report-james-mcfadden-wins-dayne-kingshott-perth-motorplex/": "2026-12-28T14:52:05Z",
@@ -3056,9 +2978,21 @@
       "https://speedcafe.com/speedcafe-driver-of-the-year-30-21/": "2026-12-29T05:00:29Z",
       "https://speedcafe.com/reed-sisters-flying-the-family-flag-at-south-coast-660/": "2026-12-29T06:52:14Z",
       "https://speedcafe.com/supercars-news-2027-finals-series-format-rules-points-winner-championship/": "2026-12-29T07:51:22Z",
-      "https://speedcafe.com/speedway-news-2026-high-limit-international-night-two-report-results-macedo-wins-mcfadden-day-crash-reaction/": "2026-12-29T14:09:06Z"
+      "https://speedcafe.com/speedway-news-2026-high-limit-international-night-two-report-results-macedo-wins-mcfadden-day-crash-reaction/": "2026-12-29T14:09:06Z",
+      "https://speedcafe.com/supercars-news-mark-rushbrook-ford-global-new-job-reaction-triple-eight-parity-f1-wec-wrc-bathurst-12-hour/": "2026-12-29T19:02:42Z"
     },
     "items": [
+      {
+        "title": "SUMMER GRILL: Global Ford boss on how T8 reshaped Supercars program",
+        "source": "Speedcafe",
+        "time": "2026-12-29T19:02:42Z",
+        "url": "https://speedcafe.com/supercars-news-mark-rushbrook-ford-global-new-job-reaction-triple-eight-parity-f1-wec-wrc-bathurst-12-hour/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Piastri offers new philosophical F1 career view amid downturn",
         "source": "Speedcafe",
@@ -3403,9 +3337,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"78c2e4e51bc0fcc13bff74ddef118b88-gzip\"",
+    "etag": "W/\"e52c024b68d3bdd93a213d24e0354cf7-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -3422,10 +3356,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 18:19:53 GMT"
+    "last_modified": "Tue, 29 Dec 2026 19:16:57 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3441,10 +3375,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 18:21:56 GMT"
+    "last_modified": "Tue, 29 Dec 2026 19:18:50 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3472,7 +3406,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -3491,7 +3425,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4391,10 +4325,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "9558ea3606ce2dab",
-    "etag": "\"1e422624f7d4b7e89e283cd301f0f92c\"",
-    "last_modified": "Tue, 29 Dec 2026 18:10:24 GMT"
+    "etag": "\"04349cba1e86eaf1ccf22c2af925f7b4\"",
+    "last_modified": "Tue, 29 Dec 2026 19:00:13 GMT"
   },
   "feederseries": {
     "first_seen": {
@@ -4588,10 +4522,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 17:14:08 GMT"
+    "last_modified": "Tue, 29 Dec 2026 18:28:16 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -4707,7 +4641,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"b03c711f7005c129b23f798de6f69817\"",
     "last_modified": "Tue, 29 Dec 2026 08:51:17 GMT"
@@ -4767,7 +4701,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": "W/\"1798568048-zstd\"",
     "last_modified": "Tue, 29 Dec 2026 18:14:08 GMT"
   },
@@ -5367,7 +5301,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": "W/\"1798567822-zstd\"",
     "last_modified": "Tue, 29 Dec 2026 18:10:22 GMT"
   },
@@ -5694,13 +5628,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": "W/\"f7f98be5c2de75e2e269d0e0afb4b6d8\"",
     "last_modified": "Tue, 29 Dec 2026 09:55:55 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094684/f1-lewis-hamilton-ferrari-sf27-completed-loic-serra-before-break/": "2026-12-29T07:14:00Z",
       "https://www.gpfans.com/en/f1-news/1094689/f1-news-today-max-verstappen-ferrari-christian-horner-verdict-move-team-principal/": "2026-12-29T06:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094687/f1-christian-horner-ferrari-team-principal-everything-possible/": "2026-12-29T07:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094688/f1-ferrari-andrea-stella-mclaren-team-principal-stalling-time/": "2026-12-29T08:44:00Z",
@@ -5709,9 +5642,21 @@
       "https://www.gpfans.com/en/f1-news/1094698/ferrari-f1-fans-want-christian-horner-social-media-message/": "2026-12-29T12:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094724/f1-tv-legend-christian-danner-rtl-exit-scathing-attack/": "2026-12-29T14:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094704/sky-sports-f1-ted-kravitz-university-challenge-appearance-exeter/": "2026-12-29T16:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1094729/f1-team-principals-ranked-2026-drivers-surprises-verstappen-antonelli-norris-alonso/": "2026-12-29T17:47:00Z"
+      "https://www.gpfans.com/en/f1-news/1094729/f1-team-principals-ranked-2026-drivers-surprises-verstappen-antonelli-norris-alonso/": "2026-12-29T17:47:00Z",
+      "https://www.gpfans.com/en/f1-news/1094720/what-max-verstappen-told-kelly-piquet-f1-darkest-moment/": "2026-12-29T18:45:00Z"
     },
     "items": [
+      {
+        "title": "Max Verstappen reveals what he told partner Kelly Piquet during darkest F1 moment",
+        "source": "GPFans",
+        "time": "2026-12-29T18:45:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094720/what-max-verstappen-told-kelly-piquet-f1-darkest-moment/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F1 team principals rank every driver in 2026 with some notable surprises",
         "source": "GPFans",
@@ -7537,23 +7482,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Martin Brundle reveals message with Christian Horner over taking Ferrari F1 job",
-        "source": "GPFans",
-        "time": "2026-12-15T18:43:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094284/f1-martin-brundle-christian-horner-ferrari-team-principal-whatsapp/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-29T18:21:51Z",
-    "etag": "W/\"6b33fa4c-1eaa\"",
-    "last_modified": "Tue, 29 Dec 2026 18:22:04 GMT"
+    "last_ok": "2026-12-29T19:18:46Z",
+    "etag": "W/\"6b34076b-1eeb\"",
+    "last_modified": "Tue, 29 Dec 2026 19:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -7604,7 +7538,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -7635,9 +7569,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 18:22:07 GMT"
+    "last_modified": "Tue, 29 Dec 2026 19:18:59 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -7721,9 +7655,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 18:22:07 GMT"
+    "last_modified": "Tue, 29 Dec 2026 19:18:59 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -7737,9 +7671,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 18:22:08 GMT"
+    "last_modified": "Tue, 29 Dec 2026 19:18:59 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -7756,9 +7690,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 18:22:08 GMT"
+    "last_modified": "Tue, 29 Dec 2026 19:19:00 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -7831,9 +7765,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 18:22:08 GMT"
+    "last_modified": "Tue, 29 Dec 2026 19:19:00 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -8011,23 +7945,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "INSIGHT: Why Genesis Felt ‘Satisfied’ & ‘Frustrated’ in Year 1",
-        "source": "Sportscar365",
-        "time": "2026-12-15T13:53:06Z",
-        "url": "https://sportscar365.substack.com/p/insight-why-genesis-feels-satisfied",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-29T18:21:51Z",
-    "etag": "W/\"cbd1f8b62a5f7887c7603b5053851dc4\"",
-    "last_modified": "Tue, 29 Dec 2026 13:00:58 GMT"
+    "last_ok": "2026-12-29T19:18:46Z",
+    "etag": "W/\"a0065f36880999ba15e7931a5423cf0d\"",
+    "last_modified": "Tue, 29 Dec 2026 19:00:12 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -8217,23 +8140,12 @@
         ],
         "circuit": "bathurst",
         "photo": null
-      },
-      {
-        "title": "Leinders: Optimum Keeping GT3 Car Options Open for 2028",
-        "source": "Sportscar365",
-        "time": "2026-12-15T13:30:16Z",
-        "url": "https://sportscar365.com/sro/world-challenge-europe/leinders-optimum-keeping-car-options-open-for-2028/",
-        "series": [
-          "gtwc-europe"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-29T18:21:51Z",
-    "etag": "W/\"cbd1f8b62a5f7887c7603b5053851dc4\"",
-    "last_modified": "Tue, 29 Dec 2026 13:00:58 GMT"
+    "last_ok": "2026-12-29T19:18:46Z",
+    "etag": "W/\"a0065f36880999ba15e7931a5423cf0d\"",
+    "last_modified": "Tue, 29 Dec 2026 19:00:12 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -8504,7 +8416,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": "\"5bf1cb83ac912f14540e2c7b822cb14f\"",
     "last_modified": "Tue, 29 Dec 2026 16:18:51 GMT"
   },
@@ -8659,7 +8571,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": "\"5bf1cb83ac912f14540e2c7b822cb14f\"",
     "last_modified": "Tue, 29 Dec 2026 16:18:51 GMT"
   },
@@ -8678,7 +8590,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-29T18:21:51Z",
+    "last_ok": "2026-12-29T19:18:46Z",
     "etag": null,
     "last_modified": null
   }
