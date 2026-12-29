@@ -752,7 +752,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"ddaa4091845b149b891e08b3f385f1e5\"",
     "last_modified": "Tue, 29 Dec 2026 05:01:11 GMT"
@@ -1095,7 +1095,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1114,7 +1114,7 @@
       "https://www.touringcartimes.com/2026/12/28/touringcartimes-top-30-drivers-of-2026-30-21/": "2026-12-28T09:34:32Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "046337ec7127b475",
     "etag": "\"3497383ee9a8cdc237c9d0c9e84199db\"",
     "last_modified": "Mon, 28 Dec 2026 09:36:48 GMT"
@@ -2396,7 +2396,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"2e1ef0a1308417119132e323540a276e\"",
     "last_modified": "Tue, 29 Dec 2026 10:06:29 GMT"
@@ -2404,7 +2404,6 @@
   "dailysportscar": {
     "first_seen": {
       "https://www.dailysportscar.com/2026/12/26/2026-goodbyes-andrew-howard.html": "2026-12-26T10:06:51Z",
-      "https://www.dailysportscar.com/2026/12/26/dsc-awards-2026-gt-driver-of-the-year.html": "2026-12-26T09:51:09Z",
       "https://www.dailysportscar.com/2026/12/26/great-wall-reveal-june-july-reveal-for-new-gt3-car.html": "2026-12-26T21:59:25Z",
       "https://www.dailysportscar.com/2026/12/26/2026-goodbyes-lexus-rc-f-gt3.html": "2026-12-26T16:37:10Z",
       "https://www.dailysportscar.com/2026/12/27/dscs-2026-disappointment-of-the-year.html": "2026-12-27T15:29:43Z",
@@ -2414,9 +2413,21 @@
       "https://www.dailysportscar.com/2026/12/28/watch-2026-fia-wec-full-race-replays.html": "2026-12-28T09:35:47Z",
       "https://www.dailysportscar.com/2026/12/28/2026-goodbyes-pfaff-motorsports.html": "2026-12-28T12:42:46Z",
       "https://www.dailysportscar.com/2026/12/28/2026-dsc-awards-livery-of-the-year.html": "2026-12-28T16:07:46Z",
-      "https://www.dailysportscar.com/2026/12/29/2026-pictures-of-the-year-keith-rizzo.html": "2026-12-29T10:10:52Z"
+      "https://www.dailysportscar.com/2026/12/29/2026-pictures-of-the-year-keith-rizzo.html": "2026-12-29T10:10:52Z",
+      "https://www.dailysportscar.com/2026/12/29/2026-goodbyes-the-alpine-endurance-team.html": "2026-12-29T10:52:48Z"
     },
     "items": [
+      {
+        "title": "2026 Goodbyes… The Alpine Endurance Team",
+        "source": "Dailysportscar",
+        "time": "2026-12-29T10:52:48Z",
+        "url": "https://www.dailysportscar.com/2026/12/29/2026-goodbyes-the-alpine-endurance-team.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026 DSC Awards: Livery of the Year",
         "source": "Dailysportscar",
@@ -3051,23 +3062,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "With A Corvette Factory Deal Signed, Jonny Edgar Is Ready To Step Up",
-        "source": "Dailysportscar",
-        "time": "2026-12-15T10:37:44Z",
-        "url": "https://www.dailysportscar.com/2026/12/15/with-a-corvette-factory-deal-signed-jonny-edgar-is-ready-to-step-up.html",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"72d30bc4efef5fd95e8c7f4c69c7238f\"",
-    "last_modified": "Tue, 29 Dec 2026 10:12:28 GMT"
+    "etag": "\"9170820fbd5cce8ef1e89a97394c1c25\"",
+    "last_modified": "Tue, 29 Dec 2026 10:53:18 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -3427,7 +3427,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"85b3372ac88edca6c6c70d647f2b4f1f-gzip\"",
     "last_modified": null
@@ -3446,10 +3446,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 10:19:02 GMT"
+    "last_modified": "Tue, 29 Dec 2026 11:19:03 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3465,10 +3465,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 10:18:45 GMT"
+    "last_modified": "Tue, 29 Dec 2026 11:18:46 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3496,7 +3496,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -3515,7 +3515,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4517,7 +4517,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"4abd94e4fbf1860b133a7e42b5f60a0a\"",
     "last_modified": "Tue, 29 Dec 2026 07:00:00 GMT"
@@ -4714,10 +4714,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Mon, 28 Dec 2026 15:31:37 GMT"
+    "last_modified": "Mon, 28 Dec 2026 15:33:05 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -4833,7 +4833,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"b03c711f7005c129b23f798de6f69817\"",
     "last_modified": "Tue, 29 Dec 2026 08:51:17 GMT"
@@ -4893,9 +4893,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-29T10:18:41Z",
-    "etag": "W/\"1798539533-zstd\"",
-    "last_modified": "Tue, 29 Dec 2026 10:18:53 GMT"
+    "last_ok": "2026-12-29T11:18:41Z",
+    "etag": "W/\"1798542559-zstd\"",
+    "last_modified": "Tue, 29 Dec 2026 11:09:19 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -5545,23 +5545,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Revealed: The factors behind Fred Vasseur’s decision to quit Ferrari",
-        "source": "Crash.net",
-        "time": "2026-12-15T11:15:58Z",
-        "url": "https://www.crash.net/f1/news/1112395/1/revealed-factors-behind-fred-vasseurs-decision-quit-ferrari",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-29T10:18:41Z",
-    "etag": "W/\"1798539524-zstd\"",
-    "last_modified": "Tue, 29 Dec 2026 10:18:44 GMT"
+    "last_ok": "2026-12-29T11:18:41Z",
+    "etag": "W/\"1798542363-zstd\"",
+    "last_modified": "Tue, 29 Dec 2026 11:06:03 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -5897,7 +5886,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "etag": "W/\"f7f98be5c2de75e2e269d0e0afb4b6d8\"",
     "last_modified": "Tue, 29 Dec 2026 09:55:55 GMT"
   },
@@ -7765,9 +7754,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-29T10:18:41Z",
-    "etag": "W/\"6b3388db-1f03\"",
-    "last_modified": "Tue, 29 Dec 2026 10:18:03 GMT"
+    "last_ok": "2026-12-29T11:18:41Z",
+    "etag": "W/\"6b3396eb-1f03\"",
+    "last_modified": "Tue, 29 Dec 2026 11:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -7818,7 +7807,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -7849,9 +7838,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 10:18:56 GMT"
+    "last_modified": "Tue, 29 Dec 2026 11:18:56 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -7935,9 +7924,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 10:18:57 GMT"
+    "last_modified": "Tue, 29 Dec 2026 11:18:57 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -7951,9 +7940,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 10:18:57 GMT"
+    "last_modified": "Tue, 29 Dec 2026 11:18:58 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -7970,9 +7959,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 10:18:58 GMT"
+    "last_modified": "Tue, 29 Dec 2026 11:18:58 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -8045,9 +8034,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 10:18:58 GMT"
+    "last_modified": "Tue, 29 Dec 2026 11:18:59 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -8239,7 +8228,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "etag": "W/\"ddaa4091845b149b891e08b3f385f1e5\"",
     "last_modified": "Tue, 29 Dec 2026 05:01:11 GMT"
   },
@@ -8456,13 +8445,12 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "etag": "W/\"ddaa4091845b149b891e08b3f385f1e5\"",
     "last_modified": "Tue, 29 Dec 2026 05:01:11 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/19/2026-dsc-awards-comeback-of-the-year.html": "2026-12-19T14:09:49Z",
       "https://www.dailysportscar.com/2026/12/21/au-explains-fia-wec-exit.html": "2026-12-21T11:38:41Z",
       "https://www.dailysportscar.com/2026/12/21/2026-dsc-awards-prototype-team-of-the-year.html": "2026-12-21T13:34:24Z",
       "https://www.dailysportscar.com/2026/12/22/dscs-2026-prototype-of-the-year.html": "2026-12-22T13:26:30Z",
@@ -8473,9 +8461,21 @@
       "https://www.dailysportscar.com/2026/12/27/watch-20-years-of-gt3.html": "2026-12-26T23:46:49Z",
       "https://www.dailysportscar.com/2026/12/24/fleming-wins-fia-action-of-the-year.html": "2026-12-24T15:45:44Z",
       "https://www.dailysportscar.com/2026/12/28/watch-2026-fia-wec-full-race-replays.html": "2026-12-28T09:35:47Z",
-      "https://www.dailysportscar.com/2026/12/28/2026-dsc-awards-livery-of-the-year.html": "2026-12-28T16:07:46Z"
+      "https://www.dailysportscar.com/2026/12/28/2026-dsc-awards-livery-of-the-year.html": "2026-12-28T16:07:46Z",
+      "https://www.dailysportscar.com/2026/12/29/2026-goodbyes-the-alpine-endurance-team.html": "2026-12-29T10:52:48Z"
     },
     "items": [
+      {
+        "title": "2026 Goodbyes… The Alpine Endurance Team",
+        "source": "Dailysportscar",
+        "time": "2026-12-29T10:52:48Z",
+        "url": "https://www.dailysportscar.com/2026/12/29/2026-goodbyes-the-alpine-endurance-team.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026 DSC Awards: Livery of the Year",
         "source": "Dailysportscar",
@@ -8715,23 +8715,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "With A Corvette Factory Deal Signed, Jonny Edgar Is Ready To Step Up",
-        "source": "Dailysportscar",
-        "time": "2026-12-15T10:37:44Z",
-        "url": "https://www.dailysportscar.com/2026/12/15/with-a-corvette-factory-deal-signed-jonny-edgar-is-ready-to-step-up.html",
-        "series": [
-          "wec"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-29T10:18:41Z",
-    "etag": "\"72d30bc4efef5fd95e8c7f4c69c7238f\"",
-    "last_modified": "Tue, 29 Dec 2026 10:12:28 GMT"
+    "last_ok": "2026-12-29T11:18:41Z",
+    "etag": "\"9170820fbd5cce8ef1e89a97394c1c25\"",
+    "last_modified": "Tue, 29 Dec 2026 10:53:18 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -8895,9 +8884,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-29T10:18:41Z",
-    "etag": "\"72d30bc4efef5fd95e8c7f4c69c7238f\"",
-    "last_modified": "Tue, 29 Dec 2026 10:12:28 GMT"
+    "last_ok": "2026-12-29T11:18:41Z",
+    "etag": "\"9170820fbd5cce8ef1e89a97394c1c25\"",
+    "last_modified": "Tue, 29 Dec 2026 10:53:18 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -8914,7 +8903,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-29T10:18:41Z",
+    "last_ok": "2026-12-29T11:18:41Z",
     "etag": null,
     "last_modified": null
   }
