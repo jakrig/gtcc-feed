@@ -614,7 +614,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"fab006e6a8be29c1069518cd4a6c6b76\"",
     "last_modified": "Wed, 30 Dec 2026 13:30:56 GMT"
@@ -935,7 +935,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -954,14 +954,13 @@
       "https://www.touringcartimes.com/2026/12/30/tcr-spain-evolves-into-tcr-challenge-tour/": "2026-12-30T10:25:46Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "046337ec7127b475",
     "etag": "\"86ec8022df3ffb157ca6552a2180816f\"",
     "last_modified": "Wed, 30 Dec 2026 10:25:46 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/29/fernando-alonso-makes-unfortunate-honda-comparison-to-mclaren-similarities/": "2026-12-29T12:30:00Z",
       "https://www.motorsportweek.com/2026/12/29/alpine-mclaren-target-f1-2027/": "2026-12-29T16:00:00Z",
       "https://www.motorsportweek.com/2026/12/29/christian-horner-ferrari-f1-rival/": "2026-12-29T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/29/how-mercedes-beat-the-december-blues-by-signing-michael-schumacher/": "2026-12-29T16:30:00Z",
@@ -970,9 +969,21 @@
       "https://www.motorsportweek.com/2026/12/29/michael-schumachers-10-greatest-f1-performances/": "2026-12-29T19:00:00Z",
       "https://www.motorsportweek.com/2026/12/30/motorsport-weeks-motogp-rider-and-moments-of-2026/": "2026-12-30T09:00:00Z",
       "https://www.motorsportweek.com/2026/12/30/fia-president-outlines-desired-future-landscape-for-f1/": "2026-12-30T10:45:00Z",
-      "https://www.motorsportweek.com/2026/12/30/ferrari-academy-drivers-leave-f1-team/": "2026-12-30T14:07:13Z"
+      "https://www.motorsportweek.com/2026/12/30/ferrari-academy-drivers-leave-f1-team/": "2026-12-30T14:07:13Z",
+      "https://www.motorsportweek.com/2026/12/30/ex-renault-f1-boss-gucci/": "2026-12-30T15:31:57Z"
     },
     "items": [
+      {
+        "title": "Former Renault F1 boss under fire after controversial Gucci comments",
+        "source": "Motorsport Week",
+        "time": "2026-12-30T15:31:57Z",
+        "url": "https://www.motorsportweek.com/2026/12/30/ex-renault-f1-boss-gucci/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Ferrari confirms driver exits ahead of respective new F1 roles",
         "source": "Motorsport Week",
@@ -2146,34 +2157,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F2 champion Alex Dunne makes move to IndyCar",
-        "source": "Motorsport Week",
-        "time": "2026-12-16T15:07:57Z",
-        "url": "https://www.motorsportweek.com/2026/12/16/f2-champion-alex-dunne-makes-move-to-indycar/",
-        "series": [
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Toto Wolff reveals when he knew Kimi Antonelli could be F1 World Champion",
-        "source": "Motorsport Week",
-        "time": "2026-12-16T15:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/16/toto-wolff-kimi-antonelli-world-champion/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"76beffcefc78afd5ecc13e9414cf9cbd\"",
-    "last_modified": "Wed, 30 Dec 2026 14:07:16 GMT"
+    "etag": "\"95ee11e30b797263abfbc76401b7df29\"",
+    "last_modified": "Wed, 30 Dec 2026 15:31:59 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -2852,14 +2841,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"720ea169559b9b29c36ed2e2e01f7f3d\"",
     "last_modified": "Wed, 30 Dec 2026 12:59:15 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/supercars-news-scott-mclaughlin-reaction-newcastle-500-2017-pit-lane-speeding-simona-de-silvestro-crash-craig-lowndes/": "2026-12-29T02:07:15Z",
       "https://speedcafe.com/reed-sisters-flying-the-family-flag-at-south-coast-660/": "2026-12-29T06:52:14Z",
       "https://speedcafe.com/supercars-news-2027-finals-series-format-rules-points-winner-championship/": "2026-12-29T07:51:22Z",
       "https://speedcafe.com/speedway-news-2026-high-limit-international-night-two-report-results-macedo-wins-mcfadden-day-crash-reaction/": "2026-12-29T14:09:06Z",
@@ -2868,7 +2856,8 @@
       "https://speedcafe.com/motogp-news-2026-south-australian-vet-andrew-michael-spanner-bomb-plot-adelaide-park-lands/": "2026-12-29T23:56:46Z",
       "https://speedcafe.com/supercars-news-rick-kelly-explains-decision-to-walk-away-from-supercars-interview/": "2026-12-30T03:06:02Z",
       "https://speedcafe.com/motorsport-news-2026-speedcafe-driver-of-the-year-20-11/": "2026-12-30T05:00:43Z",
-      "https://speedcafe.com/speedway-news-2026-high-limit-international-dayne-kingshott-crash-rollover-video-reaction-interview/": "2026-12-30T13:42:37Z"
+      "https://speedcafe.com/speedway-news-2026-high-limit-international-dayne-kingshott-crash-rollover-video-reaction-interview/": "2026-12-30T13:42:37Z",
+      "https://speedcafe.com/speedway-news-sprintcars-2026-high-limit-international-final-feature-aaron-reutzel-wins-120000-report-reaction-video-results/": "2026-12-30T16:00:19Z"
     },
     "items": [
       {
@@ -3149,9 +3138,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"d3070b0a2cd70159fe6f11998c2447a6-gzip\"",
+    "etag": "W/\"0dae1e78ca15674c66b17e31b4a97c20-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -3168,10 +3157,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 15:19:45 GMT"
+    "last_modified": "Wed, 30 Dec 2026 16:18:38 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3187,10 +3176,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 15:19:30 GMT"
+    "last_modified": "Wed, 30 Dec 2026 16:19:07 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3218,7 +3207,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -3237,7 +3226,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4148,7 +4137,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"452a5e8161bbf9c0006699da8806200f\"",
     "last_modified": "Wed, 30 Dec 2026 13:00:00 GMT"
@@ -4345,7 +4334,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Wed, 30 Dec 2026 15:15:36 GMT"
@@ -4442,7 +4431,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"26250d555e38f66b5734d9d8f33aa5af\"",
     "last_modified": "Wed, 30 Dec 2026 08:04:20 GMT"
@@ -4502,9 +4491,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-30T15:19:26Z",
-    "etag": "W/\"1798641898-zstd\"",
-    "last_modified": "Wed, 30 Dec 2026 14:44:58 GMT"
+    "last_ok": "2026-12-30T16:19:04Z",
+    "etag": "W/\"1798644400-zstd\"",
+    "last_modified": "Wed, 30 Dec 2026 15:26:40 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -5032,22 +5021,10 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F2 champion confirms next career move with major signing",
-        "source": "Crash.net",
-        "time": "2026-12-16T16:00:00Z",
-        "url": "https://www.crash.net/f1/news/1112420/1/f2-champion-confirms-next-career-move-major-signing",
-        "series": [
-          "f1",
-          "f2"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": "W/\"1798638748-zstd\"",
     "last_modified": "Wed, 30 Dec 2026 13:52:28 GMT"
   },
@@ -5352,7 +5329,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": "W/\"edda1f6d34d1df68415e9427530609b8\"",
     "last_modified": "Wed, 30 Dec 2026 14:44:56 GMT"
   },
@@ -5370,6 +5347,17 @@
       "https://www.gpfans.com/en/f1-news/1094756/f1-las-vegas-gp-2023-class-action-lawsuit-payout-fans/": "2026-12-30T14:27:00Z"
     },
     "items": [
+      {
+        "title": "Horner to Ferrari financial details revealed as Hamilton gets major boost - F1 News Today",
+        "source": "GPFans",
+        "time": "2026-12-30T16:02:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F1 fans finally get payout three years after Las Vegas GP disaster",
         "source": "GPFans",
@@ -5441,17 +5429,6 @@
         "source": "GPFans",
         "time": "2026-12-30T07:14:00Z",
         "url": "https://www.gpfans.com/en/f1-news/1094726/f1-red-bull-double-signing-christian-horner-erik-van-haren-analysis/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Horner to Ferrari financial details revealed as Hamilton gets major boost - F1 News Today",
-        "source": "GPFans",
-        "time": "2026-12-30T06:27:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/",
         "series": [
           "f1"
         ],
@@ -7206,23 +7183,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lewis Hamilton statement issued as Horner Ferrari message revealed - F1 News Today",
-        "source": "GPFans",
-        "time": "2026-12-16T16:08:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094297/f1-news-today-lewis-hamilton-ferrari-christian-horner-martin-brundle-message-fred-vasseur/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-30T15:19:26Z",
-    "etag": "W/\"6b3520e7-1fc8\"",
-    "last_modified": "Wed, 30 Dec 2026 15:19:03 GMT"
+    "last_ok": "2026-12-30T16:19:04Z",
+    "etag": "W/\"6b352ef7-1fc8\"",
+    "last_modified": "Wed, 30 Dec 2026 16:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -7273,7 +7239,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -7304,9 +7270,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 15:19:40 GMT"
+    "last_modified": "Wed, 30 Dec 2026 16:19:16 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -7368,9 +7334,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 15:19:41 GMT"
+    "last_modified": "Wed, 30 Dec 2026 16:19:17 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -7384,9 +7350,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 15:19:41 GMT"
+    "last_modified": "Wed, 30 Dec 2026 16:19:17 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -7403,9 +7369,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 15:19:41 GMT"
+    "last_modified": "Wed, 30 Dec 2026 16:19:17 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -7467,9 +7433,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 15:19:42 GMT"
+    "last_modified": "Wed, 30 Dec 2026 16:19:18 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -7638,7 +7604,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": "W/\"fab006e6a8be29c1069518cd4a6c6b76\"",
     "last_modified": "Wed, 30 Dec 2026 13:30:56 GMT"
   },
@@ -7799,7 +7765,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": "W/\"fab006e6a8be29c1069518cd4a6c6b76\"",
     "last_modified": "Wed, 30 Dec 2026 13:30:56 GMT"
   },
@@ -8085,7 +8051,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": "\"720ea169559b9b29c36ed2e2e01f7f3d\"",
     "last_modified": "Wed, 30 Dec 2026 12:59:15 GMT"
   },
@@ -8240,7 +8206,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": "\"720ea169559b9b29c36ed2e2e01f7f3d\"",
     "last_modified": "Wed, 30 Dec 2026 12:59:15 GMT"
   },
@@ -8259,7 +8225,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-30T15:19:26Z",
+    "last_ok": "2026-12-30T16:19:04Z",
     "etag": null,
     "last_modified": null
   }
