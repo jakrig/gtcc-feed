@@ -1,7 +1,43 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30T18:21:10Z",
+  "updated": "2026-12-30T19:19:13Z",
   "items": [
+    {
+      "title": "SUMMER GRILL: Speedcafe’s Driver of the Year Top 10",
+      "source": "Speedcafe",
+      "time": "2026-12-30T19:02:20Z",
+      "url": "https://speedcafe.com/motorsport-news-ktm-summer-grill-top-10-australian-new-zealand-drivers-2026-debated-analysis-list/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Max Verstappen and Charles Leclerc feature in the best F1 radios of 2026",
+      "source": "Motorsport Week",
+      "time": "2026-12-30T19:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/30/max-verstappen-and-charles-leclerc-feature-in-the-best-f1-radios-of-2026/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Liam Lawson's Red Bull revenge: Kiwi star now ranked among F1's elite drivers",
+      "source": "GPFans",
+      "time": "2026-12-30T18:45:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094747/liam-lawson-f1-driver-rankings-2026-top-5-racing-bulls/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Max Verstappen and GianPiero Lambiase look back at the beginning of their F1 partnership",
       "source": "Pit Debrief",
@@ -4710,18 +4746,6 @@
       "also": []
     },
     {
-      "title": "Ferrari F1 announce 2027 season launch date after Fred Vasseur resignation",
-      "source": "GPFans",
-      "time": "2026-12-19T14:27:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094454/ferrari-f1-announce-2027-season-launch-date-fred-vasseur-resignation/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "2026 DSC Awards: Comeback of the Year",
       "source": "Dailysportscar",
       "time": "2026-12-19T14:09:49Z",
@@ -5358,6 +5382,24 @@
       "also": []
     },
     {
+      "title": "Matteo Togninalli departs Ferrari following Fred Vasseur’s resignation",
+      "source": "Pit Debrief",
+      "time": "2026-12-18T13:17:11Z",
+      "url": "https://www.pitdebrief.com/post/matteo-togninalli-departs-ferrari-following-fred-vasseurs-resignation/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094454/ferrari-f1-announce-2027-season-launch-date-fred-vasseur-resignation/",
+          "time": "2026-12-19T14:27:00Z"
+        }
+      ]
+    },
+    {
       "title": "Era Motorsport confirms star-studded line-up for 2027 Rolex 24 at Daytona",
       "source": "Pit Debrief",
       "time": "2026-12-18T13:00:00Z",
@@ -5728,6 +5770,19 @@
       "url": "https://sportscar365.com/other-series/super-gt/doohan-joins-sard-as-toyota-shuffles-gt500-roster/",
       "series": [
         "super-gt"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Everything you need to know about the 2027 FIA Formula 3 season",
+      "source": "Pit Debrief",
+      "time": "2026-12-18T01:49:48Z",
+      "url": "https://www.pitdebrief.com/post/everything-you-need-to-know-about-the-2027-fia-formula-3-season/",
+      "series": [
+        "f1",
+        "f3"
       ],
       "circuit": null,
       "photo": null,
@@ -6752,83 +6807,16 @@
       ]
     },
     {
-      "title": "Brown and Lord share insights on future of Mercedes engine deal with McLaren for 2030 F1 season",
-      "source": "Pit Debrief",
-      "time": "2026-12-16T19:00:00Z",
-      "url": "https://www.pitdebrief.com/post/brown-and-lord-share-insights-on-future-of-mercedes-engine-deal-with-mclaren-for-2030-f1-season/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Cadillac overhaul continues with two further exits from F1 team",
-      "source": "Motorsport Week",
-      "time": "2026-12-16T19:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/16/cadillac-overhaul-continues-with-two-further-exits-from-f1-team/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Burdon & Kraut Return To JDC-Miller For Part-Time LMP2 Effort",
-      "source": "Dailysportscar",
-      "time": "2026-12-16T18:56:15Z",
-      "url": "https://www.dailysportscar.com/2026/12/16/burdon-kraut-return-to-jdc-miller-for-part-time-lmp2-effort.html",
+      "title": "Kraut, Burdon Set for Limited Season JDC-Miller LMP2 Effort",
+      "source": "Sportscar365",
+      "time": "2026-12-16T19:49:10Z",
+      "url": "https://sportscar365.com/imsa/iwsc/kraut-burdon-set-for-limited-season-jdc-miller-lmp2-effort/",
       "series": [
         "imsa"
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/imsa/iwsc/kraut-burdon-set-for-limited-season-jdc-miller-lmp2-effort/",
-          "time": "2026-12-16T19:49:10Z"
-        }
-      ]
-    },
-    {
-      "title": "F1 legend questions Fred Vasseur's Ferrari resignation: 'Did he jump or was he pushed?'",
-      "source": "GPFans",
-      "time": "2026-12-16T18:43:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094283/f1-legend-martin-brundle-questions-fred-vasseur-ferrari-resignation/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/matteo-togninalli-departs-ferrari-following-fred-vasseurs-resignation/",
-          "time": "2026-12-18T13:17:11Z"
-        }
-      ]
-    },
-    {
-      "title": "Bhirombhakdi returns for second season with DAMS for 2027 Formula 3 season",
-      "source": "Formula Scout",
-      "time": "2026-12-16T18:30:08Z",
-      "url": "https://formulascout.com/bhirombhakdi-returns-for-second-season-with-dams-for-2027-formula-3-season/141923",
-      "series": [
-        "f3",
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/everything-you-need-to-know-about-the-2027-fia-formula-3-season/",
-          "time": "2026-12-18T01:49:48Z"
-        }
-      ]
+      "also": []
     }
   ],
   "photos": {}
