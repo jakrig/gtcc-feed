@@ -684,7 +684,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"f402865252a7d4430a51dc19bb80453d\"",
     "last_modified": "Tue, 29 Dec 2026 23:36:16 GMT"
@@ -692,7 +692,6 @@
   "racer": {
     "first_seen": {
       "https://racer.com/2026/12/28/red-bull-tie-down-key-technical-pair-wache-hodgkinson-with-long-term-deals": "2026-12-28T21:32:59Z",
-      "https://racer.com/2026/12/28/carl-edwards-clears-the-air-on-nascar-retirement": "2026-12-28T20:42:27Z",
       "https://racer.com/2026/12/28/jaminet-set-to-rejoin-porsche-penske-s-imsa-endurance-cup-program": "2026-12-29T12:00:40Z",
       "https://racer.com/2026/12/28/power-joins-13-autosport-for-rolex-24": "2026-12-29T13:00:07Z",
       "https://racer.com/2026/12/28/why-i-race-valtteri-bottas": "2026-12-29T13:00:00Z",
@@ -700,9 +699,23 @@
       "https://racer.com/2026/12/29/indycar-manufacturers-receive-first-2028-chassis": "2026-12-29T14:11:36Z",
       "https://racer.com/2026/12/29/racer-s-top-5-moments-of-2026-nascar-edition": "2026-12-29T14:51:05Z",
       "https://racer.com/2026/12/29/nascar-s-2026-yearbook": "2026-12-29T20:40:38Z",
-      "https://racer.com/2026/12/29/formula-e-s-new-regs-bring-new-more-permanent-tracks-to-the-calendar": "2026-12-29T18:32:27Z"
+      "https://racer.com/2026/12/29/formula-e-s-new-regs-bring-new-more-permanent-tracks-to-the-calendar": "2026-12-29T18:32:27Z",
+      "https://racer.com/2026/12/29/the-racer-mailbag-december-30": "2026-12-30T10:00:00Z"
     },
     "items": [
+      {
+        "title": "The RACER Mailbag, December 30",
+        "source": "RACER",
+        "time": "2026-12-30T10:00:00Z",
+        "url": "https://racer.com/2026/12/29/the-racer-mailbag-december-30",
+        "series": [
+          "f1",
+          "wec",
+          "imsa"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Inside MX-5 Cup: Wallis builds on Mazda Shootout success with Le Mans ambitions",
         "source": "RACER",
@@ -1001,22 +1014,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "The RACER Mailbag, December 16",
-        "source": "RACER",
-        "time": "2026-12-16T10:00:00Z",
-        "url": "https://racer.com/2026/12/15/the-racer-mailbag-december-16",
-        "series": [
-          "f1",
-          "wec",
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1035,7 +1035,7 @@
       "https://www.touringcartimes.com/2026/12/28/touringcartimes-top-30-drivers-of-2026-30-21/": "2026-12-28T09:34:32Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "046337ec7127b475",
     "etag": "\"3497383ee9a8cdc237c9d0c9e84199db\"",
     "last_modified": "Mon, 28 Dec 2026 09:36:48 GMT"
@@ -2284,7 +2284,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"d0827030001e46fa5451a7e763bae741\"",
     "last_modified": "Wed, 30 Dec 2026 09:00:00 GMT"
@@ -2965,7 +2965,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"5d1af3838a3060c1a1ec10d223f61bf4\"",
     "last_modified": "Wed, 30 Dec 2026 07:38:59 GMT"
@@ -3262,7 +3262,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"03a1476d1585ad4c9f9d78706df9f7cf-gzip\"",
     "last_modified": null
@@ -3281,10 +3281,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 09:19:16 GMT"
+    "last_modified": "Wed, 30 Dec 2026 10:18:33 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3300,10 +3300,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 09:20:06 GMT"
+    "last_modified": "Wed, 30 Dec 2026 10:18:49 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3331,7 +3331,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -3350,7 +3350,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4272,7 +4272,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"5205b4dca1325f0c9500e909fa482497\"",
     "last_modified": "Wed, 30 Dec 2026 03:50:06 GMT"
@@ -4469,10 +4469,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Tue, 29 Dec 2026 21:28:09 GMT"
+    "last_modified": "Tue, 29 Dec 2026 21:27:52 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -4566,7 +4566,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"26250d555e38f66b5734d9d8f33aa5af\"",
     "last_modified": "Wed, 30 Dec 2026 08:04:20 GMT"
@@ -4626,15 +4626,14 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-30T09:20:01Z",
-    "etag": "W/\"1798621637-zstd\"",
-    "last_modified": "Wed, 30 Dec 2026 09:07:17 GMT"
+    "last_ok": "2026-12-30T10:18:46Z",
+    "etag": "W/\"1798624933-zstd\"",
+    "last_modified": "Wed, 30 Dec 2026 10:02:13 GMT"
   },
   "crash-f1": {
     "first_seen": {
       "https://www.crash.net/f1/news/1112319/1/lando-norris-looking-forward-ditching-current-f1-engines-i-hate-batteries": "2026-12-13T09:00:00Z",
       "https://www.crash.net/f1/news/1112395/1/revealed-factors-behind-fred-vasseurs-decision-quit-ferrari": "2026-12-15T11:15:58Z",
-      "https://www.crash.net/f1/news/1112410/1/max-verstappens-outgoing-race-engineer-reveals-his-biggest-radio-regret": "2026-12-16T10:30:00Z",
       "https://www.crash.net/f1/news/1112411/1/lewis-hamilton-and-charles-leclerc-chaos-led-fred-vasseurs-ferrari-exit-claims": "2026-12-16T11:30:00Z",
       "https://www.crash.net/f1/news/1112414/1/12th-team-f1-heres-how-fia-boss-thinks-it-should-happen": "2026-12-16T12:30:00Z",
       "https://www.crash.net/f1/news/1112415/1/toto-wolff-first-believed-kimi-antonelli-would-be-f1-world-champion-2018": "2026-12-16T13:30:00Z",
@@ -4681,9 +4680,21 @@
       "https://www.crash.net/f1/news/1112354/1/max-verstappen-outlines-bullish-f1-2027-target-after-statement-win": "2026-12-29T09:00:00Z",
       "https://www.crash.net/f1/news/1112436/1/ex-f1-driver-assesses-rise-influencers-and-slams-c-engine-regulations": "2026-12-29T10:00:00Z",
       "https://www.crash.net/f1/news/1112458/1/f1-team-bosses-top-10-drivers-2026-vote-revealed": "2026-12-29T11:30:48Z",
-      "https://www.crash.net/f1/news/1112355/1/kimi-antonelli-hopes-super-cool-multi-driver-f1-2027-title-fight": "2026-12-30T09:00:00Z"
+      "https://www.crash.net/f1/news/1112355/1/kimi-antonelli-hopes-super-cool-multi-driver-f1-2027-title-fight": "2026-12-30T09:00:00Z",
+      "https://www.crash.net/f1/news/1112438/1/arvid-lindblad-reveals-biggest-lessons-rookie-f1-season": "2026-12-30T10:00:00Z"
     },
     "items": [
+      {
+        "title": "Arvid Lindblad reveals biggest lessons from rookie F1 season",
+        "source": "Crash.net",
+        "time": "2026-12-30T10:00:00Z",
+        "url": "https://www.crash.net/f1/news/1112438/1/arvid-lindblad-reveals-biggest-lessons-rookie-f1-season",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Kimi Antonelli hopes for “super cool” multi-driver F1 2027 title fight",
         "source": "Crash.net",
@@ -5212,34 +5223,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lewis Hamilton Ferrari contract control detail spilled by Martin Brundle",
-        "source": "Crash.net",
-        "time": "2026-12-16T09:49:46Z",
-        "url": "https://www.crash.net/f1/news/1112409/1/lewis-hamilton-ferrari-contract-control-detail-spilled-martin-brundle",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Cadillac loses two senior figures as major F1 restructure continues",
-        "source": "Crash.net",
-        "time": "2026-12-16T09:45:00Z",
-        "url": "https://www.crash.net/f1/news/1112408/1/cadillac-loses-two-senior-figures-major-f1-restructure-continues",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-30T09:20:01Z",
-    "etag": "W/\"1798621563-zstd\"",
-    "last_modified": "Wed, 30 Dec 2026 09:06:03 GMT"
+    "last_ok": "2026-12-30T10:18:46Z",
+    "etag": "W/\"1798624923-zstd\"",
+    "last_modified": "Wed, 30 Dec 2026 10:02:03 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -5553,13 +5542,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": "W/\"d78d49da312fec8928d8be08ce2da142\"",
     "last_modified": "Wed, 30 Dec 2026 09:08:35 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094704/sky-sports-f1-ted-kravitz-university-challenge-appearance-exeter/": "2026-12-29T16:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094729/f1-team-principals-ranked-2026-drivers-surprises-verstappen-antonelli-norris-alonso/": "2026-12-29T17:47:00Z",
       "https://www.gpfans.com/en/f1-news/1094720/what-max-verstappen-told-kelly-piquet-f1-darkest-moment/": "2026-12-29T18:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094694/ferrari-f1-christian-horner-approach-pay-cut/": "2026-12-29T19:45:00Z",
@@ -5568,9 +5556,21 @@
       "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/": "2026-12-30T06:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094726/f1-red-bull-double-signing-christian-horner-erik-van-haren-analysis/": "2026-12-30T07:14:00Z",
       "https://www.gpfans.com/en/f1-news/1094727/lewis-hamilton-f1-mercedes-exit-ferrari-signing-peter-windsor/": "2026-12-30T07:58:00Z",
-      "https://www.gpfans.com/en/f1-news/1094728/renault-buy-alpine-f1-stake-otro-capital-christian-horner-intrigue/": "2026-12-30T08:45:00Z"
+      "https://www.gpfans.com/en/f1-news/1094728/renault-buy-alpine-f1-stake-otro-capital-christian-horner-intrigue/": "2026-12-30T08:45:00Z",
+      "https://www.gpfans.com/en/f1-news/1094709/max-verstappen-f1-red-bull-disaster-cost-world-championship-title/": "2026-12-30T09:57:00Z"
     },
     "items": [
+      {
+        "title": "Max Verstappen reveals Red Bull 'disaster' that cost him F1 title",
+        "source": "GPFans",
+        "time": "2026-12-30T09:57:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094709/max-verstappen-f1-red-bull-disaster-cost-world-championship-title/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Renault's plan to buy back Alpine F1 stake sparks fresh Christian Horner intrigue",
         "source": "GPFans",
@@ -7407,23 +7407,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ferrari boss issues demand to employees after shock Fred Vasseur exit",
-        "source": "GPFans",
-        "time": "2026-12-16T09:55:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094276/ferrari-boss-john-elkann-demand-employees-message-fred-vasseur-shock-exit/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-30T09:20:01Z",
-    "etag": "W/\"6b34ccce-1fcd\"",
-    "last_modified": "Wed, 30 Dec 2026 09:20:14 GMT"
+    "last_ok": "2026-12-30T10:18:46Z",
+    "etag": "W/\"6b34da5b-1fe8\"",
+    "last_modified": "Wed, 30 Dec 2026 10:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -7474,7 +7463,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -7505,13 +7494,12 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 09:20:17 GMT"
+    "last_modified": "Wed, 30 Dec 2026 10:18:57 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
-      "https://www.gt-world-challenge-america.com/news/1612/stewart-lee-back-in-gt-world-challenge": "2026-12-01T14:52:00Z",
       "https://www.gt-world-challenge-america.com/news/1613/tr3-racing-confirms-2027-entry": "2026-12-02T16:55:00Z",
       "https://www.gt-world-challenge-america.com/news/1614/road-atlanta-tickets-2027": "2026-12-04T15:15:00Z",
       "https://www.gt-world-challenge-america.com/news/1615/kw-suspension": "2026-12-10T14:00:00Z",
@@ -7520,9 +7508,21 @@
       "https://www.gt-world-challenge-america.com/news/1619/sro-america-2026-stats": "2026-12-16T14:00:00Z",
       "https://www.gt-world-challenge-america.com/news/1620/michael-petramalo-mg1-motorsports-2027": "2026-12-18T14:00:00Z",
       "https://www.gt-world-challenge-america.com/news/1621/inside-sro-america-morgan-leist": "2026-12-22T14:00:00Z",
-      "https://www.gt-world-challenge-america.com/news/1622/andrea-caldarelli-returns": "2026-12-28T10:00:00Z"
+      "https://www.gt-world-challenge-america.com/news/1622/andrea-caldarelli-returns": "2026-12-28T10:00:00Z",
+      "https://www.gt-world-challenge-america.com/news/1623/gt-world-challenge-best-of-2026": "2026-12-30T10:00:00Z"
     },
     "items": [
+      {
+        "title": "2026 in Review: The Defining Moments of GT World Challenge America",
+        "source": "GT World Challenge America",
+        "time": "2026-12-30T10:00:00Z",
+        "url": "https://www.gt-world-challenge-america.com/news/1623/gt-world-challenge-best-of-2026",
+        "series": [
+          "gtwc-america"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Andrea Caldarelli Returns to Familiar Territory in GT World Challenge with TR3",
         "source": "GT World Challenge America",
@@ -7580,9 +7580,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 09:20:17 GMT"
+    "last_modified": "Wed, 30 Dec 2026 10:18:58 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -7596,9 +7596,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 09:20:18 GMT"
+    "last_modified": "Wed, 30 Dec 2026 10:18:58 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -7615,9 +7615,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 09:20:18 GMT"
+    "last_modified": "Wed, 30 Dec 2026 10:18:58 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -7679,9 +7679,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 09:20:19 GMT"
+    "last_modified": "Wed, 30 Dec 2026 10:18:59 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -7862,7 +7862,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": "W/\"f402865252a7d4430a51dc19bb80453d\"",
     "last_modified": "Tue, 29 Dec 2026 23:36:16 GMT"
   },
@@ -8046,7 +8046,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": "W/\"f402865252a7d4430a51dc19bb80453d\"",
     "last_modified": "Tue, 29 Dec 2026 23:36:16 GMT"
   },
@@ -8332,7 +8332,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": "\"5d1af3838a3060c1a1ec10d223f61bf4\"",
     "last_modified": "Wed, 30 Dec 2026 07:38:59 GMT"
   },
@@ -8487,7 +8487,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": "\"5d1af3838a3060c1a1ec10d223f61bf4\"",
     "last_modified": "Wed, 30 Dec 2026 07:38:59 GMT"
   },
@@ -8506,7 +8506,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-30T09:20:01Z",
+    "last_ok": "2026-12-30T10:18:46Z",
     "etag": null,
     "last_modified": null
   }
