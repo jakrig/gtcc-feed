@@ -684,7 +684,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"f402865252a7d4430a51dc19bb80453d\"",
     "last_modified": "Tue, 29 Dec 2026 23:36:16 GMT"
@@ -1016,7 +1016,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -1035,7 +1035,7 @@
       "https://www.touringcartimes.com/2026/12/28/touringcartimes-top-30-drivers-of-2026-30-21/": "2026-12-28T09:34:32Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "046337ec7127b475",
     "etag": "\"3497383ee9a8cdc237c9d0c9e84199db\"",
     "last_modified": "Mon, 28 Dec 2026 09:36:48 GMT"
@@ -2284,7 +2284,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"ac16d4f64e471969ed2877d347ec7fdc\"",
     "last_modified": "Tue, 29 Dec 2026 22:33:04 GMT"
@@ -2302,9 +2302,22 @@
       "https://www.dailysportscar.com/2026/12/29/jaminet-returns-to-porsche-on-imsa-loan-deal.html": "2026-12-29T12:00:31Z",
       "https://www.dailysportscar.com/2026/12/29/will-power-lands-daytona-drive-with-13-autosport.html": "2026-12-29T13:03:31Z",
       "https://www.dailysportscar.com/2026/12/29/dsc-2026-christmas-quiz-day-2-imsa-racing.html": "2026-12-29T12:58:57Z",
-      "https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year-2.html": "2026-12-29T15:20:44Z"
+      "https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year.html": "2026-12-29T15:20:44Z"
     },
     "items": [
+      {
+        "title": "DSC Awards 2026: Prototype Driver Of The Year",
+        "source": "Dailysportscar",
+        "time": "2026-12-29T15:20:44Z",
+        "url": "https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year.html",
+        "series": [
+          "wec",
+          "imsa",
+          "elms"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "DSC Awards 2026: Prototype Driver Of The Year",
         "source": "Dailysportscar",
@@ -2950,23 +2963,12 @@
         ],
         "circuit": "bathurst",
         "photo": null
-      },
-      {
-        "title": "Campbell, Barker Confirmed In Mustang GT3s For 2027 Bathurst 12 Hour",
-        "source": "Dailysportscar",
-        "time": "2026-12-15T23:46:10Z",
-        "url": "https://www.dailysportscar.com/2026/12/16/campbell-barker-confirmed-in-mustang-gt3s-for-2027-bathurst-12-hour.html",
-        "series": [
-          "igtc"
-        ],
-        "circuit": "bathurst",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"5bf1cb83ac912f14540e2c7b822cb14f\"",
-    "last_modified": "Tue, 29 Dec 2026 16:18:51 GMT"
+    "etag": "\"5d1af3838a3060c1a1ec10d223f61bf4\"",
+    "last_modified": "Wed, 30 Dec 2026 07:38:59 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -3258,20 +3260,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "JMR out for Bathurst redemption with unchanged line-up",
-        "source": "Speedcafe",
-        "time": "2026-12-16T08:00:27Z",
-        "url": "https://speedcafe.com/bathurst-12-hour-news-2027-johor-motorsports-racing-jmr-chevrolet-corvette-confirmed-two-cars-details/",
-        "series": [
-          "igtc"
-        ],
-        "circuit": "bathurst",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"03a1476d1585ad4c9f9d78706df9f7cf-gzip\"",
     "last_modified": null
@@ -3290,10 +3281,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 07:19:20 GMT"
+    "last_modified": "Wed, 30 Dec 2026 08:21:53 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3309,10 +3300,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 07:20:14 GMT"
+    "last_modified": "Wed, 30 Dec 2026 08:23:09 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3343,7 +3334,9 @@
     "last_ok": "2026-12-30T07:20:09Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
+    "last_error": "HTTPError: HTTP Error 520: <none>",
+    "stale_since": "2026-12-30T08:23:02Z"
   },
   "touringcars-net": {
     "first_seen": {
@@ -3359,7 +3352,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4281,7 +4274,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"5205b4dca1325f0c9500e909fa482497\"",
     "last_modified": "Wed, 30 Dec 2026 03:50:06 GMT"
@@ -4478,15 +4471,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Tue, 29 Dec 2026 21:28:09 GMT"
   },
   "formulascout": {
     "first_seen": {
-      "https://formulascout.com/killion-hattemer-and-farfus-join-italian-f4-champions-us-racing/141955": "2026-12-17T22:13:37Z",
-      "https://formulascout.com/alex-powell-latest-to-join-exciting-fregional-oceania-grid/141960": "2026-12-18T07:40:46Z",
       "https://formulascout.com/olivieri-joins-audi-programme-ahead-of-maiden-formula-3-campaign-with-art/141963": "2026-12-18T10:42:29Z",
       "https://formulascout.com/red-bull-junior-rocco-coronel-to-race-in-fregional-oceania-for-rodin/141967": "2026-12-18T12:02:25Z",
       "https://formulascout.com/we-could-see-a-woman-race-in-f1-by-2030-says-fias-burcu-cetinkaya/141882": "2026-12-18T19:39:24Z",
@@ -4494,7 +4485,9 @@
       "https://formulascout.com/dominant-second-half-earns-weiss-f4-cez-title-as-jenzer-sweep-board/141764": "2026-12-21T12:49:18Z",
       "https://formulascout.com/fias-emanuele-pirro-we-are-really-happy-with-fia-frecs-first-year/141875": "2026-12-22T16:45:09Z",
       "https://formulascout.com/f4-cez-announces-13-teams-and-full-capacity-36-car-entry-for-2027/142019": "2026-12-24T13:26:55Z",
-      "https://formulascout.com/savinkov-moves-up-to-frec-with-prema-and-joins-tj-speed-for-frot/142046": "2026-12-29T08:48:45Z"
+      "https://formulascout.com/savinkov-moves-up-to-frec-with-prema-and-joins-tj-speed-for-frot/142046": "2026-12-29T08:48:45Z",
+      "https://formulascout.com/nz-gp-winner-zack-scoular-completes-fregional-oceania-grid/142070": "2026-12-30T08:04:20Z",
+      "https://formulascout.com/formula-scout-top-50-drivers-of-2026-50-31/141976": "2026-12-30T07:00:33Z"
     },
     "items": [
       {
@@ -4573,34 +4566,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Abkhazava confirmed with DAMS for maiden FIA F3 season in 2027",
-        "source": "Formula Scout",
-        "time": "2026-12-15T20:55:39Z",
-        "url": "https://formulascout.com/abkhazava-confirmed-with-dams-for-maiden-fia-f3-season-in-2027/141897",
-        "series": [
-          "f3"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Alex Powell returns to Prema for FIA F3 campaign in 2027",
-        "source": "Formula Scout",
-        "time": "2026-12-15T11:32:37Z",
-        "url": "https://formulascout.com/alex-powell-returns-to-prema-for-fia-f3-campaign-in-2027/141891",
-        "series": [
-          "f3"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "rules": "f53e591d9470eebd",
-    "etag": "W/\"b03c711f7005c129b23f798de6f69817\"",
-    "last_modified": "Tue, 29 Dec 2026 08:51:17 GMT"
+    "etag": "W/\"26250d555e38f66b5734d9d8f33aa5af\"",
+    "last_modified": "Wed, 30 Dec 2026 08:04:20 GMT"
   },
   "crash-btcc": {
     "first_seen": {
@@ -4657,7 +4628,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "etag": "W/\"1798583106-zstd\"",
     "last_modified": "Tue, 29 Dec 2026 22:25:06 GMT"
   },
@@ -5257,7 +5228,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "etag": "W/\"1798567822-zstd\"",
     "last_modified": "Tue, 29 Dec 2026 18:10:22 GMT"
   },
@@ -5575,12 +5546,13 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-30T07:20:09Z",
     "etag": "W/\"043695a8877d15546976a8f9dd3fd879\"",
-    "last_modified": "Tue, 29 Dec 2026 22:21:15 GMT"
+    "last_modified": "Tue, 29 Dec 2026 22:21:15 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-30T08:23:02Z"
   },
   "gpfans": {
     "first_seen": {
       "https://www.gpfans.com/en/f1-news/1094689/f1-news-today-max-verstappen-ferrari-christian-horner-verdict-move-team-principal/": "2026-12-29T06:27:00Z",
-      "https://www.gpfans.com/en/f1-news/1094724/f1-tv-legend-christian-danner-rtl-exit-scathing-attack/": "2026-12-29T14:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094704/sky-sports-f1-ted-kravitz-university-challenge-appearance-exeter/": "2026-12-29T16:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094729/f1-team-principals-ranked-2026-drivers-surprises-verstappen-antonelli-norris-alonso/": "2026-12-29T17:47:00Z",
       "https://www.gpfans.com/en/f1-news/1094720/what-max-verstappen-told-kelly-piquet-f1-darkest-moment/": "2026-12-29T18:45:00Z",
@@ -5588,9 +5560,21 @@
       "https://www.gpfans.com/en/f1-news/1094730/f1-could-face-major-2027-calendar-change-italian-reports/": "2026-12-29T20:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094732/max-verstappen-f1-effect-daytona-24-hours-historic-interest/": "2026-12-29T21:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/": "2026-12-30T06:27:00Z",
-      "https://www.gpfans.com/en/f1-news/1094726/f1-red-bull-double-signing-christian-horner-erik-van-haren-analysis/": "2026-12-30T07:14:00Z"
+      "https://www.gpfans.com/en/f1-news/1094726/f1-red-bull-double-signing-christian-horner-erik-van-haren-analysis/": "2026-12-30T07:14:00Z",
+      "https://www.gpfans.com/en/f1-news/1094727/lewis-hamilton-f1-mercedes-exit-ferrari-signing-peter-windsor/": "2026-12-30T07:58:00Z"
     },
     "items": [
+      {
+        "title": "'He would have got blown away': Brutal Lewis Hamilton verdict emerges",
+        "source": "GPFans",
+        "time": "2026-12-30T07:58:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094727/lewis-hamilton-f1-mercedes-exit-ferrari-signing-peter-windsor/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "F1 journalist drops Christian Horner hint as Red Bull seal double deal",
         "source": "GPFans",
@@ -7427,23 +7411,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Christian Horner's F1 return dealt huge blow as team ownership saga takes big twist",
-        "source": "GPFans",
-        "time": "2026-12-16T07:58:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094290/f1-christian-horner-return-alpine-renault-stake-otro-capital/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-30T07:20:09Z",
-    "etag": "W/\"6b34b0a3-1f64\"",
-    "last_modified": "Wed, 30 Dec 2026 07:20:03 GMT"
+    "last_ok": "2026-12-30T08:23:02Z",
+    "etag": "W/\"6b34bf67-1f87\"",
+    "last_modified": "Wed, 30 Dec 2026 08:23:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -7494,7 +7467,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -7525,9 +7498,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 07:20:27 GMT"
+    "last_modified": "Wed, 30 Dec 2026 08:23:19 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -7600,9 +7573,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 07:20:28 GMT"
+    "last_modified": "Wed, 30 Dec 2026 08:23:19 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -7616,9 +7589,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 07:20:28 GMT"
+    "last_modified": "Wed, 30 Dec 2026 08:23:20 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -7635,9 +7608,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 07:20:29 GMT"
+    "last_modified": "Wed, 30 Dec 2026 08:23:20 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -7710,9 +7683,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 07:20:29 GMT"
+    "last_modified": "Wed, 30 Dec 2026 08:23:21 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -7893,7 +7866,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "etag": "W/\"f402865252a7d4430a51dc19bb80453d\"",
     "last_modified": "Tue, 29 Dec 2026 23:36:16 GMT"
   },
@@ -8077,7 +8050,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "etag": "W/\"f402865252a7d4430a51dc19bb80453d\"",
     "last_modified": "Tue, 29 Dec 2026 23:36:16 GMT"
   },
@@ -8094,9 +8067,22 @@
       "https://www.dailysportscar.com/2026/12/28/watch-2026-fia-wec-full-race-replays.html": "2026-12-28T09:35:47Z",
       "https://www.dailysportscar.com/2026/12/28/2026-dsc-awards-livery-of-the-year.html": "2026-12-28T16:07:46Z",
       "https://www.dailysportscar.com/2026/12/29/2026-goodbyes-the-alpine-endurance-team.html": "2026-12-29T10:52:48Z",
-      "https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year-2.html": "2026-12-29T15:20:44Z"
+      "https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year.html": "2026-12-29T15:20:44Z"
     },
     "items": [
+      {
+        "title": "DSC Awards 2026: Prototype Driver Of The Year",
+        "source": "Dailysportscar",
+        "time": "2026-12-29T15:20:44Z",
+        "url": "https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year.html",
+        "series": [
+          "wec",
+          "imsa",
+          "elms"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "DSC Awards 2026: Prototype Driver Of The Year",
         "source": "Dailysportscar",
@@ -8350,9 +8336,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-30T07:20:09Z",
-    "etag": "\"5bf1cb83ac912f14540e2c7b822cb14f\"",
-    "last_modified": "Tue, 29 Dec 2026 16:18:51 GMT"
+    "last_ok": "2026-12-30T08:23:02Z",
+    "etag": "\"5d1af3838a3060c1a1ec10d223f61bf4\"",
+    "last_modified": "Wed, 30 Dec 2026 07:38:59 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -8505,9 +8491,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-30T07:20:09Z",
-    "etag": "\"5bf1cb83ac912f14540e2c7b822cb14f\"",
-    "last_modified": "Tue, 29 Dec 2026 16:18:51 GMT"
+    "last_ok": "2026-12-30T08:23:02Z",
+    "etag": "\"5d1af3838a3060c1a1ec10d223f61bf4\"",
+    "last_modified": "Wed, 30 Dec 2026 07:38:59 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -8524,7 +8510,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-30T07:20:09Z",
+    "last_ok": "2026-12-30T08:23:02Z",
     "etag": null,
     "last_modified": null
   }
