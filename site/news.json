@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30T13:19:22Z",
+  "updated": "2026-12-30T14:20:43Z",
   "items": [
+    {
+      "title": "Ferrari confirms driver exits ahead of respective new F1 roles",
+      "source": "Motorsport Week",
+      "time": "2026-12-30T14:07:13Z",
+      "url": "https://www.motorsportweek.com/2026/12/30/ferrari-academy-drivers-leave-f1-team/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Hypercar Was Always Saucy’s “Goal” After Open-Wheel Switch",
+      "source": "Sportscar365",
+      "time": "2026-12-30T13:20:29Z",
+      "url": "https://sportscar365.com/lemans/wec/saucys-goal-was-to-make-it-to-hypercar-following-sports-car-switch/",
+      "series": [
+        "wec"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Exclusive: Maini on the importance of staying true to racing roots when driving growth in DTM",
       "source": "Pit Debrief",
@@ -512,18 +536,6 @@
       "also": []
     },
     {
-      "title": "Genesis Driver Jaminet Rejoins Porsche Penske for Enduros",
-      "source": "Sportscar365",
-      "time": "2026-12-29T12:00:46Z",
-      "url": "https://sportscar365.com/imsa/iwsc/jaminet-rejoins-porsche-penske-for-gtp-enduros/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Jaminet set to rejoin Porsche Penske's IMSA Endurance Cup program",
       "source": "RACER",
       "time": "2026-12-29T12:00:40Z",
@@ -533,7 +545,13 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/imsa/iwsc/jaminet-rejoins-porsche-penske-for-gtp-enduros/",
+          "time": "2026-12-29T12:00:46Z"
+        }
+      ]
     },
     {
       "title": "Jaminet Returns To Porsche On IMSA Loan Deal",
@@ -5669,18 +5687,6 @@
       "also": []
     },
     {
-      "title": "McLaren F1 chief releases statement following Fred Vasseur's Ferrari exit",
-      "source": "GPFans",
-      "time": "2026-12-17T21:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Nakamura adds FRegional Oceania title assault ahead of F3 campaign",
       "source": "Formula Scout",
       "time": "2026-12-17T21:23:49Z",
@@ -6090,24 +6096,6 @@
       ]
     },
     {
-      "title": "Fred Vasseur breaks silence for first time since shocking Ferrari F1 exit",
-      "source": "GPFans",
-      "time": "2026-12-17T14:12:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094378/fred-vasseur-breaks-silence-ferrari-f1-exit/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/18/toto-wolff-delivers-verdict-on-fred-vasseur-ferrari-exit/",
-          "time": "2026-12-18T13:00:00Z"
-        }
-      ]
-    },
-    {
       "title": "Ford Teams Complete Rolex 24 & Endurance Line-Ups",
       "source": "Dailysportscar",
       "time": "2026-12-17T14:09:42Z",
@@ -6331,6 +6319,34 @@
       "circuit": null,
       "photo": null,
       "also": []
+    },
+    {
+      "title": "Ferrari outline requirements for next F1 team principal after Fred Vasseur’s exit",
+      "source": "Crash.net",
+      "time": "2026-12-17T09:45:00Z",
+      "url": "https://www.crash.net/f1/news/1112423/1/ferrari-outline-requirements-next-f1-team-principal-after-fred-vasseurs-exit",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094378/fred-vasseur-breaks-silence-ferrari-f1-exit/",
+          "time": "2026-12-17T14:12:00Z"
+        },
+        {
+          "source": "GPFans",
+          "url": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
+          "time": "2026-12-17T21:45:00Z"
+        },
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/18/toto-wolff-delivers-verdict-on-fred-vasseur-ferrari-exit/",
+          "time": "2026-12-18T13:00:00Z"
+        }
+      ]
     },
     {
       "title": "James Vowles reflects on ‘the hardest year’ in F1 after difficult 2026 season",
@@ -6906,6 +6922,18 @@
       ]
     },
     {
+      "title": "Toto Wolff reveals when he knew Kimi Antonelli could be F1 World Champion",
+      "source": "Motorsport Week",
+      "time": "2026-12-16T15:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/16/toto-wolff-kimi-antonelli-world-champion/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Take the SRO America Fan Survey for a Chance to Win a VIP Experience",
       "source": "GT World Challenge America",
       "time": "2026-12-16T15:00:00Z",
@@ -6956,107 +6984,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "The top 10 Formula 4 drivers of 2026",
-      "source": "Feeder Series",
-      "time": "2026-12-16T14:13:06Z",
-      "url": "https://feederseries.net/2026/12/16/the-top-10-formula-4-drivers-of-2026/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Christian Horner receives Ferrari job backing by ex-F1 supremo",
-      "source": "Motorsport Week",
-      "time": "2026-12-16T14:00:09Z",
-      "url": "https://www.motorsportweek.com/2026/12/16/bernie-ecclestone-christian-horner-ferrari-f1/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Insights from the 2026 SRO America Season",
-      "source": "GT World Challenge America",
-      "time": "2026-12-16T14:00:00Z",
-      "url": "https://www.gt-world-challenge-america.com/news/1619/sro-america-2026-stats",
-      "series": [
-        "gtwc-america"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Ferrari team principals history: From Jean Todt to Fred Vasseur and who could be next",
-      "source": "Motorsport Week",
-      "time": "2026-12-16T13:49:09Z",
-      "url": "https://www.motorsportweek.com/2026/12/16/ferrari-team-principals-history-from-jean-todt-to-fred-vasseur-and-who-could-be-next/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112423/1/ferrari-outline-requirements-next-f1-team-principal-after-fred-vasseurs-exit",
-          "time": "2026-12-17T09:45:00Z"
-        }
-      ]
-    },
-    {
-      "title": "2026 DSC Awards: Amateur Driver Of The Year",
-      "source": "Dailysportscar",
-      "time": "2026-12-16T13:42:39Z",
-      "url": "https://www.dailysportscar.com/2026/12/16/2026-dsc-awards-amateur-driver-of-the-year.html",
-      "series": [
-        "wec",
-        "imsa",
-        "british-gt",
-        "gtwc-europe",
-        "elms",
-        "asian-lms"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Stella reflects on McLaren’s complicated 2026 F1 season; optimistic about next year’s car",
-      "source": "Pit Debrief",
-      "time": "2026-12-16T13:30:00Z",
-      "url": "https://www.pitdebrief.com/post/stella-reflects-on-mclarens-complicated-2026-f1-season-optimistic-about-next-years-car/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Toto Wolff first believed Kimi Antonelli would be an F1 world champion in 2018",
-      "source": "Crash.net",
-      "time": "2026-12-16T13:30:00Z",
-      "url": "https://www.crash.net/f1/news/1112415/1/toto-wolff-first-believed-kimi-antonelli-would-be-f1-world-champion-2018",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/16/toto-wolff-kimi-antonelli-world-champion/",
-          "time": "2026-12-16T15:00:00Z"
-        }
-      ]
     }
   ],
   "photos": {}
