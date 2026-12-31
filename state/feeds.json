@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/imsa/impc/mmr-signs-macfarlane-to-multi-year-deal/": "2026-12-28T20:17:19Z",
       "https://sportscar365.com/lemans/wec/watch-the-measure-what-it-takes-to-compete-at-le-mans/": "2026-12-29T05:01:11Z",
       "https://sportscar365.com/imsa/iwsc/jaminet-rejoins-porsche-penske-for-gtp-enduros/": "2026-12-29T12:00:46Z",
       "https://sportscar365.com/imsa/iwsc/power-lands-last-minute-rolex-24-drive-with-13-autosport/": "2026-12-29T13:00:58Z",
@@ -10,9 +9,23 @@
       "https://sportscar365.com/lemans/wec/saucys-goal-was-to-make-it-to-hypercar-following-sports-car-switch/": "2026-12-30T13:20:29Z",
       "https://sportscar365.com/imsa/iwsc/rolex-24-infield-tickets-sells-out-for-first-time/": "2026-12-30T20:27:16Z",
       "https://sportscar365.com/videos/imsa-endurance-hour-podcast-ep-48-laurin-heinrich/": "2026-12-31T05:01:28Z",
-      "https://sportscar365.com/review/sportscar365s-drivers-of-the-year-3/": "2026-12-31T13:00:04Z"
+      "https://sportscar365.com/review/sportscar365s-drivers-of-the-year-3/": "2026-12-31T13:00:04Z",
+      "https://sportscar365.com/sro/world-challenge-europe/watch-verstappens-best-gt3-moments-of-2026/": "2026-12-31T12:01:54Z"
     },
     "items": [
+      {
+        "title": "Watch Verstappen’s Best GT3 Moments of Year",
+        "source": "Sportscar365",
+        "time": "2026-12-31T12:01:54Z",
+        "url": "https://sportscar365.com/sro/world-challenge-europe/watch-verstappens-best-gt3-moments-of-2026/",
+        "series": [
+          "gtwc-europe",
+          "igtc",
+          "nls"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "IMSA Endurance Hour Podcast: Ep. 48: Laurin Heinrich",
         "source": "Sportscar365",
@@ -523,34 +536,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Vervisch, Olsen, Mies Reunite in HRT Mustang GT3 for Bathurst",
-        "source": "Sportscar365",
-        "time": "2026-12-17T18:59:02Z",
-        "url": "https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst/",
-        "series": [
-          "igtc"
-        ],
-        "circuit": "bathurst",
-        "photo": null
-      },
-      {
-        "title": "Llibre Joins Topp Racing for Full-Season Pro Campaign",
-        "source": "Sportscar365",
-        "time": "2026-12-17T16:54:41Z",
-        "url": "https://sportscar365.com/imsa/porsche-carrera-cup-na/llibre-joins-topp-racing-for-full-season-pro-campaign/",
-        "series": [
-          "carrera-cup"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"501849248d81bbbae624e240f1141ab3\"",
-    "last_modified": "Thu, 31 Dec 2026 13:33:40 GMT"
+    "etag": "W/\"cea41f93df921e96befd231bc44e3545\"",
+    "last_modified": "Thu, 31 Dec 2026 18:29:17 GMT"
   },
   "racer": {
     "first_seen": {
@@ -824,20 +815,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lawson joins Race of Champions line-up",
-        "source": "RACER",
-        "time": "2026-12-17T19:15:23Z",
-        "url": "https://racer.com/2026/12/17/lawson-joins-race-of-champions-line-up",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -856,14 +836,13 @@
       "https://www.touringcartimes.com/2026/12/30/tcr-spain-evolves-into-tcr-challenge-tour/": "2026-12-30T10:25:46Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "046337ec7127b475",
     "etag": "\"86ec8022df3ffb157ca6552a2180816f\"",
     "last_modified": "Wed, 30 Dec 2026 10:25:46 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/30/christian-horner-f1-mark-webber-ego/": "2026-12-30T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/30/lando-norris-f2-team-line-up/": "2026-12-30T18:10:07Z",
       "https://www.motorsportweek.com/2026/12/30/max-verstappen-charles-leclerc-best-f1-radios-of-the-season/": "2026-12-30T19:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/lando-norris-mbe-new-year-honours-list/": "2026-12-31T11:22:01Z",
@@ -872,9 +851,21 @@
       "https://www.motorsportweek.com/2026/12/31/max-verstappen-f1-quit-admission/": "2026-12-31T14:30:00Z",
       "https://www.motorsportweek.com/2026/12/31/carlos-sainz-clear-understanding-williams-f1-2026/": "2026-12-31T16:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/max-verstappen-daytona-debut-record-attendance/": "2026-12-31T17:00:00Z",
-      "https://www.motorsportweek.com/2026/12/31/toto-wolff-rosberg-f1-retirement-reaction/": "2026-12-31T18:00:00Z"
+      "https://www.motorsportweek.com/2026/12/31/toto-wolff-rosberg-f1-retirement-reaction/": "2026-12-31T18:00:00Z",
+      "https://www.motorsportweek.com/2026/12/31/motorsport-week-review-of-2026/": "2026-12-31T19:00:00Z"
     },
     "items": [
+      {
+        "title": "2026: A year of firsts, dramas and glories – everything Motorsport should be",
+        "source": "Motorsport Week",
+        "time": "2026-12-31T19:00:00Z",
+        "url": "https://www.motorsportweek.com/2026/12/31/motorsport-week-review-of-2026/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Nico Rosberg opens up on Toto Wolff conversation about F1 retirement",
         "source": "Motorsport Week",
@@ -2059,34 +2050,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "George Russell given major backing to bounce back from F1 2026 woes",
-        "source": "Motorsport Week",
-        "time": "2026-12-17T18:59:20Z",
-        "url": "https://www.motorsportweek.com/2026/12/17/george-russell-backed-for-f1-bounce-back/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Ferrari braced for further key exit amid Fred Vasseur departure",
-        "source": "Motorsport Week",
-        "time": "2026-12-17T18:30:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/17/ferrari-braced-for-f1-exit/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"d30f2081a2041d7161ca407f0294a54b\"",
-    "last_modified": "Thu, 31 Dec 2026 18:00:00 GMT"
+    "etag": "\"b4b35fcda3a9b1ff1bcadc8c88ac39c1\"",
+    "last_modified": "Thu, 31 Dec 2026 19:00:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -2704,14 +2673,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"345a2ce1bb15203d4b8efe29160076c0\"",
     "last_modified": "Thu, 31 Dec 2026 17:55:34 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/supercars-news-mark-rushbrook-ford-global-new-job-reaction-triple-eight-parity-f1-wec-wrc-bathurst-12-hour/": "2026-12-29T19:02:42Z",
       "https://speedcafe.com/motogp-news-2026-south-australian-vet-andrew-michael-spanner-bomb-plot-adelaide-park-lands/": "2026-12-29T23:56:46Z",
       "https://speedcafe.com/supercars-news-rick-kelly-explains-decision-to-walk-away-from-supercars-interview/": "2026-12-30T03:06:02Z",
       "https://speedcafe.com/motorsport-news-2026-speedcafe-driver-of-the-year-20-11/": "2026-12-30T05:00:43Z",
@@ -2720,7 +2688,8 @@
       "https://speedcafe.com/motorsport-news-ktm-summer-grill-top-10-australian-new-zealand-drivers-2026-debated-analysis-list/": "2026-12-30T19:02:20Z",
       "https://speedcafe.com/motorsport-news-2026-speedcafe-driver-of-the-year-10-1/": "2026-12-31T01:00:30Z",
       "https://speedcafe.com/karanovic-back-for-more-at-south-coast-660/": "2026-12-31T03:07:19Z",
-      "https://speedcafe.com/nascar-news-2026-marcos-ambrose-on-broc-feeney-cup-series-move-comments-reaction-exclusive-interview/": "2026-12-31T04:00:51Z"
+      "https://speedcafe.com/nascar-news-2026-marcos-ambrose-on-broc-feeney-cup-series-move-comments-reaction-exclusive-interview/": "2026-12-31T04:00:51Z",
+      "https://speedcafe.com/supercars-news-ktm-summer-grill-aaron-cameron-interview-blanchard-racing-team-crash-fire-reaction/": "2026-12-31T19:02:04Z"
     },
     "items": [
       {
@@ -2932,22 +2901,11 @@
         ],
         "circuit": "bathurst",
         "photo": null
-      },
-      {
-        "title": "British McLaren squad expands Bathurst entry",
-        "source": "Speedcafe",
-        "time": "2026-12-17T18:55:55Z",
-        "url": "https://speedcafe.com/bathurst-12-hour-news-gt3-mclaren-optimum-motorsport-announces-two-car-entry-2027-line-up-details/",
-        "series": [
-          "igtc"
-        ],
-        "circuit": "bathurst",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"bb44362b31ff14cbd629a5e7c273ae14-gzip\"",
+    "etag": "W/\"586a2c5c1f09723b539610e504b7a20f-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -2964,10 +2922,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 18:20:39 GMT"
+    "last_modified": "Thu, 31 Dec 2026 19:17:53 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -2983,10 +2941,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 18:20:27 GMT"
+    "last_modified": "Thu, 31 Dec 2026 19:19:06 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3017,7 +2975,9 @@
     "last_ok": "2026-12-31T18:20:22Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
+    "last_error": "HTTPError: HTTP Error 520: <none>",
+    "stale_since": "2026-12-31T19:19:02Z"
   },
   "touringcars-net": {
     "first_seen": {
@@ -3033,7 +2993,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -3888,7 +3848,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"eb16e7079ce99bc016f3032706ce3d9c\"",
     "last_modified": "Thu, 31 Dec 2026 14:00:00 GMT"
@@ -4098,10 +4058,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 16:57:44 GMT"
+    "last_modified": "Thu, 31 Dec 2026 16:59:14 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -4195,7 +4155,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"26250d555e38f66b5734d9d8f33aa5af\"",
     "last_modified": "Wed, 30 Dec 2026 08:04:20 GMT"
@@ -4255,9 +4215,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-31T18:20:22Z",
-    "etag": "W/\"1798738044-zstd\"",
-    "last_modified": "Thu, 31 Dec 2026 17:27:24 GMT"
+    "last_ok": "2026-12-31T19:19:02Z",
+    "etag": "W/\"1798742460-zstd\"",
+    "last_modified": "Thu, 31 Dec 2026 18:41:00 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -4722,7 +4682,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "etag": "W/\"1798709762-zstd\"",
     "last_modified": "Thu, 31 Dec 2026 09:36:02 GMT"
   },
@@ -5018,7 +4978,9 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-31T18:20:22Z",
     "etag": "W/\"c32383e3d11db296f9e12bf143d2d4b2\"",
-    "last_modified": "Thu, 31 Dec 2026 11:08:59 GMT"
+    "last_modified": "Thu, 31 Dec 2026 11:08:59 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-31T19:19:02Z"
   },
   "gpfans": {
     "first_seen": {
@@ -6826,23 +6788,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 TV shock as three legends are axed in stunning move",
-        "source": "GPFans",
-        "time": "2026-12-17T18:45:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094374/f1-tv-rtl-christian-danner-heiko-wasser-kai-ebel-axed-new-team-ralf-schumacher/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-31T18:20:22Z",
-    "etag": "W/\"6b369cd3-201b\"",
-    "last_modified": "Thu, 31 Dec 2026 18:20:03 GMT"
+    "last_ok": "2026-12-31T19:19:02Z",
+    "etag": "W/\"6b36aaa7-201b\"",
+    "last_modified": "Thu, 31 Dec 2026 19:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -6893,7 +6844,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -6912,9 +6863,9 @@
     },
     "items": [],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 18:20:36 GMT"
+    "last_modified": "Thu, 31 Dec 2026 19:19:17 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -6976,9 +6927,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 18:20:37 GMT"
+    "last_modified": "Thu, 31 Dec 2026 19:19:18 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -6992,9 +6943,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 18:20:37 GMT"
+    "last_modified": "Thu, 31 Dec 2026 19:19:18 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -7011,9 +6962,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 18:20:38 GMT"
+    "last_modified": "Thu, 31 Dec 2026 19:19:18 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -7050,23 +7001,12 @@
         ],
         "circuit": "bathurst",
         "photo": null
-      },
-      {
-        "title": "Mies and HRT eyeing Bathurst redemption with Ford, Olsen and Vervisch",
-        "source": "Intercontinental GT Challenge",
-        "time": "2026-12-17T19:00:00Z",
-        "url": "https://www.intercontinentalgtchallenge.com/news/2005/mies-and-hrt-eyeing-bathurst-redemption-with-ford-olsen-and-vervisch",
-        "series": [
-          "igtc"
-        ],
-        "circuit": "bathurst",
-        "photo": null
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 18:20:38 GMT"
+    "last_modified": "Thu, 31 Dec 2026 19:19:19 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -7235,13 +7175,12 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-31T18:20:22Z",
-    "etag": "W/\"501849248d81bbbae624e240f1141ab3\"",
-    "last_modified": "Thu, 31 Dec 2026 13:33:40 GMT"
+    "last_ok": "2026-12-31T19:19:02Z",
+    "etag": "W/\"cea41f93df921e96befd231bc44e3545\"",
+    "last_modified": "Thu, 31 Dec 2026 18:29:17 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
-      "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/": "2026-12-18T14:18:27Z",
       "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z",
       "https://sportscar365.com/sro/igtc/kobayashi-rejoins-goodsmile-racing-for-suzuka-1000km/": "2026-12-19T07:48:51Z",
       "https://sportscar365.com/sro/world-challenge-america/random-vandals-pauses-sports-car-efforts-for-next-season/": "2026-12-19T17:38:07Z",
@@ -7250,9 +7189,23 @@
       "https://sportscar365.com/sro/igtc/record-breaking-40-car-gt3-entry-confirmed-for-bathurst/": "2026-12-21T19:00:09Z",
       "https://sportscar365.com/sro/igtc/team-nz-confirms-bathurst-12h-drivers/": "2026-12-23T08:14:21Z",
       "https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story/": "2026-12-28T05:01:26Z",
-      "https://sportscar365.com/imsa/impc/mmr-signs-macfarlane-to-multi-year-deal/": "2026-12-28T20:17:19Z"
+      "https://sportscar365.com/imsa/impc/mmr-signs-macfarlane-to-multi-year-deal/": "2026-12-28T20:17:19Z",
+      "https://sportscar365.com/sro/world-challenge-europe/watch-verstappens-best-gt3-moments-of-2026/": "2026-12-31T12:01:54Z"
     },
     "items": [
+      {
+        "title": "Watch Verstappen’s Best GT3 Moments of Year",
+        "source": "Sportscar365",
+        "time": "2026-12-31T12:01:54Z",
+        "url": "https://sportscar365.com/sro/world-challenge-europe/watch-verstappens-best-gt3-moments-of-2026/",
+        "series": [
+          "gtwc-europe",
+          "igtc",
+          "nls"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "McCumbee McAleer Signs MacFarlane to Multi-Year Deal",
         "source": "Sportscar365",
@@ -7371,23 +7324,12 @@
         ],
         "circuit": "bathurst",
         "photo": null
-      },
-      {
-        "title": "Vervisch, Olsen, Mies Reunite in HRT Mustang GT3 for Bathurst",
-        "source": "Sportscar365",
-        "time": "2026-12-17T18:59:02Z",
-        "url": "https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst/",
-        "series": [
-          "igtc"
-        ],
-        "circuit": "bathurst",
-        "photo": null
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-31T18:20:22Z",
-    "etag": "W/\"501849248d81bbbae624e240f1141ab3\"",
-    "last_modified": "Thu, 31 Dec 2026 13:33:40 GMT"
+    "last_ok": "2026-12-31T19:19:02Z",
+    "etag": "W/\"cea41f93df921e96befd231bc44e3545\"",
+    "last_modified": "Thu, 31 Dec 2026 18:29:17 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -7645,7 +7587,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "etag": "\"345a2ce1bb15203d4b8efe29160076c0\"",
     "last_modified": "Thu, 31 Dec 2026 17:55:34 GMT"
   },
@@ -7772,7 +7714,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "etag": "\"345a2ce1bb15203d4b8efe29160076c0\"",
     "last_modified": "Thu, 31 Dec 2026 17:55:34 GMT"
   },
@@ -7791,7 +7733,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-31T18:20:22Z",
+    "last_ok": "2026-12-31T19:19:02Z",
     "etag": null,
     "last_modified": null
   }

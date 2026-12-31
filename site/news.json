@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T18:20:22Z",
+  "updated": "2026-12-31T19:19:02Z",
   "items": [
+    {
+      "title": "2026: A year of firsts, dramas and glories – everything Motorsport should be",
+      "source": "Motorsport Week",
+      "time": "2026-12-31T19:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/31/motorsport-week-review-of-2026/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Nico Rosberg opens up on Toto Wolff conversation about F1 retirement",
       "source": "Motorsport Week",
@@ -131,6 +143,20 @@
         "f1",
         "wec",
         "imsa"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Watch Verstappen’s Best GT3 Moments of Year",
+      "source": "Sportscar365",
+      "time": "2026-12-31T12:01:54Z",
+      "url": "https://sportscar365.com/sro/world-challenge-europe/watch-verstappens-best-gt3-moments-of-2026/",
+      "series": [
+        "gtwc-europe",
+        "igtc",
+        "nls"
       ],
       "circuit": null,
       "photo": null,
@@ -5147,6 +5173,18 @@
       "also": []
     },
     {
+      "title": "Ferrari F1 announce 2027 season launch date after Fred Vasseur resignation",
+      "source": "GPFans",
+      "time": "2026-12-19T14:27:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094454/ferrari-f1-announce-2027-season-launch-date-fred-vasseur-resignation/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "2026 DSC Awards: Comeback of the Year",
       "source": "Dailysportscar",
       "time": "2026-12-19T14:09:49Z",
@@ -5795,24 +5833,6 @@
       "also": []
     },
     {
-      "title": "Matteo Togninalli departs Ferrari following Fred Vasseur’s resignation",
-      "source": "Pit Debrief",
-      "time": "2026-12-18T13:17:11Z",
-      "url": "https://www.pitdebrief.com/post/matteo-togninalli-departs-ferrari-following-fred-vasseurs-resignation/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1094454/ferrari-f1-announce-2027-season-launch-date-fred-vasseur-resignation/",
-          "time": "2026-12-19T14:27:00Z"
-        }
-      ]
-    },
-    {
       "title": "The Heart of Racing confirms 2027 Bathurst 12 Hour line-up with SPS Automotive Performance",
       "source": "Pit Debrief",
       "time": "2026-12-18T13:00:00Z",
@@ -5855,18 +5875,6 @@
       "url": "https://www.pitdebrief.com/post/2026-f3-season-review-theophile-nael/",
       "series": [
         "f3"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Toto Wolff delivers verdict on Fred Vasseur Ferrari exit",
-      "source": "Motorsport Week",
-      "time": "2026-12-18T13:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/18/toto-wolff-delivers-verdict-on-fred-vasseur-ferrari-exit/",
-      "series": [
-        "f1"
       ],
       "circuit": null,
       "photo": null,
@@ -6327,6 +6335,29 @@
       "also": []
     },
     {
+      "title": "McLaren F1 chief releases statement following Fred Vasseur's Ferrari exit",
+      "source": "GPFans",
+      "time": "2026-12-17T21:45:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Motorsport Week",
+          "url": "https://www.motorsportweek.com/2026/12/18/toto-wolff-delivers-verdict-on-fred-vasseur-ferrari-exit/",
+          "time": "2026-12-18T13:00:00Z"
+        },
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/matteo-togninalli-departs-ferrari-following-fred-vasseurs-resignation/",
+          "time": "2026-12-18T13:17:11Z"
+        }
+      ]
+    },
+    {
       "title": "Nakamura adds FRegional Oceania title assault ahead of F3 campaign",
       "source": "Formula Scout",
       "time": "2026-12-17T21:23:49Z",
@@ -6375,18 +6406,6 @@
       "also": []
     },
     {
-      "title": "Kangaroo clash victim HRT returning to Bathurst 12 Hour",
-      "source": "Speedcafe",
-      "time": "2026-12-17T20:12:15Z",
-      "url": "https://speedcafe.com/motorsport-news-2027-bathurst-12-hour-hrt-chris-mies-kangaroo-incident-return-entry/",
-      "series": [
-        "igtc"
-      ],
-      "circuit": "bathurst",
-      "photo": null,
-      "also": []
-    },
-    {
       "title": "Xie returns for third Formula 3 season in 2027 with French outfit DAMS",
       "source": "Formula Scout",
       "time": "2026-12-17T20:02:40Z",
@@ -6411,22 +6430,10 @@
       "also": []
     },
     {
-      "title": "Lawson joins Race of Champions line-up",
-      "source": "RACER",
-      "time": "2026-12-17T19:15:23Z",
-      "url": "https://racer.com/2026/12/17/lawson-joins-race-of-champions-line-up",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "HRT confirms third factory-backed Ford Mustang for 2027 Bathurst 12 Hour",
-      "source": "Pit Debrief",
-      "time": "2026-12-17T19:00:00Z",
-      "url": "https://www.pitdebrief.com/post/hrt-confirms-third-factory-backed-ford-mustang-for-2027-bathurst-12-hour/",
+      "title": "HRT Ford Confirms Plans For Bathurst 12 Hour Return",
+      "source": "Dailysportscar",
+      "time": "2026-12-17T19:32:27Z",
+      "url": "https://www.dailysportscar.com/2026/12/17/hrt-ford-confirms-plans-for-bathurst-12-hour-return.html",
       "series": [
         "igtc"
       ],
@@ -6434,81 +6441,9 @@
       "photo": null,
       "also": [
         {
-          "source": "Dailysportscar",
-          "url": "https://www.dailysportscar.com/2026/12/17/hrt-ford-confirms-plans-for-bathurst-12-hour-return.html",
-          "time": "2026-12-17T19:32:27Z"
-        }
-      ]
-    },
-    {
-      "title": "George Russell given major backing to bounce back from F1 2026 woes",
-      "source": "Motorsport Week",
-      "time": "2026-12-17T18:59:20Z",
-      "url": "https://www.motorsportweek.com/2026/12/17/george-russell-backed-for-f1-bounce-back/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Vervisch, Olsen, Mies Reunite in HRT Mustang GT3 for Bathurst",
-      "source": "Sportscar365",
-      "time": "2026-12-17T18:59:02Z",
-      "url": "https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst/",
-      "series": [
-        "igtc"
-      ],
-      "circuit": "bathurst",
-      "photo": null,
-      "also": [
-        {
-          "source": "Intercontinental GT Challenge",
-          "url": "https://www.intercontinentalgtchallenge.com/news/2005/mies-and-hrt-eyeing-bathurst-redemption-with-ford-olsen-and-vervisch",
-          "time": "2026-12-17T19:00:00Z"
-        }
-      ]
-    },
-    {
-      "title": "British McLaren squad expands Bathurst entry",
-      "source": "Speedcafe",
-      "time": "2026-12-17T18:55:55Z",
-      "url": "https://speedcafe.com/bathurst-12-hour-news-gt3-mclaren-optimum-motorsport-announces-two-car-entry-2027-line-up-details/",
-      "series": [
-        "igtc"
-      ],
-      "circuit": "bathurst",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "F1 TV shock as three legends are axed in stunning move",
-      "source": "GPFans",
-      "time": "2026-12-17T18:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094374/f1-tv-rtl-christian-danner-heiko-wasser-kai-ebel-axed-new-team-ralf-schumacher/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Ferrari braced for further key exit amid Fred Vasseur departure",
-      "source": "Motorsport Week",
-      "time": "2026-12-17T18:30:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/17/ferrari-braced-for-f1-exit/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1094331/f1-mclaren-ceo-zak-brown-fred-vasseur-ferrari-resignation-statement/",
-          "time": "2026-12-17T21:45:00Z"
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/motorsport-news-2027-bathurst-12-hour-hrt-chris-mies-kangaroo-incident-return-entry/",
+          "time": "2026-12-17T20:12:15Z"
         }
       ]
     }
