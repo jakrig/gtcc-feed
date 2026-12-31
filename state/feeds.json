@@ -592,7 +592,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"fd83b2ed86f0a6a89fcbfb4d99b31007\"",
     "last_modified": "Thu, 31 Dec 2026 05:01:28 GMT"
@@ -902,7 +902,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -921,14 +921,13 @@
       "https://www.touringcartimes.com/2026/12/30/tcr-spain-evolves-into-tcr-challenge-tour/": "2026-12-30T10:25:46Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "046337ec7127b475",
     "etag": "\"86ec8022df3ffb157ca6552a2180816f\"",
     "last_modified": "Wed, 30 Dec 2026 10:25:46 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/29/motorsport-weeks-2026-formula-e-quiz/": "2026-12-29T18:30:00Z",
       "https://www.motorsportweek.com/2026/12/29/michael-schumachers-10-greatest-f1-performances/": "2026-12-29T19:00:00Z",
       "https://www.motorsportweek.com/2026/12/30/motorsport-weeks-motogp-rider-and-moments-of-2026/": "2026-12-30T09:00:00Z",
       "https://www.motorsportweek.com/2026/12/30/fia-president-outlines-desired-future-landscape-for-f1/": "2026-12-30T10:45:00Z",
@@ -937,9 +936,21 @@
       "https://www.motorsportweek.com/2026/12/30/christian-horner-f1-mark-webber-ego/": "2026-12-30T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/30/motorsport-weeks-formula-e-driver-and-moment-of-2026/": "2026-12-30T16:32:11Z",
       "https://www.motorsportweek.com/2026/12/30/lando-norris-f2-team-line-up/": "2026-12-30T18:10:07Z",
-      "https://www.motorsportweek.com/2026/12/30/max-verstappen-charles-leclerc-best-f1-radios-of-the-season/": "2026-12-30T19:00:00Z"
+      "https://www.motorsportweek.com/2026/12/30/max-verstappen-charles-leclerc-best-f1-radios-of-the-season/": "2026-12-30T19:00:00Z",
+      "https://www.motorsportweek.com/2026/12/31/lando-norris-mbe-new-year-honours-list/": "2026-12-31T11:22:01Z"
     },
     "items": [
+      {
+        "title": "Lando Norris handed major recognition in New Year Honours list",
+        "source": "Motorsport Week",
+        "time": "2026-12-31T11:22:01Z",
+        "url": "https://www.motorsportweek.com/2026/12/31/lando-norris-mbe-new-year-honours-list/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Max Verstappen and Charles Leclerc feature in the best F1 radios of 2026",
         "source": "Motorsport Week",
@@ -2102,62 +2113,16 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "FIA president greenlights future 12th Formula 1 team with Chinese backing",
-        "source": "Motorsport Week",
-        "time": "2026-12-17T12:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/17/fia-president-greenlights-future-12th-formula-1-team-with-chinese-backing/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "FIA president greenlights future 12th F1 team with wish for Chinese presence",
-        "source": "Motorsport Week",
-        "time": "2026-12-17T12:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/17/fia-president-f1-china/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "2027 McLaren Formula 1 challenger sells for monumental sum",
-        "source": "Motorsport Week",
-        "time": "2026-12-17T10:30:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/17/2027-mclaren-formula-1-challenger-sells-for-monumental-sum/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "James Vowles reflects on ‘the hardest year’ in F1 after difficult 2026 season",
-        "source": "Motorsport Week",
-        "time": "2026-12-17T09:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/17/james-vowles-hardest-year-f1-2026/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"c6031e4498e3701eb41ff2fcce482b85\"",
-    "last_modified": "Wed, 30 Dec 2026 19:19:55 GMT"
+    "etag": "\"04ec77c61efd9d79eef11b09fe6a3861\"",
+    "last_modified": "Thu, 31 Dec 2026 11:22:03 GMT"
   },
   "dailysportscar": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/29/jaminet-returns-to-porsche-on-imsa-loan-deal.html": "2026-12-29T12:00:31Z",
       "https://www.dailysportscar.com/2026/12/29/will-power-lands-daytona-drive-with-13-autosport.html": "2026-12-29T13:03:31Z",
-      "https://www.dailysportscar.com/2026/12/29/dsc-2026-christmas-quiz-day-2-imsa-racing.html": "2026-12-29T12:58:57Z",
       "https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year.html": "2026-12-29T15:20:44Z",
       "https://www.dailysportscar.com/2026/12/30/2026-goodbyes-super-gts-tyre-competition.html": "2026-12-30T10:21:51Z",
       "https://www.dailysportscar.com/2026/12/30/2026-pictures-of-the-year-peter-pedro-may.html": "2026-12-30T08:22:39Z",
@@ -2166,9 +2131,22 @@
       "https://www.dailysportscar.com/2026/12/30/dsc-awards-2026-moment-of-the-year.html": "2026-12-30T16:20:13Z",
       "https://www.dailysportscar.com/2026/12/30/dsc-2026-christmas-quiz-day-3-mixed-bag.html": "2026-12-30T15:53:29Z",
       "https://www.dailysportscar.com/2026/12/30/rolex-24-at-daytona-infield-tickets-sell-out.html": "2026-12-30T20:01:26Z",
-      "https://www.dailysportscar.com/2026/12/31/2026-dsc-awards-news-story-of-the-year.html": "2026-12-31T10:16:56Z"
+      "https://www.dailysportscar.com/2026/12/31/2026-dsc-awards-news-story-of-the-year.html": "2026-12-31T10:16:56Z",
+      "https://www.dailysportscar.com/2026/12/31/twisc-the-week-in-sportscars-podcast-28-november-2026-2.html": "2026-12-31T11:20:34Z",
+      "https://www.dailysportscar.com/2026/12/31/watch-2026-imsa-sportscar-championship-full-race-replays.html": "2026-12-31T04:21:57Z"
     },
     "items": [
+      {
+        "title": "#TWISC The Week In Sportscars Podcast: End Of Year Specials",
+        "source": "Dailysportscar",
+        "time": "2026-12-31T11:20:34Z",
+        "url": "https://www.dailysportscar.com/2026/12/31/twisc-the-week-in-sportscars-podcast-28-november-2026-2.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026 DSC Awards: News Story Of The Year",
         "source": "Dailysportscar",
@@ -2178,6 +2156,17 @@
           "wec",
           "gtwc-europe",
           "nls"
+        ],
+        "circuit": null,
+        "photo": null
+      },
+      {
+        "title": "WATCH: 2026 IMSA SportsCar Championship Full Race Replays",
+        "source": "Dailysportscar",
+        "time": "2026-12-31T04:21:57Z",
+        "url": "https://www.dailysportscar.com/2026/12/31/watch-2026-imsa-sportscar-championship-full-race-replays.html",
+        "series": [
+          "imsa"
         ],
         "circuit": null,
         "photo": null
@@ -2781,10 +2770,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"60716a27ae352fc01f1008df859a186b\"",
-    "last_modified": "Thu, 31 Dec 2026 10:16:56 GMT"
+    "etag": "\"04ec77c61efd9d79eef11b09fe6a3861\"",
+    "last_modified": "Thu, 31 Dec 2026 11:22:03 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -3022,7 +3011,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"bb44362b31ff14cbd629a5e7c273ae14-gzip\"",
     "last_modified": null
@@ -3041,10 +3030,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 11:16:57 GMT"
+    "last_modified": "Thu, 31 Dec 2026 12:22:53 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3060,10 +3049,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 11:18:38 GMT"
+    "last_modified": "Thu, 31 Dec 2026 12:23:31 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3091,7 +3080,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -3110,7 +3099,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -3976,7 +3965,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"2473cd83f4385ed427dddce84e651270\"",
     "last_modified": "Thu, 31 Dec 2026 10:00:00 GMT"
@@ -4186,7 +4175,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Thu, 31 Dec 2026 10:14:32 GMT"
@@ -4283,7 +4272,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"26250d555e38f66b5734d9d8f33aa5af\"",
     "last_modified": "Wed, 30 Dec 2026 08:04:20 GMT"
@@ -4343,7 +4332,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": "W/\"1798712467-zstd\"",
     "last_modified": "Thu, 31 Dec 2026 10:21:07 GMT"
   },
@@ -4854,7 +4843,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": "W/\"1798709762-zstd\"",
     "last_modified": "Thu, 31 Dec 2026 09:36:02 GMT"
   },
@@ -5148,13 +5137,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": "W/\"c32383e3d11db296f9e12bf143d2d4b2\"",
     "last_modified": "Thu, 31 Dec 2026 11:08:59 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094731/f1-news-today-horner-to-ferrari-financial-details-revealed-hamilton-major-boost/": "2026-12-30T06:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094757/hamilton-vs-leclerc-comparison-doubt-ferrari-power-unit-revelation/": "2026-12-30T16:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094752/ferrari-f1-john-elkann-massive-mistakes-peter-windsor-analysis/": "2026-12-30T17:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094747/liam-lawson-f1-driver-rankings-2026-top-5-racing-bulls/": "2026-12-30T18:45:00Z",
@@ -5163,9 +5151,21 @@
       "https://www.gpfans.com/en/f1-news/1094765/kelly-piquet-holiday-pictures-footage-max-verstappen-daughter-lily/": "2026-12-30T21:27:00Z",
       "https://www.gpfans.com/en/f1-news/1094769/f1-news-today-van-haren-christian-horner-hint-lewis-hamilton-verdict-peter-windsor/": "2026-12-31T06:30:00Z",
       "https://www.gpfans.com/en/f1-news/1094777/f1-lando-norris-new-year-honour-mbe-king-charles/": "2026-12-31T07:45:00Z",
-      "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/": "2026-12-31T09:57:00Z"
+      "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/": "2026-12-31T09:57:00Z",
+      "https://www.gpfans.com/en/f1-news/1094750/kimi-antonelli-f1-world-champion-bonus-mercedes-jackpot/": "2026-12-31T11:57:00Z"
     },
     "items": [
+      {
+        "title": "Kimi Antonelli's bonus bonanza: How new F1 champion hit Mercedes jackpot",
+        "source": "GPFans",
+        "time": "2026-12-31T11:57:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094750/kimi-antonelli-f1-world-champion-bonus-mercedes-jackpot/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Elkann to have final say on Christian Horner signing as Ferrari wrestle with huge decision",
         "source": "GPFans",
@@ -6980,23 +6980,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "F1 champion Kimi Antonelli’s father faces court over Imola incident",
-        "source": "GPFans",
-        "time": "2026-12-17T11:27:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094358/f1-kimi-antonelli-marco-bologna-court-imola-police-officer-new-january-trial/",
-        "series": [
-          "f1"
-        ],
-        "circuit": "imola",
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-31T11:18:35Z",
-    "etag": "W/\"6b3639ea-1f28\"",
-    "last_modified": "Thu, 31 Dec 2026 11:18:02 GMT"
+    "last_ok": "2026-12-31T12:23:27Z",
+    "etag": "W/\"6b364926-1f57\"",
+    "last_modified": "Thu, 31 Dec 2026 12:23:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -7047,7 +7036,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -7066,9 +7055,9 @@
     },
     "items": [],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 11:18:53 GMT"
+    "last_modified": "Thu, 31 Dec 2026 12:23:40 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -7130,9 +7119,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 11:18:53 GMT"
+    "last_modified": "Thu, 31 Dec 2026 12:23:41 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -7146,9 +7135,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 11:18:54 GMT"
+    "last_modified": "Thu, 31 Dec 2026 12:23:41 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -7165,9 +7154,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 11:18:54 GMT"
+    "last_modified": "Thu, 31 Dec 2026 12:23:41 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -7218,9 +7207,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 11:18:54 GMT"
+    "last_modified": "Thu, 31 Dec 2026 12:23:42 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -7389,7 +7378,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": "W/\"fd83b2ed86f0a6a89fcbfb4d99b31007\"",
     "last_modified": "Thu, 31 Dec 2026 05:01:28 GMT"
   },
@@ -7550,13 +7539,12 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": "W/\"fd83b2ed86f0a6a89fcbfb4d99b31007\"",
     "last_modified": "Thu, 31 Dec 2026 05:01:28 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
-      "https://www.dailysportscar.com/2026/12/22/dscs-2026-prototype-of-the-year.html": "2026-12-22T13:26:30Z",
       "https://www.dailysportscar.com/2026/12/23/2026-dsc-awards-surprise-of-the-year.html": "2026-12-23T16:57:06Z",
       "https://www.dailysportscar.com/2026/12/24/dscs-2026-gt-team-of-the-year.html": "2026-12-24T09:07:14Z",
       "https://www.dailysportscar.com/2026/12/24/2026-goodbyes-peugeots-9x8.html": "2026-12-24T12:20:23Z",
@@ -7567,9 +7555,21 @@
       "https://www.dailysportscar.com/2026/12/28/2026-dsc-awards-livery-of-the-year.html": "2026-12-28T16:07:46Z",
       "https://www.dailysportscar.com/2026/12/29/2026-goodbyes-the-alpine-endurance-team.html": "2026-12-29T10:52:48Z",
       "https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year.html": "2026-12-29T15:20:44Z",
-      "https://www.dailysportscar.com/2026/12/31/2026-dsc-awards-news-story-of-the-year.html": "2026-12-31T10:16:56Z"
+      "https://www.dailysportscar.com/2026/12/31/2026-dsc-awards-news-story-of-the-year.html": "2026-12-31T10:16:56Z",
+      "https://www.dailysportscar.com/2026/12/31/twisc-the-week-in-sportscars-podcast-28-november-2026-2.html": "2026-12-31T11:20:34Z"
     },
     "items": [
+      {
+        "title": "#TWISC The Week In Sportscars Podcast: End Of Year Specials",
+        "source": "Dailysportscar",
+        "time": "2026-12-31T11:20:34Z",
+        "url": "https://www.dailysportscar.com/2026/12/31/twisc-the-week-in-sportscars-podcast-28-november-2026-2.html",
+        "series": [
+          "wec"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026 DSC Awards: News Story Of The Year",
         "source": "Dailysportscar",
@@ -7822,9 +7822,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-31T11:18:35Z",
-    "etag": "\"60716a27ae352fc01f1008df859a186b\"",
-    "last_modified": "Thu, 31 Dec 2026 10:16:56 GMT"
+    "last_ok": "2026-12-31T12:23:27Z",
+    "etag": "\"04ec77c61efd9d79eef11b09fe6a3861\"",
+    "last_modified": "Thu, 31 Dec 2026 11:22:03 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -7961,9 +7961,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-31T11:18:35Z",
-    "etag": "\"60716a27ae352fc01f1008df859a186b\"",
-    "last_modified": "Thu, 31 Dec 2026 10:16:56 GMT"
+    "last_ok": "2026-12-31T12:23:27Z",
+    "etag": "\"04ec77c61efd9d79eef11b09fe6a3861\"",
+    "last_modified": "Thu, 31 Dec 2026 11:22:03 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -7980,7 +7980,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-31T11:18:35Z",
+    "last_ok": "2026-12-31T12:23:27Z",
     "etag": null,
     "last_modified": null
   }
