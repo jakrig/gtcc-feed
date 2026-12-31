@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/imsa/porsche-carrera-cup-na/jtr-confirms-three-car-porsche-carrera-cup-lineup/": "2026-12-28T17:27:46Z",
       "https://sportscar365.com/imsa/impc/mmr-signs-macfarlane-to-multi-year-deal/": "2026-12-28T20:17:19Z",
       "https://sportscar365.com/lemans/wec/watch-the-measure-what-it-takes-to-compete-at-le-mans/": "2026-12-29T05:01:11Z",
       "https://sportscar365.com/imsa/iwsc/jaminet-rejoins-porsche-penske-for-gtp-enduros/": "2026-12-29T12:00:46Z",
@@ -10,7 +9,8 @@
       "https://sportscar365.com/review/sportscar365s-manufacturer-of-the-year-7/": "2026-12-30T13:25:27Z",
       "https://sportscar365.com/lemans/wec/saucys-goal-was-to-make-it-to-hypercar-following-sports-car-switch/": "2026-12-30T13:20:29Z",
       "https://sportscar365.com/imsa/iwsc/rolex-24-infield-tickets-sells-out-for-first-time/": "2026-12-30T20:27:16Z",
-      "https://sportscar365.com/videos/imsa-endurance-hour-podcast-ep-48-laurin-heinrich/": "2026-12-31T05:01:28Z"
+      "https://sportscar365.com/videos/imsa-endurance-hour-podcast-ep-48-laurin-heinrich/": "2026-12-31T05:01:28Z",
+      "https://sportscar365.com/review/sportscar365s-drivers-of-the-year-3/": "2026-12-31T13:00:04Z"
     },
     "items": [
       {
@@ -557,60 +557,40 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Rainey Homes Racing to Make Series Debut With Mustang GT4",
-        "source": "Sportscar365",
-        "time": "2026-12-17T13:08:24Z",
-        "url": "https://sportscar365.com/imsa/impc/rainey-homes-racing-to-make-imsa-debut-with-mustang-gt4/",
-        "series": [
-          "pilot-challenge"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "TDS in Talks With Genesis for 2028 IMSA GTP Program",
-        "source": "Sportscar365",
-        "time": "2026-12-17T13:00:54Z",
-        "url": "https://sportscar365.com/imsa/iwsc/tds-in-talks-with-genesis-for-2028-imsa-gtp-program/",
-        "series": [
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Optimum Expands to Second McLaren For Bathurst 12H",
-        "source": "Sportscar365",
-        "time": "2026-12-17T08:24:15Z",
-        "url": "https://sportscar365.com/sro/igtc/optimum-expands-to-second-mclaren-for-bathurst-12h-return/",
-        "series": [
-          "igtc"
-        ],
-        "circuit": "bathurst",
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"fd83b2ed86f0a6a89fcbfb4d99b31007\"",
-    "last_modified": "Thu, 31 Dec 2026 05:01:28 GMT"
+    "etag": "W/\"9b9c55d03f8ba60dd978407724483ca5\"",
+    "last_modified": "Thu, 31 Dec 2026 13:16:34 GMT"
   },
   "racer": {
     "first_seen": {
       "https://racer.com/2026/12/28/power-joins-13-autosport-for-rolex-24": "2026-12-29T13:00:07Z",
       "https://racer.com/2026/12/28/inside-mx-5-cup-william-wallis-builds-on-mazda-shootout-success-with-le-mans-ambitions": "2026-12-28T22:51:21Z",
-      "https://racer.com/2026/12/29/racer-s-top-5-moments-of-2026-nascar-edition": "2026-12-29T14:51:05Z",
       "https://racer.com/2026/12/29/nascar-s-2026-yearbook": "2026-12-29T20:40:38Z",
-      "https://racer.com/2026/12/29/formula-e-s-new-regs-bring-new-more-permanent-tracks-to-the-calendar": "2026-12-29T18:32:27Z",
       "https://racer.com/2026/12/29/the-racer-mailbag-december-30": "2026-12-30T10:00:00Z",
       "https://racer.com/2026/12/29/racer-s-top-5-moments-of-2026-indycar-edition": "2026-12-30T13:37:13Z",
       "https://racer.com/2026/12/30/dakar-future-mission-1000-manufacturers-and-ambassadors": "2026-12-30T13:50:15Z",
       "https://racer.com/2026/12/30/daytona-confirms-infield-sellout-for-rolex-24": "2026-12-30T19:42:38Z",
-      "https://racer.com/2026/12/30/best-worst-jeff-gordon": "2026-12-31T11:00:00Z"
+      "https://racer.com/2026/12/30/best-worst-jeff-gordon": "2026-12-31T11:00:00Z",
+      "https://racer.com/2026/12/28/racers-we-lost-in-2026": "2026-12-31T13:00:00Z",
+      "https://racer.com/2026/12/31/hull-on-palou-s-fifth-title-lundgaard-s-arrival": "2026-12-31T12:56:41Z"
     },
     "items": [
+      {
+        "title": "Racers we lost in 2026",
+        "source": "RACER",
+        "time": "2026-12-31T13:00:00Z",
+        "url": "https://racer.com/2026/12/28/racers-we-lost-in-2026",
+        "series": [
+          "f1",
+          "wec",
+          "imsa"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Daytona confirms infield sellout for Rolex 24",
         "source": "RACER",
@@ -902,7 +882,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -921,7 +901,7 @@
       "https://www.touringcartimes.com/2026/12/30/tcr-spain-evolves-into-tcr-challenge-tour/": "2026-12-30T10:25:46Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "046337ec7127b475",
     "etag": "\"86ec8022df3ffb157ca6552a2180816f\"",
     "last_modified": "Wed, 30 Dec 2026 10:25:46 GMT"
@@ -2115,7 +2095,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"04ec77c61efd9d79eef11b09fe6a3861\"",
     "last_modified": "Thu, 31 Dec 2026 11:22:03 GMT"
@@ -2770,7 +2750,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"04ec77c61efd9d79eef11b09fe6a3861\"",
     "last_modified": "Thu, 31 Dec 2026 11:22:03 GMT"
@@ -3011,7 +2991,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"bb44362b31ff14cbd629a5e7c273ae14-gzip\"",
     "last_modified": null
@@ -3030,10 +3010,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 12:22:53 GMT"
+    "last_modified": "Thu, 31 Dec 2026 13:19:51 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3049,10 +3029,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 12:23:31 GMT"
+    "last_modified": "Thu, 31 Dec 2026 13:19:33 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3080,7 +3060,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -3099,7 +3079,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -3965,7 +3945,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"2473cd83f4385ed427dddce84e651270\"",
     "last_modified": "Thu, 31 Dec 2026 10:00:00 GMT"
@@ -4175,7 +4155,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Thu, 31 Dec 2026 10:14:32 GMT"
@@ -4272,7 +4252,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"26250d555e38f66b5734d9d8f33aa5af\"",
     "last_modified": "Wed, 30 Dec 2026 08:04:20 GMT"
@@ -4332,7 +4312,7 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": "W/\"1798712467-zstd\"",
     "last_modified": "Thu, 31 Dec 2026 10:21:07 GMT"
   },
@@ -4829,21 +4809,10 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Fred Vasseur breaks silence following Ferrari F1 departure",
-        "source": "Crash.net",
-        "time": "2026-12-17T12:30:00Z",
-        "url": "https://www.crash.net/f1/news/1112426/1/fred-vasseur-breaks-silence-following-ferrari-f1-departure",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": "W/\"1798709762-zstd\"",
     "last_modified": "Thu, 31 Dec 2026 09:36:02 GMT"
   },
@@ -5137,7 +5106,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": "W/\"c32383e3d11db296f9e12bf143d2d4b2\"",
     "last_modified": "Thu, 31 Dec 2026 11:08:59 GMT"
   },
@@ -6969,23 +6938,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lambiase makes emotional Verstappen admission after Red Bull exit: ‘It drained us both’",
-        "source": "GPFans",
-        "time": "2026-12-17T12:55:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094333/gianpiero-lambiase-red-bull-f1-exit-max-verstappen-admission/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-31T12:23:27Z",
-    "etag": "W/\"6b364926-1f57\"",
-    "last_modified": "Thu, 31 Dec 2026 12:23:02 GMT"
+    "last_ok": "2026-12-31T13:19:30Z",
+    "etag": "W/\"6b365647-1f57\"",
+    "last_modified": "Thu, 31 Dec 2026 13:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -7036,7 +6994,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -7055,9 +7013,9 @@
     },
     "items": [],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 12:23:40 GMT"
+    "last_modified": "Thu, 31 Dec 2026 13:19:52 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -7119,9 +7077,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 12:23:41 GMT"
+    "last_modified": "Thu, 31 Dec 2026 13:19:53 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -7135,9 +7093,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 12:23:41 GMT"
+    "last_modified": "Thu, 31 Dec 2026 13:19:53 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -7154,9 +7112,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 12:23:41 GMT"
+    "last_modified": "Thu, 31 Dec 2026 13:19:53 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -7207,9 +7165,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 12:23:42 GMT"
+    "last_modified": "Thu, 31 Dec 2026 13:19:54 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -7378,7 +7336,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": "W/\"fd83b2ed86f0a6a89fcbfb4d99b31007\"",
     "last_modified": "Thu, 31 Dec 2026 05:01:28 GMT"
   },
@@ -7539,7 +7497,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": "W/\"fd83b2ed86f0a6a89fcbfb4d99b31007\"",
     "last_modified": "Thu, 31 Dec 2026 05:01:28 GMT"
   },
@@ -7822,7 +7780,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": "\"04ec77c61efd9d79eef11b09fe6a3861\"",
     "last_modified": "Thu, 31 Dec 2026 11:22:03 GMT"
   },
@@ -7961,7 +7919,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": "\"04ec77c61efd9d79eef11b09fe6a3861\"",
     "last_modified": "Thu, 31 Dec 2026 11:22:03 GMT"
   },
@@ -7980,7 +7938,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-31T12:23:27Z",
+    "last_ok": "2026-12-31T13:19:30Z",
     "etag": null,
     "last_modified": null
   }
