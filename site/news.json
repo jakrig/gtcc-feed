@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T16:19:49Z",
+  "updated": "2026-12-31T17:18:31Z",
   "items": [
+    {
+      "title": "Max Verstappen helps break 24 Hours of Daytona record",
+      "source": "Motorsport Week",
+      "time": "2026-12-31T17:00:00Z",
+      "url": "https://www.motorsportweek.com/2026/12/31/max-verstappen-daytona-debut-record-attendance/",
+      "series": [
+        "f1"
+      ],
+      "circuit": "daytona",
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Carlos Sainz reveals ‘clear understanding’ of how Williams ‘got it all wrong’ in F1 2026",
       "source": "Motorsport Week",
@@ -3066,16 +3078,22 @@
       "also": []
     },
     {
-      "title": "Team NZ Confirms Bathurst 12H Driver Lineup",
-      "source": "Sportscar365",
-      "time": "2026-12-23T08:14:21Z",
-      "url": "https://sportscar365.com/sro/igtc/team-nz-confirms-bathurst-12h-drivers/",
+      "title": "Team NZ confirms four-driver line-up for 2027 Bathurst 12 Hour",
+      "source": "Pit Debrief",
+      "time": "2026-12-23T08:00:00Z",
+      "url": "https://www.pitdebrief.com/post/team-nz-confirms-four-driver-line-up-for-2027-bathurst-12-hour/",
       "series": [
         "igtc"
       ],
       "circuit": "bathurst",
       "photo": null,
-      "also": []
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/sro/igtc/team-nz-confirms-bathurst-12h-drivers/",
+          "time": "2026-12-23T08:14:21Z"
+        }
+      ]
     },
     {
       "title": "Christian Horner linked with Williams as report claims Vowles faces ultimatum",
@@ -4426,24 +4444,6 @@
       "also": []
     },
     {
-      "title": "The Heart of Racing tweaks Bathurst 12 Hour line-up",
-      "source": "Speedcafe",
-      "time": "2026-12-20T22:38:39Z",
-      "url": "https://speedcafe.com/bathurst-12-hour-news-2026-the-heart-of-racing-driver-line-up-2027-details/",
-      "series": [
-        "igtc"
-      ],
-      "circuit": "bathurst",
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/team-nz-confirms-four-driver-line-up-for-2027-bathurst-12-hour/",
-          "time": "2026-12-23T08:00:00Z"
-        }
-      ]
-    },
-    {
       "title": "Liam Lawson kept F1 seat after team boss 'battled' with Red Bull, claims insider",
       "source": "GPFans",
       "time": "2026-12-20T21:30:00Z",
@@ -4911,6 +4911,18 @@
       "source": "GPFans",
       "time": "2026-12-19T20:45:00Z",
       "url": "https://www.gpfans.com/en/f1-news/1094455/sergio-perez-names-title-favourite-f1-2027/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Ferrari set strict conditions for Fred Vasseur’s replacement",
+      "source": "GPFans",
+      "time": "2026-12-19T19:58:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094453/ferrari-strict-conditions-fred-vasseur-replacement-team-principal/",
       "series": [
         "f1"
       ],
@@ -5765,6 +5777,30 @@
       ]
     },
     {
+      "title": "The Heart of Racing confirms 2027 Bathurst 12 Hour line-up with SPS Automotive Performance",
+      "source": "Pit Debrief",
+      "time": "2026-12-18T13:00:00Z",
+      "url": "https://www.pitdebrief.com/post/the-heart-of-racing-confirms-2027-bathurst-12-hour-line-up-with-sps-automotive-performance/",
+      "series": [
+        "igtc",
+        "gt-open"
+      ],
+      "circuit": "bathurst",
+      "photo": null,
+      "also": [
+        {
+          "source": "Sportscar365",
+          "url": "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/",
+          "time": "2026-12-18T14:18:27Z"
+        },
+        {
+          "source": "Speedcafe",
+          "url": "https://speedcafe.com/bathurst-12-hour-news-2026-the-heart-of-racing-driver-line-up-2027-details/",
+          "time": "2026-12-20T22:38:39Z"
+        }
+      ]
+    },
+    {
       "title": "Era Motorsport confirms star-studded line-up for 2027 Rolex 24 at Daytona",
       "source": "Pit Debrief",
       "time": "2026-12-18T13:00:00Z",
@@ -6002,6 +6038,18 @@
           "time": "2026-12-18T15:25:00Z"
         }
       ]
+    },
+    {
+      "title": "Ferrari loses long-serving senior figure following Fred Vasseur's departure",
+      "source": "Crash.net",
+      "time": "2026-12-18T09:25:00Z",
+      "url": "https://www.crash.net/f1/news/1112432/1/ferrari-lose-long-serving-senior-figure-just-days-after-fred-vasseurs-departure",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
     },
     {
       "title": "Team WRT Finalises LMGT3 Roster",
@@ -6439,113 +6487,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Spotlight: Smedley’s karting series FAT to enter team in three single-seater championships | Formula 1",
-      "source": "RaceFans",
-      "time": "2026-12-17T17:11:14Z",
-      "url": "https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "DAMS Lucas Oil retains Gerrard Xie for third FIA F3 campaign in 2027",
-      "source": "Pit Debrief",
-      "time": "2026-12-17T17:00:00Z",
-      "url": "https://www.pitdebrief.com/post/dams-lucas-oil-retains-gerrard-xie-for-third-fia-f3-campaign-in-2027/",
-      "series": [
-        "f3"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Fred Vasseur breaks silence on shock Ferrari F1 departure",
-      "source": "Motorsport Week",
-      "time": "2026-12-17T17:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/17/fred-vasseur-ferrari-f1-statement/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112432/1/ferrari-lose-long-serving-senior-figure-just-days-after-fred-vasseurs-departure",
-          "time": "2026-12-18T09:25:00Z"
-        },
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1094453/ferrari-strict-conditions-fred-vasseur-replacement-team-principal/",
-          "time": "2026-12-19T19:58:00Z"
-        }
-      ]
-    },
-    {
-      "title": "Ferrari chairman set for crucial talks with frontrunner to replace Fred Vasseur",
-      "source": "Crash.net",
-      "time": "2026-12-17T16:55:00Z",
-      "url": "https://www.crash.net/f1/news/1112431/1/ferrari-chairman-set-crucial-talks-frontrunner-replace-fred-vasseur",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Llibre Joins Topp Racing for Full-Season Pro Campaign",
-      "source": "Sportscar365",
-      "time": "2026-12-17T16:54:41Z",
-      "url": "https://sportscar365.com/imsa/porsche-carrera-cup-na/llibre-joins-topp-racing-for-full-season-pro-campaign/",
-      "series": [
-        "carrera-cup"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Former Lewis Hamilton ally departs from F1 team in huge overhaul",
-      "source": "GPFans",
-      "time": "2026-12-17T16:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094340/f1-lewis-hamilton-ally-cadillac-departures-marc-hynes-pat-symonds/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Heart Of Racing By SPS Confirms Bathurst 12H Return",
-      "source": "Dailysportscar",
-      "time": "2026-12-17T16:26:40Z",
-      "url": "https://www.dailysportscar.com/2026/12/17/heart-of-racing-by-sps-confirms-bathurst-12h-return.html",
-      "series": [
-        "igtc",
-        "gt-open"
-      ],
-      "circuit": "bathurst",
-      "photo": null,
-      "also": [
-        {
-          "source": "Pit Debrief",
-          "url": "https://www.pitdebrief.com/post/the-heart-of-racing-confirms-2027-bathurst-12-hour-line-up-with-sps-automotive-performance/",
-          "time": "2026-12-18T13:00:00Z"
-        },
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/",
-          "time": "2026-12-18T14:18:27Z"
-        }
-      ]
     }
   ],
   "photos": {}
