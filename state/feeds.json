@@ -592,7 +592,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"bc2955175b8d0a46bbcf60ae8266d949\"",
     "last_modified": "Wed, 30 Dec 2026 20:27:26 GMT"
@@ -902,7 +902,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -921,7 +921,7 @@
       "https://www.touringcartimes.com/2026/12/30/tcr-spain-evolves-into-tcr-challenge-tour/": "2026-12-30T10:25:46Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "046337ec7127b475",
     "etag": "\"86ec8022df3ffb157ca6552a2180816f\"",
     "last_modified": "Wed, 30 Dec 2026 10:25:46 GMT"
@@ -2148,7 +2148,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"c6031e4498e3701eb41ff2fcce482b85\"",
     "last_modified": "Wed, 30 Dec 2026 19:19:55 GMT"
@@ -2803,7 +2803,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"3d625e174568214659cde7f3c56b7564\"",
     "last_modified": "Wed, 30 Dec 2026 20:01:26 GMT"
@@ -3075,20 +3075,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ferrari locks in February launch for 2027 F1 car",
-        "source": "Speedcafe",
-        "time": "2026-12-16T23:49:38Z",
-        "url": "https://speedcafe.com/f1-news-2026-ferrari-launch-date-2027-car-when-where-name-title-details/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"fa986a14694f394627f6751420764c21-gzip\"",
     "last_modified": null
@@ -3107,10 +3096,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 23:18:59 GMT"
+    "last_modified": "Thu, 31 Dec 2026 00:33:08 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -3126,10 +3115,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 23:18:44 GMT"
+    "last_modified": "Thu, 31 Dec 2026 00:35:26 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -3160,7 +3149,9 @@
     "last_ok": "2026-12-30T23:18:40Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
+    "last_error": "HTTPError: HTTP Error 520: <none>",
+    "stale_since": "2026-12-31T00:35:21Z"
   },
   "touringcars-net": {
     "first_seen": {
@@ -3176,7 +3167,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -4042,7 +4033,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"70fff7732e4fe2babf14f9a7816f4f02\"",
     "last_modified": "Wed, 30 Dec 2026 22:29:24 GMT"
@@ -4239,10 +4230,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 15:15:17 GMT"
+    "last_modified": "Wed, 30 Dec 2026 15:15:47 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -4336,7 +4327,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"26250d555e38f66b5734d9d8f33aa5af\"",
     "last_modified": "Wed, 30 Dec 2026 08:04:20 GMT"
@@ -4396,9 +4387,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2026-12-30T23:18:40Z",
-    "etag": "W/\"1798654506-zstd\"",
-    "last_modified": "Wed, 30 Dec 2026 18:15:06 GMT"
+    "last_ok": "2026-12-31T00:35:21Z",
+    "etag": "W/\"1798677112-zstd\"",
+    "last_modified": "Thu, 31 Dec 2026 00:31:52 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -4907,7 +4898,7 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": "W/\"1798638748-zstd\"",
     "last_modified": "Wed, 30 Dec 2026 13:52:28 GMT"
   },
@@ -5203,7 +5194,9 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2026-12-30T23:18:40Z",
     "etag": "W/\"cb9fdd021eb4eca000a64b51b9e89fa6\"",
-    "last_modified": "Wed, 30 Dec 2026 16:23:23 GMT"
+    "last_modified": "Wed, 30 Dec 2026 16:23:23 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2026-12-31T00:35:21Z"
   },
   "gpfans": {
     "first_seen": {
@@ -7058,9 +7051,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2026-12-30T23:18:40Z",
-    "etag": "W/\"6b35912b-1f77\"",
-    "last_modified": "Wed, 30 Dec 2026 23:18:03 GMT"
+    "last_ok": "2026-12-31T00:35:21Z",
+    "etag": "W/\"6b35a337-1f77\"",
+    "last_modified": "Thu, 31 Dec 2026 00:35:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -7111,7 +7104,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -7142,9 +7135,9 @@
       }
     ],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 23:18:54 GMT"
+    "last_modified": "Thu, 31 Dec 2026 00:35:36 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -7206,9 +7199,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 23:18:55 GMT"
+    "last_modified": "Thu, 31 Dec 2026 00:35:36 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -7222,9 +7215,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 23:18:55 GMT"
+    "last_modified": "Thu, 31 Dec 2026 00:35:37 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -7241,9 +7234,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 23:18:56 GMT"
+    "last_modified": "Thu, 31 Dec 2026 00:35:37 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -7305,9 +7298,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": null,
-    "last_modified": "Wed, 30 Dec 2026 23:18:56 GMT"
+    "last_modified": "Thu, 31 Dec 2026 00:35:38 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -7476,7 +7469,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": "W/\"bc2955175b8d0a46bbcf60ae8266d949\"",
     "last_modified": "Wed, 30 Dec 2026 20:27:26 GMT"
   },
@@ -7637,7 +7630,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": "W/\"bc2955175b8d0a46bbcf60ae8266d949\"",
     "last_modified": "Wed, 30 Dec 2026 20:27:26 GMT"
   },
@@ -7896,7 +7889,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": "\"3d625e174568214659cde7f3c56b7564\"",
     "last_modified": "Wed, 30 Dec 2026 20:01:26 GMT"
   },
@@ -8035,7 +8028,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": "\"3d625e174568214659cde7f3c56b7564\"",
     "last_modified": "Wed, 30 Dec 2026 20:01:26 GMT"
   },
@@ -8054,7 +8047,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2026-12-30T23:18:40Z",
+    "last_ok": "2026-12-31T00:35:21Z",
     "etag": null,
     "last_modified": null
   }
