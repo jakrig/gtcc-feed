@@ -484,7 +484,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"2d53f6433565350e704aabc44dd9e73d\"",
     "last_modified": "Fri, 01 Jan 2027 14:14:41 GMT"
@@ -739,20 +739,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "What should F1 prioritize in its next set of technical regulations?",
-        "source": "RACER",
-        "time": "2026-12-18T19:16:58Z",
-        "url": "https://racer.com/2026/12/18/what-should-be-the-priority-in-the-new-f1-regulations-",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -771,14 +760,13 @@
       "https://www.touringcartimes.com/2026/12/30/tcr-spain-evolves-into-tcr-challenge-tour/": "2026-12-30T10:25:46Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "046337ec7127b475",
     "etag": "\"86ec8022df3ffb157ca6552a2180816f\"",
     "last_modified": "Wed, 30 Dec 2026 10:25:46 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/31/martin-brundle-lewis-hamilton-f1-revelation/": "2026-12-31T15:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/carlos-sainz-clear-understanding-williams-f1-2026/": "2026-12-31T16:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/max-verstappen-daytona-debut-record-attendance/": "2026-12-31T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/toto-wolff-rosberg-f1-retirement-reaction/": "2026-12-31T18:00:00Z",
@@ -787,9 +775,21 @@
       "https://www.motorsportweek.com/2027/01/01/ferrari-f1-mercedes-engine-guru/": "2027-01-01T15:00:00Z",
       "https://www.motorsportweek.com/2027/01/01/fia-ben-sulayem-f1-driver-salary-cap/": "2027-01-01T16:00:00Z",
       "https://www.motorsportweek.com/2027/01/01/max-verstappen-last-f1-contract-with-red-bull/": "2027-01-01T17:00:00Z",
-      "https://www.motorsportweek.com/2027/01/01/1968-f1-south-african-grand-prix-jim-clark/": "2027-01-01T18:00:00Z"
+      "https://www.motorsportweek.com/2027/01/01/1968-f1-south-african-grand-prix-jim-clark/": "2027-01-01T18:00:00Z",
+      "https://www.motorsportweek.com/2027/01/01/christian-horner-ferrari-f1-candidate/": "2027-01-01T19:00:00Z"
     },
     "items": [
+      {
+        "title": "Is Christian Horner the front-runner for the Ferrari job? What we know so far",
+        "source": "Motorsport Week",
+        "time": "2027-01-01T19:00:00Z",
+        "url": "https://www.motorsportweek.com/2027/01/01/christian-horner-ferrari-f1-candidate/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "On this day: Clark leads Lotus 1-2 to ring in New Year with final F1 victory",
         "source": "Motorsport Week",
@@ -1930,34 +1930,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ferrari handed F1 boss recommendation as crucial Christian Horner obstacle identified",
-        "source": "Motorsport Week",
-        "time": "2026-12-18T19:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/18/ferrari-christian-horner-obstacle/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Ex-F1 star facing prison sentence in seismic fraud case",
-        "source": "Motorsport Week",
-        "time": "2026-12-18T18:49:17Z",
-        "url": "https://www.motorsportweek.com/2026/12/18/ex-f1-star-facing-prison-sentence-in-seismic-fraud-case/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"1150e0d35251fd598d75905ceff73fa7\"",
-    "last_modified": "Fri, 01 Jan 2027 18:00:00 GMT"
+    "etag": "\"bde2c86665e5d9c4ae3f6f4206ccc14d\"",
+    "last_modified": "Fri, 01 Jan 2027 19:00:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -2543,14 +2521,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
   },
   "speedcafe": {
     "first_seen": {
-      "https://speedcafe.com/motogp-news-2026-south-australian-vet-andrew-michael-spanner-bomb-plot-adelaide-park-lands/": "2026-12-29T23:56:46Z",
       "https://speedcafe.com/supercars-news-rick-kelly-explains-decision-to-walk-away-from-supercars-interview/": "2026-12-30T03:06:02Z",
       "https://speedcafe.com/motorsport-news-2026-speedcafe-driver-of-the-year-20-11/": "2026-12-30T05:00:43Z",
       "https://speedcafe.com/speedway-news-2026-high-limit-international-dayne-kingshott-crash-rollover-video-reaction-interview/": "2026-12-30T13:42:37Z",
@@ -2559,7 +2536,8 @@
       "https://speedcafe.com/motorsport-news-2026-speedcafe-driver-of-the-year-10-1/": "2026-12-31T01:00:30Z",
       "https://speedcafe.com/karanovic-back-for-more-at-south-coast-660/": "2026-12-31T03:07:19Z",
       "https://speedcafe.com/nascar-news-2026-marcos-ambrose-on-broc-feeney-cup-series-move-comments-reaction-exclusive-interview/": "2026-12-31T04:00:51Z",
-      "https://speedcafe.com/supercars-news-ktm-summer-grill-aaron-cameron-interview-blanchard-racing-team-crash-fire-reaction/": "2026-12-31T19:02:04Z"
+      "https://speedcafe.com/supercars-news-ktm-summer-grill-aaron-cameron-interview-blanchard-racing-team-crash-fire-reaction/": "2026-12-31T19:02:04Z",
+      "https://speedcafe.com/supercars-news-2026-neil-crompton-andre-heimgartner-brad-jones-racing-comments/": "2027-01-01T19:00:48Z"
     },
     "items": [
       {
@@ -2706,9 +2684,9 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "7c61da9fc003defa",
-    "etag": "W/\"586a2c5c1f09723b539610e504b7a20f-gzip\"",
+    "etag": "W/\"3ac12b10b1050b48d6d91e4fc13f5ad0-gzip\"",
     "last_modified": null
   },
   "fia": {
@@ -2725,10 +2703,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 18:20:02 GMT"
+    "last_modified": "Fri, 01 Jan 2027 19:18:50 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -2744,10 +2722,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 18:19:49 GMT"
+    "last_modified": "Fri, 01 Jan 2027 19:18:34 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -2775,7 +2753,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -2794,7 +2772,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -3649,7 +3627,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"eb16e7079ce99bc016f3032706ce3d9c\"",
     "last_modified": "Thu, 31 Dec 2026 14:00:00 GMT"
@@ -3848,7 +3826,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Thu, 31 Dec 2026 16:57:44 GMT"
@@ -3879,7 +3857,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"2deb147fabf3e03822ce8dc9ec1ca325\"",
     "last_modified": "Fri, 01 Jan 2027 18:07:02 GMT"
@@ -3939,9 +3917,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2027-01-01T18:19:45Z",
-    "etag": "W/\"1798825781-zstd\"",
-    "last_modified": "Fri, 01 Jan 2027 17:49:41 GMT"
+    "last_ok": "2027-01-01T19:18:30Z",
+    "etag": "W/\"1798829693-zstd\"",
+    "last_modified": "Fri, 01 Jan 2027 18:54:53 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -4351,9 +4329,9 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2027-01-01T18:19:45Z",
-    "etag": "W/\"1798825748-zstd\"",
-    "last_modified": "Fri, 01 Jan 2027 17:49:08 GMT"
+    "last_ok": "2027-01-01T19:18:30Z",
+    "etag": "W/\"1798829679-zstd\"",
+    "last_modified": "Fri, 01 Jan 2027 18:54:39 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -4623,7 +4601,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": "W/\"eea525820af2cdbe8e1c9ee3756eb73d\"",
     "last_modified": "Fri, 01 Jan 2027 08:30:26 GMT"
   },
@@ -6345,23 +6323,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Fernando Alonso faces another Honda nightmare as former chief fears F1 exit",
-        "source": "GPFans",
-        "time": "2026-12-18T18:45:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094423/fernando-alonso-aston-martin-f1-honda-nightmare-2027/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2027-01-01T18:19:45Z",
-    "etag": "W/\"6b37ee17-20fe\"",
-    "last_modified": "Fri, 01 Jan 2027 18:19:03 GMT"
+    "last_ok": "2027-01-01T19:18:30Z",
+    "etag": "W/\"6b37fbeb-20fe\"",
+    "last_modified": "Fri, 01 Jan 2027 19:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -6412,7 +6379,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -6431,9 +6398,9 @@
     },
     "items": [],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 18:19:58 GMT"
+    "last_modified": "Fri, 01 Jan 2027 19:18:46 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -6484,9 +6451,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 18:19:58 GMT"
+    "last_modified": "Fri, 01 Jan 2027 19:18:46 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -6500,9 +6467,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 18:19:59 GMT"
+    "last_modified": "Fri, 01 Jan 2027 19:18:47 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -6519,9 +6486,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 18:19:59 GMT"
+    "last_modified": "Fri, 01 Jan 2027 19:18:47 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -6561,9 +6528,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 18:19:59 GMT"
+    "last_modified": "Fri, 01 Jan 2027 19:18:47 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -6711,7 +6678,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": "W/\"2d53f6433565350e704aabc44dd9e73d\"",
     "last_modified": "Fri, 01 Jan 2027 14:14:41 GMT"
   },
@@ -6852,7 +6819,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": "W/\"2d53f6433565350e704aabc44dd9e73d\"",
     "last_modified": "Fri, 01 Jan 2027 14:14:41 GMT"
   },
@@ -7101,7 +7068,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
   },
@@ -7242,7 +7209,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
   },
@@ -7261,7 +7228,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2027-01-01T18:19:45Z",
+    "last_ok": "2027-01-01T19:18:30Z",
     "etag": null,
     "last_modified": null
   }
