@@ -484,7 +484,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"2d53f6433565350e704aabc44dd9e73d\"",
     "last_modified": "Fri, 01 Jan 2027 14:14:41 GMT"
@@ -752,7 +752,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -771,7 +771,7 @@
       "https://www.touringcartimes.com/2026/12/30/tcr-spain-evolves-into-tcr-challenge-tour/": "2026-12-30T10:25:46Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "046337ec7127b475",
     "etag": "\"86ec8022df3ffb157ca6552a2180816f\"",
     "last_modified": "Wed, 30 Dec 2026 10:25:46 GMT"
@@ -779,7 +779,6 @@
   "motorsportweek": {
     "first_seen": {
       "https://www.motorsportweek.com/2026/12/31/martin-brundle-lewis-hamilton-f1-revelation/": "2026-12-31T15:00:00Z",
-      "https://www.motorsportweek.com/2026/12/31/max-verstappen-f1-quit-admission/": "2026-12-31T14:30:00Z",
       "https://www.motorsportweek.com/2026/12/31/carlos-sainz-clear-understanding-williams-f1-2026/": "2026-12-31T16:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/max-verstappen-daytona-debut-record-attendance/": "2026-12-31T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/toto-wolff-rosberg-f1-retirement-reaction/": "2026-12-31T18:00:00Z",
@@ -787,9 +786,21 @@
       "https://www.motorsportweek.com/2027/01/01/lando-norris-mclaren-mbe/": "2027-01-01T14:10:42Z",
       "https://www.motorsportweek.com/2027/01/01/ferrari-f1-mercedes-engine-guru/": "2027-01-01T15:00:00Z",
       "https://www.motorsportweek.com/2027/01/01/fia-ben-sulayem-f1-driver-salary-cap/": "2027-01-01T16:00:00Z",
-      "https://www.motorsportweek.com/2027/01/01/max-verstappen-last-f1-contract-with-red-bull/": "2027-01-01T17:00:00Z"
+      "https://www.motorsportweek.com/2027/01/01/max-verstappen-last-f1-contract-with-red-bull/": "2027-01-01T17:00:00Z",
+      "https://www.motorsportweek.com/2027/01/01/1968-f1-south-african-grand-prix-jim-clark/": "2027-01-01T18:00:00Z"
     },
     "items": [
+      {
+        "title": "On this day: Clark leads Lotus 1-2 to ring in New Year with final F1 victory",
+        "source": "Motorsport Week",
+        "time": "2027-01-01T18:00:00Z",
+        "url": "https://www.motorsportweek.com/2027/01/01/1968-f1-south-african-grand-prix-jim-clark/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Max Verstappen makes telling remarks on future with potential ‘last F1 contract’",
         "source": "Motorsport Week",
@@ -1941,45 +1952,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Cadillac F1 team handed major decision after criminal investigation concludes",
-        "source": "Motorsport Week",
-        "time": "2026-12-18T18:15:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/18/cadillac-f1-investigation/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Gianpiero Lambiase explains why he is leaving Max Verstappen and Red Bull for McLaren",
-        "source": "Motorsport Week",
-        "time": "2026-12-18T18:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/18/gianpiero-lambiase-max-verstappen-red-bull/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Lewis Hamilton F1 future predicted after Fred Vasseur Ferrari departure",
-        "source": "Motorsport Week",
-        "time": "2026-12-18T17:19:07Z",
-        "url": "https://www.motorsportweek.com/2026/12/18/lewis-hamilton-ferrari-f1-future/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"4855ed712d0342898b21fe9614468ff5\"",
-    "last_modified": "Fri, 01 Jan 2027 17:00:00 GMT"
+    "etag": "\"1150e0d35251fd598d75905ceff73fa7\"",
+    "last_modified": "Fri, 01 Jan 2027 18:00:00 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -2565,7 +2543,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
@@ -2728,7 +2706,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"586a2c5c1f09723b539610e504b7a20f-gzip\"",
     "last_modified": null
@@ -2747,10 +2725,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 17:18:43 GMT"
+    "last_modified": "Fri, 01 Jan 2027 18:20:02 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -2766,10 +2744,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 17:18:32 GMT"
+    "last_modified": "Fri, 01 Jan 2027 18:19:49 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -2797,7 +2775,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -2816,7 +2794,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -3671,7 +3649,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"eb16e7079ce99bc016f3032706ce3d9c\"",
     "last_modified": "Thu, 31 Dec 2026 14:00:00 GMT"
@@ -3870,7 +3848,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
     "last_modified": "Thu, 31 Dec 2026 16:57:44 GMT"
@@ -3901,10 +3879,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "rules": "f53e591d9470eebd",
-    "etag": "W/\"68b4f0bde230ae3980ef487b2bdfc957\"",
-    "last_modified": "Fri, 01 Jan 2027 15:32:20 GMT"
+    "etag": "W/\"2deb147fabf3e03822ce8dc9ec1ca325\"",
+    "last_modified": "Fri, 01 Jan 2027 18:07:02 GMT"
   },
   "crash-btcc": {
     "first_seen": {
@@ -3961,9 +3939,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2027-01-01T17:18:27Z",
-    "etag": "W/\"1798821919-zstd\"",
-    "last_modified": "Fri, 01 Jan 2027 16:45:19 GMT"
+    "last_ok": "2027-01-01T18:19:45Z",
+    "etag": "W/\"1798825781-zstd\"",
+    "last_modified": "Fri, 01 Jan 2027 17:49:41 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -4373,9 +4351,9 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2027-01-01T17:18:27Z",
-    "etag": "W/\"1798821887-zstd\"",
-    "last_modified": "Fri, 01 Jan 2027 16:44:47 GMT"
+    "last_ok": "2027-01-01T18:19:45Z",
+    "etag": "W/\"1798825748-zstd\"",
+    "last_modified": "Fri, 01 Jan 2027 17:49:08 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -4645,13 +4623,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": "W/\"eea525820af2cdbe8e1c9ee3756eb73d\"",
     "last_modified": "Fri, 01 Jan 2027 08:30:26 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/": "2026-12-31T09:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094750/kimi-antonelli-f1-world-champion-bonus-mercedes-jackpot/": "2026-12-31T11:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094764/f1-champion-jody-scheckter-151-million-kitchen-table-idea-revolution-firearms-training/": "2026-12-31T13:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094768/rare-michael-schumacher-owned-bugatti-heads-to-auction-huge-price-tag/": "2026-12-31T15:56:00Z",
@@ -4660,9 +4637,21 @@
       "https://www.gpfans.com/en/f1-news/1094739/ferrari-team-principal-verdict-peter-windsor-f1-insider-john-elkann-criticism/": "2027-01-01T09:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094784/ferrari-next-f1-boss-major-problem-juan-pablo-montoya-questions-leadership/": "2027-01-01T11:59:00Z",
       "https://www.gpfans.com/en/f1-news/1094790/hbo-harry-potter-f1-connection-quidditch-1991-racing/": "2027-01-01T13:59:00Z",
-      "https://www.gpfans.com/en/f1-news/1094797/max-verstappen-f1-retirement-u-turn-key-nurburgring-24-hours/": "2027-01-01T15:58:00Z"
+      "https://www.gpfans.com/en/f1-news/1094797/max-verstappen-f1-retirement-u-turn-key-nurburgring-24-hours/": "2027-01-01T15:58:00Z",
+      "https://www.gpfans.com/en/f1-news/1094798/max-verstappen-teammates-f1-red-bull-brainwashed-shinji-nakano-analysis/": "2027-01-01T17:58:00Z"
     },
     "items": [
+      {
+        "title": "Max Verstappen's team-mates 'brainwashed', claims ex-F1 star",
+        "source": "GPFans",
+        "time": "2027-01-01T17:58:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094798/max-verstappen-teammates-f1-red-bull-brainwashed-shinji-nakano-analysis/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Max Verstappen reveals key to stunning F1 retirement U-Turn",
         "source": "GPFans",
@@ -6367,23 +6356,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ferrari 'make F1 team principal offer' to leading candidate",
-        "source": "GPFans",
-        "time": "2026-12-18T17:45:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094436/f1-ferrari-massimo-rivola-team-principal-offer-made-replace-fred-vasseur/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2027-01-01T17:18:27Z",
-    "etag": "W/\"6b37dfca-20e2\"",
-    "last_modified": "Fri, 01 Jan 2027 17:18:02 GMT"
+    "last_ok": "2027-01-01T18:19:45Z",
+    "etag": "W/\"6b37ee17-20fe\"",
+    "last_modified": "Fri, 01 Jan 2027 18:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -6434,7 +6412,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -6453,9 +6431,9 @@
     },
     "items": [],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 17:18:43 GMT"
+    "last_modified": "Fri, 01 Jan 2027 18:19:58 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -6506,9 +6484,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 17:18:44 GMT"
+    "last_modified": "Fri, 01 Jan 2027 18:19:58 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -6522,9 +6500,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 17:18:44 GMT"
+    "last_modified": "Fri, 01 Jan 2027 18:19:59 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -6541,9 +6519,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 17:18:44 GMT"
+    "last_modified": "Fri, 01 Jan 2027 18:19:59 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -6583,9 +6561,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 17:18:45 GMT"
+    "last_modified": "Fri, 01 Jan 2027 18:19:59 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -6733,7 +6711,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": "W/\"2d53f6433565350e704aabc44dd9e73d\"",
     "last_modified": "Fri, 01 Jan 2027 14:14:41 GMT"
   },
@@ -6874,7 +6852,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": "W/\"2d53f6433565350e704aabc44dd9e73d\"",
     "last_modified": "Fri, 01 Jan 2027 14:14:41 GMT"
   },
@@ -7123,7 +7101,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
   },
@@ -7264,7 +7242,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
   },
@@ -7283,7 +7261,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2027-01-01T17:18:27Z",
+    "last_ok": "2027-01-01T18:19:45Z",
     "etag": null,
     "last_modified": null
   }
