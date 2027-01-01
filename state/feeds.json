@@ -1,7 +1,6 @@
 {
   "sportscar365": {
     "first_seen": {
-      "https://sportscar365.com/lemans/wec/watch-the-measure-what-it-takes-to-compete-at-le-mans/": "2026-12-29T05:01:11Z",
       "https://sportscar365.com/imsa/iwsc/jaminet-rejoins-porsche-penske-for-gtp-enduros/": "2026-12-29T12:00:46Z",
       "https://sportscar365.com/imsa/iwsc/power-lands-last-minute-rolex-24-drive-with-13-autosport/": "2026-12-29T13:00:58Z",
       "https://sportscar365.com/imsa/mustang-challenge-na/wheelhouse-confirms-singler-mckeever-farley-for-2027-lineup/": "2026-12-29T18:41:57Z",
@@ -10,9 +9,22 @@
       "https://sportscar365.com/imsa/iwsc/rolex-24-infield-tickets-sells-out-for-first-time/": "2026-12-30T20:27:16Z",
       "https://sportscar365.com/videos/imsa-endurance-hour-podcast-ep-48-laurin-heinrich/": "2026-12-31T05:01:28Z",
       "https://sportscar365.com/review/sportscar365s-drivers-of-the-year-3/": "2026-12-31T13:00:04Z",
-      "https://sportscar365.com/sro/world-challenge-europe/watch-verstappens-best-gt3-moments-of-2026/": "2026-12-31T12:01:54Z"
+      "https://sportscar365.com/sro/world-challenge-europe/watch-verstappens-best-gt3-moments-of-2026/": "2026-12-31T12:01:54Z",
+      "https://sportscar365.com/lemans/wec/estre-expecting-easier-transition-between-toyota-porsche/": "2027-01-01T14:00:53Z"
     },
     "items": [
+      {
+        "title": "Estre Expecting Easier Transition Between Toyota, Porsche",
+        "source": "Sportscar365",
+        "time": "2027-01-01T14:00:53Z",
+        "url": "https://sportscar365.com/lemans/wec/estre-expecting-easier-transition-between-toyota-porsche/",
+        "series": [
+          "wec",
+          "imsa"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Watch Verstappen’s Best GT3 Moments of Year",
         "source": "Sportscar365",
@@ -470,34 +482,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Heart of Racing with SPS Confirms Bathurst 12H Lineup",
-        "source": "Sportscar365",
-        "time": "2026-12-18T14:18:27Z",
-        "url": "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/",
-        "series": [
-          "igtc"
-        ],
-        "circuit": "bathurst",
-        "photo": null
-      },
-      {
-        "title": "Ilott Reveals Earlier Talks with BHA w/ PR1 Led To LMP2 Seat",
-        "source": "Sportscar365",
-        "time": "2026-12-18T13:58:06Z",
-        "url": "https://sportscar365.com/imsa/iwsc/ilott-reveals-earlier-talks-with-bha-w-pr1-led-to-lmp2-seat/",
-        "series": [
-          "imsa"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "f5401fe8e79ccad0",
-    "etag": "W/\"46a53d7493411b2eef7c67ce746cb003\"",
-    "last_modified": "Fri, 01 Jan 2027 11:50:46 GMT"
+    "etag": "W/\"2d53f6433565350e704aabc44dd9e73d\"",
+    "last_modified": "Fri, 01 Jan 2027 14:14:41 GMT"
   },
   "racer": {
     "first_seen": {
@@ -508,9 +498,9 @@
       "https://racer.com/2026/12/28/racers-we-lost-in-2026": "2026-12-31T13:00:00Z",
       "https://racer.com/2026/12/31/hull-on-palou-s-fifth-title-lundgaard-s-arrival": "2026-12-31T12:56:41Z",
       "https://racer.com/2026/12/31/detroit-gp-prepping-for-the-post-rencen-era": "2026-12-31T13:15:23Z",
-      "https://racer.com/2026/12/31/cars-for-stars-race-of-champions-chariots-of-the-gods": "2026-12-31T14:05:07Z",
       "https://racer.com/2026/12/31/vandergriff-on-his-four-win-nhra-funny-car-rookie-season-and-title-run": "2026-12-30T11:24:03Z",
-      "https://racer.com/2026/12/29/2026-formula-1-team-ratings-part-one-alpine-to-cadillac": "2027-01-01T13:00:05Z"
+      "https://racer.com/2026/12/29/2026-formula-1-team-ratings-part-one-alpine-to-cadillac": "2027-01-01T13:00:05Z",
+      "https://racer.com/2026/12/31/toyota-taking-two-paths-to-victory-at-dakar": "2027-01-01T14:00:19Z"
     },
     "items": [
       {
@@ -771,20 +761,9 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "More changes ahead for Ferrari as track engineering chief exits",
-        "source": "RACER",
-        "time": "2026-12-18T13:26:22Z",
-        "url": "https://racer.com/2026/12/18/more-changes-ahead-for-ferrari-as-track-engineering-chief-exits",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -803,14 +782,13 @@
       "https://www.touringcartimes.com/2026/12/30/tcr-spain-evolves-into-tcr-challenge-tour/": "2026-12-30T10:25:46Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "046337ec7127b475",
     "etag": "\"86ec8022df3ffb157ca6552a2180816f\"",
     "last_modified": "Wed, 30 Dec 2026 10:25:46 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/30/lando-norris-f2-team-line-up/": "2026-12-30T18:10:07Z",
       "https://www.motorsportweek.com/2026/12/30/max-verstappen-charles-leclerc-best-f1-radios-of-the-season/": "2026-12-30T19:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/lando-norris-mbe-new-year-honours-list/": "2026-12-31T11:22:01Z",
       "https://www.motorsportweek.com/2026/12/31/f1-circuit-bomb-plot/": "2026-12-31T13:38:35Z",
@@ -819,9 +797,21 @@
       "https://www.motorsportweek.com/2026/12/31/carlos-sainz-clear-understanding-williams-f1-2026/": "2026-12-31T16:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/max-verstappen-daytona-debut-record-attendance/": "2026-12-31T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/toto-wolff-rosberg-f1-retirement-reaction/": "2026-12-31T18:00:00Z",
-      "https://www.motorsportweek.com/2026/12/31/motorsport-week-review-of-2026/": "2026-12-31T19:00:00Z"
+      "https://www.motorsportweek.com/2026/12/31/motorsport-week-review-of-2026/": "2026-12-31T19:00:00Z",
+      "https://www.motorsportweek.com/2027/01/01/lando-norris-mclaren-mbe/": "2027-01-01T14:10:42Z"
     },
     "items": [
+      {
+        "title": "Lando Norris praised amid joining ‘illustrious McLaren list’ with Royal gong",
+        "source": "Motorsport Week",
+        "time": "2027-01-01T14:10:42Z",
+        "url": "https://www.motorsportweek.com/2027/01/01/lando-norris-mclaren-mbe/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026: A year of firsts, dramas and glories – everything Motorsport should be",
         "source": "Motorsport Week",
@@ -1962,67 +1952,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Toto Wolff delivers verdict on Fred Vasseur Ferrari exit",
-        "source": "Motorsport Week",
-        "time": "2026-12-18T13:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/18/toto-wolff-delivers-verdict-on-fred-vasseur-ferrari-exit/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Interim Ferrari Team Principal outlines goals for replacement",
-        "source": "Motorsport Week",
-        "time": "2026-12-18T12:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/18/interim-ferrari-team-principal-outlines-goals-for-replacement/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Kokoro Sato to represent TGR Haas F1 team in F1 Academy 2027",
-        "source": "Motorsport Week",
-        "time": "2026-12-18T11:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/18/kokoro-sato-to-represent-tgr-haas-f1-team-in-f1-academy-2027/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Ferrari exodus continues with new key role exit confirmed",
-        "source": "Motorsport Week",
-        "time": "2026-12-18T10:28:11Z",
-        "url": "https://www.motorsportweek.com/2026/12/18/ferrari-exodus-continues-with-new-key-role-exit-confirmed/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "Gianpiero Lambiase says Max Verstappen ‘perfectionist’ element will be missed",
-        "source": "Motorsport Week",
-        "time": "2026-12-18T09:45:49Z",
-        "url": "https://www.motorsportweek.com/2026/12/18/gianpiero-lambiase-says-max-verstappen-perfectionist-element-will-be-missed/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"b4b35fcda3a9b1ff1bcadc8c88ac39c1\"",
-    "last_modified": "Thu, 31 Dec 2026 19:00:00 GMT"
+    "etag": "\"eccbb9824c9ba66c5bb0580c8fdad884\"",
+    "last_modified": "Fri, 01 Jan 2027 14:10:44 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -2608,7 +2543,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"58c05a0fa56d70da8cc108d89fb6b500\"",
     "last_modified": "Fri, 01 Jan 2027 12:35:57 GMT"
@@ -2771,7 +2706,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"586a2c5c1f09723b539610e504b7a20f-gzip\"",
     "last_modified": null
@@ -2790,10 +2725,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 13:19:02 GMT"
+    "last_modified": "Fri, 01 Jan 2027 14:18:53 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -2809,10 +2744,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 13:18:46 GMT"
+    "last_modified": "Fri, 01 Jan 2027 14:18:38 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -2840,7 +2775,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -2859,7 +2794,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -3714,7 +3649,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"eb16e7079ce99bc016f3032706ce3d9c\"",
     "last_modified": "Thu, 31 Dec 2026 14:00:00 GMT"
@@ -3913,10 +3848,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 16:58:16 GMT"
+    "last_modified": "Thu, 31 Dec 2026 16:57:44 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -3944,7 +3879,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"d2483f68b5dbdf19d41954aa0c49f2b6\"",
     "last_modified": "Fri, 01 Jan 2027 10:55:19 GMT"
@@ -4004,9 +3939,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2027-01-01T13:18:42Z",
-    "etag": "W/\"1798808234-zstd\"",
-    "last_modified": "Fri, 01 Jan 2027 12:57:14 GMT"
+    "last_ok": "2027-01-01T14:18:33Z",
+    "etag": "W/\"1798810941-zstd\"",
+    "last_modified": "Fri, 01 Jan 2027 13:42:21 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -4435,23 +4370,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Toto Wolff explains why Mercedes earmarked 2026 as ‘our year’ in F1",
-        "source": "Crash.net",
-        "time": "2026-12-18T13:55:00Z",
-        "url": "https://www.crash.net/f1/news/1112439/1/toto-wolff-explains-why-mercedes-earmarked-2026-our-year-f1",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2027-01-01T13:18:42Z",
-    "etag": "W/\"1798808083-zstd\"",
-    "last_modified": "Fri, 01 Jan 2027 12:54:43 GMT"
+    "last_ok": "2027-01-01T14:18:33Z",
+    "etag": "W/\"1798810924-zstd\"",
+    "last_modified": "Fri, 01 Jan 2027 13:42:04 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -4721,13 +4645,12 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "etag": "W/\"eea525820af2cdbe8e1c9ee3756eb73d\"",
     "last_modified": "Fri, 01 Jan 2027 08:30:26 GMT"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094769/f1-news-today-van-haren-christian-horner-hint-lewis-hamilton-verdict-peter-windsor/": "2026-12-31T06:30:00Z",
       "https://www.gpfans.com/en/f1-news/1094777/f1-lando-norris-new-year-honour-mbe-king-charles/": "2026-12-31T07:45:00Z",
       "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/": "2026-12-31T09:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094750/kimi-antonelli-f1-world-champion-bonus-mercedes-jackpot/": "2026-12-31T11:57:00Z",
@@ -4736,9 +4659,21 @@
       "https://www.gpfans.com/en/f1-news/1094761/max-verstappen-gianpiero-f1-lambiase-fallout-christian-horner/": "2026-12-31T17:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094772/brutal-honda-aston-martin-reality-check-shinji-nakano-painful-results-prediction/": "2027-01-01T07:55:00Z",
       "https://www.gpfans.com/en/f1-news/1094739/ferrari-team-principal-verdict-peter-windsor-f1-insider-john-elkann-criticism/": "2027-01-01T09:57:00Z",
-      "https://www.gpfans.com/en/f1-news/1094784/ferrari-next-f1-boss-major-problem-juan-pablo-montoya-questions-leadership/": "2027-01-01T11:59:00Z"
+      "https://www.gpfans.com/en/f1-news/1094784/ferrari-next-f1-boss-major-problem-juan-pablo-montoya-questions-leadership/": "2027-01-01T11:59:00Z",
+      "https://www.gpfans.com/en/f1-news/1094790/hbo-harry-potter-f1-connection-quidditch-1991-racing/": "2027-01-01T13:59:00Z"
     },
     "items": [
+      {
+        "title": "The unlikely connection between F1 and HBO's new Harry Potter series",
+        "source": "GPFans",
+        "time": "2027-01-01T13:59:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094790/hbo-harry-potter-f1-connection-quidditch-1991-racing/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Ferrari's next F1 boss faces major problem as Montoya questions team leadership",
         "source": "GPFans",
@@ -6468,9 +6403,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2027-01-01T13:18:42Z",
-    "etag": "W/\"6b37a78a-20e9\"",
-    "last_modified": "Fri, 01 Jan 2027 13:18:02 GMT"
+    "last_ok": "2027-01-01T14:18:33Z",
+    "etag": "W/\"6b37b59b-2098\"",
+    "last_modified": "Fri, 01 Jan 2027 14:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -6521,7 +6456,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -6540,9 +6475,9 @@
     },
     "items": [],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 13:18:57 GMT"
+    "last_modified": "Fri, 01 Jan 2027 14:18:48 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -6590,23 +6525,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Michael Petramalo and MG1 Motorsports Embark on New Chapter with Ferrari in to GT World Challenge America",
-        "source": "GT World Challenge America",
-        "time": "2026-12-18T14:00:00Z",
-        "url": "https://www.gt-world-challenge-america.com/news/1620/michael-petramalo-mg1-motorsports-2027",
-        "series": [
-          "gtwc-america"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 13:18:57 GMT"
+    "last_modified": "Fri, 01 Jan 2027 14:18:48 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -6620,9 +6544,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 13:18:58 GMT"
+    "last_modified": "Fri, 01 Jan 2027 14:18:49 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -6639,9 +6563,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 13:18:58 GMT"
+    "last_modified": "Fri, 01 Jan 2027 14:18:49 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -6681,13 +6605,12 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 13:18:58 GMT"
+    "last_modified": "Fri, 01 Jan 2027 14:18:50 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
-      "https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse/": "2026-12-19T05:01:57Z",
       "https://sportscar365.com/lemans/wec/watch-the-entire-season-of-ferraris-the-red-line-documentary/": "2026-12-21T05:01:08Z",
       "https://sportscar365.com/lemans/wec/au-out-of-wec-after-losing-garage-59-seat/": "2026-12-21T16:22:56Z",
       "https://sportscar365.com/lemans/wec/aitken-dual-season-program-paid-off-for-cadillac/": "2026-12-22T13:25:36Z",
@@ -6696,9 +6619,22 @@
       "https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story/": "2026-12-28T05:01:26Z",
       "https://sportscar365.com/lemans/wec/pier-guidi-aero-biggest-difference-with-ferrari-499-p2/": "2026-12-28T09:00:27Z",
       "https://sportscar365.com/lemans/wec/watch-the-measure-what-it-takes-to-compete-at-le-mans/": "2026-12-29T05:01:11Z",
-      "https://sportscar365.com/lemans/wec/saucys-goal-was-to-make-it-to-hypercar-following-sports-car-switch/": "2026-12-30T13:20:29Z"
+      "https://sportscar365.com/lemans/wec/saucys-goal-was-to-make-it-to-hypercar-following-sports-car-switch/": "2026-12-30T13:20:29Z",
+      "https://sportscar365.com/lemans/wec/estre-expecting-easier-transition-between-toyota-porsche/": "2027-01-01T14:00:53Z"
     },
     "items": [
+      {
+        "title": "Estre Expecting Easier Transition Between Toyota, Porsche",
+        "source": "Sportscar365",
+        "time": "2027-01-01T14:00:53Z",
+        "url": "https://sportscar365.com/lemans/wec/estre-expecting-easier-transition-between-toyota-porsche/",
+        "series": [
+          "wec",
+          "imsa"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Hypercar Was Always Saucy’s “Goal” After Open-Wheel Switch",
         "source": "Sportscar365",
@@ -6819,9 +6755,9 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2027-01-01T13:18:42Z",
-    "etag": "W/\"46a53d7493411b2eef7c67ce746cb003\"",
-    "last_modified": "Fri, 01 Jan 2027 11:50:46 GMT"
+    "last_ok": "2027-01-01T14:18:33Z",
+    "etag": "W/\"0a5fbcfcababb25fe4f2a8777cee6b2c\"",
+    "last_modified": "Fri, 01 Jan 2027 14:00:53 GMT"
   },
   "sportscar365-sro": {
     "first_seen": {
@@ -6957,23 +6893,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Heart of Racing with SPS Confirms Bathurst 12H Lineup",
-        "source": "Sportscar365",
-        "time": "2026-12-18T14:18:27Z",
-        "url": "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/",
-        "series": [
-          "igtc"
-        ],
-        "circuit": "bathurst",
-        "photo": null
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2027-01-01T13:18:42Z",
-    "etag": "W/\"46a53d7493411b2eef7c67ce746cb003\"",
-    "last_modified": "Fri, 01 Jan 2027 11:50:46 GMT"
+    "last_ok": "2027-01-01T14:18:33Z",
+    "etag": "W/\"2d53f6433565350e704aabc44dd9e73d\"",
+    "last_modified": "Fri, 01 Jan 2027 14:14:41 GMT"
   },
   "dailysportscar-wec": {
     "first_seen": {
@@ -7220,7 +7145,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "etag": "\"58c05a0fa56d70da8cc108d89fb6b500\"",
     "last_modified": "Fri, 01 Jan 2027 12:35:57 GMT"
   },
@@ -7361,7 +7286,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "etag": "\"58c05a0fa56d70da8cc108d89fb6b500\"",
     "last_modified": "Fri, 01 Jan 2027 12:35:57 GMT"
   },
@@ -7380,7 +7305,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2027-01-01T13:18:42Z",
+    "last_ok": "2027-01-01T14:18:33Z",
     "etag": null,
     "last_modified": null
   }
