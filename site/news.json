@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01T12:23:06Z",
+  "updated": "2027-01-01T13:18:42Z",
   "items": [
+    {
+      "title": "2026 Formula 1 team ratings, part one: Alpine to Cadillac",
+      "source": "RACER",
+      "time": "2027-01-01T13:00:05Z",
+      "url": "https://racer.com/2026/12/29/2026-formula-1-team-ratings-part-one-alpine-to-cadillac",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
     {
       "title": "Ferrari's next F1 boss faces major problem as Montoya questions team leadership",
       "source": "GPFans",
@@ -3215,22 +3227,16 @@
       "also": []
     },
     {
-      "title": "Team NZ confirms four-driver line-up for 2027 Bathurst 12 Hour",
-      "source": "Pit Debrief",
-      "time": "2026-12-23T08:00:00Z",
-      "url": "https://www.pitdebrief.com/post/team-nz-confirms-four-driver-line-up-for-2027-bathurst-12-hour/",
+      "title": "Team NZ Confirms Bathurst 12H Driver Lineup",
+      "source": "Sportscar365",
+      "time": "2026-12-23T08:14:21Z",
+      "url": "https://sportscar365.com/sro/igtc/team-nz-confirms-bathurst-12h-drivers/",
       "series": [
         "igtc"
       ],
       "circuit": "bathurst",
       "photo": null,
-      "also": [
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/sro/igtc/team-nz-confirms-bathurst-12h-drivers/",
-          "time": "2026-12-23T08:14:21Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "Christian Horner linked with Williams as report claims Vowles faces ultimatum",
@@ -4581,6 +4587,24 @@
       "also": []
     },
     {
+      "title": "The Heart of Racing tweaks Bathurst 12 Hour line-up",
+      "source": "Speedcafe",
+      "time": "2026-12-20T22:38:39Z",
+      "url": "https://speedcafe.com/bathurst-12-hour-news-2026-the-heart-of-racing-driver-line-up-2027-details/",
+      "series": [
+        "igtc"
+      ],
+      "circuit": "bathurst",
+      "photo": null,
+      "also": [
+        {
+          "source": "Pit Debrief",
+          "url": "https://www.pitdebrief.com/post/team-nz-confirms-four-driver-line-up-for-2027-bathurst-12-hour/",
+          "time": "2026-12-23T08:00:00Z"
+        }
+      ]
+    },
+    {
       "title": "Liam Lawson kept F1 seat after team boss 'battled' with Red Bull, claims insider",
       "source": "GPFans",
       "time": "2026-12-20T21:30:00Z",
@@ -4883,13 +4907,7 @@
       ],
       "circuit": null,
       "photo": null,
-      "also": [
-        {
-          "source": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112451/1/guenther-steiner-claims-fred-vasseur-regrets-signing-lewis-hamilton-ferrari",
-          "time": "2026-12-21T15:40:00Z"
-        }
-      ]
+      "also": []
     },
     {
       "title": "David Coulthard issues ‘be careful what you wish for’ Ferrari warning",
@@ -5252,6 +5270,18 @@
       "source": "Motorsport Week",
       "time": "2026-12-19T14:28:49Z",
       "url": "https://www.motorsportweek.com/2026/12/19/former-ferrari-f1-driver-warns-risk-prioritising-hamilton-leclerc/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": []
+    },
+    {
+      "title": "Ferrari F1 announce 2027 season launch date after Fred Vasseur resignation",
+      "source": "GPFans",
+      "time": "2026-12-19T14:27:00Z",
+      "url": "https://www.gpfans.com/en/f1-news/1094454/ferrari-f1-announce-2027-season-launch-date-fred-vasseur-resignation/",
       "series": [
         "f1"
       ],
@@ -5801,6 +5831,24 @@
       "also": []
     },
     {
+      "title": "Lewis Hamilton F1 future predicted after Fred Vasseur Ferrari departure",
+      "source": "Motorsport Week",
+      "time": "2026-12-18T17:19:07Z",
+      "url": "https://www.motorsportweek.com/2026/12/18/lewis-hamilton-ferrari-f1-future/",
+      "series": [
+        "f1"
+      ],
+      "circuit": null,
+      "photo": null,
+      "also": [
+        {
+          "source": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112451/1/guenther-steiner-claims-fred-vasseur-regrets-signing-lewis-hamilton-ferrari",
+          "time": "2026-12-21T15:40:00Z"
+        }
+      ]
+    },
+    {
       "title": "Christian Horner to be 'evaluated' by Ferrari despite Lewis Hamilton concerns",
       "source": "Crash.net",
       "time": "2026-12-18T16:50:00Z",
@@ -5891,6 +5939,18 @@
       "also": []
     },
     {
+      "title": "Heart of Racing with SPS Confirms Bathurst 12H Lineup",
+      "source": "Sportscar365",
+      "time": "2026-12-18T14:18:27Z",
+      "url": "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/",
+      "series": [
+        "igtc"
+      ],
+      "circuit": "bathurst",
+      "photo": null,
+      "also": []
+    },
+    {
       "title": "Michael Petramalo and MG1 Motorsports Embark on New Chapter with Ferrari in to GT World Challenge America",
       "source": "GT World Challenge America",
       "time": "2026-12-18T14:00:00Z",
@@ -5950,114 +6010,6 @@
       "circuit": null,
       "photo": null,
       "also": []
-    },
-    {
-      "title": "Matteo Togninalli departs Ferrari following Fred Vasseur’s resignation",
-      "source": "Pit Debrief",
-      "time": "2026-12-18T13:17:11Z",
-      "url": "https://www.pitdebrief.com/post/matteo-togninalli-departs-ferrari-following-fred-vasseurs-resignation/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "GPFans",
-          "url": "https://www.gpfans.com/en/f1-news/1094454/ferrari-f1-announce-2027-season-launch-date-fred-vasseur-resignation/",
-          "time": "2026-12-19T14:27:00Z"
-        }
-      ]
-    },
-    {
-      "title": "The Heart of Racing confirms 2027 Bathurst 12 Hour line-up with SPS Automotive Performance",
-      "source": "Pit Debrief",
-      "time": "2026-12-18T13:00:00Z",
-      "url": "https://www.pitdebrief.com/post/the-heart-of-racing-confirms-2027-bathurst-12-hour-line-up-with-sps-automotive-performance/",
-      "series": [
-        "igtc",
-        "gt-open"
-      ],
-      "circuit": "bathurst",
-      "photo": null,
-      "also": [
-        {
-          "source": "Sportscar365",
-          "url": "https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup/",
-          "time": "2026-12-18T14:18:27Z"
-        },
-        {
-          "source": "Speedcafe",
-          "url": "https://speedcafe.com/bathurst-12-hour-news-2026-the-heart-of-racing-driver-line-up-2027-details/",
-          "time": "2026-12-20T22:38:39Z"
-        }
-      ]
-    },
-    {
-      "title": "Era Motorsport confirms star-studded line-up for 2027 Rolex 24 at Daytona",
-      "source": "Pit Debrief",
-      "time": "2026-12-18T13:00:00Z",
-      "url": "https://www.pitdebrief.com/post/era-motorsport-confirms-star-studded-line-up-for-2027-rolex-24-at-daytona/",
-      "series": [
-        "imsa"
-      ],
-      "circuit": "daytona",
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "2026 F3 | Season Review | Théophile Naël",
-      "source": "Pit Debrief",
-      "time": "2026-12-18T13:00:00Z",
-      "url": "https://www.pitdebrief.com/post/2026-f3-season-review-theophile-nael/",
-      "series": [
-        "f3"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Toto Wolff delivers verdict on Fred Vasseur Ferrari exit",
-      "source": "Motorsport Week",
-      "time": "2026-12-18T13:00:00Z",
-      "url": "https://www.motorsportweek.com/2026/12/18/toto-wolff-delivers-verdict-on-fred-vasseur-ferrari-exit/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Racing driver guilty of sexual assault on Michael Schumacher's nurse",
-      "source": "GPFans",
-      "time": "2026-12-18T12:45:00Z",
-      "url": "https://www.gpfans.com/en/f1-news/1094420/michael-schumacher-nurse-joey-mawson-sexual-assault-guilty-mansion/",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": []
-    },
-    {
-      "title": "Ferrari urged to listen to Lewis Hamilton when choosing Fred Vasseur’s successor",
-      "source": "Crash.net",
-      "time": "2026-12-18T12:25:00Z",
-      "url": "https://www.crash.net/f1/news/1112435/1/ferrari-urged-listen-lewis-hamilton-when-choosing-fred-vasseurs-successor",
-      "series": [
-        "f1"
-      ],
-      "circuit": null,
-      "photo": null,
-      "also": [
-        {
-          "source": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/18/lewis-hamilton-ferrari-f1-future/",
-          "time": "2026-12-18T17:19:07Z"
-        }
-      ]
     }
   ],
   "photos": {}

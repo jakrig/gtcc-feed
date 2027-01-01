@@ -494,14 +494,13 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"46a53d7493411b2eef7c67ce746cb003\"",
     "last_modified": "Fri, 01 Jan 2027 11:50:46 GMT"
   },
   "racer": {
     "first_seen": {
-      "https://racer.com/2026/12/29/the-racer-mailbag-december-30": "2026-12-30T10:00:00Z",
       "https://racer.com/2026/12/29/racer-s-top-5-moments-of-2026-indycar-edition": "2026-12-30T13:37:13Z",
       "https://racer.com/2026/12/30/dakar-future-mission-1000-manufacturers-and-ambassadors": "2026-12-30T13:50:15Z",
       "https://racer.com/2026/12/30/daytona-confirms-infield-sellout-for-rolex-24": "2026-12-30T19:42:38Z",
@@ -510,9 +509,21 @@
       "https://racer.com/2026/12/31/hull-on-palou-s-fifth-title-lundgaard-s-arrival": "2026-12-31T12:56:41Z",
       "https://racer.com/2026/12/31/detroit-gp-prepping-for-the-post-rencen-era": "2026-12-31T13:15:23Z",
       "https://racer.com/2026/12/31/cars-for-stars-race-of-champions-chariots-of-the-gods": "2026-12-31T14:05:07Z",
-      "https://racer.com/2026/12/31/vandergriff-on-his-four-win-nhra-funny-car-rookie-season-and-title-run": "2026-12-30T11:24:03Z"
+      "https://racer.com/2026/12/31/vandergriff-on-his-four-win-nhra-funny-car-rookie-season-and-title-run": "2026-12-30T11:24:03Z",
+      "https://racer.com/2026/12/29/2026-formula-1-team-ratings-part-one-alpine-to-cadillac": "2027-01-01T13:00:05Z"
     },
     "items": [
+      {
+        "title": "2026 Formula 1 team ratings, part one: Alpine to Cadillac",
+        "source": "RACER",
+        "time": "2027-01-01T13:00:05Z",
+        "url": "https://racer.com/2026/12/29/2026-formula-1-team-ratings-part-one-alpine-to-cadillac",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Racers we lost in 2026",
         "source": "RACER",
@@ -773,7 +784,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -792,7 +803,7 @@
       "https://www.touringcartimes.com/2026/12/30/tcr-spain-evolves-into-tcr-challenge-tour/": "2026-12-30T10:25:46Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "046337ec7127b475",
     "etag": "\"86ec8022df3ffb157ca6552a2180816f\"",
     "last_modified": "Wed, 30 Dec 2026 10:25:46 GMT"
@@ -2008,7 +2019,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"b4b35fcda3a9b1ff1bcadc8c88ac39c1\"",
     "last_modified": "Thu, 31 Dec 2026 19:00:00 GMT"
@@ -2597,10 +2608,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "464a5f0b4f66c3f7",
-    "etag": "\"841cd69155a6457c5f67e674970faf1a\"",
-    "last_modified": "Fri, 01 Jan 2027 11:00:51 GMT"
+    "etag": "\"58c05a0fa56d70da8cc108d89fb6b500\"",
+    "last_modified": "Fri, 01 Jan 2027 12:35:57 GMT"
   },
   "speedcafe": {
     "first_seen": {
@@ -2760,7 +2771,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"586a2c5c1f09723b539610e504b7a20f-gzip\"",
     "last_modified": null
@@ -2779,10 +2790,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 12:22:41 GMT"
+    "last_modified": "Fri, 01 Jan 2027 13:19:02 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -2798,10 +2809,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 12:23:10 GMT"
+    "last_modified": "Fri, 01 Jan 2027 13:18:46 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -2829,7 +2840,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -2848,7 +2859,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -3703,7 +3714,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"eb16e7079ce99bc016f3032706ce3d9c\"",
     "last_modified": "Thu, 31 Dec 2026 14:00:00 GMT"
@@ -3900,23 +3911,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Honda Formula Dream Project: 2026 driver-by-driver review",
-        "source": "Feeder Series",
-        "time": "2026-12-18T12:13:00Z",
-        "url": "https://feederseries.net/2026/12/18/honda-formula-dream-project-2026-driver-by-driver-review/",
-        "series": [
-          "f3"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 16:59:14 GMT"
+    "last_modified": "Thu, 31 Dec 2026 16:58:16 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -3944,7 +3944,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"d2483f68b5dbdf19d41954aa0c49f2b6\"",
     "last_modified": "Fri, 01 Jan 2027 10:55:19 GMT"
@@ -4004,9 +4004,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2027-01-01T12:23:06Z",
-    "etag": "W/\"1798800391-zstd\"",
-    "last_modified": "Fri, 01 Jan 2027 10:46:31 GMT"
+    "last_ok": "2027-01-01T13:18:42Z",
+    "etag": "W/\"1798808234-zstd\"",
+    "last_modified": "Fri, 01 Jan 2027 12:57:14 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -4446,23 +4446,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ferrari urged to listen to Lewis Hamilton when choosing Fred Vasseur’s successor",
-        "source": "Crash.net",
-        "time": "2026-12-18T12:25:00Z",
-        "url": "https://www.crash.net/f1/news/1112435/1/ferrari-urged-listen-lewis-hamilton-when-choosing-fred-vasseurs-successor",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2027-01-01T12:23:06Z",
-    "etag": "W/\"1798797963-zstd\"",
-    "last_modified": "Fri, 01 Jan 2027 10:06:03 GMT"
+    "last_ok": "2027-01-01T13:18:42Z",
+    "etag": "W/\"1798808083-zstd\"",
+    "last_modified": "Fri, 01 Jan 2027 12:54:43 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -4732,7 +4721,7 @@
       }
     ],
     "rules": "9f655cbbbef51645",
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "etag": "W/\"eea525820af2cdbe8e1c9ee3756eb73d\"",
     "last_modified": "Fri, 01 Jan 2027 08:30:26 GMT"
   },
@@ -6476,23 +6465,12 @@
         ],
         "circuit": "daytona",
         "photo": null
-      },
-      {
-        "title": "Racing driver guilty of sexual assault on Michael Schumacher's nurse",
-        "source": "GPFans",
-        "time": "2026-12-18T12:45:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094420/michael-schumacher-nurse-joey-mawson-sexual-assault-guilty-mansion/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2027-01-01T12:23:06Z",
-    "etag": "W/\"6b379aa7-20e9\"",
-    "last_modified": "Fri, 01 Jan 2027 12:23:03 GMT"
+    "last_ok": "2027-01-01T13:18:42Z",
+    "etag": "W/\"6b37a78a-20e9\"",
+    "last_modified": "Fri, 01 Jan 2027 13:18:02 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -6543,7 +6521,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -6562,9 +6540,9 @@
     },
     "items": [],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 12:23:21 GMT"
+    "last_modified": "Fri, 01 Jan 2027 13:18:57 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -6626,9 +6604,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 12:23:21 GMT"
+    "last_modified": "Fri, 01 Jan 2027 13:18:57 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -6642,9 +6620,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 12:23:22 GMT"
+    "last_modified": "Fri, 01 Jan 2027 13:18:58 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -6661,9 +6639,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 12:23:22 GMT"
+    "last_modified": "Fri, 01 Jan 2027 13:18:58 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -6703,9 +6681,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "etag": null,
-    "last_modified": "Fri, 01 Jan 2027 12:23:23 GMT"
+    "last_modified": "Fri, 01 Jan 2027 13:18:58 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -6841,7 +6819,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "etag": "W/\"46a53d7493411b2eef7c67ce746cb003\"",
     "last_modified": "Fri, 01 Jan 2027 11:50:46 GMT"
   },
@@ -6993,7 +6971,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "etag": "W/\"46a53d7493411b2eef7c67ce746cb003\"",
     "last_modified": "Fri, 01 Jan 2027 11:50:46 GMT"
   },
@@ -7242,9 +7220,9 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2027-01-01T12:23:06Z",
-    "etag": "\"841cd69155a6457c5f67e674970faf1a\"",
-    "last_modified": "Fri, 01 Jan 2027 11:00:51 GMT"
+    "last_ok": "2027-01-01T13:18:42Z",
+    "etag": "\"58c05a0fa56d70da8cc108d89fb6b500\"",
+    "last_modified": "Fri, 01 Jan 2027 12:35:57 GMT"
   },
   "dailysportscar-gtwc": {
     "first_seen": {
@@ -7383,9 +7361,9 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2027-01-01T12:23:06Z",
-    "etag": "\"841cd69155a6457c5f67e674970faf1a\"",
-    "last_modified": "Fri, 01 Jan 2027 11:00:51 GMT"
+    "last_ok": "2027-01-01T13:18:42Z",
+    "etag": "\"58c05a0fa56d70da8cc108d89fb6b500\"",
+    "last_modified": "Fri, 01 Jan 2027 12:35:57 GMT"
   },
   "racer-sportscars": {
     "first_seen": {
@@ -7402,7 +7380,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2027-01-01T12:23:06Z",
+    "last_ok": "2027-01-01T13:18:42Z",
     "etag": null,
     "last_modified": null
   }
