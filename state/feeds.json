@@ -448,7 +448,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"71f1a2a5b64970d6206bad488e91e723\"",
     "last_modified": "Sat, 02 Jan 2027 05:37:24 GMT"
@@ -683,7 +683,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -702,14 +702,13 @@
       "https://www.touringcartimes.com/2026/12/30/tcr-spain-evolves-into-tcr-challenge-tour/": "2026-12-30T10:25:46Z"
     },
     "items": [],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "046337ec7127b475",
     "etag": "\"86ec8022df3ffb157ca6552a2180816f\"",
     "last_modified": "Wed, 30 Dec 2026 10:25:46 GMT"
   },
   "motorsportweek": {
     "first_seen": {
-      "https://www.motorsportweek.com/2026/12/31/max-verstappen-daytona-debut-record-attendance/": "2026-12-31T17:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/toto-wolff-rosberg-f1-retirement-reaction/": "2026-12-31T18:00:00Z",
       "https://www.motorsportweek.com/2026/12/31/motorsport-week-review-of-2026/": "2026-12-31T19:00:00Z",
       "https://www.motorsportweek.com/2027/01/01/lando-norris-mclaren-mbe/": "2027-01-01T14:10:42Z",
@@ -718,9 +717,21 @@
       "https://www.motorsportweek.com/2027/01/01/max-verstappen-last-f1-contract-with-red-bull/": "2027-01-01T17:00:00Z",
       "https://www.motorsportweek.com/2027/01/01/1968-f1-south-african-grand-prix-jim-clark/": "2027-01-01T18:00:00Z",
       "https://www.motorsportweek.com/2027/01/01/christian-horner-ferrari-f1-candidate/": "2027-01-01T19:00:00Z",
-      "https://www.motorsportweek.com/2027/01/02/as-worldsbk-gears-up-for-jerez-here-is-what-valencia-already-told-us-about-2027/": "2027-01-02T09:00:00Z"
+      "https://www.motorsportweek.com/2027/01/02/as-worldsbk-gears-up-for-jerez-here-is-what-valencia-already-told-us-about-2027/": "2027-01-02T09:00:00Z",
+      "https://www.motorsportweek.com/2027/01/02/gabriel-bortoleto-audi-f1-ambitions/": "2027-01-02T10:46:48Z"
     },
     "items": [
+      {
+        "title": "Gabriel Bortoleto outlines improvements needed for ‘ambitious’ Audi in F1 2027",
+        "source": "Motorsport Week",
+        "time": "2027-01-02T10:46:48Z",
+        "url": "https://www.motorsportweek.com/2027/01/02/gabriel-bortoleto-audi-f1-ambitions/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Is Christian Horner the front-runner for the Ferrari job? What we know so far",
         "source": "Motorsport Week",
@@ -1849,35 +1860,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Emanuele Olivieri boosts Audi F1 driver development programme in 2027",
-        "source": "Motorsport Week",
-        "time": "2026-12-19T11:00:00Z",
-        "url": "https://www.motorsportweek.com/2026/12/19/audi-adds-junior-superstar-olivieri-to-its-f1-development-programme/",
-        "series": [
-          "f1",
-          "f3"
-        ],
-        "circuit": null,
-        "photo": null
-      },
-      {
-        "title": "F1 Academy star announces racing retirement to chase new path",
-        "source": "Motorsport Week",
-        "time": "2026-12-19T09:32:50Z",
-        "url": "https://www.motorsportweek.com/2026/12/19/f1-academy-star-announces-racing-retirement-to-chase-new-path/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "7eb57fe9e1f0063b",
-    "etag": "\"53880a27ecf4be2993c773a03652f8f8\"",
-    "last_modified": "Sat, 02 Jan 2027 09:00:00 GMT"
+    "etag": "\"fad53280ff2cc2f5fb7598323b261132\"",
+    "last_modified": "Sat, 02 Jan 2027 10:46:50 GMT"
   },
   "dailysportscar": {
     "first_seen": {
@@ -2463,7 +2451,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
@@ -2626,7 +2614,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"103dc7b9da89948b5423bf7d1fe66714-gzip\"",
     "last_modified": null
@@ -2645,10 +2633,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 10:18:34 GMT"
+    "last_modified": "Sat, 02 Jan 2027 11:17:57 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -2664,10 +2652,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 10:18:30 GMT"
+    "last_modified": "Sat, 02 Jan 2027 11:18:51 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -2695,7 +2683,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
     "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
@@ -2714,7 +2702,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -3320,7 +3308,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"e30b0babad4daac44f29e9418dc4966a\"",
     "last_modified": "Sat, 02 Jan 2027 10:00:00 GMT"
@@ -3507,10 +3495,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 16:58:16 GMT"
+    "last_modified": "Thu, 31 Dec 2026 16:57:44 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -3538,7 +3526,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"2deb147fabf3e03822ce8dc9ec1ca325\"",
     "last_modified": "Fri, 01 Jan 2027 18:07:02 GMT"
@@ -3598,9 +3586,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2027-01-02T10:18:26Z",
-    "etag": "W/\"1798884060-zstd\"",
-    "last_modified": "Sat, 02 Jan 2027 10:01:00 GMT"
+    "last_ok": "2027-01-02T11:18:48Z",
+    "etag": "W/\"1798886854-zstd\"",
+    "last_modified": "Sat, 02 Jan 2027 10:47:34 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -3996,21 +3984,10 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Lando Norris loses number one on his car despite ‘best year in F1’",
-        "source": "Crash.net",
-        "time": "2026-12-19T11:00:00Z",
-        "url": "https://www.crash.net/f1/news/1112254/1/lando-norris-loses-number-one-his-car-despite-best-year-f1",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": "W/\"1798882564-zstd\"",
     "last_modified": "Sat, 02 Jan 2027 09:36:04 GMT"
   },
@@ -4272,8 +4249,10 @@
     ],
     "rules": "9f655cbbbef51645",
     "last_ok": "2027-01-02T10:18:26Z",
-    "etag": "W/\"91fe2f64b13b589fa01cea1fd560efc4\"",
-    "last_modified": "Sat, 02 Jan 2027 08:33:53 GMT"
+    "etag": null,
+    "last_modified": null,
+    "last_error": "ParseError: mismatched tag: line 93, column 2",
+    "stale_since": "2027-01-02T11:18:48Z"
   },
   "gpfans": {
     "first_seen": {
@@ -5941,9 +5920,9 @@
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2027-01-02T10:18:26Z",
-    "etag": "W/\"6b38cedb-20ad\"",
-    "last_modified": "Sat, 02 Jan 2027 10:18:03 GMT"
+    "last_ok": "2027-01-02T11:18:48Z",
+    "etag": "W/\"6b38dceb-20ad\"",
+    "last_modified": "Sat, 02 Jan 2027 11:18:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -5994,7 +5973,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -6013,9 +5992,9 @@
     },
     "items": [],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 10:18:42 GMT"
+    "last_modified": "Sat, 02 Jan 2027 11:18:58 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -6066,9 +6045,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 10:18:42 GMT"
+    "last_modified": "Sat, 02 Jan 2027 11:18:59 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -6082,9 +6061,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 10:18:42 GMT"
+    "last_modified": "Sat, 02 Jan 2027 11:18:59 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -6101,9 +6080,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 10:18:43 GMT"
+    "last_modified": "Sat, 02 Jan 2027 11:18:59 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -6143,9 +6122,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 10:18:43 GMT"
+    "last_modified": "Sat, 02 Jan 2027 11:18:59 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -6279,7 +6258,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": "W/\"71f1a2a5b64970d6206bad488e91e723\"",
     "last_modified": "Sat, 02 Jan 2027 05:37:24 GMT"
   },
@@ -6406,7 +6385,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": "W/\"71f1a2a5b64970d6206bad488e91e723\"",
     "last_modified": "Sat, 02 Jan 2027 05:37:24 GMT"
   },
@@ -6655,7 +6634,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
   },
@@ -6796,7 +6775,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
   },
@@ -6815,7 +6794,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2027-01-02T10:18:26Z",
+    "last_ok": "2027-01-02T11:18:48Z",
     "etag": null,
     "last_modified": null
   }
