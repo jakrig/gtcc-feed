@@ -448,25 +448,36 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "f5401fe8e79ccad0",
     "etag": "W/\"71f1a2a5b64970d6206bad488e91e723\"",
     "last_modified": "Sat, 02 Jan 2027 05:37:24 GMT"
   },
   "racer": {
     "first_seen": {
-      "https://racer.com/2026/12/29/racer-s-top-5-moments-of-2026-indycar-edition": "2026-12-30T13:37:13Z",
       "https://racer.com/2026/12/30/dakar-future-mission-1000-manufacturers-and-ambassadors": "2026-12-30T13:50:15Z",
       "https://racer.com/2026/12/30/daytona-confirms-infield-sellout-for-rolex-24": "2026-12-30T19:42:38Z",
       "https://racer.com/2026/12/30/best-worst-jeff-gordon": "2026-12-31T11:00:00Z",
       "https://racer.com/2026/12/28/racers-we-lost-in-2026": "2026-12-31T13:00:00Z",
       "https://racer.com/2026/12/31/detroit-gp-prepping-for-the-post-rencen-era": "2026-12-31T13:15:23Z",
       "https://racer.com/2026/12/29/2026-formula-1-team-ratings-part-one-alpine-to-cadillac": "2027-01-01T13:00:05Z",
-      "https://racer.com/2026/12/31/toyota-taking-two-paths-to-victory-at-dakar": "2027-01-01T14:00:19Z",
       "https://racer.com/2027/01/01/herbst-looks-to-hit-the-ground-running-in-fresh-start-with-legacy-motor-club": "2027-01-01T15:47:21Z",
-      "https://racer.com/2027/01/01/ford-camp-prepared-for-learning-curve-with-new-dark-horse-sc-nascar-body": "2027-01-01T20:11:08Z"
+      "https://racer.com/2027/01/01/ford-camp-prepared-for-learning-curve-with-new-dark-horse-sc-nascar-body": "2027-01-01T20:11:08Z",
+      "https://racer.com/2026/12/29/2026-formula-1-team-ratings-part-two-mercedes-to-racing-bulls": "2027-01-02T13:00:02Z",
+      "https://racer.com/2027/01/01/race-of-champions-brings-hartley-home-at-last": "2027-01-02T12:27:35Z"
     },
     "items": [
+      {
+        "title": "2026 Formula 1 team ratings, part two: Mercedes to Racing Bulls",
+        "source": "RACER",
+        "time": "2027-01-02T13:00:02Z",
+        "url": "https://racer.com/2026/12/29/2026-formula-1-team-ratings-part-two-mercedes-to-racing-bulls",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "2026 Formula 1 team ratings, part one: Alpine to Cadillac",
         "source": "RACER",
@@ -683,7 +694,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "80a32031ab0824f0",
     "etag": null,
     "last_modified": null
@@ -702,7 +713,7 @@
       "https://www.touringcartimes.com/2027/01/02/the-top-ten-most-read-touring-car-stories-of-2026/": "2027-01-02T11:32:06Z"
     },
     "items": [],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "046337ec7127b475",
     "etag": "\"b927e74101951d148abb3626cd45cd94\"",
     "last_modified": "Sat, 02 Jan 2027 11:32:06 GMT"
@@ -1862,7 +1873,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "7eb57fe9e1f0063b",
     "etag": "\"fad53280ff2cc2f5fb7598323b261132\"",
     "last_modified": "Sat, 02 Jan 2027 10:46:50 GMT"
@@ -2451,7 +2462,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "464a5f0b4f66c3f7",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
@@ -2614,7 +2625,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "7c61da9fc003defa",
     "etag": "W/\"103dc7b9da89948b5423bf7d1fe66714-gzip\"",
     "last_modified": null
@@ -2633,10 +2644,10 @@
       "https://www.fia.com/news/autoliv-achieves-maximum-five-star-rating-fia-road-safety-index": "2026-12-19T10:25:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "1472f4832a4b7473",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 12:21:23 GMT"
+    "last_modified": "Sat, 02 Jan 2027 13:18:41 GMT"
   },
   "british-gt-official": {
     "first_seen": {
@@ -2652,10 +2663,10 @@
       "https://www.britishgt.com/news/1298/barnicoat-wins-allan-simonsen-award-as-sros-global-stars-gather-in-new-york": "2026-12-13T08:00:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "ace33186f8edec95",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 12:21:08 GMT"
+    "last_modified": "Sat, 02 Jan 2027 13:19:05 GMT"
   },
   "nls-official": {
     "first_seen": {
@@ -2686,7 +2697,9 @@
     "last_ok": "2027-01-02T12:21:04Z",
     "rules": "9f0c5f3856f76ed0",
     "etag": "W/\"3c9b10558fa1389b756d9fa0f8025bfe\"",
-    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT"
+    "last_modified": "Sat, 19 Dec 2026 08:57:47 GMT",
+    "last_error": "HTTPError: HTTP Error 520: <none>",
+    "stale_since": "2027-01-02T13:19:01Z"
   },
   "touringcars-net": {
     "first_seen": {
@@ -2702,7 +2715,7 @@
       "https://www.touringcars.net/2026/12/teamwork-motorsport-to-race-new-lynk-co-in-tcr-europe-in-2027": "2026-12-21T12:10:00Z"
     },
     "items": [],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "ca63ca8af18241ba",
     "etag": "W/\"b72edaf5149cebb9abfdc97fe840d78c-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 12:10:00 GMT"
@@ -3308,7 +3321,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "9558ea3606ce2dab",
     "etag": "\"e30b0babad4daac44f29e9418dc4966a\"",
     "last_modified": "Sat, 02 Jan 2027 10:00:00 GMT"
@@ -3495,10 +3508,10 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "6b90d445ff7a193b",
     "etag": null,
-    "last_modified": "Thu, 31 Dec 2026 16:58:16 GMT"
+    "last_modified": "Thu, 31 Dec 2026 16:59:14 GMT"
   },
   "formulascout": {
     "first_seen": {
@@ -3526,7 +3539,7 @@
         "photo": null
       }
     ],
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "rules": "f53e591d9470eebd",
     "etag": "W/\"2deb147fabf3e03822ce8dc9ec1ca325\"",
     "last_modified": "Fri, 01 Jan 2027 18:07:02 GMT"
@@ -3586,9 +3599,9 @@
     },
     "items": [],
     "rules": "0f936a473748912d",
-    "last_ok": "2027-01-02T12:21:04Z",
-    "etag": "W/\"1798886854-zstd\"",
-    "last_modified": "Sat, 02 Jan 2027 10:47:34 GMT"
+    "last_ok": "2027-01-02T13:19:01Z",
+    "etag": "W/\"1798895853-zstd\"",
+    "last_modified": "Sat, 02 Jan 2027 13:17:33 GMT"
   },
   "crash-f1": {
     "first_seen": {
@@ -3987,9 +4000,9 @@
       }
     ],
     "rules": "9e1b1fed1fa4fb9f",
-    "last_ok": "2027-01-02T12:21:04Z",
-    "etag": "W/\"1798882564-zstd\"",
-    "last_modified": "Sat, 02 Jan 2027 09:36:04 GMT"
+    "last_ok": "2027-01-02T13:19:01Z",
+    "etag": "W/\"1798895762-zstd\"",
+    "last_modified": "Sat, 02 Jan 2027 13:16:02 GMT"
   },
   "racefans": {
     "first_seen": {
@@ -4239,11 +4252,12 @@
     "rules": "9f655cbbbef51645",
     "last_ok": "2027-01-02T12:21:04Z",
     "etag": "W/\"91fe2f64b13b589fa01cea1fd560efc4\"",
-    "last_modified": "Sat, 02 Jan 2027 08:33:53 GMT"
+    "last_modified": "Sat, 02 Jan 2027 08:33:53 GMT",
+    "last_error": "HTTPError: HTTP Error 403: Forbidden",
+    "stale_since": "2027-01-02T13:19:01Z"
   },
   "gpfans": {
     "first_seen": {
-      "https://www.gpfans.com/en/f1-news/1094761/max-verstappen-gianpiero-f1-lambiase-fallout-christian-horner/": "2026-12-31T17:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094772/brutal-honda-aston-martin-reality-check-shinji-nakano-painful-results-prediction/": "2027-01-01T07:55:00Z",
       "https://www.gpfans.com/en/f1-news/1094739/ferrari-team-principal-verdict-peter-windsor-f1-insider-john-elkann-criticism/": "2027-01-01T09:57:00Z",
       "https://www.gpfans.com/en/f1-news/1094784/ferrari-next-f1-boss-major-problem-juan-pablo-montoya-questions-leadership/": "2027-01-01T11:59:00Z",
@@ -4252,9 +4266,21 @@
       "https://www.gpfans.com/en/f1-news/1094798/max-verstappen-teammates-f1-red-bull-brainwashed-shinji-nakano-analysis/": "2027-01-01T17:58:00Z",
       "https://www.gpfans.com/en/f1-news/1094801/f1-news-today-christian-horner-ferrari-boost-kimi-antonelli-jackpot-bonus/": "2027-01-02T07:55:00Z",
       "https://www.gpfans.com/en/f1-news/1094802/lando-norris-signs-emmerson-fittipaldi-junior-f2-team-ln4-fusion/": "2027-01-02T09:57:00Z",
-      "https://www.gpfans.com/en/f1-news/1094810/ferrari-f1-poach-mercedes-engineer-ettore-musu-2027-signing/": "2027-01-02T11:27:00Z"
+      "https://www.gpfans.com/en/f1-news/1094810/ferrari-f1-poach-mercedes-engineer-ettore-musu-2027-signing/": "2027-01-02T11:27:00Z",
+      "https://www.gpfans.com/en/f1-news/1094808/f1-gucci-alpine-sponsorship-ceo-comments-luca-de-meo/": "2027-01-02T12:57:00Z"
     },
     "items": [
+      {
+        "title": "Gucci's F1 arrival overshadowed by extraordinary CEO comments",
+        "source": "GPFans",
+        "time": "2027-01-02T12:57:00Z",
+        "url": "https://www.gpfans.com/en/f1-news/1094808/f1-gucci-alpine-sponsorship-ceo-comments-luca-de-meo/",
+        "series": [
+          "f1"
+        ],
+        "circuit": null,
+        "photo": null
+      },
       {
         "title": "Christian Horner gets Ferrari boost as Antonelli hits $24m jackpot - F1 News Today",
         "source": "GPFans",
@@ -5893,23 +5919,12 @@
         ],
         "circuit": null,
         "photo": null
-      },
-      {
-        "title": "Ferrari CEO discusses taking Fred Vasseur's F1 job after stunning week",
-        "source": "GPFans",
-        "time": "2026-12-19T12:57:00Z",
-        "url": "https://www.gpfans.com/en/f1-news/1094448/ferrari-f1-benedetto-vigna-fred-vasseur-interim-replacement/",
-        "series": [
-          "f1"
-        ],
-        "circuit": null,
-        "photo": null
       }
     ],
     "rules": "330263a6a56fca3e",
-    "last_ok": "2027-01-02T12:21:04Z",
-    "etag": "W/\"6b38ebaf-2083\"",
-    "last_modified": "Sat, 02 Jan 2027 12:21:03 GMT"
+    "last_ok": "2027-01-02T13:19:01Z",
+    "etag": "W/\"6b38f947-2070\"",
+    "last_modified": "Sat, 02 Jan 2027 13:19:03 GMT"
   },
   "joesaward": {
     "first_seen": {
@@ -5960,7 +5975,7 @@
       }
     ],
     "rules": "f392fd0d64f8425c",
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "etag": null,
     "last_modified": "Mon, 21 Dec 2026 11:47:11 GMT"
   },
@@ -5979,9 +5994,9 @@
     },
     "items": [],
     "rules": "18f66acf2e27302e",
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 12:21:19 GMT"
+    "last_modified": "Sat, 02 Jan 2027 13:19:15 GMT"
   },
   "gtwc-america-official": {
     "first_seen": {
@@ -6032,9 +6047,9 @@
       }
     ],
     "rules": "62419560753cdb38",
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 12:21:19 GMT"
+    "last_modified": "Sat, 02 Jan 2027 13:19:16 GMT"
   },
   "gtwc-asia-official": {
     "first_seen": {
@@ -6048,9 +6063,9 @@
     },
     "items": [],
     "rules": "0a853dbeb8ad2a4f",
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 12:21:20 GMT"
+    "last_modified": "Sat, 02 Jan 2027 13:19:16 GMT"
   },
   "gtwc-australia-official": {
     "first_seen": {
@@ -6067,9 +6082,9 @@
     },
     "items": [],
     "rules": "2799f4d04394f039",
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 12:21:20 GMT"
+    "last_modified": "Sat, 02 Jan 2027 13:19:16 GMT"
   },
   "igtc-official": {
     "first_seen": {
@@ -6109,9 +6124,9 @@
       }
     ],
     "rules": "e808419c9381afaf",
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "etag": null,
-    "last_modified": "Sat, 02 Jan 2027 12:21:20 GMT"
+    "last_modified": "Sat, 02 Jan 2027 13:19:17 GMT"
   },
   "sportscar365-wec": {
     "first_seen": {
@@ -6245,7 +6260,7 @@
       }
     ],
     "rules": "09e719caf98c0d3b",
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "etag": "W/\"71f1a2a5b64970d6206bad488e91e723\"",
     "last_modified": "Sat, 02 Jan 2027 05:37:24 GMT"
   },
@@ -6372,7 +6387,7 @@
       }
     ],
     "rules": "a17b457b3e231309",
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "etag": "W/\"71f1a2a5b64970d6206bad488e91e723\"",
     "last_modified": "Sat, 02 Jan 2027 05:37:24 GMT"
   },
@@ -6621,7 +6636,7 @@
       }
     ],
     "rules": "b0d5d3eafe211014",
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
   },
@@ -6762,7 +6777,7 @@
       }
     ],
     "rules": "55fabf85b73d2f41",
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "etag": "\"86d389462f71c9e2da5c1de2c8fcb16a\"",
     "last_modified": "Fri, 01 Jan 2027 16:58:08 GMT"
   },
@@ -6781,7 +6796,7 @@
     },
     "items": [],
     "rules": "df9ddd5250930121",
-    "last_ok": "2027-01-02T12:21:04Z",
+    "last_ok": "2027-01-02T13:19:01Z",
     "etag": null,
     "last_modified": null
   }
